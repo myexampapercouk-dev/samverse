@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -323,10 +323,10 @@ lighthouse https://www.example.com --preset=desktop --view</code></pre>
 
 <h2 id="what-to-fix-based-on-the-results">What to fix, based on the results</h2>
 <ul>
-  <li><strong>Slow LCP:</strong> usually the hero image, slow server response or render-blocking files; see fixing slow LCP.</li>
-  <li><strong>High Total Blocking Time or poor INP:</strong> too much JavaScript; see improving INP.</li>
+  <li><strong>Slow LCP:</strong> usually the hero image, slow server response or render-blocking files; see <a href="/blog/fix-lcp-largest-contentful-paint/">fixing slow LCP</a>.</li>
+  <li><strong>High Total Blocking Time or poor INP:</strong> too much JavaScript; see <a href="/blog/fix-inp-interaction-to-next-paint/">improving INP</a>.</li>
   <li><strong>High CLS:</strong> images without dimensions, late fonts, banners and sliders; see <a href="/blog/fix-cls-layout-shift/">fixing layout shift</a>.</li>
-  <li><strong>Slow server response:</strong> hosting, caching and heavy plugins; see reducing TTFB.</li>
+  <li><strong>Slow server response:</strong> hosting, caching and heavy plugins; see <a href="/blog/reduce-server-response-time-ttfb/">reducing TTFB</a>.</li>
   <li><strong>"Reduce unused CSS/JavaScript":</strong> worth fixing only where it affects real loading; see <a href="/blog/reduce-unused-css-javascript-wordpress/">what to fix and what to ignore</a>.</li>
   <li><strong>Fast on desktop, slow on mobile:</strong> see <a href="/blog/wordpress-site-slow-on-mobile-fix/">site slow on mobile</a>.</li>
 </ul>

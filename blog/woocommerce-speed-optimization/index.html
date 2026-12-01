@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -304,7 +304,7 @@
 <li>Server-level page caching and object caching (Redis or Memcached).</li>
 <li>Servers close to your customers, such as an India region for Indian buyers.</li>
 </ul>
-<p>Our comparison of <a href="/blog/shared-vs-vps-vs-managed-wordpress-hosting/">shared, VPS and managed WordPress hosting</a> helps you decide when to upgrade, and reducing server response time covers TTFB fixes.</p>
+<p>Our comparison of <a href="/blog/shared-vs-vps-vs-managed-wordpress-hosting/">shared, VPS and managed WordPress hosting</a> helps you decide when to upgrade, and <a href="/blog/reduce-server-response-time-ttfb/">reducing server response time</a> covers TTFB fixes.</p>
 
 <h2 id="step-3-set-up-caching-correctly-for-woocommerce">Step 3: Set up caching correctly for WooCommerce</h2>
 <p>Page caching gives the biggest speed boost, but must be configured carefully on a store:</p>
@@ -396,7 +396,7 @@
 <tbody>
 <tr><td>Every page waits a long time before anything appears</td><td>Slow server response: weak hosting, no caching, heavy database queries</td><td>Hosting, page caching and object caching</td></tr>
 <tr><td>Product and category pages fast, cart and checkout slow</td><td>Uncached dynamic pages, payment or shipping plugins, too few PHP workers</td><td>Object caching, plugin review, checkout scripts</td></tr>
-<tr><td>Page starts quickly but the main image appears late</td><td>Large product images, lazy loading the main image, render-blocking files</td><td>Image sizes and formats. See fixing LCP</td></tr>
+<tr><td>Page starts quickly but the main image appears late</td><td>Large product images, lazy loading the main image, render-blocking files</td><td>Image sizes and formats. See <a href="/blog/fix-lcp-largest-contentful-paint/">fixing LCP</a></td></tr>
 <tr><td>Page loads but buttons respond slowly</td><td>Too much JavaScript: chat widgets, pixels, sliders, page builder add-ons</td><td>Remove or delay third-party scripts</td></tr>
 <tr><td>Admin and order screens are slow</td><td>Database bloat, Action Scheduler backlog, autoloaded options</td><td>Database clean-up and HPOS</td></tr>
 </tbody>

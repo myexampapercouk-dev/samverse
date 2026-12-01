@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-11">
   <script type="application/ld+json">
@@ -212,9 +212,9 @@
 <ol>
 <li><strong>Check each email is enabled.</strong> Go to <strong>WooCommerce &gt; Settings &gt; Emails</strong>. Click <strong>Manage</strong> next to New order, Processing order and Completed order, and make sure <strong>Enable this email notification</strong> is ticked. For New order, check the <strong>Recipient(s)</strong> field; it often still holds an old developer's or agency's address.</li>
 <li><strong>Check the order status.</strong> Customer emails fire on status changes, not on order creation. The Processing order email goes when an order moves to Processing, and the Completed email when you mark it Completed. Orders stuck in <strong>Pending payment</strong> or <strong>Failed</strong> send no customer email. If online payments stay Pending, the gateway's callback isn't reaching your site; see <a href="/blog/woocommerce-payment-gateway-not-working-india/">payment gateway not working</a>.</li>
-<li><strong>Send mail through SMTP.</strong> Install an SMTP plugin such as WP Mail SMTP, FluentSMTP or Post SMTP and connect it to a real mailbox or sending service (Google Workspace, Zoho, Brevo, Amazon SES or your host's email). Use the plugin's <strong>Send a test email</strong> tool. If the test arrives, order emails will too. Our WordPress SMTP guide covers the settings for each provider.</li>
+<li><strong>Send mail through SMTP.</strong> Install an SMTP plugin such as WP Mail SMTP, FluentSMTP or Post SMTP and connect it to a real mailbox or sending service (Google Workspace, Zoho, Brevo, Amazon SES or your host's email). Use the plugin's <strong>Send a test email</strong> tool. If the test arrives, order emails will too. Our <a href="/blog/wordpress-not-sending-emails-smtp/">WordPress SMTP guide</a> covers the settings for each provider.</li>
 <li><strong>Use a "From" address on your own domain.</strong> In <strong>WooCommerce &gt; Settings &gt; Emails</strong>, scroll to <strong>Email sender options</strong>. Set <strong>"From" address</strong> to something like orders@yourdomain.com, not a Gmail address. Gmail and Yahoo reject or junk mail that claims to be from their domains but comes from your server.</li>
-<li><strong>Add SPF, DKIM and DMARC records.</strong> Without them, customer emails land in spam even when they are sent. Add the records your mail provider gives you in your domain's DNS. See SPF, DKIM and DMARC explained.</li>
+<li><strong>Add SPF, DKIM and DMARC records.</strong> Without them, customer emails land in spam even when they are sent. Add the records your mail provider gives you in your domain's DNS. See <a href="/blog/business-email-deliverability-spf-dkim-dmarc/">SPF, DKIM and DMARC explained</a>.</li>
 <li><strong>Check the email log.</strong> Most SMTP plugins can log every message. If WooCommerce emails appear in the log as sent, the problem is delivery (spam or the recipient's server). If they don't appear at all, WooCommerce never triggered them; go back to fixes 1 and 2.</li>
 <li><strong>Check scheduled actions.</strong> Some stores and plugins send emails in the background. Go to <strong>Tools &gt; Scheduled Actions</strong> and look at the <strong>Pending</strong> and <strong>Failed</strong> tabs. A long Pending queue means WP-Cron isn't running, often because the site gets little traffic or cron is disabled in <code>wp-config.php</code>. Set up a real server cron job that calls <code>wp-cron.php</code> every few minutes.</li>
 <li><strong>Rule out a plugin conflict.</strong> Check <strong>WooCommerce &gt; Status &gt; Logs</strong> for fatal errors around the order time. Then, on a staging copy, deactivate plugins other than WooCommerce and your SMTP plugin, place a test order, and reactivate them one at a time. Email customiser and order status plugins are frequent causes.</li>
@@ -236,7 +236,7 @@
 <li><strong>A staging copy with mail disabled.</strong> If the live site was cloned from staging, a "disable emails" setting or plugin may have come across with it.</li>
 </ul>
 
-<p>If emails still don't arrive after SMTP is working, the problem is usually in the order flow or a plugin. Our <a href="/woocommerce-developer/">WooCommerce developer service</a> can trace it on a staging copy and fix it without touching live orders. To change how the emails look rather than whether they send, see customising WooCommerce emails.</p>
+<p>If emails still don't arrive after SMTP is working, the problem is usually in the order flow or a plugin. Our <a href="/woocommerce-developer/">WooCommerce developer service</a> can trace it on a staging copy and fix it without touching live orders. To change how the emails look rather than whether they send, see <a href="/blog/customize-woocommerce-emails/">customising WooCommerce emails</a>.</p>
 
 <p>Related fixes: <a href="/blog/woocommerce-error-saving-settings/">WooCommerce "error saving settings"</a>, <a href="/blog/woocommerce-product-images-wrong-size/">WooCommerce product images the wrong size</a> and <a href="/blog/woocommerce-stock-not-updating/">WooCommerce stock not updating</a>.</p>
 

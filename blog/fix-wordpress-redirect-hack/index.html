@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -277,7 +277,7 @@
   <li><strong>Phone test:</strong> switch off Wi-Fi, open a private tab, search Google for your business and tap your result. Use a fresh private tab for each attempt.</li>
   <li><strong>Desktop test:</strong> in Chrome DevTools, turn on device emulation, open the Network tab, tick "Preserve log", then visit your site from a Google result and watch for unfamiliar domains.</li>
   <li><strong>View the page source:</strong> search for script tags loading from unfamiliar domains, and for scrambled code containing things like <code>eval(</code>, <code>atob(</code> or <code>String.fromCharCode</code>.</li>
-  <li><strong>Remote scanner:</strong> an online scanner fetches your pages as a visitor would and flags known redirect code; see WordPress malware scanners compared.</li>
+  <li><strong>Remote scanner:</strong> an online scanner fetches your pages as a visitor would and flags known redirect code; see <a href="/blog/wordpress-malware-scanners-compared/">WordPress malware scanners compared</a>.</li>
   <li><strong>Search Console:</strong> check the Security issues report for hacked content or malware warnings.</li>
 </ol>
 <p>If you're comfortable with a terminal, you can pretend to be a mobile visitor arriving from Google:</p>
@@ -345,7 +345,7 @@ wp option get home</code></pre>
   <li><strong>Purge every cache:</strong> plugin, server and CDN.</li>
   <li><strong>Test again</strong> on mobile data, from Google, in fresh private windows, over the next few days.</li>
 </ol>
-<p>Backdoors are what usually bring the redirect back, so read finding and removing WordPress backdoors. The complete process is in <a href="/blog/remove-malware-wordpress-step-by-step/">how to remove malware from WordPress step by step</a>.</p>
+<p>Backdoors are what usually bring the redirect back, so read <a href="/blog/find-remove-wordpress-backdoors/">finding and removing WordPress backdoors</a>. The complete process is in <a href="/blog/remove-malware-wordpress-step-by-step/">how to remove malware from WordPress step by step</a>.</p>
 
 <h2 id="why-the-redirect-keeps-coming-back">Why the redirect keeps coming back</h2>
 <ul>

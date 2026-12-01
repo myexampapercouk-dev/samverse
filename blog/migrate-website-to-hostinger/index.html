@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -325,9 +325,9 @@ define( 'DB_HOST', 'localhost' );</code></pre>
 <ul>
   <li><strong>Email on Google Workspace, Zoho or Microsoft 365:</strong> copy every MX, SPF, DKIM and DMARC record exactly into Hostinger's DNS zone before changing nameservers, or use the A-record method</li>
   <li><strong>Email on the old host's cPanel:</strong> those mailboxes stop working when the old hosting is cancelled. Set up mailboxes with your new email provider and copy old mail across before the switch; see <a href="/blog/hostinger-business-email-setup/">business email on Hostinger</a></li>
-  <li><strong>Website emails:</strong> form notifications and WooCommerce emails should send through SMTP, not the server's PHP mail; see fixing WordPress emails with SMTP</li>
+  <li><strong>Website emails:</strong> form notifications and WooCommerce emails should send through SMTP, not the server's PHP mail; see <a href="/blog/wordpress-not-sending-emails-smtp/">fixing WordPress emails with SMTP</a></li>
 </ul>
-<p>The records themselves are explained in SPF, DKIM and DMARC explained.</p>
+<p>The records themselves are explained in <a href="/blog/business-email-deliverability-spf-dkim-dmarc/">SPF, DKIM and DMARC explained</a>.</p>
 
 <h2 id="after-the-move-final-checks">After the move: final checks</h2>
 <ol>
@@ -385,7 +385,7 @@ define( 'DB_HOST', 'localhost' );</code></pre>
 <h3>Do I need to transfer my domain to Hostinger?</h3>
 <p>No. You can keep the domain registered where it is and just point it to Hostinger with nameservers or an A record. Transferring the registration is optional and can be done later, separately from the website move.</p>
 
-<p>Want the move done for you, with the site tested before the switch, email records preserved and the old hosting kept as a fallback? See <a href="/wordpress-migration/">WordPress migration</a>, and if you're still choosing a host, read how to choose WordPress hosting in India.</p>
+<p>Want the move done for you, with the site tested before the switch, email records preserved and the old hosting kept as a fallback? See <a href="/wordpress-migration/">WordPress migration</a>, and if you're still choosing a host, read <a href="/blog/choose-wordpress-hosting-india/">how to choose WordPress hosting in India</a>.</p>
 <h3>Can I migrate a non-WordPress website to Hostinger?</h3>
 <p>Yes. Static HTML sites are moved by uploading the files in File Manager or by FTP; sites built on other platforms such as Wix cannot be copied directly and must be rebuilt. Domain, DNS and email steps are the same.</p>
 

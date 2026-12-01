@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -333,7 +333,7 @@ document.addEventListener( 'wpcf7mailsent', function( event ) {
   <li>Mark generate_lead as a key event under <strong>Admin &gt; Data display &gt; Key events</strong>.</li>
   <li>Set its counting method to once per session, available at the time of writing, so a refresh or a second visit to the page in the same session isn't counted twice.</li>
 </ol>
-<p>If your form uses an inline message instead, fire the event from the form's success event, usually through Google Tag Manager; GA4 events explained covers the options.</p>
+<p>If your form uses an inline message instead, fire the event from the form's success event, usually through Google Tag Manager; <a href="/blog/ga4-events-explained/">GA4 events explained</a> covers the options.</p>
 <h3>In Google Ads and Meta</h3>
 <p>Use the same thank-you page or success event for your Google Ads conversion action and set it to count one conversion per click, which is Google's recommended setting for leads. Fire the Meta Pixel's Lead event on the same trigger. Use either the Google Ads tag or a GA4 import as the primary conversion for each action, not both. <a href="/blog/google-ads-conversion-tracking-setup/">Google Ads conversion tracking on WordPress</a> walks through the setup.</p>
 <h3>Test before you rely on it</h3>

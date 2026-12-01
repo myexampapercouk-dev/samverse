@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -320,7 +320,7 @@ RewriteRule . /index.php [L]
 <li>Decide once: https, and either www or non-www.</li>
 <li>Force HTTPS in one place only.</li>
 <li>Use Cloudflare Full (strict), never Flexible, with WordPress.</li>
-<li>Keep a single redirect manager and review rules after URL changes; see SEO-friendly URLs in WordPress.</li>
+<li>Keep a single redirect manager and review rules after URL changes; see <a href="/blog/seo-friendly-urls/">SEO-friendly URLs in WordPress</a>.</li>
 <li>Take a backup before editing .htaccess or wp-config.php.</li>
 </ul>
 
@@ -340,7 +340,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 <li><strong>Disable plugins without the dashboard</strong> by renaming the wp-content/plugins folder to plugins-off. If the loop stops, rename it back and rename plugin folders one at a time to find the culprit.</li>
 <li><strong>Reset .htaccess</strong> to the default WordPress block if you suspect a bad rule, then save permalinks again once you can log in.</li>
 </ol>
-<p>Once the site loads, remove any temporary changes you no longer need and record what fixed it, so the next person does not reintroduce the same loop. If the error appeared alongside a security warning, see <a href="/blog/ssl-certificate-errors-fix/">SSL certificate errors explained</a>, and for other error messages, common WordPress errors and how to fix them.</p>
+<p>Once the site loads, remove any temporary changes you no longer need and record what fixed it, so the next person does not reintroduce the same loop. If the error appeared alongside a security warning, see <a href="/blog/ssl-certificate-errors-fix/">SSL certificate errors explained</a>, and for other error messages, <a href="/blog/common-wordpress-errors-fixes/">common WordPress errors and how to fix them</a>.</p>
 
 <p>Once the redirect loop is fixed, check that every image and script also loads over https. If the padlock is missing, see how to fix a <a href="/blog/mixed-content-warnings-fix/">mixed content warning in WordPress</a>.</p>
 

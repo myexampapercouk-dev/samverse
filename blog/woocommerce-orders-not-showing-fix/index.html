@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-11">
   <script type="application/ld+json">
@@ -313,11 +313,11 @@
 <ul>
 <li>Go to WooCommerce, Settings, Emails and check that New order, Processing order and Completed order emails are enabled with the right recipient.</li>
 <li>Remember the customer email is sent when the order moves to Processing, so pending orders will not trigger it.</li>
-<li>Set up proper SMTP sending with an authenticated mailbox or email service instead of the server's default mail. WordPress not sending emails covers this.</li>
-<li>Check SPF, DKIM and DMARC for your domain; email deliverability explains them.</li>
+<li>Set up proper SMTP sending with an authenticated mailbox or email service instead of the server's default mail. <a href="/blog/wordpress-not-sending-emails-smtp/">WordPress not sending emails</a> covers this.</li>
+<li>Check SPF, DKIM and DMARC for your domain; <a href="/blog/business-email-deliverability-spf-dkim-dmarc/">email deliverability</a> explains them.</li>
 <li>Use an email log plugin to see whether emails were sent and failed, or never sent.</li>
 </ul>
-<p>Many stores also add SMS or WhatsApp order notifications so the owner never misses a new order.</p>
+<p>Many stores also add <a href="/blog/woocommerce-order-notifications-sms-whatsapp/">SMS or WhatsApp order notifications</a> so the owner never misses a new order.</p>
 <h2 id="customers-cannot-see-orders-in-my-account">Customers cannot see orders in My Account</h2>
 <p>This usually happens when the order was placed as a guest, or with a different email from the account. Assign the order to the customer account from the order edit screen. Consider requiring account creation or linking guest orders by email, if it suits your store.</p>
 <h2 id="orders-missing-from-apps-reports-and-integrations">Orders missing from apps, reports and integrations</h2>
@@ -350,7 +350,7 @@
 <li>Test a real order after updates.</li>
 <li>Monitor gateway webhooks and fix failed deliveries.</li>
 <li>Use SMTP and an email log.</li>
-<li>Review orders against gateway payments regularly, especially pending ones. An order management workflow helps make this routine.</li>
+<li>Review orders against gateway payments regularly, especially pending ones. <a href="/blog/woocommerce-order-management-workflow/">An order management workflow</a> helps make this routine.</li>
 </ul>
 <p>Whatever the cause, write down what happened, what you checked and what fixed it. A short incident note helps if the problem returns or a developer gets involved. Keep a list of orders you corrected manually so you can check they were shipped and invoiced properly.</p>
 <h2 id="find-a-missing-woocommerce-order-step-by-step">Find a missing WooCommerce order: step by step</h2>

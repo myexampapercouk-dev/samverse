@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -316,11 +316,11 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
 <h2 id="how-to-prevent-ssl-problems">How to prevent SSL problems</h2>
 <ul>
   <li>Use hosting with automatic certificate renewal, and keep the domain's DNS pointing where the certificate is issued</li>
-  <li>Monitor certificate expiry; many uptime monitors can alert you before it lapses, see uptime monitoring explained</li>
+  <li>Monitor certificate expiry; many uptime monitors can alert you before it lapses, see <a href="/blog/uptime-monitoring-explained/">uptime monitoring explained</a></li>
   <li>Keep one preferred version of the domain with proper redirects</li>
   <li>Check for mixed content after redesigns, theme changes and migrations</li>
   <li>Only turn on HSTS once HTTPS has been stable for a while, because it makes browsers refuse plain http for a long time</li>
-  <li>Keep a note of where your domain, DNS and hosting are managed; see domain, hosting and SSL explained</li>
+  <li>Keep a note of where your domain, DNS and hosting are managed; see <a href="/blog/domain-hosting-ssl-explained/">domain, hosting and SSL explained</a></li>
 </ul>
 
 <h2 id="quick-check-read-the-certificate-from-the-command-line">Quick check: read the certificate from the command line</h2>
