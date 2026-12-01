@@ -22629,6 +22629,8 @@ Zoho Mail (India): v=spf1 include:zoho.in ~all</code></pre>
 <p>An alias is an extra address that delivers into one person's mailbox. A group, or distribution list, sends each message to several people. A shared mailbox is a separate inbox that several people can open and reply from. Aliases and groups are usually free; whether shared mailboxes cost extra depends on the provider.</p>
 <h3>Should my email be with my web host?</h3>
 <p>It can be for a very small business, but separating them is safer. With email at Google, Microsoft or Zoho, changing or fixing your hosting never affects your inbox.</p>
+<h3>Does a small business need Google Workspace Enterprise?</h3>
+<p>Usually not. Business editions (Starter, Standard and Plus) cover organisations up to 300 users. Enterprise editions are for larger organisations or those that need advanced security and compliance controls, and are bought through Google sales or a reseller.</p>
 `,
   },
   {
@@ -38171,6 +38173,10 @@ TXT     _dmarc                v=DMARC1; p=none; rua=mailto:dmarc@example.com</co
 <p>Add a new account in the Gmail or Mail app, choose IMAP, enter your full email address and password, then imap.hostinger.com on port 993 for incoming and smtp.hostinger.com on port 465 for outgoing, both with SSL/TLS.</p>
 <h3>Why can I receive but not send email on Hostinger?</h3>
 <p>Usually the outgoing (SMTP) settings are wrong: check the server is smtp.hostinger.com, the port is 465 with SSL/TLS, authentication is on and the username is your full email address.</p>
+<h3>Why does Hostinger use two MX records?</h3>
+<p>Hostinger gives two MX records, mx1.hostinger.com (priority 5) and mx2.hostinger.com (priority 10), so mail still arrives if the first server is busy. Lower numbers are tried first. Delete any MX records from an old provider, or some mail will go there instead.</p>
+<h3>Can I use more than one SMTP server with Hostinger email?</h3>
+<p>Yes. MX records only control incoming mail. Outgoing mail can go through Hostinger's SMTP server and also through another service, such as a transactional email service for WordPress forms, as long as each sender is included in your single SPF record.</p>
 `,
   },
   {
