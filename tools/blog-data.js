@@ -191,6 +191,10 @@ module.exports = [
 <p>The WordPress.org software is free; the website cost depends on the type of site. Most small business websites fall in the small business range shown above; landing pages cost less, and larger business sites and WooCommerce stores cost more. A clear brief gets you an exact figure.</p>
 <h3>What is the yearly cost of a WordPress website?</h3>
 <p>Domain and hosting renewals, plus any premium licences and, optionally, a maintenance plan. The table above shows typical ranges.</p>
+<h3>How much does it cost to maintain a WordPress website in India?</h3>
+<p>After launch, a WordPress site in India costs about ₹3,000 to ₹16,000 a year for domain and hosting. If you hand upkeep to a freelancer, maintenance plans usually add ₹1,500 to ₹6,000 a month; the <a href="/blog/website-maintenance-cost-india/">website maintenance cost guide</a> breaks this down.</p>
+<h3>Is a WordPress website cheaper than a custom-coded website in India?</h3>
+<p>Usually, yes. WordPress gives you a free core, ready-made themes and plugins and an admin panel you can edit yourself, so a small business site is typically built faster and for less than a fully custom-coded site with the same pages. Custom code makes sense when you need features no plugin covers.</p>
 <h3>Does WooCommerce cost extra?</h3>
 <p>The WooCommerce plugin is free, but a store takes more work to build than a brochure site: products, payments, shipping, taxes and order emails all need setting up and testing. Payment gateways charge transaction fees and some extensions have yearly licences, so check current terms with each provider.</p>
 <h3>Is maintenance really necessary?</h3>
@@ -5461,6 +5465,10 @@ example.com.        TXT    "v=spf1 include:spf.mail-provider.example ~all"</code
 <p>At minimum, your domain (about ₹500 to ₹1,200 a year) and hosting (about ₹2,500 to ₹15,000 a year), plus any premium theme or plugin licences and a maintenance plan if you use one.</p>
 <h3>What do website maintenance packages include?</h3>
 <p>Updates with backups and checks, daily off-site backups, security and uptime monitoring, form and checkout tests, some content-change time and a monthly report. New features and redesigns are usually extra.</p>
+<h3>How much does ecommerce website maintenance cost in India?</h3>
+<p>A WooCommerce store usually sits at the top of the range, about ₹4,000 to ₹6,000+ a month or ₹40,000 to ₹60,000+ a year, because payments, shipping, GST invoices and stock sync need testing after every update.</p>
+<h3>What is the annual website maintenance cost in India?</h3>
+<p>Add up three things: domain (₹500 to ₹1,200), hosting (₹2,500 to ₹15,000) and twelve months of any maintenance plan or one yearly AMC. A site you maintain yourself only pays the first two plus any premium licences.</p>
 <h3>Is a website AMC better than a monthly maintenance plan?</h3>
 <p>An AMC is billed yearly and can work out cheaper per month, but you commit for the year. A monthly plan costs a little more but is easier to cancel if the service isn't right.</p>
 <h3>Can I maintain my WordPress website myself?</h3>
@@ -38300,6 +38308,8 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
 <p>Related fixes: <a href="/blog/elementor-not-saving-changes/">Elementor not saving changes</a>, <a href="/blog/wordpress-featured-image-not-showing-fix/">featured image not showing</a> and <a href="/blog/wordpress-update-failed-fix/">the "Updating failed" error in WordPress</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What does "There has been a critical error on this website" mean?</h3>
+<p>It means PHP stopped with a fatal error while loading the page, so WordPress showed this generic message instead of the site. The cause is almost always a plugin, the theme or a PHP version change, and the recovery email or debug.log tells you which one.</p>
 <h3>Is my content lost when WordPress shows a critical error?</h3>
 <p>Almost never. The error comes from PHP code, not the database. Once the faulty code is disabled or fixed, the content reappears exactly as it was.</p>
 <h3>Why does the critical error appear after updating WordPress or PHP?</h3>
@@ -70437,7 +70447,7 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
   },
   {
     slug: 'wordpress-http-error-image-upload-fix',
-    seoTitle: 'WordPress HTTP Error When Uploading Images: How to Fix It',
+    seoTitle: 'HTTP Error When Uploading Images to WordPress: Fixes',
     title: '"HTTP Error" When Uploading Images to WordPress: Causes and Fixes',
     description: 'WordPress HTTP error when uploading images? Check file size, memory and time limits, Imagick or GD, permissions, mod_security and plugins, in a safe order.',
     date: '2026-10-11',
@@ -70545,6 +70555,8 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
 <h2>FAQs</h2>
 <h3>How do I fix the WordPress HTTP error when uploading images?</h3>
 <p>Retry, then test a smaller image. If small images work, raise memory and time limits or switch the image library to GD. If nothing uploads, check uploads folder permissions, disk space, firewall rules and plugins.</p>
+<h3>Why does WordPress show an HTTP error for HEIC or iPhone photos?</h3>
+<p>Many servers cannot process HEIC images, so WordPress fails while creating thumbnails. Export or convert the photo to JPEG (or WebP if your server supports it) before uploading, or ask your host whether Imagick on your plan handles HEIC.</p>
 <h3>Why do only some images fail to upload?</h3>
 <p>Usually because they are very large in pixel dimensions, which needs more memory to resize, or because the format, such as HEIC or some WebP files, is not supported by the server's image library.</p>
 <h3>Is the HTTP error caused by my internet connection?</h3>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WordPress HTTP Error When Uploading Images: How to Fix It</title>
+  <title>HTTP Error When Uploading Images to WordPress: Fixes</title>
   <meta name="description" content="WordPress HTTP error when uploading images? Check file size, memory and time limits, Imagick or GD, permissions, mod_security and plugins, in a safe order.">
   <meta name="author" content="Samverse">
   <meta name="google-adsense-account" content="ca-pub-7430741863334470">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Samverse">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://samverse.space/blog/wordpress-http-error-image-upload-fix/">
-  <meta property="og:title" content="WordPress HTTP Error When Uploading Images: How to Fix It">
+  <meta property="og:title" content="HTTP Error When Uploading Images to WordPress: Fixes">
   <meta property="og:description" content="WordPress HTTP error when uploading images? Check file size, memory and time limits, Imagick or GD, permissions, mod_security and plugins, in a safe order.">
   <meta property="og:image" content="https://samverse.space/assets/og/blog-wordpress-http-error-image-upload-fix.png">
   <meta property="og:image:width" content="1200">
@@ -102,6 +102,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Retry, then test a smaller image. If small images work, raise memory and time limits or switch the image library to GD. If nothing uploads, check uploads folder permissions, disk space, firewall rules and plugins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does WordPress show an HTTP error for HEIC or iPhone photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many servers cannot process HEIC images, so WordPress fails while creating thumbnails. Export or convert the photo to JPEG (or WebP if your server supports it) before uploading, or ask your host whether Imagick on your plan handles HEIC."
           }
         },
         {
@@ -331,6 +339,8 @@
 <h2 id="faqs">FAQs</h2>
 <h3>How do I fix the WordPress HTTP error when uploading images?</h3>
 <p>Retry, then test a smaller image. If small images work, raise memory and time limits or switch the image library to GD. If nothing uploads, check uploads folder permissions, disk space, firewall rules and plugins.</p>
+<h3>Why does WordPress show an HTTP error for HEIC or iPhone photos?</h3>
+<p>Many servers cannot process HEIC images, so WordPress fails while creating thumbnails. Export or convert the photo to JPEG (or WebP if your server supports it) before uploading, or ask your host whether Imagick on your plan handles HEIC.</p>
 <h3>Why do only some images fail to upload?</h3>
 <p>Usually because they are very large in pixel dimensions, which needs more memory to resize, or because the format, such as HEIC or some WebP files, is not supported by the server's image library.</p>
 <h3>Is the HTTP error caused by my internet connection?</h3>

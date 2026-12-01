@@ -98,6 +98,14 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "What does \"There has been a critical error on this website\" mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means PHP stopped with a fatal error while loading the page, so WordPress showed this generic message instead of the site. The cause is almost always a plugin, the theme or a PHP version change, and the recovery email or debug.log tells you which one."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is my content lost when WordPress shows a critical error?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -191,7 +199,7 @@
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
               <a href="/about/">Samverse</a>
-              <span><time datetime="2026-09-28">28 September 2026</time> · Updated <time datetime="2026-11-18">18 November 2026</time> · 11 min read</span>
+              <span><time datetime="2026-09-28">28 September 2026</time> · Updated <time datetime="2026-11-18">18 November 2026</time> · 12 min read</span>
             </div>
             <div class="share share-top">
               <a href="https://wa.me/?text=There%20Has%20Been%20a%20Critical%20Error%20on%20This%20Website%20(WordPress)%3A%207%20Fixes%20https%3A%2F%2Fsamverse.space%2Fblog%2Ffix-wordpress-critical-error%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
@@ -363,6 +371,8 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
 <p>Related fixes: <a href="/blog/elementor-not-saving-changes/">Elementor not saving changes</a>, <a href="/blog/wordpress-featured-image-not-showing-fix/">featured image not showing</a> and <a href="/blog/wordpress-update-failed-fix/">the "Updating failed" error in WordPress</a>.</p>
 
 <h2 id="faqs">FAQs</h2>
+<h3>What does "There has been a critical error on this website" mean?</h3>
+<p>It means PHP stopped with a fatal error while loading the page, so WordPress showed this generic message instead of the site. The cause is almost always a plugin, the theme or a PHP version change, and the recovery email or debug.log tells you which one.</p>
 <h3>Is my content lost when WordPress shows a critical error?</h3>
 <p>Almost never. The error comes from PHP code, not the database. Once the faulty code is disabled or fixed, the content reappears exactly as it was.</p>
 <h3>Why does the critical error appear after updating WordPress or PHP?</h3>
