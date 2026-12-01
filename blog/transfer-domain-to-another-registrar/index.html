@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -248,7 +248,7 @@
     <tr><td>Risk to website and email</td><td>Low if DNS is prepared first</td><td>Low if every record is copied</td></tr>
   </tbody>
 </table>
-<p>If you only want to move your website to a new host, you can usually point the domain at it and leave the registration where it is. <a href="/blog/domain-hosting-ssl-explained/">Domain, hosting and SSL explained</a> shows how the pieces fit together. Changing to a different domain name is a separate, bigger job; see <a href="/blog/change-domain-name-without-losing-seo/">changing your domain name without losing SEO</a>.</p>
+<p>If you only want to move your website to a new host, you can usually point the domain at it and leave the registration where it is. Domain, hosting and SSL explained shows how the pieces fit together. Changing to a different domain name is a separate, bigger job; see <a href="/blog/change-domain-name-without-losing-seo/">changing your domain name without losing SEO</a>.</p>
 
 <h2 id="before-you-start-eligibility-checks">Before you start: eligibility checks</h2>
 <ul>
@@ -283,7 +283,7 @@
     <tr><td>TXT (verification)</td><td>Proves ownership to Google, Microsoft and others</td><td>Search Console and other verified services</td></tr>
   </tbody>
 </table>
-<p>If DNSSEC is switched on, turn it off, or move its DS record correctly, before changing nameservers; a mismatched DNSSEC record makes the domain stop resolving altogether. <a href="/blog/business-email-deliverability-spf-dkim-dmarc/">SPF, DKIM and DMARC explained</a> covers the email records in more detail.</p>
+<p>If DNSSEC is switched on, turn it off, or move its DS record correctly, before changing nameservers; a mismatched DNSSEC record makes the domain stop resolving altogether. SPF, DKIM and DMARC explained covers the email records in more detail.</p>
 
 <h2 id="step-2-unlock-the-domain">Step 2: Unlock the domain</h2>
 <p>In your current registrar's dashboard, turn off the transfer lock, sometimes called registrar lock or theft protection. A lookup will then stop showing the status clientTransferProhibited. Some registrars also ask you to turn off WHOIS privacy before a transfer; many no longer do.</p>

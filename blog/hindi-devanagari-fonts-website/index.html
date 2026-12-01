@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -293,7 +293,7 @@
     <tr><td>Bold</td><td>Fine for emphasis</td><td>Use a real bold weight, not a faked one</td></tr>
   </tbody>
 </table>
-<p>Treat these as starting points and adjust by eye on real devices. Avoid all-caps styling, letter spacing and very light weights on Devanagari. Larger sizes and good contrast also help older readers; <a href="/blog/website-accessibility-basics/">website accessibility for older users</a> has more on that.</p>
+<p>Treat these as starting points and adjust by eye on real devices. Avoid all-caps styling, letter spacing and very light weights on Devanagari. Larger sizes and good contrast also help older readers; website accessibility for older users has more on that.</p>
 
 <h2 id="loading-devanagari-fonts-efficiently">Loading Devanagari fonts efficiently</h2>
 <p>Devanagari font files are larger than Latin-only fonts because they contain many more glyphs. On Indian mobile networks this matters. To keep pages fast:</p>
@@ -305,7 +305,7 @@
   <li>Set font-display to swap so text appears immediately in a fallback font.</li>
   <li>Preload only the main body font, not every weight.</li>
 </ul>
-<p>A late-loading font can shift the layout when it swaps in. Choosing a fallback of similar size reduces this; <a href="/blog/fix-cls-layout-shift/">how to fix CLS layout shift</a> explains why. <a href="/blog/web-fonts-performance/">Web fonts and performance</a> and <a href="/blog/website-speed-indian-mobile-networks/">website speed on Indian mobile networks</a> go deeper on loading.</p>
+<p>A late-loading font can shift the layout when it swaps in. Choosing a fallback of similar size reduces this; <a href="/blog/fix-cls-layout-shift/">how to fix CLS layout shift</a> explains why. <a href="/blog/web-fonts-performance/">Web fonts and performance</a> and website speed on Indian mobile networks go deeper on loading.</p>
 
 <h2 id="setting-it-up-in-wordpress">Setting it up in WordPress</h2>
 <p>Most themes let you choose fonts in the customiser or theme settings, and block themes manage them in the Site Editor under Typography. For a bilingual site:</p>

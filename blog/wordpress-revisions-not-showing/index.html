@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-31">
   <script type="application/ld+json">
@@ -238,7 +238,7 @@
 <h2 id="where-wordpress-revisions-normally-appear">Where WordPress revisions normally appear</h2>
 <p>In the block editor (Gutenberg), open the post or page, make sure the <strong>Post</strong> or <strong>Page</strong> tab is selected in the right sidebar, and look for <strong>Revisions</strong> with a number next to it. Clicking it opens the revisions screen, where you can compare versions with a slider and restore one.</p>
 <p>In the classic editor, revisions appear in the <strong>Publish</strong> box as &quot;Revisions: number&quot; with a Browse link, and optionally in a Revisions box below the editor. If that box is missing, open <strong>Screen Options</strong> at the top right of the screen and tick Revisions.</p>
-<p>Revisions only show once a post has been saved at least twice with changes. A brand-new page published in one go has nothing to compare, so the option will not appear yet. If you need help finding your way around the editor, see <a href="/blog/edit-website-content-wordpress/">how to edit your website content in WordPress</a>.</p>
+<p>Revisions only show once a post has been saved at least twice with changes. A brand-new page published in one go has nothing to compare, so the option will not appear yet. If you need help finding your way around the editor, see how to edit your website content in WordPress.</p>
 
 <h2 id="wordpress-revisions-not-showing-the-common-causes">WordPress revisions not showing: the common causes</h2>
 <table>
@@ -264,7 +264,7 @@
 <h2 id="check-wp-config-php-for-revision-settings">Check wp-config.php for revision settings</h2>
 <p>WordPress lets site owners control revisions with a setting called WP_POST_REVISIONS in the wp-config.php file. Some hosts, developers or performance guides set it to false (no revisions at all) or to a small number to keep the database smaller.</p>
 <p>To check, open wp-config.php through your hosting file manager or SFTP and search for WP_POST_REVISIONS. If it is set to false or 0, revisions are switched off. If it is set to a number, WordPress keeps only that many revisions per post. Remove the line to return to the default (unlimited), or set a reasonable number such as 10 to 20, which keeps useful history without bloating the database.</p>
-<p>Always take a backup before editing wp-config.php. A typing mistake in this file can take the whole site offline. Our <a href="/blog/wordpress-backup-restore-guide/">WordPress backup and restore guide</a> explains how.</p>
+<p>Always take a backup before editing wp-config.php. A typing mistake in this file can take the whole site offline. Our WordPress backup and restore guide explains how.</p>
 
 <h2 id="check-database-cleanup-and-optimisation-plugins">Check database cleanup and optimisation plugins</h2>
 <p>Many performance and cleanup plugins include an option to delete post revisions, sometimes on a schedule. Caching suites, database optimisation tools and some security plugins all offer this. If revisions existed and then disappeared, this is the most likely cause.</p>
@@ -280,7 +280,7 @@
 <p>If Elementor itself will not open, see <a href="/blog/elementor-not-loading-fix/">Elementor not loading</a>. If a layout broke after a plugin update rather than after an edit, the cause is different and a backup or rollback is usually the faster fix.</p>
 
 <h2 id="user-roles-and-permissions">User roles and permissions</h2>
-<p>Users can only see and restore revisions for content they are allowed to edit. A contributor or author may not see revisions on a page they cannot edit. If one person sees revisions and another does not, compare their roles. <a href="/blog/wordpress-user-roles-explained/">WordPress user roles explained</a> describes what each role can do.</p>
+<p>Users can only see and restore revisions for content they are allowed to edit. A contributor or author may not see revisions on a page they cannot edit. If one person sees revisions and another does not, compare their roles. WordPress user roles explained describes what each role can do.</p>
 
 <h2 id="revisions-exist-but-changes-are-not-showing-on-the-site">Revisions exist but changes are not showing on the site</h2>
 <p>Sometimes the revision has been restored but the live page still looks old. That is usually caching: a page cache, a CDN or the browser is serving the earlier version. Clear the cache in your caching plugin and hosting panel, then check in a private window. <a href="/blog/wordpress-changes-not-showing/">WordPress changes not showing</a> walks through every cache layer.</p>

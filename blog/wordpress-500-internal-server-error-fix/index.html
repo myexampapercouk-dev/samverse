@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-11">
   <script type="application/ld+json">
@@ -228,7 +228,7 @@
 
 <p>The exact cause of a 500 is almost always in a log file; here is <a href="/blog/wordpress-error-log-location/">where the WordPress error log is and how to read it</a>.</p>
 <h2 id="a-500-error-or-a-critical-error">A 500 error or a critical error?</h2>
-<p>Since WordPress 5.2, many PHP fatal errors show "There has been a critical error on this website" instead of a bare 500 page, and WordPress may email the admin address a recovery mode link. The cause is the same family of problems; the critical error message is just friendlier. If you see that message or got that email, also read <a href="/blog/fix-wordpress-critical-error/">fixing the WordPress critical error</a>, which covers recovery mode. If the screen is completely blank, see <a href="/blog/wordpress-white-screen-of-death/">the white screen of death</a>.</p>
+<p>Since WordPress 5.2, many PHP fatal errors show "There has been a critical error on this website" instead of a bare 500 page, and WordPress may email the admin address a recovery mode link. The cause is the same family of problems; the critical error message is just friendlier. If you see that message or got that email, also read <a href="/blog/fix-wordpress-critical-error/">fixing the WordPress critical error</a>, which covers recovery mode. If the screen is completely blank, see the white screen of death.</p>
 <table>
   <thead><tr><th>What you see</th><th>Likely layer</th><th>Where to start</th></tr></thead>
   <tbody>
@@ -243,7 +243,7 @@
 <p>For capacity problems, <a href="/blog/wordpress-502-504-gateway-timeout-fix/">502 and 504 gateway errors</a> is the better guide. And if the message is "Error establishing a database connection", that is a separate issue covered in <a href="/blog/error-establishing-database-connection-fix/">the database connection error fix</a>.</p>
 
 <h2 id="before-you-change-anything-take-a-backup">Before you change anything: take a backup</h2>
-<p>Even a broken site can be backed up. Use your hosting panel's backup tool, or download wp-content and export the database through phpMyAdmin. If a fix goes wrong, you can return to this point. <a href="/blog/wordpress-backup-restore-guide/">The WordPress backup and restore guide</a> explains how.</p>
+<p>Even a broken site can be backed up. Use your hosting panel's backup tool, or download wp-content and export the database through phpMyAdmin. If a fix goes wrong, you can return to this point. The WordPress backup and restore guide explains how.</p>
 
 <aside class="inline-cta">
   <strong>Need help with website maintenance?</strong>

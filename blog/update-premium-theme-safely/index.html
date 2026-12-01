@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -247,7 +247,7 @@
   <li><strong>Is a child theme active?</strong> Appearance &gt; Themes shows which theme is active. If it's a child theme, your customisations are probably safe in it, and the parent can be updated.</li>
   <li><strong>Has anyone edited the parent theme's files?</strong> Edits made directly in the parent theme, through the Theme File Editor or over FTP, are overwritten by an update. If you're not sure, download the same version you're running from the vendor and compare the folders.</li>
   <li><strong>How big is the jump?</strong> Read the changelog. Major versions, minimum PHP and WordPress requirements and any notes about bundled plugins tell you how careful to be.</li>
-  <li><strong>Do you have a backup you can restore?</strong> Back up files and database, store a copy off the server, and know how to restore it; see the <a href="/blog/wordpress-backup-restore-guide/">WordPress backup and restore guide</a>.</li>
+  <li><strong>Do you have a backup you can restore?</strong> Back up files and database, store a copy off the server, and know how to restore it; see the WordPress backup and restore guide.</li>
 </ol>
 <p>With SSH access, a quick way to spot direct edits is to compare the live theme with a fresh copy of the same version. Any file listed as different has been changed:</p>
 <pre><code>wp theme list
@@ -302,7 +302,7 @@ diff -rq wp-content/themes/yourtheme ~/fresh-copy/yourtheme</code></pre>
   <li>Delete bundled plugins the site doesn't actually use</li>
   <li>If a bundled plugin has a known vulnerability and the theme hasn't shipped a fix, buy your own licence for that plugin so you can update it directly, or replace it</li>
 </ul>
-<p>Bundled plugins are one of the trade-offs covered in <a href="/blog/premium-wordpress-themes-guide/">what to know before buying a premium theme</a>.</p>
+<p>Bundled plugins are one of the trade-offs covered in what to know before buying a premium theme.</p>
 
 <h2 id="if-you-find-edits-in-the-parent-theme">If you find edits in the parent theme</h2>
 <p>Don't update until they're moved. Create a child theme, then move each change to the right place: CSS into the child theme's style.css or the Customizer's Additional CSS, PHP functions into the child theme's functions.php or a small custom plugin, and edited template files into the child theme at the same path. Then update the parent.</p>

@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -243,7 +243,7 @@
 
 <h2 id="step-1-resave-permalinks">Step 1: resave permalinks</h2>
 <p>Log in to wp-admin, go to Settings, Permalinks, and click Save Changes. Don't change the structure. WordPress flushes its stored rewrite rules and, if it can, rewrites .htaccess. Then open a few inner pages in a private window.</p>
-<p>If you can't reach wp-admin either, that is a different problem; see <a href="/blog/common-wordpress-errors-fixes/">common WordPress errors and how to fix them</a> first.</p>
+<p>If you can't reach wp-admin either, that is a different problem; see common WordPress errors and how to fix them first.</p>
 
 <aside class="inline-cta">
   <strong>Need help with website maintenance?</strong>
@@ -291,8 +291,8 @@ RewriteRule . /index.php [L]
 <p>If you are planning a move, <a href="/blog/migrate-website-to-hostinger/">migrating a WordPress website to a new host</a> lists the checks to do before switching DNS, and <a href="/wordpress-migration/">website migration and hosting</a> can handle it end to end.</p>
 
 <h2 id="step-6-when-urls-really-changed">Step 6: when URLs really changed</h2>
-<p>Sometimes the 404 is correct: the URL no longer exists because a slug was edited, the permalink structure changed from dates to post names, or old pages were deleted. In that case, add 301 redirects from each old URL to its closest new page, using a redirect plugin or server rules. <a href="/blog/301-vs-302-redirects/">301 vs 302 redirects</a> explains which type to use, and <a href="/blog/seo-friendly-urls/">SEO-friendly URLs in WordPress</a> covers changing permalinks safely.</p>
-<p>For pages that are genuinely gone, a <a href="/blog/helpful-404-pages/">helpful 404 page</a> with search and links to your main services keeps visitors on the site.</p>
+<p>Sometimes the 404 is correct: the URL no longer exists because a slug was edited, the permalink structure changed from dates to post names, or old pages were deleted. In that case, add 301 redirects from each old URL to its closest new page, using a redirect plugin or server rules. <a href="/blog/301-vs-302-redirects/">301 vs 302 redirects</a> explains which type to use, and SEO-friendly URLs in WordPress covers changing permalinks safely.</p>
+<p>For pages that are genuinely gone, a helpful 404 page with search and links to your main services keeps visitors on the site.</p>
 
 <h2 id="other-404-patterns-and-what-they-point-to">Other 404 patterns and what they point to</h2>
 <p>Not every 404 problem affects all inner pages. The pattern tells you where to look:</p>

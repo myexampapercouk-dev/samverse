@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -248,7 +248,7 @@
     <tr><td>New User Default Role</td><td>Subscriber (or Customer on WooCommerce)</td><td>A spam account with Editor or Administrator role is dangerous</td></tr>
   </tbody>
 </table>
-<p>If the default role is anything higher than Subscriber and you did not set it, treat that as a warning sign of a compromise. <a href="/blog/wordpress-user-roles-explained/">WordPress user roles explained</a> describes what each role can do.</p>
+<p>If the default role is anything higher than Subscriber and you did not set it, treat that as a warning sign of a compromise. WordPress user roles explained describes what each role can do.</p>
 
 <aside class="inline-cta">
   <strong>Need help with malware removal &amp; security?</strong>
@@ -298,7 +298,7 @@
   <li>Delete spam accounts in batches, choosing to delete their content too only if you are sure they posted nothing legitimate.</li>
   <li>For large numbers, WP-CLI or a bulk-delete plugin is faster. Test on staging first if possible.</li>
 </ol>
-<p>The <a href="/blog/wordpress-backup-restore-guide/">WordPress backup and restore guide</a> covers taking a reliable backup before clean-up.</p>
+<p>The WordPress backup and restore guide covers taking a reliable backup before clean-up.</p>
 
 <h2 id="when-spam-registrations-mean-something-worse">When spam registrations mean something worse</h2>
 <p>Most spam accounts are just noise. But look further if you see:</p>
@@ -314,7 +314,7 @@
 <p>Shopify handles customer account security and bot protection on its own platform, and you can turn on hCaptcha for contact and account forms in the store's preferences. Spam customer sign-ups still happen, often from newsletter forms. Use Shopify's built-in spam protection, check that the marketing consent setting is correct, and periodically clean customer lists of obvious fakes before sending campaigns. If you need help with store settings, see <a href="/shopify-developer/">Shopify development</a>.</p>
 
 <h2 id="protect-email-reputation-too">Protect email reputation too</h2>
-<p>Every spam registration usually triggers a welcome email to a fake or stolen address. Many bounces or spam complaints can push your domain's emails into spam folders, including order confirmations. Send site emails through a proper SMTP service, set up SPF, DKIM and DMARC, and watch the bounce rate. <a href="/blog/business-email-deliverability-spf-dkim-dmarc/">Business email deliverability</a> explains the records.</p>
+<p>Every spam registration usually triggers a welcome email to a fake or stolen address. Many bounces or spam complaints can push your domain's emails into spam folders, including order confirmations. Send site emails through a proper SMTP service, set up SPF, DKIM and DMARC, and watch the bounce rate. Business email deliverability explains the records.</p>
 
 <h2 id="plugins-that-add-their-own-registration-forms">Plugins that add their own registration forms</h2>
 <p>A common surprise is that spam continues after you switch off "Anyone can register". The reason is usually a plugin with its own sign-up form that ignores the core setting. Check these:</p>
