@@ -196,10 +196,10 @@ const CITIES = [
     city: 'Surat',
     slug: 'wordpress-shopify-developer-surat',
     nav: 'WordPress & Shopify Developer in Surat',
-    title: 'Website Developer in Surat: WordPress & Shopify | Samverse',
-    description: 'Shopify and WordPress developer for Surat textile, saree and jewellery businesses: online stores, wholesale catalogues and WhatsApp-ready websites.',
+    title: 'Website Development Company in Surat | Samverse',
+    description: 'Website development for Surat textile, saree and jewellery businesses: Shopify stores, WordPress wholesale catalogues and WhatsApp-ready sites.',
     eyebrow: 'Surat',
-    h1: 'Website developer in <span class="grad">Surat</span>: Shopify & WordPress',
+    h1: 'Website development company in <span class="grad">Surat</span>: Shopify & WordPress',
     lead: 'Surat is India\'s textile and diamond city, and many of its saree, fabric and jewellery businesses now sell straight to customers online. I build Shopify and WooCommerce stores with large catalogues, variants and WhatsApp ordering, plus WordPress sites for wholesalers.',
     pains: [
       ['Huge catalogues with variants', 'Sarees, suits and fabrics with colours, sizes and fabric types, organised so customers can filter and find them fast.'],

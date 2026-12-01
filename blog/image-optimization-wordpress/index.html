@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -243,7 +243,7 @@
 <p>Image weight affects three things visitors and Google both notice:</p>
 <ul>
   <li><strong>Largest Contentful Paint (LCP):</strong> on most pages the largest element is a hero image or banner, so a heavy or late-loading image directly delays the moment the page looks ready.</li>
-  <li><strong>Mobile data and slower phones:</strong> a 3 MB homepage that feels fine on office Wi-Fi is a real wait on a congested 4G connection, and a real cost to anyone on a limited data pack. <a href="/blog/website-speed-indian-mobile-networks/">Website speed on Indian mobile networks</a> covers testing in those conditions.</li>
+  <li><strong>Mobile data and slower phones:</strong> a 3 MB homepage that feels fine on office Wi-Fi is a real wait on a congested 4G connection, and a real cost to anyone on a limited data pack. Website speed on Indian mobile networks covers testing in those conditions.</li>
   <li><strong>Layout shift (CLS):</strong> images without reserved space push text down as they arrive.</li>
 </ul>
 
@@ -322,10 +322,10 @@
      alt="Rooftop solar panels on a factory in Pune"&gt;</code></pre>
 <p>Recent WordPress versions try to add <code>fetchpriority="high"</code> to the image they think is the LCP element and skip lazy loading for it, but page builders, sliders and optimization plugins can override that. If the hero is a CSS background, the browser discovers it late, so a preload hint in the page head helps:</p>
 <pre><code>&lt;link rel="preload" as="image" href="/wp-content/uploads/hero-1600.webp" fetchpriority="high"&gt;</code></pre>
-<p>Better still, use a real image element for the hero where your theme allows it. <a href="/blog/fix-lcp-largest-contentful-paint/">How to fix slow LCP on WordPress</a> shows how to identify the LCP element and which part of its loading is slow.</p>
+<p>Better still, use a real image element for the hero where your theme allows it. How to fix slow LCP on WordPress shows how to identify the LCP element and which part of its loading is slow.</p>
 
 <h2 id="step-6-lazy-load-everything-below-the-fold">Step 6: Lazy-load everything below the fold</h2>
-<p>WordPress adds native <code>loading="lazy"</code> to content images by default, so images further down the page only load as the visitor scrolls towards them. You rarely need a separate lazy-loading plugin, and adding one on top of the native feature can lead to images that never appear or that load twice. Galleries, logo strips, embedded maps and YouTube videos lower on the page benefit most. <a href="/blog/lazy-loading-explained/">Lazy loading explained</a> covers videos, iframes and the common mistakes.</p>
+<p>WordPress adds native <code>loading="lazy"</code> to content images by default, so images further down the page only load as the visitor scrolls towards them. You rarely need a separate lazy-loading plugin, and adding one on top of the native feature can lead to images that never appear or that load twice. Galleries, logo strips, embedded maps and YouTube videos lower on the page benefit most. Lazy loading explained covers videos, iframes and the common mistakes.</p>
 
 <h2 id="step-7-set-width-and-height-on-every-image">Step 7: Set width and height on every image</h2>
 <p>When an image has width and height attributes (or a CSS aspect ratio), the browser reserves the space before the file arrives, so text doesn't jump as images load. WordPress adds dimensions to images inserted through the editor; custom theme code, logos and builder widgets are where they go missing. <a href="/blog/fix-cls-layout-shift/">How to fix Cumulative Layout Shift</a> covers the other causes of jumping pages.</p>
@@ -363,7 +363,7 @@
   <li><strong>Image SEO:</strong> descriptive file names and useful alt text help images appear in Google Images and Lens; see the <a href="/blog/image-seo-guide/">image SEO guide</a>.</li>
 </ul>
 
-<p>Taking your own photos? See <a href="/blog/prepare-photos-for-website/">how to prepare photos for your website</a>.</p>
+<p>Taking your own photos? See how to prepare photos for your website.</p>
 
 <p>Resizing first also prevents a common upload problem: very large photos can make WordPress fail with a vague message, covered in <a href="/blog/wordpress-http-error-image-upload-fix/">fixing the HTTP error when uploading images</a>.</p>
 

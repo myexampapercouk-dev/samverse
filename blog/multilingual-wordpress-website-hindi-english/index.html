@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -260,7 +260,7 @@
   <li><strong>Separate domain:</strong> only for a genuinely separate business or market. If you're considering several regional sites, read <a href="/blog/wordpress-multisite-when-needed/">when WordPress Multisite makes sense</a> first.</li>
 </ul>
 <h3>Hindi URL slugs: Devanagari or English letters?</h3>
-<p>WordPress accepts Devanagari slugs, and Google handles them. They look fine in the address bar, but when copied into WhatsApp or email they turn into long strings of percent codes such as %E0%A4%B8, which look broken. My usual advice is short slugs in English letters inside the /hi/ folder, either the English word (/hi/services/) or a simple transliteration (/hi/sevayen/). Whatever you choose, be consistent and decide before publishing, because changing slugs later needs redirects; see <a href="/blog/seo-friendly-urls/">SEO-friendly URLs in WordPress</a>.</p>
+<p>WordPress accepts Devanagari slugs, and Google handles them. They look fine in the address bar, but when copied into WhatsApp or email they turn into long strings of percent codes such as %E0%A4%B8, which look broken. My usual advice is short slugs in English letters inside the /hi/ folder, either the English word (/hi/services/) or a simple transliteration (/hi/sevayen/). Whatever you choose, be consistent and decide before publishing, because changing slugs later needs redirects; see SEO-friendly URLs in WordPress.</p>
 
 <h2 id="setting-up-a-hindi-and-english-wordpress-site-step-by-step">Setting up a Hindi and English WordPress site, step by step</h2>
 <p>Using Polylang as the example; the other plugins follow the same pattern:</p>
@@ -319,7 +319,7 @@
 <h2 id="start-small">Start small</h2>
 <p>You don't have to translate everything at once. Start with the home page, the pages that bring enquiries or donations, and the contact page, then add more based on traffic. Temples and NGOs usually translate timings and donation pages first; see <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. The cost depends on the number of pages and languages, the plugin licence, who provides the translation and whether there's a store.</p>
 
-<p>If you run a translation or interpretation agency yourself, see <a href="/blog/website-for-translation-services/">websites for translation and interpretation agencies</a>.</p>
+<p>If you run a translation or interpretation agency yourself, see websites for translation and interpretation agencies.</p>
 
 <h2 id="quick-check-does-google-see-both-languages">Quick check: does Google see both languages?</h2>
 <p>Run <code>curl -s https://yourdomain.com/ | grep -i hreflang</code> (or view the page source and search for <code>hreflang</code>). You should see one line for each language, for example <code>hreflang="en"</code> and <code>hreflang="hi"</code>, plus <code>x-default</code>, and the Hindi page should list the same set pointing back. Also check that the <code>lang</code> attribute on the <code>&lt;html&gt;</code> tag is <code>hi</code> on Hindi pages, and run URL inspection in Search Console on one Hindi URL to confirm it is indexed.</p>
