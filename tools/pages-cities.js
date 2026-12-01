@@ -480,7 +480,7 @@ const india = {
   type: 'location',
   slug: 'wordpress-shopify-developer-india',
   nav: 'WordPress & Shopify Developer in India',
-  title: 'Hire WordPress Developer India | Development Company | Samverse',
+  title: 'Hire WordPress Developer India | Development Company',
   description: 'Hire a freelance WordPress and Shopify developer in India: business websites, WooCommerce and Shopify stores, speed, fixes and maintenance. Fixed quotes.',
   eyebrow: 'Working across India',
   h1: 'Freelance WordPress & Shopify developer in <span class="grad">India</span>',

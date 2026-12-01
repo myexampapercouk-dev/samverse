@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -247,9 +247,9 @@
 
 <h2 id="what-each-metric-means-in-practice">What each metric means in practice</h2>
 <h3>LCP: does the main content appear quickly?</h3>
-<p>LCP is the moment the largest image or block of text in the visible part of the screen finishes rendering. On most business sites that's the hero image, a slider, or the main heading. A slow LCP usually comes from one of four places: the server taking too long to respond, the browser discovering the image late, the image itself being too heavy, or CSS and JavaScript blocking the page from drawing. <a href="/blog/fix-lcp-largest-contentful-paint/">How to fix slow LCP</a> shows how to find your LCP element and which of the four is to blame.</p>
+<p>LCP is the moment the largest image or block of text in the visible part of the screen finishes rendering. On most business sites that's the hero image, a slider, or the main heading. A slow LCP usually comes from one of four places: the server taking too long to respond, the browser discovering the image late, the image itself being too heavy, or CSS and JavaScript blocking the page from drawing. How to fix slow LCP shows how to find your LCP element and which of the four is to blame.</p>
 <h3>INP: does the page respond when someone taps?</h3>
-<p>INP replaced First Input Delay as a Core Web Vital in March 2024. Where First Input Delay only looked at the first tap, INP looks at interactions throughout the visit, such as opening a menu, choosing a product option or submitting a form, and reports one of the slowest. Poor INP almost always means the browser is busy running JavaScript: chat widgets, trackers, sliders, heavy page builder layouts or plugins doing work on every page. See <a href="/blog/fix-inp-interaction-to-next-paint/">how to improve INP</a>.</p>
+<p>INP replaced First Input Delay as a Core Web Vital in March 2024. Where First Input Delay only looked at the first tap, INP looks at interactions throughout the visit, such as opening a menu, choosing a product option or submitting a form, and reports one of the slowest. Poor INP almost always means the browser is busy running JavaScript: chat widgets, trackers, sliders, heavy page builder layouts or plugins doing work on every page. See how to improve INP.</p>
 <h3>CLS: does the layout stay still?</h3>
 <p>CLS adds up unexpected movements of content, such as text pushed down by an image without dimensions, a late-loading banner or a font swap. Movement that happens straight after someone taps, such as an accordion opening, doesn't count. Bad CLS is why people tap the wrong button. See <a href="/blog/fix-cls-layout-shift/">how to fix CLS on WordPress</a>.</p>
 
@@ -307,7 +307,7 @@
     <tr><td>Web fonts swapping late</td><td>CLS, LCP</td><td>Fewer font files, preload the main font</td></tr>
   </tbody>
 </table>
-<p>If the slow part is server response, <a href="/blog/reduce-server-response-time-ttfb/">how to reduce TTFB</a> explains caching, PHP and hosting. For the full list of causes, see <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow?</a></p>
+<p>If the slow part is server response, how to reduce TTFB explains caching, PHP and hosting. For the full list of causes, see <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow?</a></p>
 
 <p>Fonts affect both LCP and layout shift. Small changes such as fewer weights and self-hosting can <a href="/blog/web-fonts-performance/">reduce font load</a> without changing the design.</p>
 
@@ -319,7 +319,7 @@
   <li>Then fix the LCP element, scripts, and layout shifts, in order of impact.</li>
   <li>Confirm each fix with a lab test, check the pages still work, then let field data catch up over 28 days.</li>
 </ol>
-<p>Test on a real mid-range Android phone on mobile data as well. Many Indian visitors browse on budget phones and variable connections, and that's exactly the audience the 75th percentile captures; see <a href="/blog/website-speed-indian-mobile-networks/">website speed on Indian mobile networks</a>.</p>
+<p>Test on a real mid-range Android phone on mobile data as well. Many Indian visitors browse on budget phones and variable connections, and that's exactly the audience the 75th percentile captures; see website speed on Indian mobile networks.</p>
 
 <h2 id="core-web-vitals-on-indian-mobile-traffic">Core Web Vitals on Indian mobile traffic</h2>
 <p>For most Indian business sites, the majority of visitors arrive on mid-range Android phones over mobile data. That is where Core Web Vitals usually fail, even when the site feels quick on an office laptop on Wi-Fi. A few patterns come up again and again:</p>
