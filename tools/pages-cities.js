@@ -905,4 +905,72 @@ const guides = {
 };
 
 const abroad = require('./pages-abroad');
-module.exports = { pages: pages.concat(abroad.pages), guides: { ...guides, ...abroad.guides } };
+
+// Batch 19: glance boxes for every location page, plus an extra section (with service links) where a page had none.
+const glanceFor = who => ({
+  get: 'a WordPress website, WooCommerce store or Shopify store built in your name, with fast mobile pages, enquiry forms and a written scope on a fixed quote.',
+  who,
+});
+const ex = (h, p) => [{ h, p: [p] }];
+const L = (href, text) => `<a href="/${href}/">${text}</a>`;
+const SUPPLEMENTS = {
+  'wordpress-shopify-developer-mumbai': { glance: glanceFor('Mumbai, Thane and Navi Mumbai firms, clinics and D2C brands that want one developer working remotely from Pune.') },
+  'wordpress-shopify-developer-delhi': { glance: glanceFor('Delhi NCR manufacturers, clinics and Shopify brands that want one developer working remotely from Pune.'),
+    extra: ex('Manufacturer and B2B websites for Delhi NCR', `Factories and traders in Delhi, Gurugram, Noida and Faridabad usually need product catalogue pages with an enquiry button on each one. See ${L('website-for-manufacturers', 'websites for manufacturers')}, and for an existing site that needs care, ${L('wordpress-maintenance', 'WordPress maintenance')}.`) },
+  'wordpress-shopify-developer-bangalore': { glance: glanceFor('Bangalore startups, clinics and product brands that want one developer working remotely from Pune.'),
+    extra: ex('Websites for Bangalore startups and product brands', `Startups usually need a fast marketing site they can edit themselves, and product brands a store that is ready for payments and shipping. See ${L('website-for-startups', 'websites for startups')} and ${L('shopify-developer', 'Shopify store development')}.`) },
+  'wordpress-shopify-developer-hyderabad': { glance: glanceFor('Hyderabad clinics, retailers and growing businesses that want one developer working remotely from Pune.'),
+    extra: ex('WordPress and store work for Hyderabad businesses', `Service businesses usually start with ${L('wordpress-website-development', 'WordPress website development')}, while retailers who sell online are set up on ${L('woocommerce-developer', 'WooCommerce')} or Shopify, all handled remotely from Pune.`) },
+  'wordpress-shopify-developer-chennai': { glance: glanceFor('Chennai manufacturers, clinics and retailers that want one developer working remotely from Pune.'),
+    extra: ex('Manufacturer and clinic websites for Chennai', `Manufacturers need product pages with enquiry forms, and clinics need treatments, timings and call buttons laid out clearly. See ${L('website-for-manufacturers', 'websites for manufacturers')} and ${L('wordpress-website-for-doctors', 'websites for doctors and clinics')}.`) },
+  'wordpress-shopify-developer-ahmedabad': { glance: glanceFor('Ahmedabad manufacturers, traders and product brands that want one developer working remotely from Pune.'),
+    extra: ex('Catalogue websites and stores for Ahmedabad businesses', `Manufacturers and traders usually need a catalogue with an enquiry on every product, and brands selling direct need a store with UPI, COD and GST invoices. See ${L('website-for-manufacturers', 'websites for manufacturers')} and ${L('shopify-developer', 'Shopify store development')}.`) },
+  'wordpress-shopify-developer-surat': { glance: glanceFor('Surat manufacturers, traders and product brands that want one developer working remotely from Pune.'),
+    extra: ex('Online stores and catalogues for Surat businesses', `Brands selling across India usually need a store with UPI, cards, COD and shipping rules tested before launch, built on ${L('shopify-developer', 'Shopify')} or ${L('woocommerce-developer', 'WooCommerce')}. Traders who sell by enquiry are better served by a catalogue website.`) },
+  'wordpress-shopify-developer-jaipur': { glance: glanceFor('Jaipur hotels, retailers and product brands that want one developer working remotely from Pune.'),
+    extra: ex('Hotel websites and online stores for Jaipur', `Hotels and stays need rooms, photos and direct enquiry or booking buttons, and retailers need a store ready for payments and shipping. See ${L('hotel-website-design', 'hotel website design')} and ${L('shopify-developer', 'Shopify store development')}.`) },
+  'wordpress-shopify-developer-agra': { glance: glanceFor('Agra hotels, travel businesses and retailers that want one developer working remotely from Pune.'),
+    extra: ex('Hotel and travel websites for Agra', `Hotels and tour operators need clear rooms or packages, photos and WhatsApp enquiry buttons that work well on phones. See ${L('hotel-website-design', 'hotel website design')} and ${L('website-for-travel-agencies', 'websites for travel agencies')}.`) },
+  'wordpress-shopify-developer-kolkata': { glance: glanceFor('Kolkata clinics, retailers and manufacturers that want one developer working remotely from Pune.'),
+    extra: ex('WordPress websites and stores for Kolkata businesses', `Service businesses usually start with ${L('wordpress-website-development', 'WordPress website development')}, and sites that are already live can be kept updated and backed up with ${L('wordpress-maintenance', 'WordPress maintenance')}, all handled remotely from Pune.`) },
+  'wordpress-shopify-developer-indore': { glance: glanceFor('Indore manufacturers, coaching institutes and retailers that want one developer working remotely from Pune.'),
+    extra: ex('Websites for Indore schools, coaching and businesses', `Coaching institutes and schools need courses, results and admission enquiry forms that are easy to find, and manufacturers need catalogue pages. See ${L('website-for-schools-and-coaching', 'websites for schools and coaching')} and ${L('website-for-manufacturers', 'websites for manufacturers')}.`) },
+  'wordpress-shopify-developer-nagpur': { glance: glanceFor('Nagpur clinics, manufacturers and retailers that want a developer based in Pune, within Maharashtra.') },
+  'wordpress-shopify-developer-lucknow': { glance: glanceFor('Lucknow clinics, schools and retailers that want one developer working remotely from Pune.'),
+    extra: ex('Clinic and school websites for Lucknow', `Clinics need treatments, timings and call or WhatsApp buttons up front, and schools need admissions and enquiry forms that are easy to use on a phone. See ${L('wordpress-website-for-doctors', 'websites for doctors and clinics')} and ${L('website-for-schools-and-coaching', 'websites for schools and coaching')}.`) },
+  'wordpress-shopify-developer-chandigarh': { description: 'Website designing for Chandigarh, Mohali and Panchkula: WordPress and Shopify for consultants, clinics, real estate and D2C brands. Fixed quotes.',
+    glance: glanceFor('Chandigarh, Mohali and Panchkula consultants, clinics and brands that want one developer working remotely from Pune.'),
+    extra: ex('Consultant and real estate websites for the Tricity', `Consultants need clear services, trust pages and enquiry forms, and property businesses need project pages with photos and lead forms. See ${L('website-for-lawyers-and-consultants', 'websites for lawyers and consultants')} and ${L('real-estate-website-design', 'real estate website design')}.`) },
+  'wordpress-shopify-developer-kochi': { glance: glanceFor('Kochi hotels, clinics and exporters that want one developer working remotely from Pune.'),
+    extra: ex('Hotel and clinic websites for Kochi', `Hotels and stays need rooms, photos and direct enquiry buttons, and clinics need treatments and timings laid out clearly. See ${L('hotel-website-design', 'hotel website design')} and ${L('wordpress-website-for-doctors', 'websites for doctors and clinics')}.`) },
+  'wordpress-shopify-developer-nashik': { glance: glanceFor('Nashik manufacturers, clinics and retailers that want a developer based in Pune, within Maharashtra.') },
+  'wordpress-shopify-developer-coimbatore': { glance: glanceFor('Coimbatore manufacturers, textile businesses and retailers that want one developer working remotely from Pune.'),
+    extra: ex('Manufacturer websites and stores for Coimbatore', `Manufacturers usually need a product catalogue with an enquiry on every item, and brands selling direct need a store ready for UPI, COD and shipping. See ${L('website-for-manufacturers', 'websites for manufacturers')} and ${L('woocommerce-developer', 'WooCommerce development')}.`) },
+  'wordpress-shopify-developer-ludhiana': { glance: glanceFor('Ludhiana manufacturers, traders and product brands that want one developer working remotely from Pune.'),
+    extra: ex('Catalogue websites and stores for Ludhiana', `Manufacturers and wholesalers usually need catalogue pages with an enquiry button on each product, and brands selling direct need a tested store. See ${L('website-for-manufacturers', 'websites for manufacturers')} and ${L('shopify-developer', 'Shopify store development')}.`) },
+  'wordpress-shopify-developer-india': {
+    extra: ex('Services for businesses across India', `Most projects are either a new site through ${L('wordpress-website-development', 'WordPress website development')} or an online store on ${L('shopify-developer', 'Shopify')}, built from Pune and handled remotely over WhatsApp, calls and video.`) },
+  'wordpress-shopify-developer-uk': { glance: glanceFor('UK businesses and agencies that want one developer working remotely from India, invoiced in GBP.'),
+    extra: ex('Outsourced WordPress work for UK businesses and agencies', `Agencies can hand over builds, fixes and updates under their own brand, and businesses can hire directly. See ${L('wordpress-developer-for-agencies', 'WordPress developer for agencies')} and ${L('wordpress-outsourcing-services', 'WordPress outsourcing services')}.`) },
+  'wordpress-shopify-developer-usa': { glance: glanceFor('US businesses and agencies that want one developer working remotely from India, invoiced in USD.'),
+    extra: ex('Outsourced WordPress work for US agencies', `Agencies can hand over builds, fixes and updates that move forward overnight, under their own brand. See ${L('wordpress-developer-for-agencies', 'WordPress developer for agencies')} and ${L('wordpress-outsourcing-services', 'WordPress outsourcing services')}.`) },
+  'wordpress-shopify-developer-canada': { glance: glanceFor('Canadian businesses and agencies that want one developer working remotely from India, invoiced in CAD.'),
+    extra: ex('Stores and platform moves for Canadian businesses', `Stores are built on ${L('shopify-developer', 'Shopify')} or WooCommerce, and businesses moving platforms can use ${L('wordpress-to-shopify-migration', 'WordPress to Shopify migration')}, with products, customers and redirects carried over.`) },
+  'wordpress-shopify-developer-uae': { glance: glanceFor('UAE and GCC businesses that want one developer working remotely from India, 1.5 hours ahead.'),
+    extra: ex('Stores and hotel websites for UAE businesses', `Retail brands usually sell on ${L('shopify-developer', 'Shopify')} or WooCommerce, and hotels and stays need rooms, photos and direct enquiry buttons. See ${L('hotel-website-design', 'hotel website design')}.`) },
+  'wordpress-shopify-developer-europe': { glance: glanceFor('EU businesses and agencies that want one developer working remotely from India, with good overlap with CET.'),
+    extra: ex('Outsourced WordPress and WooCommerce work for EU agencies', `Agencies can hand over builds, fixes and updates under their own brand, and stores run on ${L('woocommerce-developer', 'WooCommerce')} or Shopify. See ${L('wordpress-developer-for-agencies', 'WordPress developer for agencies')}.`) },
+  'wordpress-shopify-developer-australia': { glance: glanceFor('Australian businesses and agencies that want one developer working remotely from Pune, India.'),
+    extra: ex('Stores and agency work for Australian businesses', `Product brands usually sell on ${L('shopify-developer', 'Shopify')} or WooCommerce, and agencies can hand over builds and updates under their own brand through ${L('wordpress-developer-for-agencies', 'WordPress developer for agencies')}.`) },
+};
+const applySupplements = list => list.map(p => {
+  const s = SUPPLEMENTS[p.slug];
+  if (!s) return p;
+  const out = { ...p };
+  if (s.description) out.description = s.description;
+  if (s.glance && !p.glance) out.glance = s.glance;
+  if (s.extra && !(p.extra && p.extra.length)) out.extra = s.extra;
+  return out;
+});
+
+module.exports = { pages: applySupplements(pages.concat(abroad.pages)), guides: { ...guides, ...abroad.guides } };

@@ -148,4 +148,5 @@ module.exports = [
   { slug: "kwason-boulangerie-george-town", name: "Kwason Boulangerie", category: "restaurant", city: "George Town, Malaysia", rating: 4.8, reviews: 1320, phone: "60178108400", address: "255, Lebuh Pantai, Georgetown, 10300 George Town, Penang" },
   { slug: "dough-bakery-and-cafe-petaling-jaya", name: "Dough! Bakery & Cafe", category: "restaurant", city: "Petaling Jaya, Malaysia", rating: 4.5, reviews: 820, phone: "60166472775", address: "B-G-7, Block B, Happy Mansion (Block B), Jalan 17\\u002F13, Seksyen 17, 46400 Petaling Jaya, Selangor" },
   { slug: "tout-de-sweet-dubai", name: "Tout De Sweet", category: "restaurant", city: "Dubai, UAE", rating: 4.8, reviews: 355, phone: "971508827171", address: "Wasl Square, Bloc 4, Shop 14 - 14 Al Wasl Rd, Al Safa First - Al Safa - Dubai" },
+
 ];
