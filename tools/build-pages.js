@@ -813,13 +813,13 @@ const BLOG_TOPICS = [
   { id: 'seo-growth', name: 'SEO & growth', cats: ['SEO', 'Growth'], intro: 'Get found on Google, turn visitors into enquiries and measure what works.',
     seoTitle: 'SEO & Website Growth Guides | Samverse Blog', seoDesc: 'Practical guides to ranking on Google, local SEO, analytics, content and turning website visitors into enquiries, for small businesses in India.' },
   { id: 'speed-security', name: 'Speed, security & maintenance', cats: ['Speed', 'Security', 'Maintenance'], intro: 'Keep your WordPress site fast, safe and running smoothly.',
-    seoTitle: 'WordPress Speed, Security & Maintenance Guides | Samverse', seoDesc: 'How to keep a WordPress site fast, secure and well maintained: caching, Core Web Vitals, updates, PHP, backups, malware clean-up and hosting.' },
+    seoTitle: 'WordPress Speed, Security and Maintenance Guides | Samverse', seoDesc: 'How to keep a WordPress site fast, secure and well maintained: caching, Core Web Vitals, updates, PHP, backups, malware clean-up and hosting.' },
   { id: 'ecommerce', name: 'E-commerce', cats: ['E-commerce'], intro: 'Selling online with WooCommerce: payments, platforms and launch checklists.',
     seoTitle: 'WooCommerce & E-commerce Guides | Samverse Blog', seoDesc: 'Guides to selling online in India with WooCommerce: payments, GST, shipping, cash on delivery, product pages, SEO and launching a store.' },
   { id: 'industries', name: 'Industry guides', cats: ['Industries'], intro: 'What websites need to do for clinics, manufacturers, real estate, hotels, schools and more.',
     seoTitle: 'Website Guides by Industry | Samverse Blog', seoDesc: 'What a website needs to do for clinics, manufacturers, real estate, hotels, schools, salons, retailers and dozens of other Indian businesses.' },
   { id: 'agencies', noindex: true, name: 'For agencies', cats: ['Agencies'], intro: 'White-label WordPress delivery and design handoff for agencies and designers.',
-    seoTitle: 'WordPress Guides for Agencies & Designers | Samverse Blog', seoDesc: 'White-label WordPress development and Figma-to-WordPress handoff guides for digital agencies, designers and freelancers.' },
+    seoTitle: 'WordPress Guides for Agencies and Designers | Samverse Blog', seoDesc: 'White-label WordPress development and Figma-to-WordPress handoff guides for digital agencies, designers and freelancers.' },
 ];
 const knownCats = BLOG_TOPICS.flatMap(t => t.cats);
 const topicPosts = t => LIVE_POSTS.filter(p => t.cats.includes(p.category) || (t.id === 'planning' && !knownCats.includes(p.category)))
@@ -851,7 +851,7 @@ const renderBlogIndex = () => {
       },
     ],
   };
-  return `${headCommon('WordPress & Website Tips for Business Owners | Samverse Blog', 'Practical guides on WordPress websites, costs, speed, security, SEO and online stores, written for business owners by a freelance WordPress developer.', url, `  <meta property="og:type" content="website">
+  return `${headCommon('WordPress and Website Tips for Business Owners | Samverse', 'Practical guides on WordPress websites, costs, speed, security, SEO and online stores, written for business owners by a freelance WordPress developer.', url, `  <meta property="og:type" content="website">
   <script type="application/ld+json">
 ${JSON.stringify(schema, null, 2)}
   </script>

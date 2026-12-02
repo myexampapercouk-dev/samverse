@@ -445,7 +445,7 @@
     <link>https://samverse.space/blog/ssl-certificate-errors-fix/</link>
     <guid>https://samverse.space/blog/ssl-certificate-errors-fix/</guid>
     <pubDate>Sun, 27 Sep 2026 03:30:00 GMT</pubDate>
-    <description>SSL certificate errors explained: &quot;Not secure&quot;, &quot;Your connection is not private&quot;, expired and name-mismatch certificates, mixed content and the fixes.</description>
+    <description>SSL certificate errors: &quot;Not secure&quot;, &quot;Your connection is not private&quot;, expired or mismatched certificates, mixed content and fixes.</description>
   </item>
   <item>
     <title>What Is a CDN? How a Content Delivery Network Speeds Up Your Website, and When You Need One</title>
@@ -949,7 +949,7 @@
     <link>https://samverse.space/blog/this-site-may-be-hacked-google/</link>
     <guid>https://samverse.space/blog/this-site-may-be-hacked-google/</guid>
     <pubDate>Sun, 27 Sep 2026 03:30:00 GMT</pubDate>
-    <description>Remove the &quot;This site may be hacked&quot; label from Google: confirm it in Search Console, lock out the attacker, clean the site, close the hole, get a review.</description>
+    <description>Remove the &quot;This site may be hacked&quot; label from Google: confirm it in Search Console, lock out the attacker, clean the site and get a review.</description>
   </item>
   <item>
     <title>WordPress File Permissions Explained: 644, 755, wp-config.php, Ownership and How to Fix Permission Errors</title>
@@ -1341,7 +1341,7 @@
     <link>https://samverse.space/blog/wordpress-memory-limit-errors/</link>
     <guid>https://samverse.space/blog/wordpress-memory-limit-errors/</guid>
     <pubDate>Mon, 28 Sep 2026 03:30:00 GMT</pubDate>
-    <description>Fix WordPress memory limit errors: what &quot;allowed memory size exhausted&quot; means, how to raise WP_MEMORY_LIMIT and the PHP limit, and how to find the cause.</description>
+    <description>Fix WordPress memory limit errors: what &quot;allowed memory size exhausted&quot; means, raising WP_MEMORY_LIMIT and the PHP limit, and finding the cause.</description>
   </item>
   <item>
     <title>WordPress vs Squarespace: Which Is Better for Your Business Website?</title>
@@ -1705,7 +1705,7 @@
     <link>https://samverse.space/blog/error-establishing-database-connection-fix/</link>
     <guid>https://samverse.space/blog/error-establishing-database-connection-fix/</guid>
     <pubDate>Thu, 01 Oct 2026 03:30:00 GMT</pubDate>
-    <description>Fix &quot;Error establishing a database connection&quot; in WordPress: check the database server, wp-config.php details, hosting limits, damaged tables and backups.</description>
+    <description>Fix &quot;Error establishing a database connection&quot; in WordPress: check the database server, wp-config.php, hosting limits, damaged tables and backups.</description>
   </item>
   <item>
     <title>Local SEO for Pune Businesses: Getting Found Across Pune and Pimpri-Chinchwad</title>
@@ -1831,7 +1831,7 @@
     <link>https://samverse.space/blog/increase-wordpress-upload-size-limit/</link>
     <guid>https://samverse.space/blog/increase-wordpress-upload-size-limit/</guid>
     <pubDate>Thu, 01 Oct 2026 03:30:00 GMT</pubDate>
-    <description>Fix &quot;exceeds the maximum upload size for this site&quot;: check your limit, raise it in hPanel or cPanel, use php.ini or .htaccess safely, and fix 413 errors.</description>
+    <description>Fix &quot;exceeds the maximum upload size for this site&quot;: check your limit, raise it in hPanel or cPanel, use php.ini or .htaccess, and fix 413 errors.</description>
   </item>
   <item>
     <title>WordPress Pages Showing 404 but the Homepage Works? How to Fix It</title>
@@ -1943,7 +1943,7 @@
     <link>https://samverse.space/blog/wordpress-update-failed-fix/</link>
     <guid>https://samverse.space/blog/wordpress-update-failed-fix/</guid>
     <pubDate>Sun, 11 Oct 2026 03:30:00 GMT</pubDate>
-    <description>WordPress update failed? Fix &quot;download failed&quot;, &quot;another update is in progress&quot; and half-finished plugin updates in a safe order, without losing data.</description>
+    <description>WordPress update failed? Fix &quot;download failed&quot;, &quot;another update is in progress&quot; and half-finished updates safely, without losing data.</description>
   </item>
   <item>
     <title>WordPress Media Library Not Loading? Causes and Step-by-Step Fixes</title>
@@ -1957,7 +1957,7 @@
     <link>https://samverse.space/blog/indexed-though-blocked-by-robots-txt-fix/</link>
     <guid>https://samverse.space/blog/indexed-though-blocked-by-robots-txt-fix/</guid>
     <pubDate>Sun, 11 Oct 2026 03:30:00 GMT</pubDate>
-    <description>Fix &quot;Indexed, though blocked by robots.txt&quot; in Search Console: what it means, when to use noindex instead, WordPress and Shopify causes and validating.</description>
+    <description>Fix &quot;Indexed, though blocked by robots.txt&quot; in Search Console: what it means, when to use noindex instead, and WordPress and Shopify causes.</description>
   </item>
   <item>
     <title>reCAPTCHA Not Working on WordPress? Fixing &quot;Invalid Domain&quot;, Key Type Errors and Forms That Won't Send</title>
@@ -2160,7 +2160,7 @@
     <link>https://samverse.space/blog/woocommerce-shipping-not-showing-at-checkout/</link>
     <guid>https://samverse.space/blog/woocommerce-shipping-not-showing-at-checkout/</guid>
     <pubDate>Sat, 31 Oct 2026 03:30:00 GMT</pubDate>
-    <description>WooCommerce shipping not showing at checkout, or &quot;no shipping options were found&quot;? Fix zones, pin codes, weights, classes, caches and plugin conflicts.</description>
+    <description>WooCommerce shipping not showing at checkout, or &quot;no shipping options were found&quot;? Fix zones, pin codes, weights, classes, caches and conflicts.</description>
   </item>
   <item>
     <title>WooCommerce Stock Not Updating? Fixing Stock That Does Not Reduce, Wrong Quantities and Out of Stock Errors</title>

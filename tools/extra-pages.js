@@ -295,7 +295,7 @@ ${(Array.isArray(WORK) ? WORK : Object.values(WORK)[0]).map(w => `            <l
   {
     slug: 'wordpress-glossary',
     crumb: 'WordPress Glossary',
-    title: 'WordPress & Website Glossary for Business Owners | Samverse',
+    title: 'WordPress Glossary for Business Owners | Samverse',
     description: 'Plain-English definitions of 40 website terms business owners hear: WordPress, hosting, DNS, SSL, SEO, Core Web Vitals, WooCommerce, schema and caching.',
     eyebrow: 'Glossary',
     h1: 'WordPress &amp; website glossary, <span class="grad">in plain English</span>',
