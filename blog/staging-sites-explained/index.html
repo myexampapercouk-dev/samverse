@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -273,7 +273,7 @@
 </table>
 <p>Plans and menus change, so check your host's current documentation. If your plan doesn't include staging, that's worth knowing before you need it.</p>
 <h3>Hostinger</h3>
-<p>On plans that include it, Hostinger's staging tool is in hPanel under your website's WordPress settings. It creates a copy on a subdomain and has an option to publish the staging copy over the live site. Check what the publish step overwrites before using it on a store. New to Hostinger? See <a href="/blog/hostinger-wordpress-setup-guide/">setting up WordPress on Hostinger</a>.</p>
+<p>On plans that include it, Hostinger's staging tool is in hPanel under your website's WordPress settings. It creates a copy on a subdomain and has an option to publish the staging copy over the live site. Check what the publish step overwrites before using it on a store. New to Hostinger? See setting up WordPress on Hostinger.</p>
 <h3>SiteGround</h3>
 <p>SiteGround's staging lives in Site Tools under WordPress, Staging, on plans that include it. It can push everything live or, with a custom deploy, only the files or database tables you choose, which is what you want on a store.</p>
 <h3>cPanel hosts with Softaculous</h3>
@@ -308,7 +308,7 @@ wp option update blog_public 0</code></pre>
 <p>Staging is also the safe place to test speed changes such as caching settings; see <a href="/blog/hostinger-website-slow-fix/">why a Hostinger site is slow and what to fix first</a>.</p>
 
 <h2 id="pushing-changes-from-staging-to-live">Pushing changes from staging to live</h2>
-<p>Always take a fresh backup of the live site first; see <a href="/blog/wordpress-backup-restore-guide/">WordPress backup and restore</a>.</p>
+<p>Always take a fresh backup of the live site first; see WordPress backup and restore.</p>
 <h3>Brochure and business sites</h3>
 <p>If nobody has changed content on the live site since you created staging, and it doesn't store form entries or comments you care about, pushing the whole staging site live is usually fine. If someone has published posts or edited pages on live in the meantime, those changes will be overwritten, so pause editing during staging work or copy them across first.</p>
 <h3>WooCommerce stores and sites with live data</h3>
