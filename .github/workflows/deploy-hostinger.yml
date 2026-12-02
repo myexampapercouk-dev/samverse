@@ -3,29 +3,37 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+concurrency:
+  group: hostinger-deploy
+  cancel-in-progress: true
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: FTP deploy to public_html
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          port: 21
-          protocol: ftp
-          server-dir: ./
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            .claude/**
-            tools/**
-            docs/**
-            node_modules/**
-            server.js
-            netlify.toml
-            package.json
-            package-lock.json
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - name: Mirror site to public_html (resumable, retries)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          for attempt in 1 2 3 4 5; do
+            lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "
+              set ftp:ssl-allow no;
+              set net:max-retries 10;
+              set net:reconnect-interval-base 5;
+              set net:timeout 30;
+              mirror -R --only-newer --parallel=4 --verbose=1 \
+                --exclude-glob .git/ --exclude-glob .git* --exclude-glob .github/ \
+                --exclude-glob .claude/ --exclude-glob tools/ --exclude-glob docs/ \
+                --exclude-glob node_modules/ --exclude-glob server.js \
+                --exclude-glob netlify.toml --exclude-glob package.json \
+                --exclude-glob package-lock.json \
+                ./ ./;
+              bye" && exit 0
+            echo "Attempt $attempt failed, retrying in 20s"; sleep 20
+          done
+          exit 1
