@@ -484,7 +484,8 @@ const india = {
   description: 'Hire a freelance WordPress and Shopify developer in India: business websites, WooCommerce and Shopify stores, speed, fixes and maintenance. Fixed quotes.',
   eyebrow: 'Working across India',
   h1: 'Freelance WordPress & Shopify developer in <span class="grad">India</span>',
-  lead: 'I\'m a freelance WordPress and Shopify developer based in Pune, working with businesses across India, from Delhi NCR, Agra and Bengaluru to Hyderabad, as well as clients abroad. You deal with one developer directly, get a fixed quote, and own everything that is built.',
+  lead: 'Samverse is a freelance WordPress and Shopify developer based in Pune, working with businesses across India, from Delhi NCR, Agra and Bengaluru to Hyderabad, as well as clients abroad. You deal with one developer directly, get a fixed quote, and own everything that is built.',
+  glance: { get: 'a WordPress website, WooCommerce store or Shopify store built in your name, with Indian payments, WhatsApp buttons and fast mobile pages, on a fixed quote.', who: 'businesses across India and abroad that want to deal directly with one developer instead of an agency.' },
   wa: 'Hi, I found your India page. I need help with a WordPress or Shopify website.',
   painTitle: 'Why businesses across India hire me',
   pains: [
