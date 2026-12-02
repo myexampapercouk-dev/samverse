@@ -635,6 +635,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     ],
     projects: ['Vansh Group', 'Sahni Power Solutions', 'Dr. Sudhir Arora'],
     faqs: [
+      ['Can I hire you as a web consultant for one call?', 'Yes. A single consultation can cover a website plan, a quote you have received, hosting or plugin choices, or a speed or security problem. You get clear recommendations and can decide afterwards whether to do the work yourself, with your current developer or with Samverse.'],
       ['What does a WordPress consultant do?', 'A WordPress consultant reviews your site or plans and recommends what to do: which plugins and hosting to use, how to fix speed or security problems, how to structure a new build and whether a quote is reasonable. The output is advice, and the work can be done by anyone you choose.'],
       ['Do I have to hire you to do the work afterwards?', 'No. The recommendations are written so your own team or another developer can act on them. If you would like me to do the work, I quote it separately.'],
       ['What access do you need for an audit?', 'Usually a temporary WordPress administrator account and, for hosting and speed checks, access to the hosting panel. Logins should be shared through a password manager or a temporary account, and access can be removed as soon as the review is finished.'],
@@ -718,6 +719,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     areaServed: ['Pune', 'Pimpri-Chinchwad', 'Mumbai'],
     readingFrom: 'hire-wordpress-developer',
     faqs: [
+      ['How do I choose a top web development company in Pune?', 'Look at live sites they have built, ask who will actually do the work, check that the domain and hosting stay in your name, and compare fixed written quotes rather than hourly estimates. Samverse is a Pune-based freelance studio, so you deal directly with the developer who builds your site.'],
       ['How do I get a quote for my website?', 'Send the quote form on this page or a WhatsApp message with your business, the pages you need and any sites you like. You get a plan and a fixed quote, usually within 24 hours, and nothing is charged before the scope is agreed.'],
       ['Are you based in Pune?', 'Yes. I\'m a freelance WordPress developer based in Pune, working with businesses in Pune, Pimpri-Chinchwad and Mumbai, and with clients across India and abroad online.'],
       ['How much does a website cost?', 'It depends on the number of pages, the features and whether you need an online store. Send a short note through the contact page or WhatsApp for a fixed quote, usually within 24 hours.'],
@@ -819,6 +821,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     readingFrom: 'wordpress-website-development',
     areaServed: ['Pune', 'Pimpri-Chinchwad', 'Mumbai'],
     faqs: [
+      ['Do you work as a web design company in Maharashtra beyond Pune?', 'Yes. Samverse is based in Pune and also designs websites for businesses elsewhere in Maharashtra, such as Mumbai, Nashik and Nagpur. Reviews and approvals happen on WhatsApp, video calls and a staging link, so the process is the same as for a Pune client.'],
       ['Are you a web design company in Pune?', 'Samverse is a freelance web design and development studio based in Pune rather than a company or agency. You deal directly with the person who designs and builds your site, with a fixed quote before work starts.'],
       ['How much does website design cost in Pune?', 'A 5 to 8 page business website is about ₹15,000 to ₹40,000 to design and build, and a larger custom design about ₹40,000 to ₹1,00,000. You get a fixed quote after a free review of what you need.'],
       ['Do you design in Figma first?', 'On request. Larger projects and teams with several reviewers usually prefer Figma. For smaller sites, reviewing the design on a staging link is often quicker. If your designer already made a Figma file, it can be built as it is.'],
@@ -856,6 +859,7 @@ description: 'Website redesign services in India with fixed packages from ₹15,
     gets: ['Modern, on-brand design', 'Mobile-first responsive layout', 'Speed optimization', 'SEO-safe migration & redirects', 'Content restructuring', 'Clear calls to action', 'Easy editing with Elementor', 'Analytics setup'],
     projects: ['Vansh Group', 'Dr. Sudhir Arora', 'Sahni Power Solutions', 'Our Temples'],
     faqs: [
+      ['Do you offer responsive design services for an existing site?', 'Yes. If the content is fine but the site is hard to use on phones, a responsive design update fixes layouts, menus, buttons and forms for mobile screens without a full redesign. It is built and tested on staging before it replaces the live site.'],
       ['How much does a website redesign cost?', 'A small business website redesign in India usually costs ₹15,000 to ₹40,000, and a larger business or B2B site ₹35,000 to ₹80,000, depending on pages, rewritten content, platform moves and whether it includes a store. After a free review you get a fixed quote, so the price is agreed before work starts.'],
       ['How long does a website redesign take?', 'A small business site of a few pages usually takes a few weeks; larger sites, stores and platform moves take longer. It depends on the number of unique page layouts, how much content is rewritten, whether products or posts are migrated, how quickly you send content and feedback, and how many review rounds you need. Slow content and feedback are the most common cause of delay. You get a written timeline with the fixed quote.'],
       ['Who owns the redesigned website?', 'You do. The domain and hosting stay in your business name, you get an administrator login, and any paid theme or plugin licences should be bought in your name, so you are never locked in.'],
@@ -897,6 +901,7 @@ description: 'Website redesign services in India with fixed packages from ₹15,
     gets: ['Full speed audit of key pages', 'Before & after speed report', 'Hosting & server response checks', 'Caching setup (LiteSpeed / WP Rocket)', 'Image compression, resizing & WebP', 'Lazy loading & font optimization', 'CSS & JS minification and deferral', 'Third-party script cleanup', 'Plugin audit & cleanup', 'Database & autoload cleanup', 'WooCommerce cart & checkout tuning', 'Core Web Vitals fixes (LCP, INP, CLS)'],
     projects: ['Third Eye Social', 'Sahni Power Solutions'],
     faqs: [
+      ['Are these website optimization services only for WordPress?', 'The speed work here is for WordPress and WooCommerce sites: hosting, caching, images, scripts and Core Web Vitals. If your site runs on another platform, the free review will say whether it can be optimised as it is or whether moving it to WordPress makes more sense.'],
       ['How much does WordPress speed optimisation cost?', 'There is no fixed price list, because the work depends on your hosting, theme, plugins and whether the site is a store. After a free review of your key pages you get a fixed quote for the fixes, so you know the full cost before any work starts.'],
       ['Do I keep the improvements if we stop working together?', 'Yes. Every change is made inside your own site and hosting, any paid plugin licence such as WP Rocket should be bought in your name, and the report lists what was changed so another developer can follow it.'],
       ['Is your WordPress speed optimisation service available for sites outside India?', 'Yes. The work is done remotely, so it suits sites hosted anywhere. The audit and before-and-after report cover the same checks for every site.'],
@@ -1081,6 +1086,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     gets: ['SEO audit report', 'Rank Math / Yoast setup', 'Titles & meta descriptions', 'Heading & URL structure', 'Schema markup', 'XML sitemap & robots.txt', 'Search Console & GA4 setup', 'Internal linking'],
     projects: ['Dr. Sudhir Arora', 'Sahni Power Solutions'],
     faqs: [
+      ['Is this the same as hiring a local search engine optimization company?', 'It covers the website side of local SEO: location and service pages, schema with your address, a sitemap, Search Console and links to your Google Business Profile. It is done by Samverse as a freelancer rather than an agency, and the scope is agreed in a fixed quote.'],
       ['How soon will I see results?', 'Technical fixes take effect as Google recrawls your site, usually over a few weeks. Rankings grow over months with good content.'],
       ['Do you guarantee first-page rankings?', 'No honest SEO can guarantee rankings. I make sure your site is technically sound and optimized to compete.'],
       ['Do you do local SEO?', 'Yes. I optimize for local searches and help set up and link your Google Business Profile.'],
