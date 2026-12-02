@@ -140,8 +140,7 @@ if (form) {
 try {
   const topic = new URLSearchParams(location.search).get("topic");
   const msg = form.querySelector("textarea[name=message]");
-  if (topic && msg && !msg.value) msg.value = "Topic: " + topic.slice(0, 150) + "
-";
+  if (topic && msg && !msg.value) msg.value = "Topic: " + topic.slice(0, 150) + "\n\n";
 } catch (e) {}
 const captchaQ = document.getElementById("captchaQ");
 const captchaInput = document.getElementById("captchaInput");

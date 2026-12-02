@@ -173,10 +173,10 @@ const CITIES = [
     city: 'Ahmedabad',
     slug: 'wordpress-shopify-developer-ahmedabad',
     nav: 'WordPress & Shopify Developer in Ahmedabad',
-    title: 'Website Development Company in Ahmedabad | Samverse',
-    description: 'Shopify development for Ahmedabad textile, wholesale and D2C brands, with COD, GST invoices and bulk enquiries, plus WordPress catalogue websites.',
+    title: 'Website Design Company in Ahmedabad | Samverse',
+    description: 'Website design company in Ahmedabad for textile, wholesale and D2C brands: WordPress catalogue sites and Shopify stores with COD and bulk enquiries.',
     eyebrow: 'Ahmedabad & Gandhinagar',
-    h1: 'Looking for a Shopify development company in <span class="grad">Ahmedabad</span>?',
+    h1: 'Website design company in <span class="grad">Ahmedabad</span>: WordPress & Shopify',
     lead: 'Samverse is a freelance developer, not an agency, offering Shopify development for Ahmedabad businesses, plus WordPress catalogue sites. Ahmedabad businesses, from textile and chemical manufacturers to pharma suppliers, traders and food brands, need websites that turn visitors into enquiries and orders. I build WordPress catalogue sites and Shopify stores that do exactly that.',
     pains: [
       ['Big catalogues, simple management', 'Products organised by category with specifications and bulk enquiry forms, easy to update from the WordPress admin.'],
@@ -190,6 +190,7 @@ const CITIES = [
     readingFrom: 'woocommerce-developer',
     faqs: [
       ['Can my site show different prices to wholesale buyers?', 'Yes. WooCommerce can show retail prices to the public and hide prices or show trade prices to approved dealers, or you can collect bulk orders as enquiries. Shopify can handle this too with the right setup or apps.'],
+      ['Are you a website design company based in Ahmedabad?', 'No. Samverse is a Pune studio that designs and builds WordPress and Shopify websites for Ahmedabad businesses remotely, with the same process and staging previews as local clients.'],
       ['Do you work with Gujarat businesses remotely?', 'Yes. Projects run over WhatsApp, phone and video, with a staging link you can check any time.'],
     ],
   },

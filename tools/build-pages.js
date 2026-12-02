@@ -1401,6 +1401,20 @@ console.log('updated sitemap.xml');
 
 // Cache-bust the stylesheet: browsers keep style.min.css for a week, so every page links it with a content hash
 const cssVer = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'style.min.css'))).digest('hex').slice(0, 8);
+// Safe minify of script.js (full-line comments + leading whitespace only, no mangling); pages switch to it only if node --check passes
+const jsSrc = fs.readFileSync(path.join(ROOT, 'script.js'), 'utf8');
+let inBlock = false;
+const jsMin = jsSrc.split(/\r?\n/).map(l => l.trim()).filter(l => {
+  if (inBlock) { if (l.includes('*/')) inBlock = false; return false; }
+  if (l.startsWith('/*')) { if (!l.includes('*/')) inBlock = true; return false; }
+  return l && !l.startsWith('//');
+}).join('\n') + '\n';
+fs.writeFileSync(path.join(ROOT, 'script.min.js'), jsMin);
+let jsOk = false;
+try { require('child_process').execFileSync(process.execPath, ['--check', path.join(ROOT, 'script.min.js')], { stdio: 'pipe' }); jsOk = true; } catch (e) { console.warn('WARNING: script.min.js failed node --check, pages keep script.js'); }
+const jsVer = crypto.createHash('sha1').update(jsMin).digest('hex').slice(0, 8);
+console.log('script.min.js', jsSrc.length, '->', jsMin.length, 'bytes', jsOk ? 'ok' : 'NOT used');
+const seoTitles = new Map(), seoWarn = [];
 const SKIP = new Set(['.git', 'node_modules', 'docs', 'tools', '.claude', 'demo']);
 const NOINDEX_SLUGS = new Set(POSTS.filter(p => p.noindex).map(p => p.slug));
 let cssPages = 0;
@@ -1411,11 +1425,18 @@ let cssPages = 0;
     const f = path.join(dir, e.name);
     const s = fs.readFileSync(f, 'utf8');
     let out = s.replace(/\/style\.min\.css(\?v=[0-9a-f]+)?"/g, `/style.min.css?v=${cssVer}"`);
+    if (jsOk) out = out.replace(/\/script(?:\.min)?\.js(\?v=[0-9a-z]+)?"/g, `/script.min.js?v=${jsVer}"`);
+    const rel = '/' + path.relative(ROOT, f).replace(/\\/g, '/').replace(/index\.html$/, '');
+    const t = (out.match(/<title>([\s\S]*?)<\/title>/) || [])[1], d = (out.match(/<meta name="description" content="([^"]*)"/) || [])[1];
+    if (t && t.length > 60) seoWarn.push(`title ${t.length} chars: ${rel}`);
+    if (d && d.length > 160) seoWarn.push(`description ${d.length} chars: ${rel}`);
+    if (t && !/<meta name="robots" content="noindex/.test(out)) { if (seoTitles.has(t)) seoWarn.push(`duplicate title "${t}": ${seoTitles.get(t)} and ${rel}`); else seoTitles.set(t, rel); }
     // Indexed pages never link to noindexed posts: unwrap those anchors to plain text (no 301s for pruned posts)
     if (!/<meta name="robots" content="noindex/.test(out)) out = out.replace(/<a\b[^>]*?href="(?:https:\/\/samverse\.space)?\/blog\/([a-z0-9-]+)\/"[^>]*>([\s\S]*?)<\/a>/g, (m, slug, inner) => NOINDEX_SLUGS.has(slug) && !/<a\b/.test(inner) ? inner : m);
     if (out !== s) { fs.writeFileSync(f, out); cssPages++; }
   }
 })(ROOT);
 console.log('style.min.css?v=' + cssVer, 'linked on', cssPages, 'pages');
+if (seoWarn.length) console.warn(`SEO WARNINGS (${seoWarn.length}):\n  ` + seoWarn.join('\n  '));
 
 module.exports = { PAGES };

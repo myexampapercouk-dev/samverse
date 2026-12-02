@@ -322,7 +322,7 @@ ${GLOSSARY.map(([t, d]) => `          <div class="glossary-item" id="${termId(t)
     // Describes only what this site actually does: contact form email, WhatsApp, GA4, Clarity and Google AdSense (blog pages).
     slug: 'privacy-policy',
     crumb: 'Privacy Policy',
-    title: 'Privacy Policy | Samverse',
+    title: 'Privacy Policy | Samverse WordPress & Shopify Developer',
     description: 'How samverse.space uses information: contact form enquiries, WhatsApp, Google Analytics, Microsoft Clarity and AdSense cookies, and your choices.',
     eyebrow: 'Legal',
     h1: 'Privacy <span class="grad">policy</span>',
