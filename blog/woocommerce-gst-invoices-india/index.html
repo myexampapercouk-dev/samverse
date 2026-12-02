@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -329,7 +329,7 @@ IN       (blank)  18.0000  IGST      1</code></pre>
 <p>If businesses buy from you, add optional "Company name" and "GSTIN" fields at checkout so they can claim input tax credit. A checkout field plugin or a small code snippet does this; if your store uses the newer block-based checkout, check that the method you choose supports it.</p>
 <ul>
   <li>Validate the format: a GSTIN is 15 characters, starting with a two-digit state code followed by the buyer's 10-character PAN.</li>
-  <li>Show the GSTIN on the invoice, the admin order screen and the order emails; see <a href="/blog/customize-woocommerce-emails/">customising WooCommerce order emails</a>.</li>
+  <li>Show the GSTIN on the invoice, the admin order screen and the order emails; see customising WooCommerce order emails.</li>
 </ul>
 
 <p>On Shopify the tax ideas are the same but the tools differ; see <a href="/blog/shopify-gst-invoices-india/">GST on Shopify for Indian sellers</a> for tax settings, HSN codes and invoice apps, or <a href="/shopify-developer/">hire a Shopify developer</a> to set them up and test them.</p>
@@ -350,9 +350,9 @@ IN       (blank)  18.0000  IGST      1</code></pre>
 <h2 id="shipping-cod-fees-discounts-and-international-orders">Shipping, COD fees, discounts and international orders</h2>
 <ul>
   <li><strong>Shipping:</strong> how delivery charges are taxed depends on how you sell, so set WooCommerce's shipping tax class the way your CA advises; zones and rates are covered in <a href="/blog/woocommerce-shipping-setup-india/">WooCommerce shipping setup for India</a>.</li>
-  <li><strong>COD fees:</strong> if you add a cash on delivery charge, ask whether it's taxable and at what rate; see <a href="/blog/woocommerce-cash-on-delivery-india/">cash on delivery in WooCommerce</a>.</li>
+  <li><strong>COD fees:</strong> if you add a cash on delivery charge, ask whether it's taxable and at what rate; see cash on delivery in WooCommerce.</li>
   <li><strong>Coupons:</strong> WooCommerce applies discounts before tax, so GST is calculated on the discounted price. Check that matches what your CA expects.</li>
-  <li><strong>International orders:</strong> exports follow separate rules, and your CA will advise on the paperwork; see <a href="/blog/woocommerce-sell-internationally/">selling internationally from an Indian store</a>.</li>
+  <li><strong>International orders:</strong> exports follow separate rules, and your CA will advise on the paperwork; see selling internationally from an Indian store.</li>
 </ul>
 
 <h2 id="test-before-you-go-live">Test before you go live</h2>
@@ -365,7 +365,7 @@ IN       (blank)  18.0000  IGST      1</code></pre>
   <li>Open each invoice PDF and check every field against your CA's format.</li>
   <li>Refund a test order and check the credit note.</li>
 </ol>
-<p>These sit alongside the payment and email checks in the <a href="/blog/woocommerce-store-launch-checklist/">WooCommerce launch checklist</a>.</p>
+<p>These sit alongside the payment and email checks in the WooCommerce launch checklist.</p>
 
 <h2 id="common-woocommerce-gst-setup-mistakes">Common WooCommerce GST setup mistakes</h2>
 <p>Most GST problems on WooCommerce stores come from a handful of settings. If invoices or tax totals look wrong, check these first:</p>

@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-10">
   <script type="application/ld+json">
@@ -277,7 +277,7 @@
 
 <h2 id="step-2-back-up-and-export-your-current-urls">Step 2: Back up and export your current URLs</h2>
 <ul>
-  <li>Take a full backup (files and database). See the <a href="/blog/wordpress-backup-restore-guide/">backup and restore guide</a>.</li>
+  <li>Take a full backup (files and database). See the backup and restore guide.</li>
   <li>Save a copy of your current sitemap (usually <code>/sitemap_index.xml</code> or <code>/wp-sitemap.xml</code>) and export your top pages from Search Console's Performance report. These are the URLs you will test later.</li>
 </ul>
 
@@ -306,7 +306,7 @@
 <h2 id="step-6-update-internal-links-sitemap-and-search-console">Step 6: Update internal links, sitemap and Search Console</h2>
 <p class="tut-path"><strong>Where:</strong> Google Search Console &gt; URL inspection and Sitemaps</p>
 <ol>
-  <li>Update menus and important internal links to the new URLs. A search-and-replace plugin can update old URLs inside post content; back up first. See <a href="/blog/internal-linking-explained/">internal linking explained</a> for why direct links beat chains of redirects.</li>
+  <li>Update menus and important internal links to the new URLs. A search-and-replace plugin can update old URLs inside post content; back up first. See internal linking explained for why direct links beat chains of redirects.</li>
   <li>Purge your cache plugin and CDN.</li>
   <li>In Search Console, submit your sitemap again under <strong>Sitemaps</strong>.</li>
   <li>Use <strong>URL inspection</strong> on your top five new URLs, click <strong>Test live URL</strong>, then <strong>Request indexing</strong>.</li>
@@ -322,7 +322,7 @@
   <li><strong>Trailing slashes:</strong> WordPress adds them for you with these structures. Keep internal links consistent with that (with the slash) so you do not create redirects on every click.</li>
   <li><strong>Product permalinks (WooCommerce):</strong> the shop base and product category base are set further down the same page. On an existing store, treat a change here as seriously as changing post permalinks.</li>
 </ul>
-<p>Pages (as opposed to posts) always use their slug and parent page, for example <code>/services/web-design/</code>, whatever structure you choose. To change a page's URL, change its slug or its parent in the page settings. Plan the page hierarchy with your menu, as described in <a href="/blog/website-navigation-structure/">planning website navigation</a>.</p>
+<p>Pages (as opposed to posts) always use their slug and parent page, for example <code>/services/web-design/</code>, whatever structure you choose. To change a page's URL, change its slug or its parent in the page settings. Plan the page hierarchy with your menu, as described in planning website navigation.</p>
 
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>

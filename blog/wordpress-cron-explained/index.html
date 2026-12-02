@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -299,14 +299,14 @@ wp cron schedule list</code></pre>
 
 <h2 id="the-fix-disable-wp-cron-with-a-real-server-cron">The fix: DISABLE_WP_CRON with a real server cron</h2>
 <ol>
-  <li>Take a full backup first; see <a href="/blog/wordpress-backup-restore-guide/">WordPress backup and restore</a>.</li>
+  <li>Take a full backup first; see WordPress backup and restore.</li>
   <li>Put this line in wp-config.php, higher up than the closing "stop editing" comment:
 <pre><code>define( 'DISABLE_WP_CRON', true );</code></pre></li>
   <li>Create a cron job in your hosting panel. Set it to run every 5 or 15 minutes.</li>
   <li>Test: schedule a post a few minutes ahead and confirm it publishes on time, then check that the next backup runs when expected.</li>
 </ol>
 <h3>On Hostinger (hPanel)</h3>
-<p>hPanel has a Cron Jobs section under Advanced. You can choose a PHP script or a custom command, set the interval and save. Menu names change from time to time, so follow Hostinger's current help article if the screen looks different. The <a href="/blog/hostinger-wordpress-setup-guide/">Hostinger WordPress setup guide</a> covers the panel in general.</p>
+<p>hPanel has a Cron Jobs section under Advanced. You can choose a PHP script or a custom command, set the interval and save. Menu names change from time to time, so follow Hostinger's current help article if the screen looks different. The Hostinger WordPress setup guide covers the panel in general.</p>
 <h3>On cPanel hosts</h3>
 <p>cPanel has a Cron Jobs icon under Advanced. Pick a common interval or enter one, then paste the command. Typical commands look like these; your host may recommend a specific PHP path:</p>
 <pre><code># Call wp-cron.php over HTTP

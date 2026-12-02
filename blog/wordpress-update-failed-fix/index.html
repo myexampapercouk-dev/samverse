@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-11">
   <script type="application/ld+json">
@@ -245,7 +245,7 @@
 <p>See also: <a href="/blog/wordpress-changes-not-showing/">WordPress changes not showing on your site</a>.</p>
 
 <h2 id="step-1-back-up-before-you-touch-anything">Step 1: back up before you touch anything</h2>
-<p>Before retrying, take a full backup of files and database, or confirm that your host's latest backup is recent and restorable. A failed update that is retried carelessly can turn a small problem into a broken site. If you do not have a routine yet, <a href="/blog/wordpress-backup-restore-guide/">WordPress backup and restore</a> explains what to keep and where to store it.</p>
+<p>Before retrying, take a full backup of files and database, or confirm that your host's latest backup is recent and restorable. A failed update that is retried carelessly can turn a small problem into a broken site. If you do not have a routine yet, WordPress backup and restore explains what to keep and where to store it.</p>
 <p>Also note the exact plugin, theme or core version that failed and the full error text. A screenshot is enough. It saves time if you need to ask the plugin developer or your host for help.</p>
 
 <aside class="inline-cta">
@@ -259,7 +259,7 @@
 <p>When an update is interrupted, WordPress can leave two things behind:</p>
 <ul>
   <li><strong>The update lock.</strong> WordPress stores a temporary lock in the options table so two updates do not run at once. It normally expires on its own after about 15 minutes. If it does not, delete the core_updater.lock row from the wp_options table in phpMyAdmin (your table prefix may differ).</li>
-  <li><strong>The .maintenance file.</strong> If visitors see "Briefly unavailable for scheduled maintenance", delete the .maintenance file in the root folder using the hosting file manager or SFTP. The full walk-through is in <a href="/blog/wordpress-stuck-in-maintenance-mode/">WordPress stuck in maintenance mode</a>.</li>
+  <li><strong>The .maintenance file.</strong> If visitors see "Briefly unavailable for scheduled maintenance", delete the .maintenance file in the root folder using the hosting file manager or SFTP. The full walk-through is in WordPress stuck in maintenance mode.</li>
 </ul>
 <p>Wait a few minutes after clearing either one, then retry a single update rather than "update all".</p>
 
@@ -284,7 +284,7 @@
   <li>Reactivate it from the Plugins screen and check the pages that use it.</li>
   <li>Once everything works, delete the -old folder.</li>
 </ol>
-<p>Do not delete the plugin from the WordPress dashboard to "start fresh". Some plugins remove their settings and data on uninstall. If the site shows a white screen or critical error after the failure, start with <a href="/blog/wordpress-white-screen-of-death/">fixing the WordPress white screen of death</a>.</p>
+<p>Do not delete the plugin from the WordPress dashboard to "start fresh". Some plugins remove their settings and data on uninstall. If the site shows a white screen or critical error after the failure, start with fixing the WordPress white screen of death.</p>
 
 <h2 id="step-7-when-the-core-wordpress-update-fails">Step 7: when the core WordPress update fails</h2>
 <p>A failed core update is rarer but more worrying. If the dashboard still loads, go to Dashboard, Updates and use "Re-install version" once the lock has cleared. If wp-admin will not load, a manual core update works: download WordPress, then upload the wp-admin and wp-includes folders and the root files over the old ones, leaving wp-content and wp-config.php alone. Visit /wp-admin/ afterwards and accept any database update prompt.</p>

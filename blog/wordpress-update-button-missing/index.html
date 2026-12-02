@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-30">
   <script type="application/ld+json">
@@ -262,7 +262,7 @@
 </table>
 
 <h2 id="wordpress-update-button-missing-check-your-user-role-first">WordPress update button missing: check your user role first</h2>
-<p>Only administrators can update WordPress, plugins and themes. Editors and shop managers cannot, and they will not see update buttons or the Updates screen. Go to Users, open your profile and check the role. If someone else built the site, they may have given you a lower role deliberately. Ask for an administrator account in your own name, rather than sharing theirs. <a href="/blog/wordpress-user-roles-explained/">WordPress user roles explained</a> describes what each role can do.</p>
+<p>Only administrators can update WordPress, plugins and themes. Editors and shop managers cannot, and they will not see update buttons or the Updates screen. Go to Users, open your profile and check the role. If someone else built the site, they may have given you a lower role deliberately. Ask for an administrator account in your own name, rather than sharing theirs. WordPress user roles explained describes what each role can do.</p>
 <p>On a multisite network, even site administrators cannot update. Only the super admin can, from the network admin dashboard. See <a href="/blog/wordpress-multisite-when-needed/">WordPress multisite explained</a>.</p>
 
 <figure class="step-shot"><img src="/assets/blog/wordpress-update-button-missing-step-1.svg" alt="WordPress update button missing: Dashboard, Updates screen with Check again button and plugin updates" width="960" height="560" loading="lazy" decoding="async"><figcaption>Step 1: Administrators see Dashboard, Updates. Click Check again to refresh the list.</figcaption></figure>
@@ -310,7 +310,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <h2 id="before-you-re-enable-updates">Before you re-enable updates</h2>
 <p>A site that has not been updated for months may have many updates waiting. Updating everything at once can break it. A safer order:</p>
 <ol>
-  <li>Take a full backup of files and database, and confirm you can restore it. See the <a href="/blog/wordpress-backup-restore-guide/">backup and restore guide</a>.</li>
+  <li>Take a full backup of files and database, and confirm you can restore it. See the backup and restore guide.</li>
   <li>Ideally, copy the site to staging and update there first.</li>
   <li>Update PHP if it is very old, then WordPress core.</li>
   <li>Update plugins one or a few at a time, starting with security plugins, then WooCommerce and page builders.</li>

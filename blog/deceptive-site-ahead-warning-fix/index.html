@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -269,7 +269,7 @@
   <li><strong>Look at the flagged URLs safely.</strong> Use a private window where you are not logged in to WordPress, or a URL scanner, rather than your everyday admin browser.</li>
 </ol>
 
-<p>For a step-by-step method to trace and delete the page, then clear it from Google, see <a href="/blog/fix-japanese-keyword-seo-spam-hack/">how to remove a fake web page on a WordPress site</a>.</p>
+<p>For a step-by-step method to trace and delete the page, then clear it from Google, see how to remove a fake web page on a WordPress site.</p>
 
 <h2 id="step-2-find-the-phishing-pages-and-how-they-got-there">Step 2: Find the phishing pages and how they got there</h2>
 <p>Phishing kits are usually uploaded as a zip file and unpacked into a folder, so they sit outside WordPress and don't show up in your Pages list. Look in these places:</p>
@@ -298,7 +298,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
 <ol>
   <li><strong>Back up the infected copy first,</strong> labelled clearly, so you can see later how the kit arrived.</li>
   <li><strong>Delete every phishing folder and file,</strong> not just the sample URLs. The removed URLs should return a 404 or 410 error. Don't redirect them to your homepage, and don't block them in robots.txt, because Google needs to recrawl them to see they've gone.</li>
-  <li><strong>Remove backdoors.</strong> Attackers leave small scripts that let them re-upload the kit after you delete it; see <a href="/blog/find-remove-wordpress-backdoors/">finding and removing backdoors</a>.</li>
+  <li><strong>Remove backdoors.</strong> Attackers leave small scripts that let them re-upload the kit after you delete it; see finding and removing backdoors.</li>
   <li><strong>Reinstall WordPress core, plugins and themes</strong> from official sources, and delete anything unused, unknown or pirated.</li>
   <li><strong>Change every password:</strong> hosting, cPanel, FTP or SFTP, database, email and each WordPress administrator. Replace the security keys and salts in wp-config.php and turn on two-factor authentication.</li>
   <li><strong>Clean the rest of the hosting account,</strong> including add-on domains and old copies, because one infected site can write to the others.</li>

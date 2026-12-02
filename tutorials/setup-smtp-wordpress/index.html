@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=1127305a">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-10">
   <script type="application/ld+json">
@@ -269,7 +269,7 @@
 
 
 <p>To set up SMTP in WordPress, install the free <strong>WP Mail SMTP</strong> plugin, open <strong>WP Mail SMTP &gt; Settings</strong>, set your From Email, choose the <strong>Other SMTP</strong> mailer, enter your email provider's SMTP host, port, encryption, username and password, then send a test from <strong>WP Mail SMTP &gt; Tools &gt; Email Test</strong>.</p>
-<p>By default WordPress sends mail through the server's PHP mail function. Those emails often land in spam or vanish, which is why contact forms "stop working". SMTP sends the same emails through a real, authenticated mailbox. For the DNS side (SPF, DKIM, DMARC), read <a href="/blog/business-email-deliverability-spf-dkim-dmarc/">business email deliverability explained</a>.</p>
+<p>By default WordPress sends mail through the server's PHP mail function. Those emails often land in spam or vanish, which is why contact forms "stop working". SMTP sends the same emails through a real, authenticated mailbox. For the DNS side (SPF, DKIM, DMARC), read business email deliverability explained.</p>
 
 <h2 id="step-1-find-your-smtp-details">Step 1: Find your SMTP details</h2>
 <p>Get these from your email provider's help pages or control panel, not from a random forum:</p>
@@ -335,7 +335,7 @@
   <li><strong>Transactional services</strong> (the dedicated mailers WP Mail SMTP lists, such as SendLayer, Brevo, Mailgun, Postmark or Amazon SES) are built for automated emails, give delivery logs, and connect through an API key instead of a password.</li>
 </ul>
 <p>If you switch to one, you will add DNS records the service gives you (usually DKIM and sometimes a return-path CNAME) and choose that mailer in WP Mail SMTP instead of Other SMTP. The test step is the same.</p>
-<p>Whichever you use, make one person responsible for the mailbox or service login. When that login lives with a former developer, email setups break silently and nobody notices until enquiries stop. The <a href="/blog/website-ownership-checklist/">website ownership checklist</a> covers which accounts you should hold yourself.</p>
+<p>Whichever you use, make one person responsible for the mailbox or service login. When that login lives with a former developer, email setups break silently and nobody notices until enquiries stop. The website ownership checklist covers which accounts you should hold yourself.</p>
 
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
@@ -347,7 +347,7 @@
   <li><strong>Test works but forms still fail:</strong> the form plugin's From address is overriding yours. Turn on Force From Email and fix the form notification.</li>
 </ul>
 
-<p class="tut-related">Related: <a href="/blog/wordpress-not-sending-emails-smtp/">read the full guide on the blog</a>, or see <a href="/wordpress-maintenance/">WordPress maintenance</a> if you would rather have it done for you.</p>
+<p class="tut-related">Related: read the full guide on the blog, or see <a href="/wordpress-maintenance/">WordPress maintenance</a> if you would rather have it done for you.</p>
 
 <aside class="inline-cta tut-help">
   <strong>Need it done for you?</strong>
