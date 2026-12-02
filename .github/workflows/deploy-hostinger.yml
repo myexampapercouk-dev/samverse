@@ -12,8 +12,12 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Install lftp
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp git-restore-mtime
+      - name: Set file times to last commit (so only changed files upload)
+        run: git restore-mtime
       - name: Mirror site to public_html (resumable, retries)
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}

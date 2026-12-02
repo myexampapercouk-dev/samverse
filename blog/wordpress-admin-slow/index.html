@@ -340,6 +340,8 @@ wp transient delete --expired</code></pre>
 
 <p>Related fixes: <a href="/blog/pclzip-err-bad-format-wordpress-fix/">the PCLZIP_ERR_BAD_FORMAT error</a> and <a href="/blog/wordpress-redis-connection-error-fix/">the WordPress Redis connection error</a>.</p>
 
+<p>If you would rather not clean up plugins and the database yourself, Samverse handles this in its <a href="/wordpress-maintenance/">WordPress maintenance</a> service.</p>
+
 <h2 id="faqs">FAQs</h2>
 <h3>Why is my WordPress admin so slow when the site is fast?</h3>
 <p>Visitors get cached pages, but the dashboard is never cached, so every admin screen runs your plugins and database queries live. A heavy plugin, slow outside requests, large autoloaded data or limited hosting resources show up in wp-admin first.</p>
