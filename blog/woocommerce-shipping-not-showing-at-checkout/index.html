@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-31">
   <script type="application/ld+json">
@@ -281,7 +281,7 @@
 <li>Confirm the pickup address and pin code in the courier dashboard match the plugin settings.</li>
 <li>Add a fallback flat rate in the same zone so the checkout still works when the API is down.</li>
 </ul>
-<p>If you limit delivery by pin code, read pin code delivery checkers for WooCommerce to make sure the checker and the zones agree.</p>
+<p>If you limit delivery by pin code, read <a href="/blog/pincode-delivery-checker-woocommerce/">pin code delivery checkers for WooCommerce</a> to make sure the checker and the zones agree.</p>
 <h2 id="6-caching-sessions-and-the-block-checkout">6. Caching, sessions and the block checkout</h2>
 <p>Shipping rates are stored in the customer's session. A page cache that caches the cart or checkout page, or a CDN rule that caches it, can show old or empty rates. Exclude cart, checkout and my-account pages from caching, and do not cache pages for logged-in users or for visitors with the WooCommerce cart cookies. Our <a href="/blog/wordpress-caching-explained/">guide to WordPress caching</a> lists what should never be cached.</p>
 <p>For a quick test, go to WooCommerce, Settings, Shipping, Shipping options and enable debug mode. It bypasses the shipping rate cache and shows which zone matched on the cart page (for admins). Turn it off afterwards.</p>

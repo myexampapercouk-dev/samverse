@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -259,7 +259,7 @@
 <tr><td>Restaurant group</td><td>Outlets</td><td>Address, timings, phone, delivery links, map</td><td>City</td></tr>
 </tbody>
 </table>
-<p>For more on particular industries, see real estate website features and our <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a> page.</p>
+<p>For more on particular industries, see <a href="/blog/real-estate-website-must-have-features/">real estate website features</a> and our <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a> page.</p>
 
 <aside class="inline-cta">
   <strong>Need help with wordpress website development?</strong>
@@ -314,7 +314,7 @@ add_action( 'init', function () {
     ) );
 } );</code></pre>
 <p>Set show_in_rest to true so the block editor works with it. After adding a new post type, visit Settings, Permalinks and click Save to refresh the URL rules, or the new pages return a 404 error.</p>
-<p>Put this in a plugin, not the theme's functions.php. If it lives in the theme, a redesign or theme switch makes all the content disappear from the admin, even though it is still in the database. Our guide to plugin vs custom code explains that split.</p>
+<p>Put this in a plugin, not the theme's functions.php. If it lives in the theme, a redesign or theme switch makes all the content disappear from the admin, even though it is still in the database. Our guide to <a href="/blog/plugin-vs-custom-code-wordpress/">plugin vs custom code</a> explains that split.</p>
 
 <h2 id="templates-how-items-are-displayed">Templates: how items are displayed</h2>
 <p>In classic themes, WordPress uses single-project.php for one item and archive-project.php for the listing, falling back to single.php and archive.php. In block themes you create the same templates in the Site Editor and insert field values with block bindings or a fields plugin's blocks. Page builders let you design a single template once and apply it to every item.</p>
@@ -325,7 +325,7 @@ add_action( 'init', function () {
 <li><strong>Clean URLs:</strong> choose a short, readable slug such as /projects/ or /doctors/ and do not change it later without redirects.</li>
 <li><strong>Archive pages need content:</strong> add an intro paragraph and a proper title and meta description to the archive page, not just a grid of cards.</li>
 <li><strong>Unique single pages:</strong> each item needs enough unique text to be worth indexing. Thin entries with only a title and photo can be set to noindex or improved.</li>
-<li><strong>Schema:</strong> map fields to structured data, such as Physician for doctors or Course for courses. See schema markup explained.</li>
+<li><strong>Schema:</strong> map fields to structured data, such as Physician for doctors or Course for courses. See <a href="/blog/schema-markup-explained/">schema markup explained</a>.</li>
 <li><strong>Sitemaps:</strong> confirm your SEO plugin includes the post type and leaves out ones that should not be indexed. Our <a href="/blog/xml-sitemaps-explained/">XML sitemaps guide</a> covers this.</li>
 <li><strong>Internal links:</strong> link related items, such as a doctor's profile to their specialty page and branch page.</li>
 </ul>

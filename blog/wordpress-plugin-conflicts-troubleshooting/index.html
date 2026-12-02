@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -256,12 +256,12 @@
     <tr><td>Admin very slow</td><td>One plugin's screens are slow</td><td>Hosting limits or a bloated database</td></tr>
   </tbody>
 </table>
-<p>A blank page with no message at all is covered in fixing the WordPress white screen of death; "allowed memory size exhausted" messages are a hosting limit rather than a clash. If forms submit but no email arrives, the cause is usually delivery rather than a conflict. Page builder breakage? See <a href="/blog/elementor-layout-broken-after-update/">Elementor layout fixes</a>.</p>
+<p>A blank page with no message at all is covered in <a href="/blog/wordpress-white-screen-of-death/">fixing the WordPress white screen of death</a>; "allowed memory size exhausted" messages are a hosting limit rather than a clash. If forms submit but no email arrives, the cause is usually delivery rather than a conflict. Page builder breakage? See <a href="/blog/elementor-layout-broken-after-update/">Elementor layout fixes</a>.</p>
 <p>If the symptom is the Elementor Update button failing or spinning, start with <a href="/blog/elementor-not-saving-changes/">how to fix Elementor not saving changes</a>, because firewalls and server limits are just as likely as a conflict.</p>
 
 <h2 id="before-you-touch-anything-a-five-minute-safety-routine">Before you touch anything: a five-minute safety routine</h2>
 <ol>
-  <li><strong>Take a fresh backup</strong> of files and database. The backup and restore guide covers the options.</li>
+  <li><strong>Take a fresh backup</strong> of files and database. The <a href="/blog/wordpress-backup-restore-guide/">backup and restore guide</a> covers the options.</li>
   <li><strong>Write down what changed recently:</strong> a new plugin, an update, a theme change, a PHP upgrade on the host, or a new CDN or caching rule.</li>
   <li><strong>Clear every cache</strong> (plugin, hosting and CDN), then check in a private browser window. A surprising number of "conflicts" are an old cached file.</li>
   <li><strong>If customers can't buy or book, restore service first.</strong> Roll back the last update or restore the backup, then investigate on a copy.</li>
@@ -329,7 +329,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
   <li><strong>Roll back</strong> the plugin that changed to its last working version, if that is safe and you can get it from the developer.</li>
   <li><strong>Change a setting:</strong> exclude a script from optimisation, or switch off the overlapping feature in one plugin.</li>
   <li><strong>Report it</strong> to both developers with your WordPress, PHP, theme and plugin versions (Tools, Site Health, Info lists these), exact steps to reproduce, and the log or console error.</li>
-  <li><strong>Replace one plugin</strong> if it looks abandoned, or if a small piece of custom code would do the job more cleanly; see plugin or custom code.</li>
+  <li><strong>Replace one plugin</strong> if it looks abandoned, or if a small piece of custom code would do the job more cleanly; see <a href="/blog/plugin-vs-custom-code-wordpress/">plugin or custom code</a>.</li>
 </ol>
 <h2 id="preventing-the-next-conflict">Preventing the next conflict</h2>
 <ul>

@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-11">
   <script type="application/ld+json">
@@ -257,7 +257,7 @@
 </aside>
 
 <h2 id="wordpress-dashboard-menus-missing-roles-and-capabilities">WordPress dashboard menus missing: roles and capabilities</h2>
-<p>Every menu in wp-admin is tied to a capability. Administrators have all of them; Editors cannot see Plugins, Appearance or Settings; Authors and Subscribers see even less. If menus vanished, first check your role under Users &gt; All Users, or ask another administrator to check it. WordPress user roles explained lists what each role can do.</p>
+<p>Every menu in wp-admin is tied to a capability. Administrators have all of them; Editors cannot see Plugins, Appearance or Settings; Authors and Subscribers see even less. If menus vanished, first check your role under Users &gt; All Users, or ask another administrator to check it. <a href="/blog/wordpress-user-roles-explained/">WordPress user roles explained</a> lists what each role can do.</p>
 <p>Roles can change because:</p>
 <ul>
   <li>Another user edited your account by mistake.</li>
@@ -299,7 +299,7 @@
 <p>Login hardening is worth keeping once it works; <a href="/blog/secure-wordpress-login/">securing the WordPress login</a> covers settings that protect you without locking you out.</p>
 
 <h2 id="when-missing-menus-are-a-security-warning">When missing menus are a security warning</h2>
-<p>Take it seriously if you find an administrator account you do not recognise, your own role downgraded without explanation, or new plugins you did not install. Attackers sometimes demote real admins and add their own. Change passwords, review users (see auditing WordPress user accounts), and look at <a href="/blog/signs-wordpress-site-hacked/">signs a WordPress site has been hacked</a>. If you confirm a compromise, <a href="/wordpress-malware-removal/">WordPress malware removal</a> covers clean-up and hardening.</p>
+<p>Take it seriously if you find an administrator account you do not recognise, your own role downgraded without explanation, or new plugins you did not install. Attackers sometimes demote real admins and add their own. Change passwords, review users (see <a href="/blog/wordpress-user-roles-explained/">auditing WordPress user accounts</a>), and look at <a href="/blog/signs-wordpress-site-hacked/">signs a WordPress site has been hacked</a>. If you confirm a compromise, <a href="/wordpress-malware-removal/">WordPress malware removal</a> covers clean-up and hardening.</p>
 
 <h2 id="preventing-lock-outs-in-future">Preventing lock-outs in future</h2>
 <p>A few simple habits make this much less likely to happen again:</p>

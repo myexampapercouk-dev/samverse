@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -325,8 +325,8 @@
 
 <h2 id="safety-nets-to-put-in-place-first">Safety nets to put in place first</h2>
 <ul>
-  <li><strong>Daily automatic backups</strong> stored away from your hosting account, so you can restore yesterday's site. See the backup and restore guide.</li>
-  <li><strong>Uptime monitoring</strong> that alerts you when the site goes down. It catches outages and fatal errors, not broken layouts. See uptime monitoring explained.</li>
+  <li><strong>Daily automatic backups</strong> stored away from your hosting account, so you can restore yesterday's site. See the <a href="/blog/wordpress-backup-restore-guide/">backup and restore guide</a>.</li>
+  <li><strong>Uptime monitoring</strong> that alerts you when the site goes down. It catches outages and fatal errors, not broken layouts. See <a href="/blog/uptime-monitoring-explained/">uptime monitoring explained</a>.</li>
   <li><strong>A monitored admin email.</strong> Update reports go there, and so does the recovery-mode link WordPress sends when a plugin causes a fatal error. If you do see "There has been a critical error on this website", follow <a href="/blog/fix-wordpress-critical-error/">this step-by-step fix</a>.</li>
   <li><strong>A quick weekly check:</strong> open the homepage on your phone, send a test enquiry through the contact form and, for stores, add something to the cart.</li>
 </ul>
@@ -338,7 +338,7 @@
 <h2 id="rollback-options-when-an-update-goes-wrong">Rollback options when an update goes wrong</h2>
 <ul>
   <li><strong>Automatic rollback of fatal errors:</strong> in recent WordPress versions, if a plugin auto-update causes a fatal error, WordPress tries to restore the previous version. It doesn't catch layout, form or checkout problems.</li>
-  <li><strong>Failed-update protection:</strong> WordPress also keeps a temporary copy of a plugin or theme while updating, so an update that fails part-way can be restored. If the site gets stuck on a maintenance message, see WordPress stuck in maintenance mode.</li>
+  <li><strong>Failed-update protection:</strong> WordPress also keeps a temporary copy of a plugin or theme while updating, so an update that fails part-way can be restored. If the site gets stuck on a maintenance message, see <a href="/blog/wordpress-stuck-in-maintenance-mode/">WordPress stuck in maintenance mode</a>.</li>
   <li><strong>Reinstall the previous version:</strong> older versions of free plugins are usually available on their WordPress.org page (under Advanced View at the time of writing), and premium vendors often offer them in your account. This replaces files only; it doesn't undo database changes.</li>
   <li><strong>Restore a backup or host snapshot:</strong> the most reliable option, especially after updates that changed the database.</li>
 </ul>

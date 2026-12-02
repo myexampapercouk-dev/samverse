@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/style.min.css?v=1127305a">
+  <link rel="stylesheet" href="/style.min.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -253,7 +253,7 @@
 
 <aside class="inline-cta">
   <strong>Need help with malware removal &amp; security?</strong>
-  <p>WordPress malware removal and cleanup for hacked sites: fast malware removal, spam redirect and injected code cleanup, Google blacklist removal help and hardening to stop reinfection.</p>
+  <p>WordPress malware removal and cleanup for hacked sites: spam redirects and injected code removed, blacklist removal help and hardening against reinfection.</p>
   <p>Or get a <a href="/contact/?topic=Free%20website%20review%3A%20WordPress%20XML-RPC%20Explained%3A%20Should%20You%20Disable%20xmlrpc.php%3F" class="link-inline">free website review</a> of your current site.</p>
   <div><a href="/wordpress-malware-removal/" class="link-inline">See Malware Removal &amp; Security →</a><a href="https://wa.me/917417049145?text=Hi%2C%20I%20read%20your%20article%20%22WordPress%20XML-RPC%20Explained%3A%20Should%20You%20Disable%20xmlrpc.php%3F%22%20and%20need%20help." class="inline-cta-wa" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
 </aside>
@@ -299,7 +299,7 @@
 <pre><code>&lt;Files xmlrpc.php&gt;
   Require all denied
 &lt;/Files&gt;</code></pre>
-<p>Nginx servers use an equivalent location rule. A mistake in .htaccess can take the whole site offline, so take a backup first (see the backup and restore guide) or ask your developer. If a rule ends up blocking more than intended, <a href="/blog/wordpress-403-forbidden-error-fix/">403 Forbidden errors on WordPress</a> explains how to trace it.</p>
+<p>Nginx servers use an equivalent location rule. A mistake in .htaccess can take the whole site offline, so take a backup first (see the <a href="/blog/wordpress-backup-restore-guide/">backup and restore guide</a>) or ask your developer. If a rule ends up blocking more than intended, <a href="/blog/wordpress-403-forbidden-error-fix/">403 Forbidden errors on WordPress</a> explains how to trace it.</p>
 <h3>Option 4: your host or a cloud firewall</h3>
 <p>Cloud firewalls such as Cloudflare let you block or challenge requests to the /xmlrpc.php path before they reach your server at all, which is the best option when bot traffic is heavy. Some managed WordPress hosts block or rate-limit xmlrpc.php by default, and others will add a block on request. See <a href="/blog/wordpress-firewall-waf-explained/">WordPress firewalls explained</a> for how these layers fit together.</p>
 <h3>Option 5: restrict rather than block</h3>
@@ -319,7 +319,7 @@
 <p>That's why you shouldn't disable the REST API along with XML-RPC, as some guides suggest. The block editor, WooCommerce and many plugins depend on it, and turning it off completely can break your dashboard and checkout. Restricting parts of it, such as the public user list, is a separate, more delicate job; see <a href="/blog/wordpress-rest-api-explained/">the WordPress REST API explained</a>.</p>
 
 <h2 id="one-small-step-in-a-bigger-picture">One small step in a bigger picture</h2>
-<p>Disabling XML-RPC reduces bot noise and closes a side door, but it won't protect a site with outdated plugins or weak passwords. Treat it as one item alongside updates, two-factor authentication, backups and a firewall, as in the <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a>. And if bots hammering xmlrpc.php make you suspect someone has already got in, work through the guide to finding and removing backdoors.</p>
+<p>Disabling XML-RPC reduces bot noise and closes a side door, but it won't protect a site with outdated plugins or weak passwords. Treat it as one item alongside updates, two-factor authentication, backups and a firewall, as in the <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a>. And if bots hammering xmlrpc.php make you suspect someone has already got in, work through the <a href="/blog/find-remove-wordpress-backdoors/">guide to finding and removing backdoors</a>.</p>
 
 <h2 id="test-whether-xml-rpc-is-open">Test whether XML-RPC is open</h2>
 <p>Run this from a terminal, replacing the domain:</p>
@@ -419,7 +419,7 @@
       <div class="container">
         <div class="section-head reveal"><span class="eyebrow">Services</span><h2>How I can help</h2></div>
         <div class="industries related-grid reveal">
-          <a class="industry" href="/wordpress-malware-removal/"><h3>Malware Removal &amp; Security</h3><p>WordPress malware removal and cleanup for hacked sites: fast malware removal, spam redirect and injected code cleanup, Google blacklist removal help and hardening to stop reinfection.</p><span class="ind-arrow">→</span></a>
+          <a class="industry" href="/wordpress-malware-removal/"><h3>Malware Removal &amp; Security</h3><p>WordPress malware removal and cleanup for hacked sites: spam redirects and injected code removed, blacklist removal help and hardening against reinfection.</p><span class="ind-arrow">→</span></a>
           <a class="industry" href="/wordpress-maintenance/"><h3>Website Maintenance</h3><p>Website maintenance services in India from ₹1,500 a month: WordPress website maintenance packages with tested updates, backups and security checks.</p><span class="ind-arrow">→</span></a>
         </div>
       </div>
