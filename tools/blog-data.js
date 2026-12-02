@@ -71370,14 +71370,15 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
   },
   {
     slug: 'wordpress-403-forbidden-error-fix',
-    seoTitle: 'WordPress 403 Forbidden Error: How to Fix It Safely',
+    seoTitle: "403 Forbidden WordPress Error: How to Fix It Safely",
     title: '403 Forbidden on WordPress or wp-admin: Causes and a Safe Fix Order',
     description: 'Fix the WordPress 403 forbidden error on your site or wp-admin: check security plugins, .htaccess, file permissions, firewall rules and hosting blocks.',
     date: '2026-10-11',
-    updated: '2026-11-07',
+    updated: '2026-12-02',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal'],
     body: `
+<p>Samverse's direct answer: a 403 forbidden error on WordPress is almost always a security rule, .htaccess file, permission setting or IP block, so check those in that order before changing anything else.</p>
 <p>A WordPress 403 forbidden error means the server received the request but refuses to serve it. On WordPress it is usually caused by a security plugin or firewall rule, a broken .htaccess file, wrong file permissions, or a block applied by your host or CDN to your IP address. The safe fix order is: note exactly where the 403 appears, check security plugins and firewalls, regenerate .htaccess, correct file permissions, and then ask the host to check their logs.</p>
 <p>Below is how to narrow down the cause quickly without making the site less secure. If you would rather hand it over, a fix like this can be handled through my <a href="/wordpress-maintenance/">WordPress maintenance and support</a> plans.</p>
 
@@ -71478,18 +71479,23 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
 <p>Usually ModSecurity or a firewall rule is blocking the save request. Ask your host to check which rule fired and whitelist it for your site.</p>
 <h3>Is it safe to set permissions to 777 to fix a 403?</h3>
 <p>No. It lets anyone on the server write to those files. Use 755 for folders and 644 for files, and fix ownership instead.</p>
+<h3>Why does 403 forbidden appear only when I save a post or page?</h3>
+<p>A firewall or mod_security rule is matching something in the content you are saving, such as code snippets or certain words. Your host can find the exact rule in its logs and whitelist it.</p>
+<h3>Can Cloudflare cause a 403 forbidden error on WordPress?</h3>
+<p>Yes. A WAF rule, bot fight mode or a country or IP block in Cloudflare can return 403 before the request reaches WordPress. Check the Cloudflare security events log for the blocked request.</p>
 `,
   },
   {
     slug: 'wordpress-500-internal-server-error-fix',
-    seoTitle: "500 Internal Server Error in WordPress: How to Fix It",
+    seoTitle: "500 Internal Server Error WordPress: How to Fix It",
     title: '500 Internal Server Error in WordPress: How to Find the Cause and Fix It',
     description: "Fix a 500 internal server error in WordPress: read the error log, turn on WP_DEBUG_LOG safely, reset .htaccess, find the faulty plugin, check PHP limits.",
     date: '2026-10-11',
-    updated: '2026-11-07',
+    updated: '2026-12-02',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
+<p>Samverse's direct answer: a 500 internal server error in WordPress usually comes from a faulty plugin or theme, a corrupt .htaccess file, low PHP memory or a PHP version change, and the error log tells you which.</p>
 <p>A <strong>500 internal server error in WordPress</strong> means the server hit a problem it could not describe, usually a PHP fatal error from a plugin or theme, a broken .htaccess file, a memory limit or a PHP version mismatch. The fastest fix is to read the error log: your hosting panel's error log or WordPress's debug.log names the file and line that failed. From there, you rename the faulty plugin, reset .htaccess or raise the limit, one change at a time.</p>
 <p>Below is the order to work in, with the safe way to turn on logging and what to tell your host if the cause is on their side.</p>
 
@@ -71599,18 +71605,23 @@ wp plugin deactivate plugin-folder-name --skip-plugins --skip-themes</code></pre
 <p>Logging may be off, or the error is happening before PHP runs, for example in .htaccess or server configuration. Enable WP_DEBUG_LOG and ask your host for the server-level log.</p>
 <h3>Is a 500 error bad for SEO?</h3>
 <p>Briefly, no. If Google keeps getting 500 errors over days, it crawls less and can drop affected pages, so fix it promptly.</p>
+<h3>Why do I get a 500 error only in wp-admin?</h3>
+<p>Code that runs only in the dashboard, such as a plugin settings screen or an admin-only script, is failing. Read the error log, then rename that plugin's folder to regain access.</p>
+<h3>Why does WordPress show 500 errors when clicking links but not on the homepage?</h3>
+<p>The permalink rules in .htaccess are usually broken. Rename .htaccess, then go to Settings &gt; Permalinks and click Save to create a fresh one.</p>
 `,
   },
   {
     slug: 'wordpress-502-504-gateway-timeout-fix',
-    seoTitle: "WordPress 502 Bad Gateway and 504 Timeout: Fixes",
+    seoTitle: "WordPress 502 Bad Gateway and 504 Timeout: How to Fix",
     title: 'WordPress 502 Bad Gateway and 504 Gateway Timeout: What They Mean and How to Fix Them',
     description: "Fix WordPress 502 Bad Gateway and 504 Gateway Timeout errors: PHP workers, slow plugins and queries, Cloudflare, hosting limits and what to tell your host.",
     date: '2026-10-11',
-    updated: '2026-11-07',
+    updated: '2026-12-02',
     category: 'Maintenance',
     related: ['wordpress-speed-optimization', 'wordpress-migration'],
     body: `
+<p>Samverse's direct answer: a 502 bad gateway or 504 timeout on WordPress means the web server did not get a timely, valid reply from PHP, usually because of a slow plugin, overloaded PHP workers or a proxy such as Nginx or Cloudflare.</p>
 <p>A <strong>WordPress 502 Bad Gateway</strong> means the server that answered your browser, such as Nginx, LiteSpeed or Cloudflare, got an invalid reply from the server behind it, usually PHP. A <strong>504 Gateway Timeout</strong> on WordPress means it waited for that reply and gave up. Both are server-side problems: PHP is overloaded, a plugin or database query is too slow, an outside service is hanging, or the host or CDN is having trouble. Visitors can't fix them by refreshing; you or your host need to find the slow or failing part.</p>
 
 <p>If the status is 503 Service Unavailable instead, the server is overloaded or in maintenance mode; see <a href="/blog/wordpress-503-service-unavailable-fix/">how to fix a WordPress 503 error</a>.</p>
@@ -71735,6 +71746,10 @@ curl -sI https://yourdomain.com/ | grep -iE "^(server|cf-ray|cf-cache-status|x-l
 <p>If gateway errors keep coming back, a speed and server audit usually finds the slow plugin or the missing cache behind them; see <a href="/wordpress-speed-optimization/">WordPress speed optimisation</a>. For ongoing updates, uptime monitoring and speed checks, look at <a href="/wordpress-maintenance/">WordPress maintenance plans</a>, or <a href="/wordpress-shopify-developer-india/">hire a WordPress developer in India</a> to look into it.</p>
 <h3>What does "the gateway did not receive a timely response" mean on WordPress?</h3>
 <p>It is a 504 gateway timeout written out in full. The front server passed your request to PHP and WordPress, which took too long to reply, so the server stopped waiting. Look for slow plugins, heavy imports or backups, slow outside services or exhausted PHP workers, and send your host the time and URL of the error.</p>
+<h3>Why do I see 502 bad gateway only in WordPress admin?</h3>
+<p>Admin pages run heavier code, such as page builders, imports and plugin dashboards, which can exceed PHP time or memory limits. Check the error log at the time of the 502 and test with that plugin disabled.</p>
+<h3>Does clearing my browser cache fix a 502 error?</h3>
+<p>Rarely. A 502 is generated by the server or proxy, not your browser. Reloading after a minute can help if the error was a brief overload, but a repeating 502 needs a server-side fix.</p>
 `,
   },
   {
@@ -72566,14 +72581,15 @@ or a cookie name starts with:
   },
   {
     slug: 'wordpress-media-library-not-loading-fix',
-    seoTitle: 'WordPress Media Library Not Loading? How to Fix It',
+    seoTitle: "WordPress Media Library Not Loading? Causes and Fixes",
     title: 'WordPress Media Library Not Loading? Causes and Step-by-Step Fixes',
     description: 'WordPress media library not loading or stuck spinning? Match the symptom to the cause and fix plugin conflicts, PHP limits, permissions and CDN issues.',
     date: '2026-10-11',
-    updated: '2026-11-07',
+    updated: '2026-12-02',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
+<p>Samverse's direct answer: when the WordPress media library is not loading, the usual cause is a plugin or theme JavaScript conflict or a failing admin-ajax request, so check the browser console and test with plugins disabled.</p>
 <p>You open Media → Library and get a spinner that never stops. Or the grid is empty, every thumbnail is a grey box, or your pages show broken images after a move to new hosting. These are different faults, so first work out which one you have. If the problem is uploading new files and seeing "HTTP error", see <a href="/blog/wordpress-http-error-image-upload-fix/">how to fix the HTTP error when uploading images</a>.</p>
 
 <h2>Match the symptom to the likely cause</h2>
@@ -72688,6 +72704,10 @@ or a cookie name starts with:
 <p>Often the database still points to the old URL, the uploads folder did not copy fully, or file permissions are wrong. Fix the URLs and permissions, then regenerate thumbnails.</p>
 <h3>Can a security plugin stop the media library loading?</h3>
 <p>Yes. Some firewall rules block admin-ajax requests. Check the plugin's logs and whitelist the request, rather than turning protection off entirely.</p>
+<h3>Why does the media library show a blank grid but list view works?</h3>
+<p>The grid view relies on JavaScript and admin-ajax, while list view is a normal page load. A blank grid points to a script conflict or a blocked ajax request, so check the browser console for errors.</p>
+<h3>Why are images not loading in the media library after a migration?</h3>
+<p>The image URLs in the database may still point to the old domain, or the uploads folder was not copied fully. Run a search-replace for the old URL and confirm the wp-content/uploads files exist.</p>
 `,
   },
   {
@@ -76765,14 +76785,15 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
   },
   {
     slug: 'wordpress-featured-image-not-showing-fix',
-    seoTitle: 'WordPress Featured Image Not Showing? How to Fix It',
+    seoTitle: "WordPress Featured Image Not Showing? Causes and Fixes",
     title: 'WordPress Featured Image Not Showing? Fixes for Posts, Blog Pages, Thumbnails and Social Shares',
     description: 'WordPress featured image not showing on posts, the blog page or Facebook and WhatsApp shares? Fix theme settings, sizes, lazy loading, caches and OG tags.',
     date: '2026-11-06',
-    updated: '2026-11-07',
+    updated: '2026-12-02',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
+<p>Samverse's direct answer: a WordPress featured image that is not showing is usually hidden by the theme or page builder template, not set on the post, or blocked by a caching or lazy-load setting.</p>
 <p>If your WordPress featured image is not showing, first check whether one is actually set in the post sidebar, then check your theme's settings, because many themes let you hide featured images on single posts, archives or both. If the image is set and enabled but the space is blank, broken or blurry, the cause is usually missing image sizes, a lazy loading or CDN setting, or a page builder template that doesn't include the featured image. Wrong images on WhatsApp or Facebook shares are a separate issue with Open Graph tags.</p>
 
 <h2>WordPress featured image not showing: quick diagnosis</h2>
@@ -76870,6 +76891,10 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <p>WhatsApp reads the og:image tag, and caches previews. Check that one SEO plugin outputs a correct og:image of a suitable size, then share the link with a query string to see a fresh preview.</p>
 <h3>Does the featured image affect SEO?</h3>
 <p>Indirectly. Google can use it in Discover and search results, and social apps use it for previews, which affects clicks. Use a relevant, well-sized image with a descriptive file name and alt text.</p>
+<h3>Why is the featured image not showing on Facebook or WhatsApp shares?</h3>
+<p>Social apps read the og:image tag, not the theme. Make sure your SEO plugin outputs an og:image, the image is at least 1200 by 630 pixels, and refresh the link in the Facebook Sharing Debugger.</p>
+<h3>Why is the featured image box missing in the WordPress editor?</h3>
+<p>The panel may be hidden in the editor preferences, or the theme has not enabled post thumbnails. Check Preferences &gt; Panels in the block editor, then confirm the theme supports featured images.</p>
 `,
   },
   {
@@ -77646,13 +77671,14 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
   },
   {
     slug: 'wordpress-error-log-location',
-    seoTitle: 'WordPress Error Log: Where It Is and How to Read It',
+    seoTitle: "WordPress Error Logs: Where to Find and Read Them",
     title: 'WordPress Error Log Location: How to Turn On, Find and Read WordPress Error Logs',
     description: 'Where the WordPress error log is, how to turn on WP_DEBUG_LOG safely, where hosts keep PHP error_log files, and how to read a fatal error line.',
     date: '2026-11-11',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer', 'wordpress-speed-optimization'],
     body: `
+<p>Samverse's direct answer: WordPress writes its error log to /wp-content/debug.log once WP_DEBUG and WP_DEBUG_LOG are enabled in wp-config.php, and your host keeps a separate server error_log you can open from the hosting panel.</p>
 <p>WordPress does not keep an error log until you turn one on: add <code>define( 'WP_DEBUG', true );</code> and <code>define( 'WP_DEBUG_LOG', true );</code> to <code>wp-config.php</code>, and errors are written to <code>/wp-content/debug.log</code>. Separately, your server keeps its own PHP error log, usually a file called <code>error_log</code> or a log viewer in the hosting panel.</p>
 <p>Those two places answer almost every "where are my WordPress errors" question. The rest of this guide shows how to switch logging on without showing errors to visitors, where each host type keeps the files, and how to read the lines you find.</p>
 
@@ -77736,6 +77762,10 @@ define( 'WP_DEBUG_DISPLAY', false );
 <p>Only for a short time, with <code>WP_DEBUG_DISPLAY</code> false and the log outside the public folder or deleted afterwards.</p>
 <h3>Why does debug.log not appear?</h3>
 <p>Either no error has happened since you enabled it, the folder isn't writable, or another <code>WP_DEBUG</code> line overrides yours. Check file permissions on <code>wp-content</code> and search <code>wp-config.php</code> for duplicates.</p>
+<h3>Can I delete the error_log file in WordPress?</h3>
+<p>Yes. It is only a log, so deleting it does not affect the site. If it grows quickly, read it first, because a large log means an error is repeating and needs a fix.</p>
+<h3>Should I leave WP_DEBUG on after fixing the error?</h3>
+<p>No. Turn WP_DEBUG back to false on a live site so errors are not shown to visitors, and remove or protect debug.log so it is not publicly readable.</p>
 `,
   },
   {
@@ -77799,13 +77829,14 @@ define( 'WP_DEBUG_DISPLAY', false );
   },
   {
     slug: 'wordpress-503-service-unavailable-fix',
-    seoTitle: 'WordPress 503 Service Unavailable Error: How to Fix',
+    seoTitle: "503 Service Unavailable WordPress Error: How to Fix",
     title: 'WordPress 503 Service Unavailable: Causes and Fixes for WordPress and WooCommerce',
     description: 'A WordPress 503 error means the server can\'t answer right now: maintenance mode, resource limits, a plugin, bots or the host. Fixes in order.',
     date: '2026-11-11',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-speed-optimization', 'woocommerce-developer'],
     body: `
+<p>Samverse's direct answer: a 503 service unavailable error on WordPress means the server is overloaded or deliberately offline, most often from a stuck .maintenance file, a heavy plugin or hosting resource limits.</p>
 <p>A WordPress 503 Service Unavailable error means the server is reachable but cannot handle the request right now, usually because the site is stuck in maintenance mode, the hosting account has hit its CPU or process limits, a plugin or cron job is overloading PHP, bots are flooding the site, or the host itself is down.</p>
 <p>Unlike a 500 error, a 503 is often temporary. If it clears after a few minutes and comes back at busy times, the cause is almost always resources, not broken code.</p>
 
@@ -77854,6 +77885,10 @@ define( 'WP_DEBUG_DISPLAY', false );
 <p>Yes. A plugin running heavy background jobs or many slow database queries can use up the processes your plan allows, and the server answers new visitors with 503.</p>
 <h3>How long does a 503 error last?</h3>
 <p>Seconds to minutes when it is a traffic spike, until fixed when it is a stuck maintenance file, a runaway plugin or a host outage.</p>
+<h3>How do I fix 503 service temporarily unavailable after a WordPress update?</h3>
+<p>An interrupted update can leave a .maintenance file in the site root. Delete it with File Manager or FTP, then rerun the update for any plugin or theme that did not finish.</p>
+<h3>Can a 503 error affect my Google rankings?</h3>
+<p>A short 503 does not, as Google treats it as temporary and retries. If the site returns 503 for days, Google may crawl less and drop pages, so fix long outages quickly.</p>
 `,
   },
   {
