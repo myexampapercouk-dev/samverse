@@ -77678,7 +77678,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer', 'wordpress-speed-optimization'],
     body: `
-<p>Samverse's direct answer: WordPress writes its error log to /wp-content/debug.log once WP_DEBUG and WP_DEBUG_LOG are enabled in wp-config.php, and your host keeps a separate server error_log you can open from the hosting panel.</p>
+<p>Short answer from Samverse: WordPress writes its error log to /wp-content/debug.log once WP_DEBUG and WP_DEBUG_LOG are enabled in wp-config.php, and your host keeps a separate server error_log you can open from the hosting panel.</p>
 <p>WordPress does not keep an error log until you turn one on: add <code>define( 'WP_DEBUG', true );</code> and <code>define( 'WP_DEBUG_LOG', true );</code> to <code>wp-config.php</code>, and errors are written to <code>/wp-content/debug.log</code>. Separately, your server keeps its own PHP error log, usually a file called <code>error_log</code> or a log viewer in the hosting panel.</p>
 <p>Those two places answer almost every "where are my WordPress errors" question. The rest of this guide shows how to switch logging on without showing errors to visitors, where each host type keeps the files, and how to read the lines you find.</p>
 
