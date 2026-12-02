@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Why Is My WordPress Site Slow? Causes and Fixes | Samverse</title>
+  <title>Why Is WordPress So Slow? Causes and Fixes | Samverse</title>
   <meta name="description" content="Slow WordPress site? Find out in 5 minutes whether hosting, caching, images, plugins or scripts are to blame, then fix the front end and admin in order.">
   <meta name="author" content="Samverse">
   <meta name="google-adsense-account" content="ca-pub-7430741863334470">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Samverse">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://samverse.space/blog/why-is-my-wordpress-site-slow/">
-  <meta property="og:title" content="Why Is My WordPress Site Slow? Causes and Fixes | Samverse">
+  <meta property="og:title" content="Why Is WordPress So Slow? Causes and Fixes | Samverse">
   <meta property="og:description" content="Slow WordPress site? Find out in 5 minutes whether hosting, caching, images, plugins or scripts are to blame, then fix the front end and admin in order.">
   <meta property="og:image" content="https://samverse.space/assets/og/blog-why-is-my-wordpress-site-slow.png">
   <meta property="og:image:width" content="1200">
@@ -96,6 +96,22 @@
       "@type": "FAQPage",
       "@id": "https://samverse.space/blog/why-is-my-wordpress-site-slow/#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my WordPress dashboard so slow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A slow dashboard is usually caused by heavy plugins running admin-side checks, the WordPress Heartbeat API, a large database with old revisions and transients, or limited PHP memory on the host. Test by disabling plugins one at a time on a staging copy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I fix slow server response time in WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn on a working page cache, move to faster hosting or a higher plan if the server is overloaded, update PHP, add object caching if your host supports it, and remove plugins that run slow database queries."
+          }
+        },
         {
           "@type": "Question",
           "name": "Why is my WordPress site slow all of a sudden?",
@@ -229,6 +245,8 @@
               <li>Fix in order of impact, one change at a time, after a backup: server response and caching first, then images, theme and plugins, scripts and fonts, then the database.</li>
             </ul>
           </div>
+<p>Samverse speeds up slow WordPress sites by fixing hosting, caching, images and plugins in that order, and the same approach works for the slow admin dashboard.</p>
+
 <p>A slow WordPress site is almost always caused by slow hosting, a page cache that is missing or not working, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself. Check your server response time first: if every page waits before anything appears, fix the server side (hosting, caching, plugins, database); if the server answers quickly but the page still appears slowly, fix the front end (images, scripts, fonts, CSS).</p>
 
 <blockquote><strong>Short answer:</strong> If your WordPress site is slow, test the time to first byte in PageSpeed Insights. Over about 0.8 seconds points to hosting, missing page cache or a heavy plugin; under that, the delay is in the front end: large images, render-blocking scripts, web fonts or third-party tags. Fix the server side first, then the front end, and re-test.</blockquote>
@@ -401,6 +419,10 @@
 <p>Heavy images are the usual first fix: the free <a href="/free-tools/image-compressor/">image compressor</a> shrinks them in your browser before you upload.</p>
 
 <h2 id="faqs">FAQs</h2>
+<h3>Why is my WordPress dashboard so slow?</h3>
+<p>A slow dashboard is usually caused by heavy plugins running admin-side checks, the WordPress Heartbeat API, a large database with old revisions and transients, or limited PHP memory on the host. Test by disabling plugins one at a time on a staging copy.</p>
+<h3>How do I fix slow server response time in WordPress?</h3>
+<p>Turn on a working page cache, move to faster hosting or a higher plan if the server is overloaded, update PHP, add object caching if your host supports it, and remove plugins that run slow database queries.</p>
 <h3>Why is my WordPress site slow all of a sudden?</h3>
 <p>A sudden slowdown usually follows a change: a plugin or theme update, a new tracking script, an expired or disabled cache, a hosting resource limit being hit, or a traffic spike from bots. Check what changed that day, then compare server response time with your last good test.</p>
 

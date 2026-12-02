@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Disable xmlrpc.php in WordPress? When and How to Block It</title>
+  <title>What Is xmlrpc.php? Should You Disable It | Samverse</title>
   <meta name="description" content="Check if xmlrpc.php is open on your WordPress site, see what still needs it, and block it safely at the server, firewall or with a security plugin.">
   <meta name="author" content="Samverse">
   <meta name="google-adsense-account" content="ca-pub-7430741863334470">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Samverse">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://samverse.space/blog/wordpress-xmlrpc-explained/">
-  <meta property="og:title" content="Disable xmlrpc.php in WordPress? When and How to Block It">
+  <meta property="og:title" content="What Is xmlrpc.php? Should You Disable It | Samverse">
   <meta property="og:description" content="Check if xmlrpc.php is open on your WordPress site, see what still needs it, and block it safely at the server, firewall or with a security plugin.">
   <meta property="og:image" content="https://samverse.space/assets/og/blog-wordpress-xmlrpc-explained.png">
   <meta property="og:image:width" content="1200">
@@ -98,6 +98,22 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "What is XML-RPC in WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "XML-RPC is a remote procedure call interface, served by the xmlrpc.php file, that lets outside apps publish posts and run actions on a WordPress site. The REST API has replaced it for most modern uses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is xmlrpc.php still needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. It is only needed if you rely on something that still uses it, such as an older mobile app or certain Jetpack features. If nothing on your site needs it, blocking it is safe."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is xmlrpc.php a virus or a sign of a hack?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -175,7 +191,7 @@
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
               <a href="/about/">Samverse</a>
-              <span><time datetime="2026-10-01">1 October 2026</time> · Updated <time datetime="2026-11-09">9 November 2026</time> · 10 min read</span>
+              <span><time datetime="2026-10-01">1 October 2026</time> · Updated <time datetime="2026-11-09">9 November 2026</time> · 11 min read</span>
             </div>
             <div class="share share-top">
               <a href="https://wa.me/?text=WordPress%20XML-RPC%20Explained%3A%20Should%20You%20Disable%20xmlrpc.php%3F%20https%3A%2F%2Fsamverse.space%2Fblog%2Fwordpress-xmlrpc-explained%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
@@ -216,6 +232,8 @@
               <li>Block it at the server or firewall to save resources, or switch it off with a security plugin or code snippet, then test Jetpack, apps and connected services; restrict instead of blocking if something needs it.</li>
             </ul>
           </div>
+<p>Samverse disables or restricts xmlrpc.php on the WordPress sites it maintains, because XML-RPC is an old remote-publishing interface that attackers often abuse.</p>
+
 <p>On most business WordPress sites you should disable xmlrpc.php, or at least restrict it, because it is an old remote-publishing interface that few modern tools need and bots use it for password guessing and pingback abuse. Check first whether Jetpack, an older mobile app or a remote publishing tool relies on it, then block it at the server, firewall or with a security plugin.</p>
 <p>If you've seen xmlrpc.php hit again and again in your security reports or hosting logs, this guide explains what it is, how to tell whether anything still relies on it, and how to switch it off or restrict it safely.</p>
 <p><strong>The short answer:</strong> if nothing on your site uses XML-RPC, which is true for most business sites that don't use Jetpack or publish from an app, block it at the server or firewall, or at least turn it off with a security plugin. If you do rely on Jetpack or a publishing app, restrict it rather than blocking it outright.</p>
@@ -319,6 +337,10 @@
 <p>Security hardening, including XML-RPC, is part of my <a href="/wordpress-malware-removal/">WordPress malware removal and security</a> service, and ongoing checks are included in my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2 id="faqs">FAQs</h2>
+<h3>What is XML-RPC in WordPress?</h3>
+<p>XML-RPC is a remote procedure call interface, served by the xmlrpc.php file, that lets outside apps publish posts and run actions on a WordPress site. The REST API has replaced it for most modern uses.</p>
+<h3>Is xmlrpc.php still needed?</h3>
+<p>Usually not. It is only needed if you rely on something that still uses it, such as an older mobile app or certain Jetpack features. If nothing on your site needs it, blocking it is safe.</p>
 <h3>Is xmlrpc.php a virus or a sign of a hack?</h3>
 <p>No. It's a standard WordPress core file found on almost every WordPress site, and requests to it only mean bots are knocking. Unfamiliar PHP files with odd names in other folders are a different matter and worth investigating.</p>
 <h3>Can I just delete xmlrpc.php?</h3>

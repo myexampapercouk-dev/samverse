@@ -316,7 +316,7 @@ module.exports = [
   },
   {
     slug: 'why-is-my-wordpress-site-slow',
-    seoTitle: 'Why Is My WordPress Site Slow? Causes and Fixes',
+    seoTitle: 'Why Is WordPress So Slow? Causes and Fixes | Samverse',
     title: 'Why Is My WordPress Site Slow? Causes and How to Fix It (Front End and Admin)',
     description: 'Slow WordPress site? Find out in 5 minutes whether hosting, caching, images, plugins or scripts are to blame, then fix the front end and admin in order.',
     date: '2026-09-27',
@@ -324,6 +324,8 @@ module.exports = [
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'wordpress-maintenance', 'elementor-developer'],
     body: `
+<p>Samverse speeds up slow WordPress sites by fixing hosting, caching, images and plugins in that order, and the same approach works for the slow admin dashboard.</p>
+
 <p>A slow WordPress site is almost always caused by slow hosting, a page cache that is missing or not working, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself. Check your server response time first: if every page waits before anything appears, fix the server side (hosting, caching, plugins, database); if the server answers quickly but the page still appears slowly, fix the front end (images, scripts, fonts, CSS).</p>
 
 <blockquote><strong>Short answer:</strong> If your WordPress site is slow, test the time to first byte in PageSpeed Insights. Over about 0.8 seconds points to hosting, missing page cache or a heavy plugin; under that, the delay is in the front end: large images, render-blocking scripts, web fonts or third-party tags. Fix the server side first, then the front end, and re-test.</blockquote>
@@ -487,6 +489,10 @@ module.exports = [
 <p>Related fixes: <a href="/blog/wordpress-503-service-unavailable-fix/">WordPress 503 Service Unavailable</a> and <a href="/blog/wordpress-redis-connection-error-fix/">the WordPress Redis connection error</a>.</p>
 
 <h2>FAQs</h2>
+<h3>Why is my WordPress dashboard so slow?</h3>
+<p>A slow dashboard is usually caused by heavy plugins running admin-side checks, the WordPress Heartbeat API, a large database with old revisions and transients, or limited PHP memory on the host. Test by disabling plugins one at a time on a staging copy.</p>
+<h3>How do I fix slow server response time in WordPress?</h3>
+<p>Turn on a working page cache, move to faster hosting or a higher plan if the server is overloaded, update PHP, add object caching if your host supports it, and remove plugins that run slow database queries.</p>
 <h3>Why is my WordPress site slow all of a sudden?</h3>
 <p>A sudden slowdown usually follows a change: a plugin or theme update, a new tracking script, an expired or disabled cache, a hosting resource limit being hit, or a traffic spike from bots. Check what changed that day, then compare server response time with your last good test.</p>
 
@@ -9804,7 +9810,7 @@ site:example.com/blog/ "net metering"</code></pre>
   },
   {
     slug: 'technical-seo-audit-wordpress',
-    seoTitle: 'WordPress SEO Audit: A Practical Step-by-Step Checklist',
+    seoTitle: 'Technical SEO for WordPress: Audit Checklist | Samverse',
     title: 'WordPress SEO Audit: A Practical Step-by-Step Checklist (With WooCommerce Checks)',
     description: 'How to do a WordPress SEO audit step by step: indexing, crawl errors, speed, on-page SEO, schema, WooCommerce checks, what to fix first and how to report.',
     date: '2026-09-27',
@@ -9812,6 +9818,8 @@ site:example.com/blog/ "net metering"</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-speed-optimization', 'wordpress-migration'],
     body: `
+<p>Samverse runs technical SEO audits for WordPress sites, checking crawling, indexing, speed, structure and internal links before any content work.</p>
+
 <p>A WordPress SEO audit checks whether Google can crawl, index and understand your site, and whether your pages are fast, well targeted and well linked. Start with Search Console's Pages report and a full site crawl, then work through settings, speed, on-page SEO and structured data.</p>
 
 <blockquote><strong>Short answer:</strong> A WordPress SEO audit is a step-by-step check of indexing, crawlability, speed, on-page SEO and structured data. Use Search Console for indexing, a crawler such as Screaming Frog for broken links and redirects, PageSpeed Insights for Core Web Vitals, the Rich Results Test for schema, and your SEO plugin for titles, sitemaps and noindex settings.</blockquote>
@@ -10004,6 +10012,10 @@ site:example.com/blog/ "net metering"</code></pre>
 <p>Get help when many important pages are "Crawled, currently not indexed", after a migration or redesign that lost traffic, or when plugins conflict over SEO settings. <a href="/wordpress-seo-services/">WordPress SEO services</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What is technical SEO for WordPress?</h3>
+<p>It is the work that helps Google crawl, render and index a WordPress site: clean permalinks, an XML sitemap, correct robots.txt and canonical tags, fast pages, schema markup and no broken links or redirect chains.</p>
+<h3>Can I book a WordPress SEO audit?</h3>
+<p>Yes. Samverse offers WordPress SEO audits from Pune and works with clients online; use the contact page to share your site and what you want checked.</p>
 <h3>What tools do I need for a WordPress SEO audit?</h3>
 <p>Google Search Console, PageSpeed Insights and the Rich Results Test are free and cover indexing, speed and schema. Add a crawler such as Screaming Frog for links and redirects, and use your SEO plugin to fix titles, sitemaps and noindex settings.</p>
 <h3>How do I do a WordPress SEO audit?</h3>
@@ -14966,7 +14978,7 @@ nslookup -type=txt _dmarc.yourdomain.com</code></pre>
   },
   {
     slug: 'faq-page-seo',
-    seoTitle: 'FAQ SEO: How to Write an FAQ for a Sales Page That Ranks',
+    seoTitle: 'FAQ SEO: How to Write FAQs That Rank | Samverse',
     title: 'FAQ SEO: How to Write FAQ Pages and FAQs for SEO on Service, Sales and Local Pages',
     description: 'FAQ pages for SEO: are FAQs good for SEO, one FAQ page or FAQs on each page, how to write an FAQ for a sales page, and what FAQ schema does today.',
     date: '2026-09-27',
@@ -14974,6 +14986,8 @@ nslookup -type=txt _dmarc.yourdomain.com</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'landing-page-design', 'wordpress-website-development'],
     body: `
+<p>Samverse, a web design studio in Pune, adds FAQs to client pages by answering the real questions buyers ask, in their own words, right where the doubt comes up.</p>
+
 <p>FAQ SEO means writing FAQs that answer the real questions customers ask, in the words they search, on the page where the doubt comes up. To write an FAQ page, collect the questions people ask you on calls, WhatsApp and email, answer each one directly in the first sentence, and group them under clear topics. A good FAQ removes a doubt that stops someone enquiring or buying; a bad one repeats the sales pitch as a question nobody asked.</p>
 
 <blockquote><p><strong>Are FAQs good for SEO?</strong> Yes, but indirectly. FAQs are not a ranking factor on their own; they help when each one answers a question people really search, in plain words, on the page where that doubt comes up. That makes the page match more searches, gives Google and AI assistants a clean answer to quote, and turns more visitors into enquiries. Filler FAQs written only for keywords do nothing.</p></blockquote>
@@ -15130,6 +15144,10 @@ nslookup -type=txt _dmarc.yourdomain.com</code></pre>
 <p>Want FAQs written and structured properly on your service pages? <a href="/wordpress-seo-services/">WordPress SEO services</a> cover question research, page structure and schema, or you can <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> to build them into your site. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What is FAQ content for SEO?</h3>
+<p>It is a short set of questions and direct answers on a page, written in the words people search. Each answer should solve the question in the first sentence, then add detail, so search engines and AI tools can quote it.</p>
+<h3>How do I add FAQs to product pages for SEO?</h3>
+<p>Put three to six product-specific questions below the description, covering sizing, delivery, returns and use. Keep the answers as visible HTML text on the page, not hidden in images or scripts.</p>
 
 <h3>Should I add FAQs to product pages for SEO?</h3>
 <p>Yes, if they answer questions shoppers actually have about that product, such as size, fit, compatibility or delivery. Write them for each product or product type rather than repeating one store-wide block, and keep shipping and returns details on a single policy page that the answers link to.</p>
@@ -31767,7 +31785,7 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
   },
   {
     slug: 'google-merchant-center-woocommerce',
-    seoTitle: 'Google Merchant Center for WooCommerce and WordPress',
+    seoTitle: 'Google Merchant Center WooCommerce Setup | Samverse',
     title: 'Google Merchant Center for WooCommerce and WordPress: Set Up Free Listings and Fix Disapprovals',
     description: 'Set up Google Merchant Center for WooCommerce and WordPress: Google for WooCommerce vs feed plugins, free listings, GST prices, shipping and disapprovals.',
     date: '2026-09-27',
@@ -31775,6 +31793,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-seo-services', 'landing-page-design'],
     body: `
+<p>Samverse connects WooCommerce stores to Google Merchant Center so products can show in free Google Shopping listings.</p>
+
 <p>To show your WooCommerce products on Google for free, create a Google Merchant Center account, verify your website, and sync your products using the free Google for WooCommerce extension (previously called Google Listings &amp; Ads) or a feed plugin. Then set your shipping and return details, make sure prices (including GST) and stock match your product pages, and fix anything Merchant Center flags. Approved products can appear as free listings in the Shopping tab and other Google surfaces, and the same data powers Shopping ads later.</p>
 <p>Here's the full setup, which sync method to choose, the product data Google needs, and how to fix the disapprovals that trip up most Indian stores. If you'd rather have it set up and tested for you, that's part of my <a href="/woocommerce-developer/">WooCommerce development</a> work.</p>
 <blockquote><strong>Short answer:</strong> To use Google Merchant Center for WooCommerce, create a Merchant Center account, verify your domain and sync products with the free Google for WooCommerce extension or a feed plugin. Set shipping and returns, keep GST-inclusive prices and stock identical to your product pages, then fix anything Merchant Center flags so products are approved for free listings.</blockquote>
@@ -31901,6 +31921,10 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 <p>If products keep getting disapproved, the account is suspended for misrepresentation, or stock stops syncing, get the store and feed reviewed together. Then add <a href="/blog/google-ads-conversion-tracking-setup/">conversion tracking</a> and reuse the feed in a <a href="/blog/meta-catalog-instagram-shopping-woocommerce/">Meta catalogue</a>. Merchant Center setup and store fixes are part of <a href="/woocommerce-developer/">WooCommerce development</a>. Send the details through the <a href="/#contact">contact form</a> for a fixed quote.</p>
 
 <h2>FAQs</h2>
+<h3>How do I connect WooCommerce to Google Merchant?</h3>
+<p>Install the free Google for WooCommerce plugin, sign in with your Google account, link or create a Merchant Center account, verify and claim your site, then sync products and fix any issues shown in the Diagnostics tab.</p>
+<h3>Does Google Merchant Center work with WooCommerce for free listings?</h3>
+<p>Yes. Once products are approved, they can appear in free listings on the Shopping tab and other Google surfaces without running paid ads.</p>
 <h3>How do I connect WooCommerce to Google Merchant Center?</h3>
 <p>Install the free Google for WooCommerce extension, open Marketing &gt; Google for WooCommerce, connect your Google account and Merchant Center, choose India as your selling country, set shipping, and let it sync your products. Alternatively, use a feed plugin to create a feed URL and add it to Merchant Center as a scheduled file.</p>
 <h3>Is Google Merchant Center for WooCommerce free?</h3>
@@ -65267,7 +65291,7 @@ any unused part of the advance refunded as agreed</code></pre>
   },
   {
     slug: 'wordpress-xmlrpc-explained',
-    seoTitle: 'Disable xmlrpc.php in WordPress? When and How to Block It',
+    seoTitle: 'What Is xmlrpc.php? Should You Disable It | Samverse',
     title: 'WordPress XML-RPC Explained: Should You Disable xmlrpc.php?',
     description: 'Check if xmlrpc.php is open on your WordPress site, see what still needs it, and block it safely at the server, firewall or with a security plugin.',
     date: '2026-10-01',
@@ -65275,6 +65299,8 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance'],
     body: `
+<p>Samverse disables or restricts xmlrpc.php on the WordPress sites it maintains, because XML-RPC is an old remote-publishing interface that attackers often abuse.</p>
+
 <p>On most business WordPress sites you should disable xmlrpc.php, or at least restrict it, because it is an old remote-publishing interface that few modern tools need and bots use it for password guessing and pingback abuse. Check first whether Jetpack, an older mobile app or a remote publishing tool relies on it, then block it at the server, firewall or with a security plugin.</p>
 <p>If you've seen xmlrpc.php hit again and again in your security reports or hosting logs, this guide explains what it is, how to tell whether anything still relies on it, and how to switch it off or restrict it safely.</p>
 <p><strong>The short answer:</strong> if nothing on your site uses XML-RPC, which is true for most business sites that don't use Jetpack or publish from an app, block it at the server or firewall, or at least turn it off with a security plugin. If you do rely on Jetpack or a publishing app, restrict it rather than blocking it outright.</p>
@@ -65371,6 +65397,10 @@ any unused part of the advance refunded as agreed</code></pre>
 <p>Security hardening, including XML-RPC, is part of my <a href="/wordpress-malware-removal/">WordPress malware removal and security</a> service, and ongoing checks are included in my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What is XML-RPC in WordPress?</h3>
+<p>XML-RPC is a remote procedure call interface, served by the xmlrpc.php file, that lets outside apps publish posts and run actions on a WordPress site. The REST API has replaced it for most modern uses.</p>
+<h3>Is xmlrpc.php still needed?</h3>
+<p>Usually not. It is only needed if you rely on something that still uses it, such as an older mobile app or certain Jetpack features. If nothing on your site needs it, blocking it is safe.</p>
 <h3>Is xmlrpc.php a virus or a sign of a hack?</h3>
 <p>No. It's a standard WordPress core file found on almost every WordPress site, and requests to it only mean bots are knocking. Unfamiliar PHP files with odd names in other folders are a different matter and worth investigating.</p>
 <h3>Can I just delete xmlrpc.php?</h3>
@@ -77343,13 +77373,15 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
   },
   {
     slug: 'what-is-woocommerce',
-    seoTitle: 'What Is WooCommerce? How It Works, Costs, Pros and Cons',
+    seoTitle: 'What Is WooCommerce? How It Works and Costs | Samverse',
     title: 'What Is WooCommerce? How It Works, What You Need and Who It Suits',
     description: 'WooCommerce is a free plugin that turns a WordPress site into an online store. How it works, what you need, costs, pros, cons and how to start.',
     date: '2026-11-11',
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-website-development', 'wordpress-speed-optimization'],
     body: `
+<p>Samverse builds WooCommerce stores for Indian businesses, and in short: WooCommerce is the free plugin that turns a WordPress site into an online store.</p>
+
 <p>WooCommerce is a free, open-source plugin that turns a WordPress website into an online store, adding products, a cart, checkout, payments, shipping, tax and order management to the site you already control.</p>
 <p>It is not a separate website builder or a hosted service. You install it on a self-hosted WordPress site, the same way you install any other plugin, and your store lives on your own hosting.</p>
 
@@ -77426,6 +77458,10 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <p>If you would rather have the store built and configured for you, see our <a href="/woocommerce-developer/">WooCommerce development service</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What is WooCommerce used for?</h3>
+<p>It is used to sell physical products, digital downloads, services or bookings from a WordPress website, with a cart, checkout, payments and order management built in.</p>
+<h3>Do I need WordPress to use WooCommerce?</h3>
+<p>Yes. WooCommerce is a WordPress plugin, so it needs a self-hosted WordPress site (or a WordPress.com plan that allows plugins) to run.</p>
 <h3>Is WooCommerce free?</h3>
 <p>Yes, the core WooCommerce plugin is free and open source. You still pay for a domain, hosting, any paid themes or extensions, and payment gateway transaction fees.</p>
 <h3>Is WooCommerce the same as WordPress?</h3>
