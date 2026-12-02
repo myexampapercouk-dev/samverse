@@ -702,7 +702,7 @@ module.exports = [
   },
   {
     slug: 'clinic-website-checklist-for-doctors',
-    seoTitle: 'Private Clinic Website Checklist: 20 Must-Haves for Doctors',
+    seoTitle: 'Website Development for Doctors: 20-Point Checklist',
     title: 'Private Clinic Website Checklist: 20 Things Every Doctor\'s Website Needs',
     description: 'A private clinic website checklist for doctors: 20 must-haves for patient trust, local search, appointments, speed, privacy and medical advertising rules.',
     date: '2026-09-27',
@@ -710,6 +710,7 @@ module.exports = [
     category: 'Industries',
     related: ['wordpress-website-for-doctors', 'wordpress-seo-services', 'website-redesign'],
     body: `
+<p>Samverse builds clinic websites for doctors around five essentials: verifiable doctor credentials, a page per treatment, accurate timings with a map, easy calling or booking, and fast loading on phones.</p>
 <p>A private clinic website needs five things above all: a doctor profile with credentials patients can verify, a clear page for each treatment or condition, accurate timings with an address and map, an easy way to book from a phone (tap-to-call, WhatsApp and a short form), and a fast, secure site set up for local search. Everything else builds on those.</p>
 <p>Use the 20-point checklist below to audit your current site or brief a new one. It's the same list I work through when I build <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a>.</p>
 
@@ -822,6 +823,10 @@ module.exports = [
 <p>Get help when your website misses several points on this checklist, or when you want booking, treatment pages and local SEO set up together with you approving every medical statement. See <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a>, or <a href="/#contact">send your website address</a> for a review.</p>
 
 <h2>FAQs</h2>
+<h3>What does website development for doctors include?</h3>
+<p>Usually a doctor profile, treatment pages, timings and location, appointment booking or a call button, patient information pages and basic local SEO, built so the clinic can update timings itself.</p>
+<h3>Is WordPress good for a doctor website?</h3>
+<p>Yes. WordPress handles clinic sites well, supports appointment booking plugins and is easy for staff to update. Keep plugins minimal and the site updated for security.</p>
 <h3>What should a private clinic website include?</h3>
 <p>At minimum: a doctor profile with qualifications and registration number, a page for each major treatment, timings, address with a map, tap-to-call, WhatsApp and a short appointment form, plus a privacy notice. Add genuine reviews, real photos, FAQs and local SEO to compete properly in search.</p>
 <h3>How many pages does a clinic website need?</h3>
@@ -2384,7 +2389,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
   },
   {
     slug: 'accept-online-payments-wordpress-india',
-    seoTitle: 'Accept Online Payments on WordPress in India: UPI and Cards',
+    seoTitle: 'WordPress Payment Gateway India: UPI, Cards Setup',
     title: 'How to Accept Online Payments on a WordPress Website in India: UPI, Cards, Gateways, KYC and Setup',
     description: 'Accept online payments on WordPress in India: Razorpay, Cashfree, PayU, PhonePe or CCAvenue, UPI, KYC, settlements, WooCommerce setup and test mode.',
     date: '2026-09-27',
@@ -2392,6 +2397,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
     category: 'E-commerce',
     related: ['woocommerce-developer', 'website-for-schools-and-coaching', 'website-for-temples-and-ngos'],
     body: `
+<p>Samverse sets up WordPress payments in India by connecting an Indian gateway such as Razorpay, Cashfree, PayU or CCAvenue through its official plugin, after the gateway approves your business KYC.</p>
 <p>To accept online payments on a WordPress website in India, open an account with an Indian payment gateway such as Razorpay, Cashfree, PayU, PhonePe Payment Gateway or CCAvenue in your business name, complete its KYC checks and make sure your site shows contact details and policy pages. Then install the gateway's official plugin for WooCommerce, or use a payment form or payment links if you don't need a full store, add your test keys, set up webhooks and test every outcome before switching to live keys. Customers can then pay by UPI, cards, net banking and wallets in one checkout.</p>
 <p>Payment setup touches the website, the gateway dashboard and your business paperwork, which is why it is part of every store I build as a <a href="/woocommerce-developer/">WooCommerce developer</a>: the gateway is set up in test mode first, with successful, failed and cancelled payments, order emails and webhooks tested before going live. This guide explains each step so you know what is involved.</p>
 <p>Still choosing a provider? <a href="/blog/payment-gateways-india-compared/">How to choose a payment gateway in India</a> covers what to compare, from fees to international cards. This guide is about getting one working on WordPress.</p>
@@ -2504,6 +2510,10 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
 <p>Get help when paid orders stay on Pending, when webhooks or KYC approval are holding you up, or when you need UPI, cards and COD working together. Through <a href="/woocommerce-developer/">WooCommerce development</a> your gateway is connected, webhooks configured, test orders run for every outcome and the first live order confirmed with you. To start, <a href="/#contact">send your website address</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What is a WordPress payment gateway?</h3>
+<p>It is a plugin that connects your WordPress site or WooCommerce store to a payment provider, so customers can pay by UPI, cards, net banking or wallets and the money settles to your bank account.</p>
+<h3>Do I need WooCommerce to take payments on WordPress?</h3>
+<p>No. For one-off payments, bookings or donations, a payment button or form plugin from your gateway is enough. WooCommerce is needed when you sell products with a cart and checkout.</p>
 <h3>Which payment gateway is best for a WordPress website in India?</h3>
 <p>There's no single best one. Razorpay, Cashfree, PayU, PhonePe and CCAvenue all support UPI, cards and net banking and work with WooCommerce. Choose on fees for your mix of payment methods, settlement cycle, KYC fit for your business type and the quality of the plugin.</p>
 <h3>Can I accept UPI payments on WordPress without a gateway?</h3>
@@ -8603,7 +8613,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
   },
   {
     slug: 'website-for-dentists',
-    seoTitle: 'Dental Clinic Website Types: Pages, Booking and Local SEO',
+    seoTitle: 'Best Dental Websites: Pages, Booking and Local SEO',
     title: 'Dental Clinic Websites: Treatment Pages Patients Understand, Dentist Credentials, Appointment Booking, Careful Before-and-After Photos and Local Search',
     description: 'Dental clinic website types explained, from single-dentist to multi-branch, plus treatment pages, credentials, booking, consented photos and local SEO.',
     date: '2026-09-27',
@@ -8611,6 +8621,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
     category: 'Industries',
     related: ['wordpress-website-for-doctors', 'wordpress-seo-services', 'landing-page-design'],
     body: `
+<p>Samverse finds that the best dental websites explain each treatment in plain language, show the dentist’s credentials and real clinic photos, and make booking an appointment one tap away on mobile.</p>
 <p>Dental clinic websites fall into a few types: a single-dentist practice site, a multi-chair or multi-specialty clinic site, a specialty practice site (such as implants, orthodontics or children) and a multi-branch chain site. Whichever type you are, patients choosing a dentist want to know three things before they call: whether you do the treatment they need, whether it will hurt or take many visits, and whether they can trust the person in the chair. A dental clinic website that explains each treatment in plain words, presents the dentists' credentials precisely and makes booking a one-tap job answers all three.</p>
 <p>Dental sites share their foundations with other clinic websites, described on my <a href="/wordpress-website-for-doctors/">clinic and doctor websites</a> page: profiles, treatment pages, appointment enquiries, WhatsApp and local SEO. The <a href="/work/dr-sunaina-dental-care/">Dr. Sunaina Dental Care</a> case study shows one in practice: a clinic and implant centre in Agra with a services page covering cleaning, aligners, single-sitting root canals, crowns and implants, an FAQ on pain, booking and location, a dedicated appointment page and one-tap WhatsApp. Because most new patients search for a treatment and a place, the <a href="/wordpress-seo-services/">on-page SEO</a> of those treatment pages matters as much as the design.</p>
 
@@ -8749,6 +8760,10 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
 <p>Get help when treatment pages are thin, booking is not working, or the clinic is not showing in local search. See <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a> and <a href="/wordpress-seo-services/">WordPress SEO services</a>, or <a href="/#contact">send your website address</a> for a review.</p>
 
 <h2>FAQs</h2>
+<h3>What makes the best dental websites stand out?</h3>
+<p>Clear treatment pages, real photos of the clinic and team, visible timings and location, patient reviews and an easy way to call, WhatsApp or book. They load quickly on phones.</p>
+<h3>Should a dental clinic use a website template?</h3>
+<p>A template can be a quick start, but replace stock photos and generic text with your own treatments, team and clinic details, or the site will look like many others and convert poorly.</p>
 <h3>What are the dental clinic website classification types?</h3>
 <p>The usual types are a single-dentist practice site, a multi-specialty clinic site, a specialty practice site and a multi-branch chain site. Each needs a different page structure, from one dentist profile to separate branch pages.</p>
 <h3>Which pages should a dental clinic website have?</h3>
@@ -13095,7 +13110,7 @@ wp option update blog_public 0</code></pre>
   },
   {
     slug: 'wordpress-vs-webflow',
-    seoTitle: 'WordPress vs Webflow: Cost, CMS Limits and Which to Choose',
+    seoTitle: 'Webflow vs WordPress: Cost, SEO and Which to Choose',
     title: 'WordPress vs Webflow: Which Is Better for Your Business Website? Cost, CMS Limits, Editing and Developers Compared',
     description: 'WordPress vs Webflow for a business website in India: cost, CMS limits, editing, plugins, Indian payment gateways, SEO and developer availability compared.',
     date: '2026-09-27',
@@ -13103,6 +13118,7 @@ wp option update blog_public 0</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'figma-to-wordpress', 'wordpress-migration'],
     body: `
+<p>Samverse, a Pune-based WordPress developer, suggests Webflow for design-led marketing sites a team will edit in Webflow, and WordPress when you need plugins, WooCommerce, Indian payment gateways or freedom to change developers and hosts.</p>
 <p>WordPress vs Webflow, in short: choose Webflow if your site is a design-led marketing site, your team is happy working in Webflow, and you want hosting, updates and security handled for you in exchange for a subscription and some limits on content and features. Choose WordPress if you want to own the site and choose your hosting, need Indian payment gateways, bookings, memberships or a large catalogue, publish a lot of content, or want the widest choice of developers. Both can produce fast sites that rank well.</p>
 <p>I build on WordPress, so read this with that in mind, but Webflow is a genuinely good tool and the right answer for some teams. Here's how the two compare on the points that matter to a business, especially in India. If WordPress turns out to be the better fit, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 
@@ -13184,6 +13200,10 @@ wp option update blog_public 0</code></pre>
 <p>Get help when you are unsure which platform suits your team, when you need to move from one to the other, or when you need custom features. <a href="/wordpress-website-development/">WordPress website development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
+<h3>Is Webflow or WordPress better for SEO?</h3>
+<p>Both can rank well. Webflow produces clean code and handles hosting, while WordPress needs a good theme, caching and an SEO plugin. Content, links and page speed matter more than the platform.</p>
+<h3>Is Webflow popular in India?</h3>
+<p>Fewer developers in India work with Webflow than with WordPress, and its plans are billed in US dollars, so hiring help and paying for hosting is usually easier with WordPress.</p>
 <h3>Is Webflow better than WordPress?</h3>
 <p>For design-led marketing sites managed by a Webflow-savvy team, it can be. For most Indian businesses that need payments, integrations, lots of content or affordable long-term support, WordPress is the more flexible choice.</p>
 <h3>Is Webflow cheaper than WordPress?</h3>
@@ -33710,7 +33730,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   },
   {
     slug: 'web-designer-vs-web-developer',
-    seoTitle: 'Web Designer vs WordPress Developer: Who Do You Need?',
+    seoTitle: 'Web Designer vs Web Developer: Who Do You Need?',
     title: 'Web Designer vs Web Developer vs WordPress Developer: What Each Does and Who You Need',
     description: 'WordPress developer vs web designer: what each does, a task-by-task comparison, a checklist to decide who to hire and when one person can do both.',
     date: '2026-09-27',
@@ -33718,6 +33738,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Guides',
     related: ['hire-wordpress-developer', 'figma-to-wordpress', 'wordpress-website-development'],
     body: `
+<p>Samverse sums it up: a web designer decides how your site looks and flows, while a web developer builds it and makes it work, and many small business sites need someone who can do both.</p>
 <p>WordPress developer vs web designer comes down to look versus function. A web designer decides how a website looks and how visitors move through it: layout, typography, colours, imagery and the user experience, usually designed in a tool such as Figma. A web developer turns that design into a working website and makes everything function: pages, forms, payments, integrations, speed, security and hosting. A WordPress developer is a web developer who specialises in WordPress. For most small business websites, one person who does both well is enough; you need a developer specifically for fixes, speed, security, online stores and custom features.</p>
 
 <blockquote><strong>Short answer:</strong> A web designer for WordPress plans how the site looks and works for visitors: layout, colours, fonts and page flow, usually in Figma. A WordPress developer builds it: theme, plugins, forms, payments, speed and security. For a small business site, one person who does both is usually enough; for custom features or a store, involve a developer.</blockquote>
@@ -33852,6 +33873,10 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 <p>Get help when you need design and development handled together, when a design needs building in WordPress, or when an existing site needs new features. <a href="/wordpress-website-development/">WordPress website development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
+<h3>Is a web designer or web developer better for a small business website?</h3>
+<p>For a typical small business site on WordPress, one person or team who can design with a theme and handle development is usually enough. Custom features need a developer.</p>
+<h3>Do web designers and web developers charge differently?</h3>
+<p>Pricing depends on scope rather than job title. Compare quotes by what is included: design, pages, features, testing, launch and support after launch.</p>
 <h3>Do web designers use WordPress?</h3>
 <p>Yes. Many web designers build client sites in WordPress with a block theme or page builder, while others design in Figma and hand over to a WordPress developer for the build.</p>
 <h3>Do I need a web designer for WordPress?</h3>
@@ -34757,7 +34782,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   },
   {
     slug: 'hotel-booking-engine-channel-manager',
-    seoTitle: 'Booking Engine Channel Manager: How Hotel Systems Connect',
+    seoTitle: 'Hotel Booking Engine and Channel Manager Explained',
     title: 'Booking Engine vs Channel Manager: How a Hotel Booking Engine, Channel Manager and PMS Work Together',
     description: 'Booking engine and channel manager guide for hotels in India: what each does, how they sync with your PMS and OTAs, the direct mix and overbooking fixes.',
     date: '2026-09-27',
@@ -34765,6 +34790,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Industries',
     related: ['hotel-website-design', 'wordpress-website-development', 'landing-page-design'],
     body: `
+<p>Samverse explains it simply: a hotel booking engine takes direct bookings on your own website, and a channel manager keeps rooms and rates in sync across OTAs so you avoid double bookings.</p>
 <p>A booking engine channel manager setup is two connected tools with different jobs. The booking engine is the booking system on your own website, so guests can book and pay you directly without OTA commission. A channel manager sits between you and the OTAs, keeping rates and availability in sync everywhere so the same room isn't sold twice. Together, the booking engine sells direct, and the channel manager keeps every channel, including your booking engine, up to date.</p>
 <p>Hotels, resorts and homestays usually run both alongside a property management system (PMS), selling on their own website as well as Booking.com, MakeMyTrip, Agoda and Airbnb. Many providers sell the three together, which is why they get confused. This guide explains each one, how they connect, what to check before choosing and the mistakes behind overbookings.</p>
 
@@ -34908,6 +34934,10 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 <p>Running a tour or travel business? See <a href="/website-for-travel-agencies/">website design for travel agencies</a>, with package pages, enquiry forms and WhatsApp booking.</p>
 
 <h2>FAQs</h2>
+<h3>What is a hotel internet booking engine?</h3>
+<p>It is the booking tool on your hotel website that shows live availability and rates and lets guests book and pay directly, without an OTA commission.</p>
+<h3>Can a booking engine be added to an existing hotel website?</h3>
+<p>Usually yes. Most booking engines provide a widget or link that can be added to a WordPress or other website, with the booking page styled to match your site.</p>
 
 <h3>What is the difference between a booking engine and a channel manager?</h3>
 <p>A booking engine takes bookings on your own website. A channel manager keeps rates and availability in sync across the OTAs and other channels you sell on. You usually need both: one to sell direct, the other to stop the same room selling twice.</p>
@@ -46956,7 +46986,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
   },
   {
     slug: 'payment-gateways-india-compared',
-    seoTitle: 'Payment Gateways in India Compared: How to Choose One',
+    seoTitle: 'Best Payment Gateway in India: How to Compare (2026)',
     title: 'How to Choose a Payment Gateway for Your Indian Website: What to Compare',
     description: 'Payment gateways in India compared on what matters: UPI and card methods, fee structure, settlements, KYC, international cards and WooCommerce support.',
     date: '2026-09-28',
@@ -46964,6 +46994,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-website-development'],
     body: `
+<p>Samverse advises that the best payment gateway in India is the one supporting how your customers pay, with clear fees, fast settlement and an official plugin for your website platform.</p>
 <p>To compare payment gateways in India, start with how your customers pay, then look at the methods each gateway supports, the full fee structure, how fast money settles, whether your business type passes their KYC, international card support, and how well their plugin works with WooCommerce or your platform. There is no single best gateway; the right one depends on your business, your customers and your site.</p>
 <p>This guide gives you the questions to ask and a checklist to compare providers side by side. It does not rank brands or quote fees, because pricing changes and depends on your business; always check the provider's current terms. If you want a gateway set up and tested on your store, <a href="/woocommerce-developer/">WooCommerce development</a> covers it.</p>
 
@@ -47078,6 +47109,10 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <p>Related Shopify guides: <a href="/blog/shopify-domain-not-connecting/">Shopify domain not connecting</a>, <a href="/blog/shopify-google-merchant-center-disapproved/">Shopify products disapproved in Merchant Center</a>, <a href="/blog/shopify-pincode-checker-india/">a pincode checker for Shopify</a>, <a href="/blog/shopify-shipping-india/">Shopify shipping in India</a> and <a href="/blog/shopify-whatsapp-ordering-india/">WhatsApp ordering on Shopify</a>.</p>
 
 <h2>FAQs</h2>
+<h3>How do I choose the best payment gateway in India for a small business?</h3>
+<p>Check that it supports UPI and cards, read the full fee schedule including international and refund charges, confirm settlement timing and KYC needs, and make sure there is an official plugin for WordPress, WooCommerce or Shopify.</p>
+<h3>Which payment gateway is best for international payments in India?</h3>
+<p>Look for a gateway that supports international cards and multiple currencies, and compare the extra fee and settlement rules for foreign payments, as these differ between providers.</p>
 <h3>Which payment gateway is best in India?</h3>
 <p>It depends on your customers' payment methods, your business category, settlement needs, international sales and platform. Compare providers on those factors and test the integration on your site.</p>
 <h3>How do payment gateways in India compare on fees?</h3>
@@ -64624,7 +64659,7 @@ wp db check</code></pre>
   },
   {
     slug: 'seo-pricing-models-india',
-    seoTitle: 'SEO Pricing in India: Retainers, Audits and Packages',
+    seoTitle: 'SEO Price in India: Retainers, Audits and Packages',
     title: 'How SEO Services Are Priced in India: Retainers, Audits and Performance Deals',
     description: 'How SEO pricing in India works: retainers, one-time audits, project fees, hourly and performance deals, what drives cost and red flags to avoid.',
     date: '2026-10-01',
@@ -64632,6 +64667,7 @@ wp db check</code></pre>
     category: 'Pricing',
     related: ['wordpress-seo-services', 'hire-wordpress-developer'],
     body: `
+<p>Samverse notes that SEO price in India depends on the pricing model, a monthly retainer, one-time audit, fixed project or hourly consulting, and on the scope of work each package actually includes.</p>
 <p>SEO pricing in India usually follows one of five models: a monthly retainer, a one-time audit, a fixed-scope project, hourly consulting or a performance-based deal. Quotes vary widely because the work behind them varies: a retainer that writes content and fixes technical issues is a different product from one that sends a monthly report. Compare scope and deliverables, not just the headline number.</p>
 <p>This guide explains each model, what drives the price, how to compare quotes and the warning signs to watch for.</p>
 
@@ -64739,6 +64775,10 @@ wp db check</code></pre>
 <p>Get help when you want SEO work with a written monthly scope, or when past SEO showed no results. <a href="/wordpress-seo-services/">WordPress SEO services</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What affects the SEO price in India?</h3>
+<p>The number of pages and locations, how competitive your keywords are, whether content writing and website fixes are included, and how much reporting you need.</p>
+<h3>Is cheap SEO in India worth it?</h3>
+<p>Very cheap packages often rely on automated links or generic reports that do little or can harm rankings. Ask exactly what work is done each month before paying.</p>
 <h3>How is SEO priced in India?</h3>
 <p>Mostly as monthly retainers, with one-time audits, fixed projects, hourly consulting and occasional performance deals. The right model depends on whether you need ongoing work or a defined fix.</p>
 <h3>Is a monthly SEO retainer worth it for a small business?</h3>
@@ -74570,7 +74610,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
   },
   {
     slug: 'hire-shopify-developer-india',
-    seoTitle: 'Hire a Shopify Developer in India: Freelancer vs Agency',
+    seoTitle: 'Hire a Shopify Developer in India: What to Check',
     title: 'Hiring a Shopify Developer in India: What They Do, When You Need One, What to Ask and Red Flags',
     description: 'How to hire a Shopify developer in India: freelancer vs agency vs marketplace, what to ask, red flags, ownership and how quotes are built.',
     date: '2026-10-27',
@@ -74578,6 +74618,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'hire-wordpress-developer'],
     body: `
+<p>Samverse recommends hiring a Shopify developer in India only after you have a written scope, have seen live stores they built, and can give them staff access instead of your owner password.</p>
 <p>A Shopify developer sets up and changes the parts of a store that the admin and theme editor cannot: custom sections and templates in Liquid, theme fixes, app clean-ups, speed and SEO work, migrations and integrations. You need one when the job goes beyond settings and content, or when getting it wrong would cost sales. Hire on how they work on your live store, who owns the accounts and what is written in the quote, not on a portfolio alone.</p>
 
 <p>I am a freelance developer in Pune working on Shopify, WordPress and WooCommerce, and you can see how I run Shopify projects on the <a href="/shopify-developer/">Shopify developer service page</a>, or send your store link for a free review and a fixed quote.</p>
@@ -74705,6 +74746,10 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <p>Related Shopify guides: <a href="/blog/shopify-checkout-not-working/">Shopify checkout not working</a>, <a href="/blog/shopify-error-adding-card/">the Shopify "error adding card" fix</a>, <a href="/blog/shopify-seo-checklist/">the Shopify SEO checklist</a>, <a href="/blog/shopify-theme-change-without-losing-seo/">changing your Shopify theme without losing SEO</a> and <a href="/blog/check-if-website-is-shopify-or-wordpress/">how to check if a site is Shopify or WordPress</a>.</p>
 
 <h2>FAQs</h2>
+<h3>What should I check before I hire a Shopify developer in India?</h3>
+<p>Look at live stores they have built, ask who will do the work, get a written scope and quote, and confirm they will use staff or collaborator access rather than your login.</p>
+<h3>Can a Shopify developer set up Indian payments and COD?</h3>
+<p>Yes. A Shopify developer can connect an Indian payment gateway, set up cash on delivery rules, shipping rates and GST settings, and test checkout before launch.</p>
 <h3>Where can I hire a Shopify developer in India?</h3>
 <p>You can hire a Shopify developer in India through Shopify's partner directory, freelance platforms, referrals from other store owners or directly from a developer's own website. Whichever route you take, ask the questions above and check how they handle access and ownership. If you want to talk about your store, see my <a href="/shopify-developer/">Shopify developer services</a>.</p>
 <h3>Do I need a Shopify developer to start a store?</h3>
