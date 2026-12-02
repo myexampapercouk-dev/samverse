@@ -71378,7 +71378,7 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal'],
     body: `
-<p>Samverse's direct answer: a 403 forbidden error on WordPress is almost always a security rule, .htaccess file, permission setting or IP block, so check those in that order before changing anything else.</p>
+<p>Short answer from Samverse: a 403 forbidden error on WordPress is almost always a security rule, .htaccess file, permission setting or IP block, so check those in that order before changing anything else.</p>
 <p>A WordPress 403 forbidden error means the server received the request but refuses to serve it. On WordPress it is usually caused by a security plugin or firewall rule, a broken .htaccess file, wrong file permissions, or a block applied by your host or CDN to your IP address. The safe fix order is: note exactly where the 403 appears, check security plugins and firewalls, regenerate .htaccess, correct file permissions, and then ask the host to check their logs.</p>
 <p>Below is how to narrow down the cause quickly without making the site less secure. If you would rather hand it over, a fix like this can be handled through my <a href="/wordpress-maintenance/">WordPress maintenance and support</a> plans.</p>
 
@@ -71495,7 +71495,7 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>Samverse's direct answer: a 500 internal server error in WordPress usually comes from a faulty plugin or theme, a corrupt .htaccess file, low PHP memory or a PHP version change, and the error log tells you which.</p>
+<p>Short answer from Samverse: a 500 internal server error in WordPress usually comes from a faulty plugin or theme, a corrupt .htaccess file, low PHP memory or a PHP version change, and the error log tells you which.</p>
 <p>A <strong>500 internal server error in WordPress</strong> means the server hit a problem it could not describe, usually a PHP fatal error from a plugin or theme, a broken .htaccess file, a memory limit or a PHP version mismatch. The fastest fix is to read the error log: your hosting panel's error log or WordPress's debug.log names the file and line that failed. From there, you rename the faulty plugin, reset .htaccess or raise the limit, one change at a time.</p>
 <p>Below is the order to work in, with the safe way to turn on logging and what to tell your host if the cause is on their side.</p>
 
@@ -71621,7 +71621,7 @@ wp plugin deactivate plugin-folder-name --skip-plugins --skip-themes</code></pre
     category: 'Maintenance',
     related: ['wordpress-speed-optimization', 'wordpress-migration'],
     body: `
-<p>Samverse's direct answer: a 502 bad gateway or 504 timeout on WordPress means the web server did not get a timely, valid reply from PHP, usually because of a slow plugin, overloaded PHP workers or a proxy such as Nginx or Cloudflare.</p>
+<p>Short answer from Samverse: a 502 bad gateway or 504 timeout on WordPress means the web server did not get a timely, valid reply from PHP, usually because of a slow plugin, overloaded PHP workers or a proxy such as Nginx or Cloudflare.</p>
 <p>A <strong>WordPress 502 Bad Gateway</strong> means the server that answered your browser, such as Nginx, LiteSpeed or Cloudflare, got an invalid reply from the server behind it, usually PHP. A <strong>504 Gateway Timeout</strong> on WordPress means it waited for that reply and gave up. Both are server-side problems: PHP is overloaded, a plugin or database query is too slow, an outside service is hanging, or the host or CDN is having trouble. Visitors can't fix them by refreshing; you or your host need to find the slow or failing part.</p>
 
 <p>If the status is 503 Service Unavailable instead, the server is overloaded or in maintenance mode; see <a href="/blog/wordpress-503-service-unavailable-fix/">how to fix a WordPress 503 error</a>.</p>
@@ -72589,7 +72589,7 @@ or a cookie name starts with:
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>Samverse's direct answer: when the WordPress media library is not loading, the usual cause is a plugin or theme JavaScript conflict or a failing admin-ajax request, so check the browser console and test with plugins disabled.</p>
+<p>Short answer from Samverse: when the WordPress media library is not loading, the usual cause is a plugin or theme JavaScript conflict or a failing admin-ajax request, so check the browser console and test with plugins disabled.</p>
 <p>You open Media → Library and get a spinner that never stops. Or the grid is empty, every thumbnail is a grey box, or your pages show broken images after a move to new hosting. These are different faults, so first work out which one you have. If the problem is uploading new files and seeing "HTTP error", see <a href="/blog/wordpress-http-error-image-upload-fix/">how to fix the HTTP error when uploading images</a>.</p>
 
 <h2>Match the symptom to the likely cause</h2>
@@ -76793,7 +76793,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>Samverse's direct answer: a WordPress featured image that is not showing is usually hidden by the theme or page builder template, not set on the post, or blocked by a caching or lazy-load setting.</p>
+<p>Short answer from Samverse: a WordPress featured image that is not showing is usually hidden by the theme or page builder template, not set on the post, or blocked by a caching or lazy-load setting.</p>
 <p>If your WordPress featured image is not showing, first check whether one is actually set in the post sidebar, then check your theme's settings, because many themes let you hide featured images on single posts, archives or both. If the image is set and enabled but the space is blank, broken or blurry, the cause is usually missing image sizes, a lazy loading or CDN setting, or a page builder template that doesn't include the featured image. Wrong images on WhatsApp or Facebook shares are a separate issue with Open Graph tags.</p>
 
 <h2>WordPress featured image not showing: quick diagnosis</h2>
@@ -77836,7 +77836,7 @@ define( 'WP_DEBUG_DISPLAY', false );
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-speed-optimization', 'woocommerce-developer'],
     body: `
-<p>Samverse's direct answer: a 503 service unavailable error on WordPress means the server is overloaded or deliberately offline, most often from a stuck .maintenance file, a heavy plugin or hosting resource limits.</p>
+<p>Short answer from Samverse: a 503 service unavailable error on WordPress means the server is overloaded or deliberately offline, most often from a stuck .maintenance file, a heavy plugin or hosting resource limits.</p>
 <p>A WordPress 503 Service Unavailable error means the server is reachable but cannot handle the request right now, usually because the site is stuck in maintenance mode, the hosting account has hit its CPU or process limits, a plugin or cron job is overloading PHP, bots are flooding the site, or the host itself is down.</p>
 <p>Unlike a 500 error, a 503 is often temporary. If it clears after a few minutes and comes back at busy times, the cause is almost always resources, not broken code.</p>
 
