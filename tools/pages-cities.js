@@ -51,10 +51,10 @@ const CITIES = [
     call: true,
     extra: [{"h":"WordPress website development Mumbai businesses can rely on","p":["For WordPress website development in Mumbai, each site is built on a lightweight theme with service pages, enquiry forms, WhatsApp and call buttons, speed tuning and SEO basics, then shared on a staging link for review. WordPress website development Mumbai firms ask for most often covers CA and law firms, clinics, consultants, real estate and B2B traders, while product brands are usually better served by a <a href=\"/shopify-developer/\">Shopify store</a>. If you prefer to work with a studio a short drive away, see <a href=\"/web-design-company-pune/\">web design company in Pune</a>."]},{"h":"Website designers in Mumbai: what to compare","p":["When you shortlist website designers in Mumbai, open their live sites on your phone, check who will actually design and build yours, ask for a written scope and fixed quote, and confirm the domain and hosting will be in your name. Those four checks matter more than the size of the team or the office address."]},{"h":"Website design company in Mumbai, or one developer?","p":["If you are comparing a website design company in Mumbai with a freelancer, Samverse is the freelancer option: design, development and support from one developer based in Pune, working remotely with Mumbai, Thane and Navi Mumbai businesses. You get a written scope and a fixed quote before work starts."]},{"h":"Ecommerce website development for Mumbai brands","p":["Ecommerce website development for Mumbai D2C brands and traders is done on <a href=\"/shopify-developer/\">Shopify</a> or <a href=\"/woocommerce-developer/\">WooCommerce</a>, with UPI, cards, COD, shipping rules and GST invoices set up and checked with test orders before launch."]},{"h":"Website maintenance services in Mumbai","p":["For sites that are already live, <a href=\"/wordpress-maintenance/\">website maintenance</a> covers updates with a backup first, off-site backups, security and uptime checks, small edits and a monthly report, handled remotely for Mumbai businesses."]}],
     nav: 'WordPress & Shopify Developer in Mumbai',
-    title: 'WordPress Website Development in Mumbai | Samverse',
-    description: 'WordPress website development in Mumbai, Thane and Navi Mumbai: service sites and stores built remotely from Pune, with staging reviews and fixed quotes.',
+    title: 'Website Development Company in Mumbai | Samverse',
+    description: 'Website development company option for Mumbai, Thane and Navi Mumbai: WordPress service sites and stores built remotely from Pune, with staging reviews and fixed quotes.',
     eyebrow: 'Mumbai, Thane & Navi Mumbai',
-    h1: 'WordPress website development in <span class="grad">Mumbai</span> for growing businesses',
+    h1: 'Website development company in <span class="grad">Mumbai</span>: WordPress & Shopify',
     lead: 'Samverse offers WordPress website development in Mumbai for consultants, CA and law firms, clinics, D2C brands and traders, with Shopify stores where they fit better. I\'m based in Pune, a few hours down the expressway, and work with Mumbai clients directly over WhatsApp, calls and video.',
     pains: [
       ['Competing in a crowded market', 'Mumbai buyers compare several options on their phone before calling. Clear service pages, proof of work and one-tap WhatsApp make you the easy choice.'],
@@ -67,6 +67,7 @@ const CITIES = [
     areaServed: ['Mumbai', 'Thane', 'Navi Mumbai'],
     readingFrom: 'shopify-developer',
     faqs: [
+      ['Is Samverse a website development company in Mumbai?', 'Samverse is a Pune studio that works with Mumbai, Thane and Navi Mumbai businesses remotely. You get WordPress websites and Shopify or WooCommerce stores with a written scope, a fixed quote and a staging link for review before launch.'],
       ['Do you offer website maintenance services in Mumbai?', 'Yes. Monthly <a href="/wordpress-maintenance/">website maintenance</a> for Mumbai, Thane and Navi Mumbai businesses covers updates with a backup first, off-site backups, security and uptime checks and small edits, handled remotely with a monthly report.'],
       ['Are you based in Mumbai?', 'I\'m based in Pune and work with Mumbai, Thane and Navi Mumbai businesses remotely. Pune is close enough to meet in person when a project needs it.'],
       ['Should my Mumbai fashion or food brand use Shopify or WooCommerce?', 'If you mainly sell products and want payments, shipping and apps without managing hosting, Shopify is usually simpler. If content, blogs or custom features matter as much as the store, WooCommerce on WordPress gives more control. I explain the trade-offs for your catalogue before you decide.'],
@@ -236,6 +237,7 @@ const CITIES = [
     areaServed: ['Jaipur'],
     readingFrom: 'shopify-developer',
     faqs: [
+      ['Can a Pune studio be my website development company for Jaipur?', 'Yes. Samverse works with Jaipur businesses remotely over WhatsApp, calls and video, with a written scope, a fixed quote and a staging link so you can review every page before launch.'],
       ['Can my Shopify store sell to customers outside India?', 'Yes. Shopify supports international markets with local currency display, payment options and shipping rates per country. I set these up and make sure duties, delivery times and returns are explained clearly.'],
       ['Can my hotel website take direct bookings?', 'Yes. A WordPress hotel site can connect to a booking engine or take enquiries directly, so guests can book with you instead of only through portals.'],
     ],
@@ -268,10 +270,10 @@ const CITIES = [
     city: 'Kolkata',
     slug: 'wordpress-shopify-developer-kolkata',
     nav: 'WordPress & Shopify Developer in Kolkata',
-    title: 'Website Development in Kolkata: WordPress | Samverse',
-    description: 'WordPress and Shopify developer for Kolkata traders, tea, sweets and handloom brands, clinics and schools: websites and online stores with fixed quotes.',
+    title: 'Website Development Company in Kolkata | Samverse',
+    description: 'Website development for Kolkata: WordPress and Shopify for traders, tea, sweets and handloom brands, clinics and schools: websites and online stores with fixed quotes.',
     eyebrow: 'Kolkata & Howrah',
-    h1: 'Website development in <span class="grad">Kolkata</span>: WordPress & Shopify',
+    h1: 'Website development company for <span class="grad">Kolkata</span>: WordPress & Shopify',
     lead: 'Kolkata has long-established trading houses, tea and sweets brands, handloom and saree sellers, schools and clinics. I build WordPress websites that bring enquiries and Shopify stores that let these businesses sell across India.',
     pains: [
       ['Old businesses going online', 'A modern website that tells your story and history, with products and contact details that are easy to find.'],
@@ -283,6 +285,7 @@ const CITIES = [
     projects: ['Southern Flavours', 'Vansh Group', 'Our Temples', 'Dr. Sudhir Arora'],
     areaServed: ['Kolkata', 'Howrah'],
     faqs: [
+      ['Do you do ecommerce website development for Kolkata businesses?', 'Yes. Kolkata tea, sweets, handloom and saree brands can sell across India on <a href=\"/shopify-developer/\">Shopify</a> or <a href=\"/woocommerce-developer/\">WooCommerce</a>, with UPI, cards, COD, shipping rules and GST invoices tested before launch. Samverse works from Pune and handles Kolkata projects remotely.'],
       ['Can I sell sweets or perishable food online?', 'Yes, with delivery limited to areas you can reach in time, or by selling only packaged items with a good shelf life for shipping across India. I set up delivery zones and shipping rules to match.'],
       ['Can you redesign an old website without losing Google rankings?', 'Yes. I map old pages to new ones with 301 redirects, keep the content that ranks, and check Search Console after launch.'],
     ],
@@ -306,6 +309,7 @@ const CITIES = [
     projects: ['Dr. Sunaina Dental Care', 'Vansh Group', 'Southern Flavours', 'Streak Creative'],
     areaServed: ['Indore', 'Bhopal'],
     faqs: [
+      ['Do you work as a website designing company for Indore businesses?', 'Samverse is a Pune studio that designs and builds WordPress websites and Shopify stores for Indore businesses remotely, with a written scope, a fixed quote and a staging link for review.'],
       ['Can my coaching institute take admission enquiries online?', 'Yes. Each course page can carry an enquiry form and WhatsApp button that records the course name, so your team knows what the student asked about before calling back.'],
       ['Can I sell namkeen or snacks across India online?', 'Yes. Packaged food with a good shelf life ships well. The store needs your FSSAI details shown, clear weights and ingredients, and shipping rates that cover the packaging.'],
     ],
@@ -354,6 +358,7 @@ const CITIES = [
     areaServed: ['Lucknow', 'Kanpur'],
     readingFrom: 'shopify-developer',
     faqs: [
+      ['Do you work as a website designing company for Lucknow businesses?', 'Samverse is a Pune studio that designs and develops WordPress websites and Shopify stores for Lucknow businesses remotely, with a fixed quote and staging reviews before launch.'],
       ['Can I sell chikankari outside India from my store?', 'Yes. Shopify can show prices in local currencies with shipping rates per country. Clear sizing, fabric care and delivery times matter most for overseas buyers.'],
       ['Have you worked with businesses in Uttar Pradesh?', 'Yes. Two Agra clinics, Dr. Sunaina Dental Care and an interventional pulmonologist at Niramaya Care Center, are in my portfolio.'],
     ],
@@ -362,10 +367,10 @@ const CITIES = [
     city: 'Chandigarh',
     slug: 'wordpress-shopify-developer-chandigarh',
     nav: 'WordPress & Shopify Developer in Chandigarh',
-    title: 'Website Development in Chandigarh & Mohali | Samverse',
-    description: 'WordPress and Shopify developer for Chandigarh, Mohali and Panchkula: immigration consultants, clinics, real estate and D2C brands. Fixed quotes.',
+    title: 'Website Designing Company in Chandigarh | Samverse',
+    description: 'Website designing for Chandigarh, Mohali and Panchkula, WordPress and Shopify for immigration consultants, clinics, real estate and D2C brands. Fixed quotes.',
     eyebrow: 'Chandigarh, Mohali & Panchkula',
-    h1: 'Website development in <span class="grad">Chandigarh</span>: WordPress & Shopify',
+    h1: 'Website designing for <span class="grad">Chandigarh</span> & Mohali: WordPress & Shopify',
     lead: 'The Chandigarh tricity has a dense mix of immigration and study-abroad consultants, clinics, real estate developers and IT firms in Mohali. I build WordPress websites that win their enquiries and Shopify stores for local brands selling across India.',
     pains: [
       ['Immigration and study abroad', 'Country and visa pages that answer real questions, eligibility enquiry forms and clear trust signals, without exaggerated promises.'],
@@ -377,6 +382,7 @@ const CITIES = [
     projects: ['Studio Agama Interiors', 'Dr. Sudhir Arora', 'Third Eye Social', 'Vansh Group'],
     areaServed: ['Chandigarh', 'Mohali', 'Panchkula'],
     faqs: [
+      ['Are you a website designing company in Chandigarh or Mohali?', 'Samverse is a Pune studio that designs and builds websites for Chandigarh, Mohali and Panchkula businesses remotely, over WhatsApp, calls and video. Every project starts with a written scope and fixed quote, and you review the design on a staging link before it goes live.'],
       ['Can you build landing pages for my Google or Meta ads?', 'Yes. A focused landing page for each campaign, with one clear offer, a short form and WhatsApp, usually converts better than sending ad traffic to the home page.'],
       ['How should an immigration website build trust?', 'Real registrations and licences where they apply, a physical address, genuine client reviews and clear explanations of each process. Avoid guarantees about visa outcomes, which buyers and regulators distrust.'],
     ],
@@ -448,6 +454,7 @@ const CITIES = [
     areaServed: ['Coimbatore', 'Tiruppur'],
     readingFrom: 'wordpress-website-development',
     faqs: [
+      ['Do you build ecommerce websites for Coimbatore businesses?', 'Yes. Coimbatore brands can sell online on <a href=\"/shopify-developer/\">Shopify</a> or <a href=\"/woocommerce-developer/\">WooCommerce</a>, with UPI, cards, COD, shipping and GST invoices checked with test orders before launch. Samverse handles the project remotely from Pune.'],
       ['Can customers download product datasheets from my website?', 'Yes. Each product page can offer PDF datasheets and manuals, either freely or after a short form, so you know who downloaded them.'],
       ['Can I show a dealer locator on my site?', 'Yes. Dealers can be listed by state and city with contact details and a map, and updated from the WordPress admin.'],
     ],
@@ -456,10 +463,10 @@ const CITIES = [
     city: 'Ludhiana',
     slug: 'wordpress-shopify-developer-ludhiana',
     nav: 'WordPress & Shopify Developer in Ludhiana',
-    title: 'Website Developer in Ludhiana: WordPress | Samverse',
-    description: 'WordPress and Shopify developer for Ludhiana hosiery, woollen, cycle parts and machinery businesses: wholesale catalogues and online stores.',
+    title: 'Website Designing Company in Ludhiana | Samverse',
+    description: 'Website designing for Ludhiana: WordPress and Shopify for hosiery, woollen, cycle parts and machinery businesses: wholesale catalogues and online stores.',
     eyebrow: 'Ludhiana & Punjab',
-    h1: 'Website developer in <span class="grad">Ludhiana</span>: WordPress & Shopify',
+    h1: 'Website designing for <span class="grad">Ludhiana</span>: WordPress & Shopify',
     lead: 'Ludhiana makes hosiery, woollens, cycles and cycle parts, auto components and machinery for buyers across India and abroad. I build WordPress catalogue sites that bring B2B enquiries and Shopify stores for brands selling direct.',
     pains: [
       ['Hosiery and woollens', 'Shopify stores with seasonal collections, size variants and COD, plus wholesale enquiry for retailers.'],
@@ -472,6 +479,7 @@ const CITIES = [
     areaServed: ['Ludhiana', 'Jalandhar', 'Amritsar'],
     readingFrom: 'woocommerce-developer',
     faqs: [
+      ['Do you offer website designing for Ludhiana manufacturers?', 'Yes. Samverse designs catalogue websites and online stores for Ludhiana hosiery, woollen, cycle parts and machinery businesses, working remotely from Pune. Designs are reviewed on a staging link, and the quote is fixed before work starts.'],
       ['Can buyers search my catalogue by part number?', 'Yes. Part numbers can be indexed so the site search finds them, and each part can have its own page with an enquiry button.'],
       ['Have you built manufacturer websites in North India?', 'Yes. Vansh Group, an electronics manufacturer with three units in Northern India and a head office in Kundli, Haryana, is in my portfolio.'],
     ],
