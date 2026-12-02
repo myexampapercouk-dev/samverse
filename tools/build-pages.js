@@ -1308,6 +1308,18 @@ require('./lp-pages')({ ROOT, SITE, WA, esc, headCommon, contact, projectCards }
   console.log('homepage posts:', picks.map(p => p.slug).join(', '));
 }
 
+// Common questions for llms.txt, taken verbatim from existing service-page FAQs
+// (first FAQs of these pages, skipping repeated answers, max 8; HTML stripped)
+const LLM_FAQ_PAGES = ['wordpress-website-development', 'hire-wordpress-developer', 'woocommerce-developer', 'shopify-developer', 'wordpress-developer-pune',
+  'wordpress-maintenance', 'wordpress-speed-optimization', 'website-redesign', 'wordpress-outsourcing-services'];
+const LLM_FAQS = [];
+for (const slug of LLM_FAQ_PAGES) for (const [q, a] of ((PAGES.find(p => p.slug === slug) || {}).faqs || []).slice(0, 2)) {
+  const qa = [q, a].map(x => String(x).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
+  if (LLM_FAQS.length < 8 && !LLM_FAQS.some(f => f[0] === qa[0] || f[1] === qa[1])) LLM_FAQS.push(qa);
+}
+const LLM_GUIDES = ['wordpress-website-cost-india', 'ecommerce-website-cost-india', 'website-maintenance-cost-india', 'landing-page-cost-factors',
+  'woocommerce-vs-shopify-india', 'wordpress-vs-wix-vs-shopify', 'freelancer-vs-agency-web-developer', 'wordpress-vs-custom-coded-website',
+  'wordpress-vs-webflow', 'compare-website-quotes'].map(sl => LIVE_POSTS.find(p => p.slug === sl)).filter(Boolean);
 // llms.txt: a plain-text guide to the site for AI assistants and answer engines (llmstxt.org)
 const md = (x, u, d) => `- [${x}](${u}): ${d}`;
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# Samverse: WordPress and Shopify Developer in Pune, India
@@ -1325,18 +1337,46 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# Samverse: WordPress and Shopify
 - Contact: WhatsApp +91 74170 49145, email samverse9719@gmail.com, https://samverse.space/contact/
 - Good fit for: small and mid-sized businesses, clinics, restaurants, manufacturers, agencies needing a white-label WordPress or Shopify developer
 
+## Services
+${PAGES.filter(p => p.type === 'service').map(p => md(p.nav, `${SITE}/${p.slug}/`, p.description)).join('\n')}
+
+## Cities and countries served (remotely from Pune)
+${PAGES.filter(p => p.type === 'location').map(p => `- [${p.nav.replace(/^WordPress & Shopify Developer (in|for) (the )?/, '')}](${SITE}/${p.slug}/)`).join('\n')}
+
+## Common questions
+${LLM_FAQS.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
+
+## Cost and comparison guides
+${LLM_GUIDES.map(p => md(p.title.split(/[:?] /)[0], `${SITE}/blog/${p.slug}/`, p.description)).join('\n')}
+
 ## Key pages
 ${md('Home', `${SITE}/`, 'Services, portfolio, process, FAQ and contact')}
 ${md('About Samverse', `${SITE}/about/`, 'Background, approach and tools')}
 ${md('Portfolio', `${SITE}/work/`, 'Case studies of live client websites')}
 ${md('All services & industries', `${SITE}/solutions/`, 'Index of every service and industry page')}
+${md('Blog', `${SITE}/blog/`, 'All articles')}
+${md('Full text for AI assistants', `${SITE}/llms-full.txt`, 'Service details, FAQs, industries, case studies and every blog article link')}
+`);
+console.log('built llms.txt');
+
+// llms-full.txt: plain text of the top service pages (lead + FAQs) plus full link lists
+const plain = x => String(x || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), `# Samverse: full reference for AI assistants
+
+> Samverse (${SITE}) is a freelance WordPress, WooCommerce and Shopify web development service based in Pune, India, since 2020. Contact: samverse9719@gmail.com, WhatsApp +91 74170 49145, ${SITE}/contact/
+
+${PAGES.filter(p => p.type === 'service').slice(0, 10).map(p => `## ${p.nav}
+URL: ${SITE}/${p.slug}/
+
+${plain(p.lead)}
+
+${(p.faqs || []).map(([q, a]) => `Q: ${plain(q)}\nA: ${plain(a)}`).join('\n\n')}`).join('\n\n---\n\n')}
+
+## Other services
+${PAGES.filter(p => p.type === 'service').slice(10).map(p => md(p.nav, `${SITE}/${p.slug}/`, p.description)).join('\n')}
+
+## Other pages
 ${EXTRA.filter(x => x.slug !== 'about' && !x.noindex).map(x => md(x.crumb, `${SITE}/${x.slug}/`, x.description)).join('\n')}
-
-## Services
-${PAGES.filter(p => p.type === 'service').map(p => md(p.nav, `${SITE}/${p.slug}/`, p.description)).join('\n')}
-
-## Locations
-${PAGES.filter(p => p.type === 'location').map(p => md(p.nav, `${SITE}/${p.slug}/`, p.description)).join('\n')}
 
 ## Industries
 ${PAGES.filter(p => p.type === 'industry').map(p => md(p.nav, `${SITE}/${p.slug}/`, p.description)).join('\n')}
@@ -1350,7 +1390,7 @@ ${BLOG_TOPICS.filter(t => !t.noindex && topicPosts(t).length).map(t => md(t.name
 ## Blog
 ${[...LIVE_POSTS].sort((a, b) => b.date.localeCompare(a.date)).map(p => md(p.title, `${SITE}/blog/${p.slug}/`, p.description)).join('\n')}
 `);
-console.log('built llms.txt');
+console.log('built llms-full.txt');
 
 // ads.txt from the AdSense ID in config.js (also lets AdSense verify the site, since ads only load on blog articles)
 const pubId = (fs.readFileSync(path.join(ROOT, 'config.js'), 'utf8').match(/ADSENSE_ID:\s*"ca-(pub-\d{16})"/) || [])[1];
