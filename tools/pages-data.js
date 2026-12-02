@@ -405,6 +405,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
   {
     type: 'industry',
     slug: 'website-for-startups',
+    extra: [{"h":"Startup website or landing page first?","p":["Many startups begin with a single <a href=\"/landing-page-design/\">landing page</a> to test demand, then grow into a full WordPress site with product, pricing and blog pages. D2C brands selling online usually start with a store instead; see <a href=\"/ecommerce-website-development-pune/\">ecommerce development</a>. Founders in Pune can also meet in person; see <a href=\"/web-design-company-pune/\">web design company in Pune</a>."]}],
     nav: 'Startups',
     title: 'Startup Website Design & Development in India | Samverse',
     description: 'Launch your startup website fast on WordPress, or a Shopify store for D2C brands: landing and product pages, blog and analytics your team can edit.',
@@ -1343,6 +1344,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
   {
     type: 'industry',
     slug: 'website-for-jewellery-shop',
+    extra: [{"h":"Jewellery store on WooCommerce or Shopify","p":["Jewellery shops that want to sell online need product pages with weight, purity and making charges shown clearly, plus a store visit or video call option for high-value pieces. Samverse builds these on WooCommerce or Shopify; see <a href=\"/ecommerce-website-development-pune/\">ecommerce website development</a>. Jewellers in Pune can also see <a href=\"/web-design-company-pune/\">web design in Pune</a>."]}],
     nav: 'Jewellery Shops',
     title: 'Jewellery Website Design & Online Store | Samverse',
     description: 'Jewellery websites and stores on WooCommerce or Shopify: catalogue, gold rate pricing, hallmark details, store visits, UPI.',
