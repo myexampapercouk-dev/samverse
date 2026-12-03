@@ -117,6 +117,7 @@ const CITIES = [
     projects: ['Streak Creative', 'Sahni Power Solutions', 'Third Eye Social', 'Studio Agama Interiors'],
     areaServed: ['Bengaluru'],
     faqs: [
+      ['Looking for a WordPress development company for a Bengaluru business?', 'Samverse is a freelance WordPress developer in Pune who builds WordPress websites for Bengaluru businesses remotely: business sites, WooCommerce stores, redesigns, speed and SEO setup. You get a fixed quote, a staging link to review and direct contact with the developer instead of an account manager.'],
       ['Which Bengaluru projects have you built?', 'Streak Creative, a growth marketing agency with a Bengaluru office; Sahni Power Solutions, a generator rental business serving Bangalore; and Third Eye Social, an AI automation agency whose case studies include a Bangalore hospital.'],
       ['Are you a web developer based in Bangalore?', 'No. Samverse is based in Pune and works with Bengaluru clients remotely, including Streak Creative and Sahni Power Solutions. Calls, WhatsApp and a private staging link replace in-person meetings.'],
       ['Can you work as a white-label developer for my agency?', 'Yes. I can build from your designs, follow your process and stay in the background, with your agency managing the client relationship.'],
@@ -166,6 +167,7 @@ const CITIES = [
     areaServed: ['Chennai'],
     readingFrom: 'wordpress-website-development',
     faqs: [
+      ['Looking for a WordPress development company for a Chennai business?', 'Samverse is a freelance WordPress developer in Pune who builds WordPress websites for Chennai businesses remotely: business sites, WooCommerce stores, redesigns, speed and SEO setup. You get a fixed quote, a staging link to review and direct contact with the developer instead of an account manager.'],
       ['Do you have clients in Chennai?', 'My nearest work is in Bengaluru and Hyderabad, and I work with businesses all over India remotely. The manufacturer and clinic projects in my portfolio are close matches for many Chennai businesses.'],
       ['Can you add an RFQ form to each product page?', 'Yes. Each product can carry its own enquiry or RFQ form that includes the product name, so you know exactly what the buyer asked about.'],
     ],
@@ -190,6 +192,7 @@ const CITIES = [
     areaServed: ['Ahmedabad', 'Gandhinagar'],
     readingFrom: 'woocommerce-developer',
     faqs: [
+      ['Looking for a WordPress development company for a Ahmedabad business?', 'Samverse is a freelance WordPress developer in Pune who builds WordPress websites for Ahmedabad businesses remotely: business sites, WooCommerce stores, redesigns, speed and SEO setup. You get a fixed quote, a staging link to review and direct contact with the developer instead of an account manager.'],
       ['Can my site show different prices to wholesale buyers?', 'Yes. WooCommerce can show retail prices to the public and hide prices or show trade prices to approved dealers, or you can collect bulk orders as enquiries. Shopify can handle this too with the right setup or apps.'],
       ['Are you a website design company based in Ahmedabad?', 'No. Samverse is a Pune studio that designs and builds WordPress and Shopify websites for Ahmedabad businesses remotely, with the same process and staging previews as local clients.'],
       ['Looking for a Shopify development company for an Ahmedabad business?', 'Samverse builds and customises Shopify stores for Ahmedabad textile, jewellery and D2C brands remotely from Pune: store setup, theme customisation, COD and UPI payments, shipping and GST settings, and speed work. You deal directly with the developer, with a fixed quote before work starts.'],
