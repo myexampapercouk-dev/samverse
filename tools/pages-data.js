@@ -950,6 +950,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     gets: ['WordPress, theme & plugin updates', 'Regular off-site backups', 'Security scans & monitoring', 'Uptime monitoring', 'Speed checks', 'Small content updates', 'Broken link & form checks', 'Monthly report'],
     projects: ['Dr. Sudhir Arora', 'Vansh Group', 'CNN Food & Spices', 'Our Temples'],
     faqs: [
+      ['What is included in a WordPress monthly maintenance package?', 'Each month: core, theme and plugin updates tested on a backup first, daily or weekly backups stored off the server, uptime and security monitoring, malware scans, a speed check, broken link and form checks, and a short report of what was done. Small content edits can be included depending on the plan.'],
       ['Do I keep full control of my website on a maintenance plan?', 'Yes. Your domain, hosting and WordPress administrator login stay in your name. My access is a separate user account that you can remove at any time, and if you leave you take the latest backup with you.'],
       ['Do you maintain websites you didn\'t build?', 'Yes. I start with a quick health check of your site, fix any urgent issues, and then maintain it monthly.'],
       ['What if my site breaks after an update?', 'Updates are tested and a backup is taken first, so anything that breaks can be fixed or rolled back quickly.'],
