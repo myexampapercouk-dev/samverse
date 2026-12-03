@@ -264,6 +264,30 @@
       } });
     });
 
+    // 10. Giant footer wordmark that fills from outline to solid as you reach the end
+    var fb = document.querySelector('.footer-bottom');
+    if (fb) {
+      var wm = document.createElement('div'); wm.className = 'wordmark'; wm.setAttribute('aria-hidden', 'true');
+      wm.innerHTML = '<span class="wm-o">samverse</span><span class="wm-f">samverse</span>';
+      fb.parentNode.insertBefore(wm, fb);
+      gsap.fromTo(wm.querySelector('.wm-f'), { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: wm, start: 'top bottom', end: 'bottom bottom', scrub: 0.6 } });
+      gsap.from(wm, { yPercent: 30, ease: 'none', scrollTrigger: { trigger: wm, start: 'top bottom', end: 'bottom bottom', scrub: 0.6 } });
+    }
+
+    // 11. Magnetic "Let's talk" circle in the contact section (opens WhatsApp)
+    var cc = document.querySelector('.contact-copy');
+    if (cc && fine) {
+      var lt = document.createElement('a'); lt.className = 'talk-circle';
+      lt.href = 'https://wa.me/917417049145?text=Hi%2C%20I%20saw%20your%20website%20and%20have%20a%20project.'; lt.target = '_blank'; lt.rel = 'noopener';
+      lt.innerHTML = '<svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="tc" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#tc">LET’S TALK • WHATSAPP • LET’S TALK • WHATSAPP • </textPath></text></svg><b>↗</b>';
+      lt.setAttribute('aria-label', 'Chat on WhatsApp');
+      cc.appendChild(lt);
+      gsap.to(lt.querySelector('svg'), { rotation: 360, duration: 14, repeat: -1, ease: 'none', transformOrigin: '50% 50%' });
+      var lx = gsap.quickTo(lt, 'x', { duration: 0.6, ease: 'elastic.out(1,0.4)' }), ly = gsap.quickTo(lt, 'y', { duration: 0.6, ease: 'elastic.out(1,0.4)' });
+      lt.addEventListener('pointermove', function (e) { var r = lt.getBoundingClientRect(); lx((e.clientX - r.left - r.width / 2) * 0.4); ly((e.clientY - r.top - r.height / 2) * 0.4); });
+      lt.addEventListener('pointerleave', function () { lx(0); ly(0); });
+    }
+
     ST.refresh();
   }
 
