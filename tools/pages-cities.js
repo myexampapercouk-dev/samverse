@@ -67,6 +67,7 @@ const CITIES = [
     areaServed: ['Mumbai', 'Thane', 'Navi Mumbai'],
     readingFrom: 'shopify-developer',
     faqs: [
+      ['Is Samverse a website design company for Mumbai businesses?', 'Samverse is a freelance website designer and developer in Pune who designs and builds websites for Mumbai businesses remotely: custom WordPress designs, Shopify stores and redesigns of existing sites. You see the design on a staging link before launch and deal directly with the person building it.'],
       ['Is Samverse a website development company in Mumbai?', 'Samverse is a Pune studio that works with Mumbai, Thane and Navi Mumbai businesses remotely. You get WordPress websites and Shopify or WooCommerce stores with a written scope, a fixed quote and a staging link for review before launch.'],
       ['Do you offer website maintenance services in Mumbai?', 'Yes. Monthly <a href="/wordpress-maintenance/">website maintenance</a> for Mumbai, Thane and Navi Mumbai businesses covers updates with a backup first, off-site backups, security and uptime checks and small edits, handled remotely with a monthly report.'],
       ['Are you based in Mumbai?', 'I\'m based in Pune and work with Mumbai, Thane and Navi Mumbai businesses remotely. Pune is close enough to meet in person when a project needs it.'],
@@ -461,6 +462,7 @@ const CITIES = [
     areaServed: ['Coimbatore', 'Tiruppur'],
     readingFrom: 'wordpress-website-development',
     faqs: [
+      ['Is Samverse a website design company for Coimbatore businesses?', 'Samverse is a freelance website designer and developer in Pune who designs and builds websites for Coimbatore businesses remotely: custom WordPress designs, Shopify stores and redesigns of existing sites. You see the design on a staging link before launch and deal directly with the person building it.'],
       ['Do you build ecommerce websites for Coimbatore businesses?', 'Yes. Coimbatore brands can sell online on <a href=\"/shopify-developer/\">Shopify</a> or <a href=\"/woocommerce-developer/\">WooCommerce</a>, with UPI, cards, COD, shipping and GST invoices checked with test orders before launch. Samverse handles the project remotely from Pune.'],
       ['Can customers download product datasheets from my website?', 'Yes. Each product page can offer PDF datasheets and manuals, either freely or after a short form, so you know who downloaded them.'],
       ['Can I show a dealer locator on my site?', 'Yes. Dealers can be listed by state and city with contact details and a map, and updated from the WordPress admin.'],
