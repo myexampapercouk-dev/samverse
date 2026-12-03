@@ -7927,6 +7927,8 @@ Additional headers: Reply-To: [your-email]</code></pre>
 <p>It can. Puzzle challenges put some visitors off, strict v3 scores can reject real people, and the script may not load for visitors who decline cookies on some setups. A honeypot, a time check or Cloudflare Turnstile is often enough.</p>
 <h3>My form works, so why is my website not getting enquiries?</h3>
 <p>Then visitors aren't being persuaded, or there aren't enough of the right ones. Check your traffic in Analytics first, then shorten the form, add WhatsApp and phone, show proof and a reply time near it, and put calls to action on every service page.</p>
+<h3>Why is Contact Form 7 not working in WordPress?</h3>
+<p>Most often the form submits but WordPress cannot send the email, so set up SMTP and use a From address on your own domain. If the form spins or shows an error, a caching or JavaScript optimisation plugin, a reCAPTCHA key mismatch or a security rule blocking the REST API is usually the cause.</p>
 `,
   },
   {
@@ -60327,6 +60329,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
 
 <h3>Can two plugins that do the same job conflict?</h3>
 <p>Yes. Two caching plugins, two SEO plugins or two security plugins often fight over the same settings, files or page output. Keep one plugin per job and remove the other properly, including any files or rules it added.</p>
+<h3>Why is a plugin not working in WordPress?</h3>
+<p>Usually it conflicts with another plugin or the theme, needs a newer PHP or WordPress version, is not configured yet, or its output is cached or delayed by a speed plugin. Clear caches, check the plugin's requirements and settings, then test it on a staging copy with other plugins off to find the conflict.</p>
 `,
   },
   {
@@ -72579,6 +72583,8 @@ or a cookie name starts with:
 <p>Yes. Replace the plugin folder with a clean zip of the previous version, or restore from a backup. Check the plugin's changelog first, since some updates also change the database.</p>
 <h3>Should I turn on automatic updates to avoid this?</h3>
 <p>Automatic updates suit minor security releases and simple plugins. For WooCommerce, page builders and major versions, scheduled manual updates with a backup and a quick check afterwards are safer.</p>
+<h3>Why is WordPress automatic update not working?</h3>
+<p>Auto-updates depend on WP-Cron, which only runs when the site gets visits, so low-traffic or heavily cached sites can miss them. They also fail when file permissions block writing, a constant such as AUTOMATIC_UPDATER_DISABLED is set in wp-config.php, or the host manages updates itself. Check Tools, Site Health for update warnings.</p>
 `,
   },
   {
