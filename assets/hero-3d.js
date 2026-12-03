@@ -288,6 +288,13 @@
       lt.addEventListener('pointerleave', function () { lx(0); ly(0); });
     }
 
+    // Recalculate pin/trigger positions whenever the page height changes (images, fonts, lazy content)
+    var lastH = 0, rt;
+    var recalc = function () { var h = document.documentElement.scrollHeight; if (Math.abs(h - lastH) > 2) { lastH = h; clearTimeout(rt); rt = setTimeout(function () { ST.refresh(); }, 150); } };
+    if ('ResizeObserver' in window) new ResizeObserver(recalc).observe(document.querySelector('main') || document.body);
+    window.addEventListener('load', function () { ST.refresh(); });
+    document.querySelectorAll('img').forEach(function (im) { if (!im.complete) im.addEventListener('load', recalc, { once: true }); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ST.refresh(); });
     ST.refresh();
   }
 
@@ -345,7 +352,7 @@
         .to(ps, { y: 0, opacity: 1, duration: 0.9 }, 0.45)
         .to(cards, { y: 0, opacity: 1, rotateX: 0, clipPath: 'inset(0% 0% 0% 0% round 18px)', duration: 1.15, stagger: { each: 0.09, from: 'start' }, clearProps: 'transform,clipPath' }, 0.55);
       // Slow drift of the head while the section passes
-      gsap.to(head, { y: -40, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: 0.7 } });
+      if (!sec.querySelector('#workGrid')) gsap.to(head, { y: -40, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: 0.7 } });
     });
 
     // Project screenshots: mask wipe + settle from zoom, then parallax inside the frame
