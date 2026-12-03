@@ -92,6 +92,7 @@ const CITIES = [
     projects: ['Vansh Group', 'Third Eye Social', 'Dr. Sudhir Arora', 'Dr. Nitish Gupta'],
     areaServed: ['Delhi', 'Gurugram', 'Noida', 'Faridabad', 'Sonipat'],
     faqs: [
+      ['Looking for a Shopify development company for a Delhi NCR business?', 'Samverse builds and customises Shopify stores for Delhi, Gurugram and Noida brands remotely from Pune: store setup, theme customisation, COD and UPI payments, shipping and GST settings, and speed work, with a fixed quote and direct contact with the developer.'],
       ['Have you worked with businesses in Delhi NCR?', 'Yes. Vansh Group, an electronics manufacturer headquartered in Kundli Industrial Area just outside Delhi, and Third Eye Social, whose case studies include an NBFC in Delhi, are both in my portfolio.'],
       ['Are you a website developer based in Delhi?', 'No. Samverse is based in Pune and works with Delhi, Gurugram, Noida and Faridabad businesses remotely over WhatsApp, calls and video. Every Delhi NCR project in my portfolio has run this way.'],
       ['Can you build a product catalogue website for my factory?', 'Yes. Each product or category gets its own page with specifications, photos and an enquiry button, so buyers can send a specific enquiry and Google can index each product.'],
