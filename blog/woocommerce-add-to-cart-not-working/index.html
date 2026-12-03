@@ -143,6 +143,22 @@
             "@type": "Answer",
             "text": "Yes. Page caching on cart and checkout pages and JavaScript delay or combine features are among the most common causes. Exclude WooCommerce pages and scripts from those features."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is WooCommerce AJAX add to cart not working?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AJAX add to cart needs \"Enable AJAX add to cart buttons on archives\" ticked in WooCommerce, Settings, Products, a theme that supports it, and an uncached, unblocked wc-ajax request. Variable products always go to the product page first, because a variation must be chosen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the View cart button not working in WooCommerce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually the Cart page is not set in WooCommerce, Settings, Advanced, the page was deleted or its permalink changed, or the cart page is cached. Re-select the Cart page, save permalinks once and exclude it from caching."
+          }
         }
       ]
     }
@@ -342,6 +358,10 @@
 <p>Products without a price, out-of-stock products with backorders off, and products hidden by catalogue mode plugins do not show the button. Some themes also hide it on shop pages.</p>
 <h3>Can a caching plugin break WooCommerce add to cart?</h3>
 <p>Yes. Page caching on cart and checkout pages and JavaScript delay or combine features are among the most common causes. Exclude WooCommerce pages and scripts from those features.</p>
+<h3>Why is WooCommerce AJAX add to cart not working?</h3>
+<p>AJAX add to cart needs "Enable AJAX add to cart buttons on archives" ticked in WooCommerce, Settings, Products, a theme that supports it, and an uncached, unblocked wc-ajax request. Variable products always go to the product page first, because a variation must be chosen.</p>
+<h3>Why is the View cart button not working in WooCommerce?</h3>
+<p>Usually the Cart page is not set in WooCommerce, Settings, Advanced, the page was deleted or its permalink changed, or the cart page is cached. Re-select the Cart page, save permalinks once and exclude it from caching.</p>
 
           <aside class="inline-cta">
             <strong>Free website review</strong>

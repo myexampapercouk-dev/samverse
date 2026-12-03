@@ -31801,6 +31801,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 <p>Set "Usage limit per user" to 1 in the coupon's usage limits. For extra control, restrict it to allowed emails.</p>
 <h3>Which WooCommerce coupon discount type should I use for a sale?</h3>
 <p>For a store-wide or category sale, a percentage discount is usually simplest. Use a fixed cart discount with a minimum spend if you want to raise order value, and a fixed product discount when the sale is about one product line.</p>
+<h3>Why are WooCommerce coupons not working?</h3>
+<p>Check that coupons are enabled in WooCommerce, Settings, General, then open the coupon and check its expiry date, minimum or maximum spend, product and category restrictions, allowed emails and usage limits. If the code is still rejected, clear the cache and exclude cart and checkout from caching, because a cached cart can show old totals or errors.</p>
 `,
   },
   {
@@ -75954,6 +75956,10 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <p>Products without a price, out-of-stock products with backorders off, and products hidden by catalogue mode plugins do not show the button. Some themes also hide it on shop pages.</p>
 <h3>Can a caching plugin break WooCommerce add to cart?</h3>
 <p>Yes. Page caching on cart and checkout pages and JavaScript delay or combine features are among the most common causes. Exclude WooCommerce pages and scripts from those features.</p>
+<h3>Why is WooCommerce AJAX add to cart not working?</h3>
+<p>AJAX add to cart needs "Enable AJAX add to cart buttons on archives" ticked in WooCommerce, Settings, Products, a theme that supports it, and an uncached, unblocked wc-ajax request. Variable products always go to the product page first, because a variation must be chosen.</p>
+<h3>Why is the View cart button not working in WooCommerce?</h3>
+<p>Usually the Cart page is not set in WooCommerce, Settings, Advanced, the page was deleted or its permalink changed, or the cart page is cached. Re-select the Cart page, save permalinks once and exclude it from caching.</p>
 `,
   },
   {
