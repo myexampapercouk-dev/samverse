@@ -816,3 +816,6 @@ main, footer, section { max-width: 100vw; }
 @keyframes hero3dIn { to { opacity: 1; } }
 .hero-visual.has-3d .orbit, .hero-visual.has-3d .core { display: none; }
 .hero-visual .chip { z-index: 1; }
+.site-3d { position: fixed; inset: 0; width: 100vw !important; height: 100vh !important; z-index: -1; pointer-events: none; opacity: 0; animation: hero3dIn 1.2s ease forwards; }
+.tilt { transform-style: preserve-3d; will-change: transform; }
+.tilt.in, .tilt:not(.reveal) { transition: transform .25s ease-out, box-shadow .25s ease, opacity .8s ease; }

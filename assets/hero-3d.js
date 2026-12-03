@@ -1,8 +1,7 @@
 // Samverse hero 3D: Three.js object + GSAP scroll animation.
 // Loaded after page load so it never delays LCP. Skips reduced-motion and no-WebGL.
 (function () {
-  var host = document.querySelector('.hero-visual');
-  if (!host) return;
+  var host = document.querySelector('.hero-visual') || document.createElement('div');
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   try {
     var t = document.createElement('canvas');
@@ -19,7 +18,7 @@
   var CDN = 'https://cdnjs.cloudflare.com/ajax/libs/';
 
   function start() {
-    load(CDN + 'three.js/r128/three.min.js').then(init3D).then(function () {
+    load(CDN + 'three.js/r128/three.min.js').then(function () { init3D(); initPage3D(); initTilt(); }).then(function () {
       return load(CDN + 'gsap/3.12.5/gsap.min.js');
     }).then(function () {
       return load(CDN + 'gsap/3.12.5/ScrollTrigger.min.js');
@@ -94,6 +93,77 @@
       group.position.x += (mouseX - group.position.x) * 0.05;
       renderer.render(scene, camera);
     })();
+  }
+
+  // ---------- Page-wide 3D layer: shapes spread down the whole page, camera follows scroll ----------
+  function initPage3D() {
+    var THREE = window.THREE; if (!THREE) return;
+    var mobile = window.innerWidth < 760;
+    var r = new THREE.WebGLRenderer({ antialias: !mobile, alpha: true });
+    r.setPixelRatio(mobile ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
+    r.setSize(window.innerWidth, window.innerHeight);
+    r.domElement.className = 'site-3d';
+    document.body.insertBefore(r.domElement, document.body.firstChild);
+    var sc = new THREE.Scene();
+    var cam = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 100);
+    cam.position.z = 12;
+    sc.add(new THREE.AmbientLight(0xffffff, 0.8));
+    var dl = new THREE.DirectionalLight(0xffffff, 0.7); dl.position.set(4, 6, 8); sc.add(dl);
+
+    var geos = [
+      new THREE.IcosahedronGeometry(1, 0), new THREE.OctahedronGeometry(1, 0),
+      new THREE.TorusGeometry(0.8, 0.28, 10, 28), new THREE.TetrahedronGeometry(1, 0),
+      new THREE.TorusKnotGeometry(0.6, 0.2, 60, 8), new THREE.DodecahedronGeometry(0.9, 0)
+    ];
+    var colors = [0x6D4AFF, 0x0E7490, 0x5835E8, 0xA594FF];
+    var SPAN = 60, COUNT = mobile ? 14 : 26, items = [];
+    for (var i = 0; i < COUNT; i++) {
+      var g = geos[i % geos.length], col = colors[i % colors.length];
+      var wire = i % 3 === 0;
+      var m = wire
+        ? new THREE.LineSegments(new THREE.WireframeGeometry(g), new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0.35 }))
+        : new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: col, flatShading: true, roughness: 0.5, transparent: true, opacity: 0.22 }));
+      var side = i % 2 ? 1 : -1;
+      m.position.set(side * (6 + Math.random() * 4), -(i / COUNT) * SPAN + 2, -2 - Math.random() * 5);
+      var s = 0.6 + Math.random() * 0.9; m.scale.set(s, s, s);
+      m.userData = { rx: (Math.random() - 0.5) * 0.6, ry: (Math.random() - 0.5) * 0.6, fy: m.position.y, ph: Math.random() * 6 };
+      sc.add(m); items.push(m);
+    }
+    window.addEventListener('resize', function () {
+      cam.aspect = window.innerWidth / window.innerHeight; cam.updateProjectionMatrix();
+      r.setSize(window.innerWidth, window.innerHeight);
+    });
+    var clk = new THREE.Clock(), tt = 0;
+    (function loop() {
+      requestAnimationFrame(loop);
+      if (document.hidden) return;
+      var dt = clk.getDelta(); tt += dt;
+      var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      var p = window.scrollY / max;
+      cam.position.y += ((-p * (SPAN - 4)) - cam.position.y) * 0.08;
+      cam.position.x += (mouseX * 1.5 - cam.position.x) * 0.04;
+      for (var k = 0; k < items.length; k++) {
+        var it = items[k], u = it.userData;
+        it.rotation.x += u.rx * dt; it.rotation.y += u.ry * dt;
+        it.position.y = u.fy + Math.sin(tt * 0.6 + u.ph) * 0.3;
+      }
+      r.render(sc, cam);
+    })();
+  }
+
+  // ---------- 3D tilt on cards in every section ----------
+  function initTilt() {
+    if (!(window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches)) return;
+    var sel = '.service, .industry, .work-card, .post-card, .review, .step, .about-card, .faq-item, .why-card';
+    document.querySelectorAll(sel).forEach(function (el) {
+      el.classList.add('tilt');
+      el.addEventListener('pointermove', function (e) {
+        var b = el.getBoundingClientRect();
+        var x = (e.clientX - b.left) / b.width - 0.5, y = (e.clientY - b.top) / b.height - 0.5;
+        el.style.transform = 'perspective(900px) rotateX(' + (-y * 7) + 'deg) rotateY(' + (x * 7) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+    });
   }
 
   function initGsap() {
