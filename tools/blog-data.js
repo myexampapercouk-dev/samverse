@@ -38663,6 +38663,14 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
 <p>Rarely on its own, because the cause is usually around Elementor. Diagnose first; reinstalling the same version over itself only helps if its files were damaged.</p>
 <h3>How do I fix Elementor not loading after a WordPress update?</h3>
 <p>Update Elementor, Elementor Pro and any Elementor add-ons together, clear every cache, then test in Safe Mode. If the editor opens there, an add-on or theme is not compatible yet; roll it back on staging until its developer releases a fix.</p>
+<h3>Why is the Edit with Elementor button not working?</h3>
+<p>The button is missing or does nothing when the post type is not enabled for Elementor (Elementor, Settings, Post Types), the page uses a theme template Elementor cannot edit, or a plugin conflict breaks the admin bar. Enable the post type, clear caches and test with other plugins off.</p>
+<h3>Why is the Elementor mobile menu not working?</h3>
+<p>Usually a speed plugin is delaying or combining Elementor's JavaScript, so the menu toggle never runs. Exclude Elementor and jQuery scripts from delay and combine settings, regenerate CSS in Elementor, Tools, then clear all caches.</p>
+<h3>Why is the Elementor publish or update button not working?</h3>
+<p>The save request is being blocked or failing: a security firewall rule, low PHP memory or max_input_vars, or an expired login session are the usual causes. Raise memory to 256M and max_input_vars to 3000 or more, and check the firewall log for blocked admin-ajax requests.</p>
+<h3>Why is Elementor mobile responsive not working?</h3>
+<p>Responsive settings only apply at the breakpoint you edit, so check you edited the mobile view, not desktop. Then regenerate CSS, clear caching and CDN, and make sure no custom CSS overrides the widget with fixed widths.</p>
 `,
   },
   {
