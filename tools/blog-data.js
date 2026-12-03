@@ -76563,6 +76563,12 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <p>A JavaScript error from the theme or an app is stopping the cart. Preview a fresh theme and switch off app embeds one by one to find the conflict.</p>
 <h3>Can I test Shopify checkout without paying?</h3>
 <p>Yes. Use your gateway's test mode or Shopify's test gateway for card flows, and use COD for a full order test. After going live, place one small real payment to confirm the live keys work, then refund it.</p>
+<h3>Why is my Shopify automatic discount not working?</h3>
+<p>Check the discount is active and its start date has passed, that the cart meets the minimum purchase or quantity, and that the products or collections are included. Only some automatic discounts can combine, so check the combination settings, and remember a discount code typed at checkout can replace an automatic one if they cannot combine.</p>
+<h3>Why is the Shopify add to cart button not working?</h3>
+<p>Common causes are a sold-out or unavailable variant, a theme app or custom script throwing a JavaScript error, and an outdated theme customisation. Preview the store with apps disabled in a duplicate theme to find the conflict, and update the theme if it is old.</p>
+<h3>Why are Shopify Payments or PayPal not working at checkout?</h3>
+<p>Check the payment provider shows as active in Settings, Payments with no pending verification, that the currency and country are supported, and that the customer is not using a blocked card. For PayPal, reconnect the account if it shows as not linked.</p>
 `,
   },
   {
