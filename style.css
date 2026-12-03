@@ -829,3 +829,30 @@ main, footer, section { max-width: 100vw; }
 .proc-rail { position: absolute; left: 0; right: 0; top: 1.3rem; height: 2px; background: var(--violet-soft); transform-origin: left; z-index: -1; }
 @media (max-width: 760px) { .proc-rail { display: none; } }
 .marquee-track { will-change: transform; }
+body:not(:has(.hero-visual)) .site-3d { animation-name: site3dSoft; }
+@keyframes site3dSoft { to { opacity: .55; } }
+/* Premium motion extras */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.scroll-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; background: var(--violet); transform: scaleX(0); transform-origin: left; z-index: 1000; pointer-events: none; }
+.cur-dot, .cur-ring { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; border-radius: 50%; opacity: 0; transition: opacity .3s; }
+.cur-on .cur-dot, .cur-on .cur-ring { opacity: 1; }
+.cur-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: var(--violet); }
+.cur-ring { width: 36px; height: 36px; margin: -18px 0 0 -18px; border: 1.5px solid rgba(109,74,255,.5); display: grid; place-items: center; transition: width .35s cubic-bezier(.16,1,.3,1), height .35s cubic-bezier(.16,1,.3,1), margin .35s cubic-bezier(.16,1,.3,1), background .3s, border-color .3s, opacity .3s; }
+.cur-ring.big { width: 56px; height: 56px; margin: -28px 0 0 -28px; background: rgba(109,74,255,.08); border-color: rgba(109,74,255,.25); }
+.cur-ring.label { width: 86px; height: 86px; margin: -43px 0 0 -43px; background: var(--violet); border-color: var(--violet); }
+.cur-ring span { font: 600 .8rem var(--font-head); color: #fff; letter-spacing: .04em; }
+.sweep { position: relative; display: inline-block; }
+.sweep::after { content: ''; position: absolute; left: 0; right: 0; bottom: .02em; height: .12em; background: var(--violet); opacity: .18; border-radius: 4px; transform: scaleX(0); transform-origin: left; animation: sweepLine 1.2s .4s cubic-bezier(.16,1,.3,1) forwards; }
+@keyframes sweepLine { to { transform: scaleX(1); } }
+.hscroll { display: flex !important; flex-wrap: nowrap; gap: 28px; width: max-content; will-change: transform; }
+.hscroll .work-card { width: 440px; flex: 0 0 440px; }
+#work { overflow: hidden; }
+.big-band { overflow: hidden; padding: 40px 0; white-space: nowrap; pointer-events: none; }
+.bb-row { display: inline-flex; gap: 36px; align-items: center; font: 700 clamp(3rem, 8vw, 7.5rem)/1.05 var(--font-head); color: var(--text); letter-spacing: -.02em; }
+.bb-row.r2 { display: flex; margin-top: 6px; }
+.bb-row .o { color: transparent; -webkit-text-stroke: 1.5px var(--violet); }
+.bb-row b { color: var(--violet); font-size: .45em; }
+.sec-num { position: absolute; left: -90px; top: -6px; font: 700 4.5rem/1 var(--font-head); color: transparent; -webkit-text-stroke: 1px rgba(109,74,255,.35); }
+@media (max-width: 1100px) { .sec-num { display: none; } }
+@media (hover: hover) and (pointer: fine) { .cur-on, .cur-on a, .cur-on button { cursor: none; } .cur-on input, .cur-on textarea { cursor: text; } }

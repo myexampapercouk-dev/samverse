@@ -21,7 +21,7 @@
     load(CDN + 'three.js/r128/three.min.js').then(function () { init3D(); initPage3D(); initTilt(); }).then(function () {
       return load(CDN + 'gsap/3.12.5/gsap.min.js');
     }).then(function () {
-      return Promise.all([load(CDN + 'gsap/3.12.5/ScrollTrigger.min.js'), load(CDN + 'gsap/3.12.5/CustomEase.min.js')]);
+      return Promise.all([load(CDN + 'gsap/3.12.5/ScrollTrigger.min.js'), load(CDN + 'gsap/3.12.5/CustomEase.min.js'), load('https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js').catch(function () {})]);
     }).then(initGsap).catch(function () {});
   }
 
@@ -162,6 +162,80 @@
     });
   }
 
+  function initPremium(gsap, ST, OUT, IO) {
+    var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var wide = window.innerWidth >= 1024;
+
+    // 1. Smooth inertial scrolling (Lenis) synced with ScrollTrigger
+    if (window.Lenis) {
+      var lenis = new Lenis({ duration: 1.15, smoothWheel: true, anchors: { offset: -80 } });
+      lenis.on('scroll', ST.update);
+      gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+      gsap.ticker.lagSmoothing(0);
+      window.__lenis = lenis;
+    }
+
+    // 2. Scroll progress bar
+    var bar = document.createElement('div'); bar.className = 'scroll-bar'; document.body.appendChild(bar);
+    gsap.to(bar, { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
+
+    // 3. Custom cursor: dot + ring, grows on links, shows "View" on projects
+    if (fine) {
+      var dot = document.createElement('div'); dot.className = 'cur-dot';
+      var ring = document.createElement('div'); ring.className = 'cur-ring'; ring.innerHTML = '<span></span>';
+      document.body.append(dot, ring);
+      var dx = gsap.quickTo(dot, 'x', { duration: 0.12 }), dy = gsap.quickTo(dot, 'y', { duration: 0.12 });
+      var rx = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3' }), ry = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3' });
+      window.addEventListener('pointermove', function (e) { dx(e.clientX); dy(e.clientY); rx(e.clientX); ry(e.clientY); document.documentElement.classList.add('cur-on'); }, { passive: true });
+      document.addEventListener('pointerover', function (e) {
+        var t = e.target.closest('a, button, .tilt, summary, input, textarea');
+        var label = e.target.closest('.work-card, .post-card') ? (e.target.closest('.work-card') ? 'View' : 'Read') : '';
+        ring.classList.toggle('big', !!t); ring.classList.toggle('label', !!label);
+        ring.firstChild.textContent = label;
+      });
+    }
+
+    // 4. Hero entrance (decorative parts only, text stays visible for SEO/LCP)
+    var hv = document.querySelector('.hero-visual');
+    if (hv && window.scrollY < 50) {
+      gsap.from('.hero-visual .chip', { scale: 0, opacity: 0, duration: 1, stagger: 0.12, ease: 'back.out(2)', delay: 0.2 });
+      gsap.from('.hero-3d', { scale: 0.6, opacity: 0, duration: 1.6, ease: OUT });
+      gsap.from('.hero .stats li', { y: 30, opacity: 0, duration: 1, stagger: 0.1, ease: OUT });
+    }
+    var grad = document.querySelector('.hero h1 .grad, .page-hero h1 span, .hero h1 span');
+    if (grad) grad.classList.add('sweep');
+
+    // 5. Work: pinned horizontal gallery on desktop
+    var wg = document.getElementById('workGrid');
+    if (wg && wide) {
+      var sec = wg.closest('section');
+      wg.classList.add('hscroll');
+      var dist = function () { return wg.scrollWidth - wg.parentElement.clientWidth; };
+      gsap.to(wg, { x: function () { return -dist(); }, ease: 'none', scrollTrigger: { trigger: sec, start: 'top top+=70', end: function () { return '+=' + dist(); }, pin: true, scrub: 0.8, invalidateOnRefresh: true, anticipatePin: 1 } });
+      gsap.utils.toArray('.hscroll .work-card').forEach(function (c) { c.classList.add('in'); gsap.set(c, { opacity: 1, clearProps: 'transform,clipPath' }); });
+    }
+
+    // 6. Big outlined statement band, moves sideways with scroll
+    var anchor = document.getElementById('process') || document.querySelector('main .section:nth-of-type(3)');
+    if (anchor) {
+      var band = document.createElement('div'); band.className = 'big-band'; band.setAttribute('aria-hidden', 'true');
+      band.innerHTML = '<div class="bb-row"><span>WordPress</span><b>✦</b><span class="o">Shopify</span><b>✦</b><span>WooCommerce</span><b>✦</b><span class="o">Speed</span><b>✦</b><span>SEO</span></div>' +
+        '<div class="bb-row r2"><span class="o">Design</span><b>✦</b><span>Develop</span><b>✦</b><span class="o">Launch</span><b>✦</b><span>Grow</span><b>✦</b><span class="o">Samverse</span></div>';
+      anchor.parentNode.insertBefore(band, anchor);
+      gsap.fromTo(band.children[0], { xPercent: 0 }, { xPercent: -30, ease: 'none', scrollTrigger: { trigger: band, start: 'top bottom', end: 'bottom top', scrub: 0.5 } });
+      gsap.fromTo(band.children[1], { xPercent: -30 }, { xPercent: 0, ease: 'none', scrollTrigger: { trigger: band, start: 'top bottom', end: 'bottom top', scrub: 0.5 } });
+    }
+
+    // 7. Section index numbers that slide in at the side
+    gsap.utils.toArray('main .section .section-head').forEach(function (h, i) {
+      var n = document.createElement('span'); n.className = 'sec-num'; n.setAttribute('aria-hidden', 'true');
+      n.textContent = String(i + 1).padStart(2, '0'); h.style.position = 'relative'; h.prepend(n);
+      gsap.from(n, { x: -40, opacity: 0, duration: 1.2, ease: OUT, scrollTrigger: { trigger: h, start: 'top 80%' } });
+    });
+
+    ST.refresh();
+  }
+
   function initGsap() {
     var gsap = window.gsap, ST = window.ScrollTrigger;
     if (!gsap || !ST) return;
@@ -250,6 +324,8 @@
         b.addEventListener('pointerleave', function () { xTo(0); yTo(0); });
       });
     }
+
+    initPremium(gsap, ST, OUT, IO);
 
     // Footer closing stagger
     var foot = document.querySelector('.footer');
