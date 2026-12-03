@@ -233,6 +233,37 @@
       gsap.from(n, { x: -40, opacity: 0, duration: 1.2, ease: OUT, scrollTrigger: { trigger: h, start: 'top 80%' } });
     });
 
+    // 8. Page transition: violet panel wipes up with the logo before leaving for another page
+    var wipe = document.createElement('div'); wipe.className = 'page-wipe'; wipe.innerHTML = '<span>sam<em>verse</em></span>';
+    document.body.appendChild(wipe);
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href]');
+      if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      if (a.target === '_blank' || a.hasAttribute('download')) return;
+      var u = new URL(a.href, location.href);
+      if (u.origin !== location.origin || (u.pathname === location.pathname && u.hash)) return;
+      e.preventDefault();
+      gsap.timeline({ onComplete: function () { location.href = u.href; } })
+        .set(wipe, { display: 'grid' })
+        .fromTo(wipe, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.6, ease: IO })
+        .fromTo(wipe.firstChild, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: OUT }, 0.3);
+    });
+    window.addEventListener('pageshow', function (ev) { if (ev.persisted) gsap.set(wipe, { display: 'none' }); });
+
+    // 9. Eyebrow labels decode letter by letter when their section arrives
+    var CH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    gsap.utils.toArray('main .eyebrow').forEach(function (el) {
+      var final = el.textContent;
+      ST.create({ trigger: el, start: 'top 85%', once: true, onEnter: function () {
+        var o = { p: 0 };
+        gsap.to(o, { p: 1, duration: 1.1, ease: 'none', onUpdate: function () {
+          var n = Math.floor(o.p * final.length), s = final.slice(0, n);
+          for (var i = n; i < final.length; i++) s += final[i] === ' ' ? ' ' : CH[(Math.random() * CH.length) | 0];
+          el.textContent = s;
+        }, onComplete: function () { el.textContent = final; } });
+      } });
+    });
+
     ST.refresh();
   }
 
