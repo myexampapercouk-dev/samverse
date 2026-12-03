@@ -67,6 +67,7 @@ const CITIES = [
     areaServed: ['Mumbai', 'Thane', 'Navi Mumbai'],
     readingFrom: 'shopify-developer',
     faqs: [
+      ['Do you build ecommerce websites for Mumbai businesses?', 'Yes. Samverse builds ecommerce websites on Shopify and WooCommerce for Mumbai brands remotely from Pune, with product catalogues, COD and UPI payments, shipping and GST settings, and fast mobile pages. You get a fixed quote and deal directly with the developer.'],
       ['Is Samverse a website design company for Mumbai businesses?', 'Samverse is a freelance website designer and developer in Pune who designs and builds websites for Mumbai businesses remotely: custom WordPress designs, Shopify stores and redesigns of existing sites. You see the design on a staging link before launch and deal directly with the person building it.'],
       ['Is Samverse a website development company in Mumbai?', 'Samverse is a Pune studio that works with Mumbai, Thane and Navi Mumbai businesses remotely. You get WordPress websites and Shopify or WooCommerce stores with a written scope, a fixed quote and a staging link for review before launch.'],
       ['Do you offer website maintenance services in Mumbai?', 'Yes. Monthly <a href="/wordpress-maintenance/">website maintenance</a> for Mumbai, Thane and Navi Mumbai businesses covers updates with a backup first, off-site backups, security and uptime checks and small edits, handled remotely with a monthly report.'],
@@ -93,6 +94,7 @@ const CITIES = [
     projects: ['Vansh Group', 'Third Eye Social', 'Dr. Sudhir Arora', 'Dr. Nitish Gupta'],
     areaServed: ['Delhi', 'Gurugram', 'Noida', 'Faridabad', 'Sonipat'],
     faqs: [
+      ['Do you build ecommerce websites for Delhi, Gurugram and Noida businesses?', 'Yes. Samverse builds ecommerce websites on Shopify and WooCommerce for Delhi, Gurugram and Noida brands remotely from Pune, with product catalogues, COD and UPI payments, shipping and GST settings, and fast mobile pages. You get a fixed quote and deal directly with the developer.'],
       ['Do you work as a WordPress development company for Noida and Delhi businesses?', 'Yes, remotely from Pune. Samverse builds WordPress websites and WooCommerce stores for Delhi, Noida and Gurugram businesses, with a fixed quote, a staging link to review and direct contact with the developer.'],
       ['Looking for a Shopify development company for a Delhi NCR business?', 'Samverse builds and customises Shopify stores for Delhi, Gurugram and Noida brands remotely from Pune: store setup, theme customisation, COD and UPI payments, shipping and GST settings, and speed work, with a fixed quote and direct contact with the developer.'],
       ['Have you worked with businesses in Delhi NCR?', 'Yes. Vansh Group, an electronics manufacturer headquartered in Kundli Industrial Area just outside Delhi, and Third Eye Social, whose case studies include an NBFC in Delhi, are both in my portfolio.'],
@@ -119,6 +121,7 @@ const CITIES = [
     projects: ['Streak Creative', 'Sahni Power Solutions', 'Third Eye Social', 'Studio Agama Interiors'],
     areaServed: ['Bengaluru'],
     faqs: [
+      ['Do you build ecommerce websites for Bengaluru businesses?', 'Yes. Samverse builds ecommerce websites on Shopify and WooCommerce for Bengaluru brands remotely from Pune, with product catalogues, COD and UPI payments, shipping and GST settings, and fast mobile pages. You get a fixed quote and deal directly with the developer.'],
       ['Looking for a WordPress development company for a Bengaluru business?', 'Samverse is a freelance WordPress developer in Pune who builds WordPress websites for Bengaluru businesses remotely: business sites, WooCommerce stores, redesigns, speed and SEO setup. You get a fixed quote, a staging link to review and direct contact with the developer instead of an account manager.'],
       ['Which Bengaluru projects have you built?', 'Streak Creative, a growth marketing agency with a Bengaluru office; Sahni Power Solutions, a generator rental business serving Bangalore; and Third Eye Social, an AI automation agency whose case studies include a Bangalore hospital.'],
       ['Are you a web developer based in Bangalore?', 'No. Samverse is based in Pune and works with Bengaluru clients remotely, including Streak Creative and Sahni Power Solutions. Calls, WhatsApp and a private staging link replace in-person meetings.'],
@@ -293,6 +296,7 @@ const CITIES = [
     projects: ['Southern Flavours', 'Vansh Group', 'Our Temples', 'Dr. Sudhir Arora'],
     areaServed: ['Kolkata', 'Howrah'],
     faqs: [
+      ['Do you build ecommerce websites for Kolkata businesses?', 'Yes. Samverse builds ecommerce websites on Shopify and WooCommerce for Kolkata brands remotely from Pune, with product catalogues, COD and UPI payments, shipping and GST settings, and fast mobile pages. You get a fixed quote and deal directly with the developer.'],
       ['Do you do ecommerce website development for Kolkata businesses?', 'Yes. Kolkata tea, sweets, handloom and saree brands can sell across India on <a href=\"/shopify-developer/\">Shopify</a> or <a href=\"/woocommerce-developer/\">WooCommerce</a>, with UPI, cards, COD, shipping rules and GST invoices tested before launch. Samverse works from Pune and handles Kolkata projects remotely.'],
       ['Can I sell sweets or perishable food online?', 'Yes, with delivery limited to areas you can reach in time, or by selling only packaged items with a good shelf life for shipping across India. I set up delivery zones and shipping rules to match.'],
       ['Can you redesign an old website without losing Google rankings?', 'Yes. I map old pages to new ones with 301 redirects, keep the content that ranks, and check Search Console after launch.'],
@@ -462,6 +466,7 @@ const CITIES = [
     areaServed: ['Coimbatore', 'Tiruppur'],
     readingFrom: 'wordpress-website-development',
     faqs: [
+      ['Do you build ecommerce websites for Coimbatore businesses?', 'Yes. Samverse builds ecommerce websites on Shopify and WooCommerce for Coimbatore brands remotely from Pune, with product catalogues, COD and UPI payments, shipping and GST settings, and fast mobile pages. You get a fixed quote and deal directly with the developer.'],
       ['Is Samverse a website design company for Coimbatore businesses?', 'Samverse is a freelance website designer and developer in Pune who designs and builds websites for Coimbatore businesses remotely: custom WordPress designs, Shopify stores and redesigns of existing sites. You see the design on a staging link before launch and deal directly with the person building it.'],
       ['Do you build ecommerce websites for Coimbatore businesses?', 'Yes. Coimbatore brands can sell online on <a href=\"/shopify-developer/\">Shopify</a> or <a href=\"/woocommerce-developer/\">WooCommerce</a>, with UPI, cards, COD, shipping and GST invoices checked with test orders before launch. Samverse handles the project remotely from Pune.'],
       ['Can customers download product datasheets from my website?', 'Yes. Each product page can offer PDF datasheets and manuals, either freely or after a short form, so you know who downloaded them.'],

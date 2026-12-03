@@ -742,7 +742,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     slug: 'ecommerce-website-development-pune',
     call: true,
     nav: 'Ecommerce Website Development in Pune',
-    title: 'Ecommerce Development Pune | Website Company | Samverse',
+    title: 'Ecommerce Website Development Company in Pune | Samverse',
     description: 'Ecommerce development in Pune on WooCommerce or Shopify: Razorpay, PhonePe, UPI, COD, GST invoices and shipping set up, with a fixed quote.',
     eyebrow: 'Online stores, built in Pune',
     h1: 'Ecommerce development in Pune: <span class="grad">WooCommerce &amp; Shopify stores</span>',
