@@ -819,3 +819,13 @@ main, footer, section { max-width: 100vw; }
 .site-3d { position: fixed; inset: 0; width: 100vw !important; height: 100vh !important; z-index: -1; pointer-events: none; opacity: 0; animation: hero3dIn 1.2s ease forwards; }
 .tilt { transform-style: preserve-3d; will-change: transform; }
 .tilt.in, .tilt:not(.reveal) { transition: transform .25s ease-out, box-shadow .25s ease, opacity .8s ease; }
+/* Motion layer (GSAP) */
+.motion-on .reveal.in { transition: none; animation: none; }
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.w > span { display: inline-block; will-change: transform; }
+.orn { display: block; width: 64px; height: 2px; margin: 14px auto 16px; background: var(--violet); transform-origin: left center; border-radius: 2px; }
+.mask { overflow: hidden; }
+.process { position: relative; }
+.proc-rail { position: absolute; left: 0; right: 0; top: 1.3rem; height: 2px; background: var(--violet-soft); transform-origin: left; z-index: -1; }
+@media (max-width: 760px) { .proc-rail { display: none; } }
+.marquee-track { will-change: transform; }

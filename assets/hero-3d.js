@@ -21,133 +21,129 @@
     load(CDN + 'three.js/r128/three.min.js').then(function () { init3D(); initPage3D(); initTilt(); }).then(function () {
       return load(CDN + 'gsap/3.12.5/gsap.min.js');
     }).then(function () {
-      return load(CDN + 'gsap/3.12.5/ScrollTrigger.min.js');
+      return Promise.all([load(CDN + 'gsap/3.12.5/ScrollTrigger.min.js'), load(CDN + 'gsap/3.12.5/CustomEase.min.js')]);
     }).then(initGsap).catch(function () {});
   }
 
   var group, renderer, scene, camera, mouseX = 0, mouseY = 0, scrollSpin = { v: 0 };
 
   function init3D() {
-    var THREE = window.THREE; if (!THREE) return;
+    var THREE = window.THREE; if (!THREE || !host.parentNode) return;
     var size = host.clientWidth || 300;
     scene = new THREE.Scene();
-    camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
-    camera.position.z = 7;
+    camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
+    camera.position.z = 8;
     renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(size, size);
-    var c = renderer.domElement;
-    c.className = 'hero-3d';
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    var c = renderer.domElement; c.className = 'hero-3d';
     host.insertBefore(c, host.firstChild);
 
-    group = new THREE.Group();
-    scene.add(group);
+    group = new THREE.Group(); scene.add(group);
 
-    // Faceted violet core
-    var core = new THREE.Mesh(
-      new THREE.IcosahedronGeometry(1.45, 1),
-      new THREE.MeshStandardMaterial({ color: 0x6D4AFF, flatShading: true, roughness: 0.45, metalness: 0.15, transparent: true, opacity: 0.9 })
-    );
-    group.add(core);
-    // Wireframe shell
-    var shell = new THREE.LineSegments(
-      new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(2.1, 1)),
-      new THREE.LineBasicMaterial({ color: 0x0E7490, transparent: true, opacity: 0.35 })
-    );
-    group.add(shell);
-    // Ring of small nodes (sites / stores)
-    var dotMat = new THREE.MeshStandardMaterial({ color: 0x5835E8, roughness: 0.3 });
-    for (var i = 0; i < 10; i++) {
-      var a = (i / 10) * Math.PI * 2;
-      var d = new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 12), dotMat);
-      d.position.set(Math.cos(a) * 2.7, Math.sin(a) * 0.5, Math.sin(a) * 2.7);
-      group.add(d);
+    // Coloured shapes the glass refracts (from the three.js "physical transmission" example idea)
+    var inner = new THREE.Group(); group.add(inner);
+    var cols = [0x6D4AFF, 0x0E7490, 0xA594FF, 0x5835E8, 0x22B8CF];
+    for (var i = 0; i < 9; i++) {
+      var a = i / 9 * Math.PI * 2;
+      var g = i % 2 ? new THREE.TorusGeometry(0.32, 0.12, 16, 40) : new THREE.IcosahedronGeometry(0.34, 0);
+      var m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: cols[i % cols.length], roughness: 0.35, metalness: 0.1, flatShading: !(i % 2) }));
+      m.position.set(Math.cos(a) * 1.55, Math.sin(a * 2) * 0.55, Math.sin(a) * 1.55);
+      m.userData.a = a; inner.add(m);
     }
+    var coreM = new THREE.Mesh(new THREE.IcosahedronGeometry(0.75, 1), new THREE.MeshStandardMaterial({ color: 0x6D4AFF, emissive: 0x2a1580, roughness: 0.3, flatShading: true }));
+    inner.add(coreM);
 
-    scene.add(new THREE.AmbientLight(0xffffff, 0.75));
-    var key = new THREE.DirectionalLight(0xffffff, 0.9); key.position.set(3, 4, 5); scene.add(key);
-    var rim = new THREE.DirectionalLight(0x0E7490, 0.5); rim.position.set(-4, -2, -3); scene.add(rim);
+    // Glass shell
+    var glass = new THREE.Mesh(
+      new THREE.SphereGeometry(2.15, 96, 96),
+      new THREE.MeshPhysicalMaterial({ color: 0xffffff, metalness: 0, roughness: 0.04, transmission: 1, transparent: true, opacity: 1, clearcoat: 1, clearcoatRoughness: 0.05, reflectivity: 0.6 })
+    );
+    group.add(glass);
+    // Thin orbit ring
+    var ring = new THREE.Mesh(new THREE.TorusGeometry(2.75, 0.012, 8, 160), new THREE.MeshBasicMaterial({ color: 0x6D4AFF, transparent: true, opacity: 0.45 }));
+    ring.rotation.x = Math.PI / 2.4; group.add(ring);
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.6));
+    var k = new THREE.DirectionalLight(0xffffff, 1.4); k.position.set(4, 5, 6); scene.add(k);
+    var p1 = new THREE.PointLight(0x8f7bff, 1.6, 20); p1.position.set(-4, -2, 3); scene.add(p1);
+    var p2 = new THREE.PointLight(0x22B8CF, 1.2, 20); p2.position.set(4, -3, -2); scene.add(p2);
 
     host.classList.add('has-3d');
-
     window.addEventListener('pointermove', function (e) {
       mouseX = (e.clientX / window.innerWidth - 0.5) * 0.6;
       mouseY = (e.clientY / window.innerHeight - 0.5) * 0.6;
     }, { passive: true });
-    window.addEventListener('resize', function () {
-      var s = host.clientWidth || 300; renderer.setSize(s, s);
-    });
-
+    window.addEventListener('resize', function () { var s = host.clientWidth || 300; renderer.setSize(s, s); });
     var visible = true;
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(host);
-    }
-    var clock = new THREE.Clock();
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(host);
+    var clock = new THREE.Clock(), t = 0;
     (function tick() {
       requestAnimationFrame(tick);
       if (!visible || document.hidden) return;
-      var dt = clock.getDelta();
-      group.rotation.y += dt * 0.25;
-      shell.rotation.x -= dt * 0.08;
+      var dt = clock.getDelta(); t += dt;
+      inner.rotation.y += dt * 0.35; coreM.rotation.x += dt * 0.3;
+      inner.children.forEach(function (m) { if (m.userData.a !== undefined) { m.rotation.x += dt; m.rotation.y += dt * 0.7; } });
+      ring.rotation.z += dt * 0.15;
       group.rotation.x += ((mouseY + scrollSpin.v) - group.rotation.x) * 0.05;
-      group.position.x += (mouseX - group.position.x) * 0.05;
+      group.rotation.y += (mouseX * 1.2 - group.rotation.y) * 0.05;
+      group.position.y = Math.sin(t * 0.8) * 0.08;
       renderer.render(scene, camera);
     })();
   }
 
-  // ---------- Page-wide 3D layer: shapes spread down the whole page, camera follows scroll ----------
+  // ---------- Page-wide particle wave (three.js "points waves" idea); scroll reshapes it per section ----------
   function initPage3D() {
     var THREE = window.THREE; if (!THREE) return;
     var mobile = window.innerWidth < 760;
-    var r = new THREE.WebGLRenderer({ antialias: !mobile, alpha: true });
+    var r = new THREE.WebGLRenderer({ antialias: false, alpha: true });
     r.setPixelRatio(mobile ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
     r.setSize(window.innerWidth, window.innerHeight);
     r.domElement.className = 'site-3d';
     document.body.insertBefore(r.domElement, document.body.firstChild);
     var sc = new THREE.Scene();
-    var cam = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 100);
-    cam.position.z = 12;
-    sc.add(new THREE.AmbientLight(0xffffff, 0.8));
-    var dl = new THREE.DirectionalLight(0xffffff, 0.7); dl.position.set(4, 6, 8); sc.add(dl);
-
-    var geos = [
-      new THREE.IcosahedronGeometry(1, 0), new THREE.OctahedronGeometry(1, 0),
-      new THREE.TorusGeometry(0.8, 0.28, 10, 28), new THREE.TetrahedronGeometry(1, 0),
-      new THREE.TorusKnotGeometry(0.6, 0.2, 60, 8), new THREE.DodecahedronGeometry(0.9, 0)
-    ];
-    var colors = [0x6D4AFF, 0x0E7490, 0x5835E8, 0xA594FF];
-    var SPAN = 60, COUNT = mobile ? 14 : 26, items = [];
-    for (var i = 0; i < COUNT; i++) {
-      var g = geos[i % geos.length], col = colors[i % colors.length];
-      var wire = i % 3 === 0;
-      var m = wire
-        ? new THREE.LineSegments(new THREE.WireframeGeometry(g), new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0.35 }))
-        : new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: col, flatShading: true, roughness: 0.5, transparent: true, opacity: 0.22 }));
-      var side = i % 2 ? 1 : -1;
-      m.position.set(side * (6 + Math.random() * 4), -(i / COUNT) * SPAN + 2, -2 - Math.random() * 5);
-      var s = 0.6 + Math.random() * 0.9; m.scale.set(s, s, s);
-      m.userData = { rx: (Math.random() - 0.5) * 0.6, ry: (Math.random() - 0.5) * 0.6, fy: m.position.y, ph: Math.random() * 6 };
-      sc.add(m); items.push(m);
+    var cam = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 1, 10000);
+    cam.position.set(0, 420, 1000);
+    var SEP = 100, AX = mobile ? 40 : 60, AY = mobile ? 30 : 45, N = AX * AY;
+    var pos = new Float32Array(N * 3), scl = new Float32Array(N), idx = 0;
+    for (var ix = 0; ix < AX; ix++) for (var iy = 0; iy < AY; iy++) {
+      pos[idx * 3] = ix * SEP - (AX * SEP) / 2; pos[idx * 3 + 1] = 0; pos[idx * 3 + 2] = iy * SEP - (AY * SEP) / 2; scl[idx] = 1; idx++;
     }
-    window.addEventListener('resize', function () {
-      cam.aspect = window.innerWidth / window.innerHeight; cam.updateProjectionMatrix();
-      r.setSize(window.innerWidth, window.innerHeight);
+    var geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('scale', new THREE.BufferAttribute(scl, 1));
+    var mat = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false,
+      uniforms: { color: { value: new THREE.Color(0x6D4AFF) }, color2: { value: new THREE.Color(0x0E7490) } },
+      vertexShader: 'attribute float scale; varying float vX; void main(){ vec4 mv = modelViewMatrix * vec4(position,1.0); vX = position.x; gl_PointSize = scale * (300.0 / -mv.z); gl_Position = projectionMatrix * mv; }',
+      fragmentShader: 'uniform vec3 color; uniform vec3 color2; varying float vX; void main(){ if(length(gl_PointCoord - vec2(0.5)) > 0.475) discard; vec3 c = mix(color, color2, smoothstep(-2500.0, 2500.0, vX)); gl_FragColor = vec4(c, 0.38); }'
     });
-    var clk = new THREE.Clock(), tt = 0;
+    var pts = new THREE.Points(geo, mat); sc.add(pts);
+    window.addEventListener('resize', function () { cam.aspect = window.innerWidth / window.innerHeight; cam.updateProjectionMatrix(); r.setSize(window.innerWidth, window.innerHeight); });
+    var count = 0, sp = 0;
     (function loop() {
       requestAnimationFrame(loop);
       if (document.hidden) return;
-      var dt = clk.getDelta(); tt += dt;
       var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       var p = window.scrollY / max;
-      cam.position.y += ((-p * (SPAN - 4)) - cam.position.y) * 0.08;
-      cam.position.x += (mouseX * 1.5 - cam.position.x) * 0.04;
-      for (var k = 0; k < items.length; k++) {
-        var it = items[k], u = it.userData;
-        it.rotation.x += u.rx * dt; it.rotation.y += u.ry * dt;
-        it.position.y = u.fy + Math.sin(tt * 0.6 + u.ph) * 0.3;
+      sp += (p - sp) * 0.06;
+      // Each part of the page gets a different camera angle and wave height
+      var tx = Math.sin(sp * Math.PI * 2) * 600 + mouseX * 400;
+      var ty = 300 + Math.cos(sp * Math.PI * 3) * 220 - mouseY * 200;
+      cam.position.x += (tx - cam.position.x) * 0.05;
+      cam.position.y += (ty - cam.position.y) * 0.05;
+      cam.lookAt(sc.position);
+      var amp = 50 + sp * 70, a = pts.geometry.attributes.position.array, s = pts.geometry.attributes.scale.array, i = 0, j = 0;
+      for (var x = 0; x < AX; x++) for (var y = 0; y < AY; y++) {
+        a[i + 1] = Math.sin((x + count) * 0.3) * amp + Math.sin((y + count) * 0.5) * amp;
+        s[j] = (Math.sin((x + count) * 0.3) + 1) * 9 + (Math.sin((y + count) * 0.5) + 1) * 9;
+        i += 3; j++;
       }
+      pts.geometry.attributes.position.needsUpdate = true; pts.geometry.attributes.scale.needsUpdate = true;
       r.render(sc, cam);
+      count += 0.06;
     })();
   }
 
@@ -170,13 +166,100 @@
     var gsap = window.gsap, ST = window.ScrollTrigger;
     if (!gsap || !ST) return;
     gsap.registerPlugin(ST);
+    if (window.CustomEase) { gsap.registerPlugin(CustomEase); CustomEase.create('luxOut', '0.16,1,0.3,1'); CustomEase.create('luxIO', '0.77,0,0.18,1'); }
+    var OUT = window.CustomEase ? 'luxOut' : 'expo.out', IO = window.CustomEase ? 'luxIO' : 'power4.inOut';
+    var vh = window.innerHeight;
+    function below(el) { return el.getBoundingClientRect().top > vh * 0.92; }
+    document.documentElement.classList.add('motion-on');
+
+    // Split a heading's plain text into masked words that rise
+    function splitWords(h) {
+      if (h.dataset.split) return h.querySelectorAll('.w > span');
+      h.dataset.split = 1;
+      var nodes = [].slice.call(h.childNodes);
+      h.innerHTML = '';
+      nodes.forEach(function (n) {
+        if (n.nodeType === 3) {
+          n.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { h.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span'); w.className = 'w';
+            var i = document.createElement('span'); i.textContent = part; w.appendChild(i); h.appendChild(w);
+          });
+        } else {
+          var w2 = document.createElement('span'); w2.className = 'w';
+          var i2 = document.createElement('span'); i2.appendChild(n); w2.appendChild(i2); h.appendChild(w2);
+        }
+      });
+      return h.querySelectorAll('.w > span');
+    }
+
+    // Each section: its own timeline (eyebrow, words, line, copy, then cards in sequence)
+    gsap.utils.toArray('main .section').forEach(function (sec) {
+      var head = sec.querySelector('.section-head');
+      if (!head || !below(head)) return;
+      head.classList.add('in');
+      var eb = head.querySelector('.eyebrow'), h2 = head.querySelector('h2'), ps = head.querySelectorAll('p');
+      var line = document.createElement('span'); line.className = 'orn'; if (h2) h2.after(line);
+      var words = h2 ? splitWords(h2) : [];
+      var cards = [].slice.call(sec.querySelectorAll('.reveal')).filter(function (c) { return c !== head && below(c); });
+      cards.forEach(function (c) { c.classList.add('in'); });
+      gsap.set(words, { yPercent: 110 });
+      if (eb) gsap.set(eb, { opacity: 0, letterSpacing: '.6em' });
+      gsap.set(line, { scaleX: 0 });
+      gsap.set(ps, { y: 20, opacity: 0 });
+      gsap.set(cards, { y: 70, opacity: 0, rotateX: 8, transformPerspective: 900, clipPath: 'inset(12% 0% 0% 0% round 18px)' });
+      var tl = gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 72%' }, defaults: { ease: OUT } });
+      if (eb) tl.to(eb, { opacity: 1, letterSpacing: '.18em', duration: 1.2 }, 0);
+      tl.to(words, { yPercent: 0, duration: 1.1, stagger: 0.06 }, 0.1)
+        .to(line, { scaleX: 1, duration: 1.1, ease: IO }, 0.35)
+        .to(ps, { y: 0, opacity: 1, duration: 0.9 }, 0.45)
+        .to(cards, { y: 0, opacity: 1, rotateX: 0, clipPath: 'inset(0% 0% 0% 0% round 18px)', duration: 1.15, stagger: { each: 0.09, from: 'start' }, clearProps: 'transform,clipPath' }, 0.55);
+      // Slow drift of the head while the section passes
+      gsap.to(head, { y: -40, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: 0.7 } });
+    });
+
+    // Project screenshots: mask wipe + settle from zoom, then parallax inside the frame
+    gsap.utils.toArray('.work-card img, .post-card-img img').forEach(function (img) {
+      var frame = img.parentElement; frame.classList.add('mask');
+      gsap.fromTo(img, { scale: 1.18 }, { scale: 1.04, ease: 'none', scrollTrigger: { trigger: frame, start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
+    });
+
+    // Process: big numbers count, a connecting line draws as you scroll
+    var proc = document.querySelector('.process');
+    if (proc) {
+      var rail = document.createElement('span'); rail.className = 'proc-rail'; proc.prepend(rail);
+      gsap.fromTo(rail, { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { trigger: proc, start: 'top 80%', end: 'bottom 55%', scrub: 0.6 } });
+      proc.querySelectorAll('.step').forEach(function (s, i) {
+        gsap.from(s, { textContent: 0, snap: { textContent: 1 }, duration: 1.2, delay: i * 0.12, ease: 'power2.out', scrollTrigger: { trigger: proc, start: 'top 75%' }, onUpdate: function () { s.textContent = String(Math.round(+s.textContent)).padStart(2, '0'); } });
+      });
+    }
+
+    // Marquee leans with scroll speed
+    var mq = document.querySelector('.marquee-track');
+    if (mq) {
+      var skew = gsap.quickTo(mq, 'skewX', { duration: 0.5, ease: 'power3' });
+      ST.create({ onUpdate: function (self) { skew(gsap.utils.clamp(-12, 12, self.getVelocity() / -250)); } });
+    }
+
+    // Magnetic buttons
+    if (matchMedia('(hover: hover)').matches) {
+      document.querySelectorAll('.btn').forEach(function (b) {
+        var xTo = gsap.quickTo(b, 'x', { duration: 0.5, ease: 'power3' }), yTo = gsap.quickTo(b, 'y', { duration: 0.5, ease: 'power3' });
+        b.addEventListener('pointermove', function (e) { var r = b.getBoundingClientRect(); xTo((e.clientX - r.left - r.width / 2) * 0.25); yTo((e.clientY - r.top - r.height / 2) * 0.35); });
+        b.addEventListener('pointerleave', function () { xTo(0); yTo(0); });
+      });
+    }
+
+    // Footer closing stagger
+    var foot = document.querySelector('.footer');
+    if (foot && below(foot)) {
+      var cols = foot.querySelectorAll('.container > *');
+      gsap.from(cols, { y: 40, opacity: 0, duration: 1, stagger: 0.1, ease: OUT, scrollTrigger: { trigger: foot, start: 'top 88%' } });
+    }
     // Tilt the 3D object as the hero scrolls away
     gsap.to(scrollSpin, { v: 1.2, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('.hero-visual', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-    // Stagger section headings and cards in
-    gsap.utils.toArray('.section h2').forEach(function (h) {
-      gsap.from(h, { y: 24, opacity: 0, duration: 0.7, ease: 'power2.out', scrollTrigger: { trigger: h, start: 'top 85%', once: true } });
-    });
   }
 
   function idle() { ('requestIdleCallback' in window) ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 1200); }
