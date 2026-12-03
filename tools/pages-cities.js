@@ -173,7 +173,7 @@ const CITIES = [
     city: 'Ahmedabad',
     slug: 'wordpress-shopify-developer-ahmedabad',
     nav: 'WordPress & Shopify Developer in Ahmedabad',
-    title: 'Website Design Company in Ahmedabad | Samverse',
+    title: 'Website Design & Shopify Development in Ahmedabad | Samverse',
     description: 'Website design company in Ahmedabad for textile, wholesale and D2C brands: WordPress catalogue sites and Shopify stores with COD and bulk enquiries.',
     eyebrow: 'Ahmedabad & Gandhinagar',
     h1: 'Website design company in <span class="grad">Ahmedabad</span>: WordPress & Shopify',
@@ -191,6 +191,7 @@ const CITIES = [
     faqs: [
       ['Can my site show different prices to wholesale buyers?', 'Yes. WooCommerce can show retail prices to the public and hide prices or show trade prices to approved dealers, or you can collect bulk orders as enquiries. Shopify can handle this too with the right setup or apps.'],
       ['Are you a website design company based in Ahmedabad?', 'No. Samverse is a Pune studio that designs and builds WordPress and Shopify websites for Ahmedabad businesses remotely, with the same process and staging previews as local clients.'],
+      ['Looking for a Shopify development company for an Ahmedabad business?', 'Samverse builds and customises Shopify stores for Ahmedabad textile, jewellery and D2C brands remotely from Pune: store setup, theme customisation, COD and UPI payments, shipping and GST settings, and speed work. You deal directly with the developer, with a fixed quote before work starts.'],
       ['Do you work with Gujarat businesses remotely?', 'Yes. Projects run over WhatsApp, phone and video, with a staging link you can check any time.'],
     ],
   },
