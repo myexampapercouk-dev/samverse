@@ -694,7 +694,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
 {"h":"Pune areas I serve","p":["I work with businesses across Pune and Pimpri-Chinchwad, including Hinjewadi, Wakad, Baner, Balewadi, Aundh, Pashan, Kothrud, Karve Nagar, Shivajinagar, Deccan, Camp, Koregaon Park, Kalyani Nagar, Viman Nagar, Kharadi, Wagholi, Hadapsar, Magarpatta, Kondhwa, Undri, Katraj, Bibwewadi, Pimple Saudagar, Ravet, Chakan, Talegaon and Bhosari. Most of the work happens over WhatsApp, calls and video, so location never holds a project up, and the same service is available to clients in Mumbai, <a href=\"/wordpress-shopify-developer-india/\">across India</a> and abroad."]}],
     nav: 'WordPress Developer in Pune',
     title: 'Website Development Company in Pune | WordPress | Samverse',
-    description: 'Web design company in Pune and WordPress developer: business websites and WooCommerce or Shopify stores with Razorpay, COD and GST invoices.',
+    description: 'Website development company in Pune: a freelance WordPress developer for business websites and WooCommerce or Shopify stores with Razorpay, COD and GST.',
     eyebrow: 'Based in Pune',
     h1: 'Website development company in Pune: <span class="grad">your WordPress developer in Pune</span>',
     localBusiness: true,

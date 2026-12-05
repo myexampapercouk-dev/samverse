@@ -58,7 +58,7 @@
 
     // Glass shell
     var glass = new THREE.Mesh(
-      new THREE.SphereGeometry(2.15, 96, 96),
+      new THREE.SphereGeometry(2.15, 64, 64),
       new THREE.MeshPhysicalMaterial({ color: 0xffffff, metalness: 0, roughness: 0.04, transmission: 1, transparent: true, opacity: 1, clearcoat: 1, clearcoatRoughness: 0.05, reflectivity: 0.6 })
     );
     group.add(glass);
@@ -98,7 +98,7 @@
   function initPage3D() {
     var THREE = window.THREE; if (!THREE) return;
     var mobile = window.innerWidth < 760;
-    var r = new THREE.WebGLRenderer({ antialias: false, alpha: true });
+    var r = new THREE.WebGLRenderer({ antialias: false, alpha: true, powerPreference: 'low-power' });
     r.setPixelRatio(mobile ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
     r.setSize(window.innerWidth, window.innerHeight);
     r.domElement.className = 'site-3d';
