@@ -59,8 +59,8 @@ ${tu.need.map(n => `    <li>${esc(n)}</li>`).join('\n')}
           '@type': 'TechArticle', '@id': `${url}#article`, headline: tu.title, description: tu.description,
           datePublished: tu.date, dateModified: tu.updated || tu.date, mainEntityOfPage: url, inLanguage: 'en-IN',
           image: imgs.map(i => SITE + i),
-          author: { '@type': 'Organization', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
-          publisher: { '@type': 'Organization', name: 'Samverse', logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-512.png` } },
+          author: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
+          publisher: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-512.png` } },
         },
         { '@type': 'HowTo', '@id': `${url}#howto`, name: tu.title, description: tu.description, totalTime: undefined, step: steps },
         {

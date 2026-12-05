@@ -286,7 +286,7 @@ ${(Array.isArray(WORK) ? WORK : Object.values(WORK)[0]).map(w => `            <l
       '@type': 'ProfilePage', url, name: 'About Samverse',
       mainEntity: {
         '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', description: 'Freelance WordPress development',
-        url: `${SITE}/`, email: 'mailto:samverse9719@gmail.com', telephone: '+91-7417049145',
+        url: `${SITE}/`, email: 'samverse9719@gmail.com', telephone: '+91-7417049145',
         address: { '@type': 'PostalAddress', addressLocality: 'Pune', addressRegion: 'Maharashtra', addressCountry: 'IN' },
         knowsAbout: ['WordPress', 'Elementor', 'WooCommerce', 'Shopify', 'Website Speed Optimization', 'Search Engine Optimization', 'Responsive Web Design', 'WordPress Security', 'Malware Removal', 'WordPress Maintenance', 'Landing Page Design'],
       },
@@ -408,7 +408,7 @@ ${GLOSSARY.map(([t, d]) => `          <div class="glossary-item" id="${termId(t)
       '@type': 'ContactPage', '@id': `${url}#page`, url, name: 'Contact Samverse',
       mainEntity: {
         '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/`,
-        email: 'mailto:samverse9719@gmail.com', telephone: '+91-7417049145',
+        email: 'samverse9719@gmail.com', telephone: '+91-7417049145',
         address: { '@type': 'PostalAddress', addressLocality: 'Pune', addressRegion: 'Maharashtra', addressCountry: 'IN' },
         areaServed: ['India', 'United Kingdom', 'United States', 'Canada', 'United Arab Emirates', 'Europe'].map(name => ({ '@type': 'Place', name })),
         contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: '+91-7417049145', email: 'samverse9719@gmail.com' },

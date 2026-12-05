@@ -19,7 +19,7 @@ const appSchema = (url, name, description) => ({
   '@type': 'WebApplication', '@id': `${url}#app`, name, url, description,
   applicationCategory: 'DeveloperApplication', operatingSystem: 'Any (runs in the browser)', isAccessibleForFree: true,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
-  publisher: { '@type': 'Organization', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
+  publisher: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
 });
 const howTo = (steps, extra = '') => `
     <section class="section" style="padding-top:0">

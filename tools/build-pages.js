@@ -216,11 +216,11 @@ const render = p => {
       {
         '@type': 'Service', '@id': `${url}#service`, name: plainH1, serviceType: p.nav, description: p.description, url,
         areaServed: p.areaServed ? p.areaServed.map(name => typeof name === 'string' ? { '@type': 'City', name } : name) : 'Worldwide',
-        provider: { '@type': 'Organization', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/`, telephone: '+91-7417049145' },
+        provider: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/`, telephone: '+91-7417049145' },
       },
       ...(p.localBusiness ? [{
         '@type': ['LocalBusiness', 'ProfessionalService'], '@id': `${url}#localbusiness`, name: 'Samverse', url, image: `${SITE}/assets/og-image.png`,
-        telephone: '+91-7417049145', email: 'samverse9719@gmail.com', priceRange: 'Fixed quote',
+        telephone: '+91-7417049145', email: 'samverse9719@gmail.com',
         address: { '@type': 'PostalAddress', addressLocality: 'Pune', addressRegion: 'Maharashtra', addressCountry: 'IN' },
         areaServed: (p.areaServed || ['Pune']).map(name => ({ '@type': 'City', name })), parentOrganization: { '@id': `${SITE}/#organization` },
       }] : []),
@@ -630,8 +630,8 @@ const renderPost = (post, i) => {
         '@type': 'BlogPosting', '@id': `${url}#article`, headline: post.title, description: post.description,
         datePublished: post.date, dateModified: post.updated || post.date, mainEntityOfPage: url,
         image: ogImage(`blog-${post.slug}`), articleSection: post.category, inLanguage: 'en-IN',
-        author: { '@type': 'Organization', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
-        publisher: { '@type': 'Organization', name: 'Samverse', logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-512.png` } },
+        author: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
+        publisher: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-512.png` } },
       },
       {
         '@type': 'BreadcrumbList', itemListElement: [
@@ -840,7 +840,7 @@ const renderBlogIndex = () => {
     '@graph': [
       {
         '@type': 'Blog', name: 'Samverse Blog', url, dateModified: latestDate(LIVE_POSTS),
-        author: { '@type': 'Organization', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
+        author: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
         blogPost: LIVE_POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}/blog/${p.slug}/`, datePublished: p.date })),
       },
       {
@@ -1032,7 +1032,7 @@ const renderWork = (w, i) => {
       {
         '@type': 'CreativeWork', '@id': `${url}#work`, name: `${w.name} website`, description: w.summary, url,
         image: shotFor(w).startsWith('/') ? `${SITE}${shotFor(w)}` : shotFor(w), genre: w.industry, inLanguage: 'en-IN',
-        creator: { '@type': 'Organization', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
+        creator: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
         about: { '@type': 'Organization', name: w.name, url: w.url },
       },
       {
