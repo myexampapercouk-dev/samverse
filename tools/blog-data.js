@@ -316,7 +316,7 @@ module.exports = [
   },
   {
     slug: 'why-is-my-wordpress-site-slow',
-    seoTitle: 'Why Is WordPress So Slow? Causes and Fixes | Samverse',
+    seoTitle: 'Why Is My WordPress Site Slow? Causes and Fixes',
     title: 'Why Is My WordPress Site Slow? Causes and How to Fix It (Front End and Admin)',
     description: 'Slow WordPress site? Find out in 5 minutes whether hosting, caching, images, plugins or scripts are to blame, then fix the front end and admin in order.',
     date: '2026-09-27',
@@ -15000,7 +15000,7 @@ nslookup -type=txt _dmarc.yourdomain.com</code></pre>
   },
   {
     slug: 'faq-page-seo',
-    seoTitle: 'FAQ SEO: How to Write FAQs That Rank | Samverse',
+    seoTitle: 'FAQ SEO: How to Write FAQs That Rank',
     title: 'FAQ SEO: How to Write FAQ Pages and FAQs for SEO on Service, Sales and Local Pages',
     description: 'FAQ pages for SEO: are FAQs good for SEO, one FAQ page or FAQs on each page, how to write an FAQ for a sales page, and what FAQ schema does today.',
     date: '2026-09-27',
