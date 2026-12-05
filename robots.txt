@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
-Disallow: /.netlify/
+Disallow: /contact/?topic=
 
 # AI assistants and answer engines are welcome
 User-agent: GPTBot
