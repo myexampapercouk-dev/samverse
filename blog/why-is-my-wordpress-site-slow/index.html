@@ -247,9 +247,7 @@
               <li>Fix in order of impact, one change at a time, after a backup: server response and caching first, then images, theme and plugins, scripts and fonts, then the database.</li>
             </ul>
           </div>
-<p>Samverse speeds up slow WordPress sites by fixing hosting, caching, images and plugins in that order, and the same approach works for the slow admin dashboard.</p>
-
-<p>A slow WordPress site is almost always caused by slow hosting, a page cache that is missing or not working, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself. Check your server response time first: if every page waits before anything appears, fix the server side (hosting, caching, plugins, database); if the server answers quickly but the page still appears slowly, fix the front end (images, scripts, fonts, CSS).</p>
+<p><strong>A slow WordPress site is almost always caused by slow hosting, a missing or non-working page cache, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself.</strong> To find which, test one page in PageSpeed Insights and check the time to first byte: over about 0.8 seconds points to the server (hosting, caching, plugins, database), and under that the delay is in the front end (images, render-blocking scripts, fonts, CSS, third-party tags). Fix the server side first, then the front end, and re-test after each change. The same approach works for a slow admin dashboard.</p>
 
 <blockquote><strong>Short answer:</strong> If your WordPress site is slow, test the time to first byte in PageSpeed Insights. Over about 0.8 seconds points to hosting, missing page cache or a heavy plugin; under that, the delay is in the front end: large images, render-blocking scripts, web fonts or third-party tags. Fix the server side first, then the front end, and re-test.</blockquote>
 

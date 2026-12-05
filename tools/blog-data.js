@@ -13,9 +13,7 @@ module.exports = [
     category: 'Pricing',
     related: ['wordpress-website-development', 'woocommerce-developer', 'wordpress-maintenance'],
     body: `
-<p>WordPress plans are the paid hosting tiers sold by WordPress.com, but most Indian business websites don't need one: the WordPress.org software is free, and what you actually pay for is a domain, hosting and the build. For most small businesses in India, that means roughly ₹15,000 to ₹40,000 to build a professional WordPress website, plus a few thousand rupees a year for domain and hosting.</p>
-
-<p><strong>WordPress website development cost in India</strong> for a typical small business is ₹15,000 to ₹40,000 for a 5 to 8 page site, ₹5,000 to ₹15,000 for a single landing page and ₹30,000 to ₹90,000+ for a WooCommerce store, with domain and hosting adding roughly ₹3,000 to ₹16,000 a year.</p>
+<p><strong>A WordPress website in India usually costs ₹15,000 to ₹40,000 to build for a small business with 5 to 8 pages.</strong> A single landing page costs about ₹5,000 to ₹15,000, and a WooCommerce store ₹30,000 to ₹90,000 or more. The WordPress.org software is free; the yearly running costs are a domain (about ₹500 to ₹1,200) and hosting (about ₹2,500 to ₹15,000), roughly ₹3,000 to ₹16,000 a year together. WordPress.com plans are a separate, paid hosted service that most Indian business websites don't need.</p>
 
 <blockquote><strong>Short answer:</strong> A WordPress website in India usually costs about ₹15,000 to ₹40,000 to build for a small business, more for catalogues, bookings or WooCommerce stores. WordPress.org itself is free. Yearly running costs are the domain, hosting and optional maintenance, so compare renewal prices, not first-year offers, and ask for a fixed written quote.</blockquote>
 
@@ -324,9 +322,7 @@ module.exports = [
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'wordpress-maintenance', 'elementor-developer'],
     body: `
-<p>Samverse speeds up slow WordPress sites by fixing hosting, caching, images and plugins in that order, and the same approach works for the slow admin dashboard.</p>
-
-<p>A slow WordPress site is almost always caused by slow hosting, a page cache that is missing or not working, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself. Check your server response time first: if every page waits before anything appears, fix the server side (hosting, caching, plugins, database); if the server answers quickly but the page still appears slowly, fix the front end (images, scripts, fonts, CSS).</p>
+<p><strong>A slow WordPress site is almost always caused by slow hosting, a missing or non-working page cache, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself.</strong> To find which, test one page in PageSpeed Insights and check the time to first byte: over about 0.8 seconds points to the server (hosting, caching, plugins, database), and under that the delay is in the front end (images, render-blocking scripts, fonts, CSS, third-party tags). Fix the server side first, then the front end, and re-test after each change. The same approach works for a slow admin dashboard.</p>
 
 <blockquote><strong>Short answer:</strong> If your WordPress site is slow, test the time to first byte in PageSpeed Insights. Over about 0.8 seconds points to hosting, missing page cache or a heavy plugin; under that, the delay is in the front end: large images, render-blocking scripts, web fonts or third-party tags. Fix the server side first, then the front end, and re-test.</blockquote>
 
@@ -50667,8 +50663,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Pricing',
     related: ['woocommerce-developer', 'shopify-developer', 'wordpress-website-development'],
     body: `
-<p><strong>Samverse, a Pune-based web studio, prices ecommerce website development in India by scope:</strong> product count, platform, payments, shipping and integrations decide the cost, so compare fixed quotes against one written feature list.</p>
-<p>The cost of an e-commerce website in India depends mainly on how many products and variations you sell, the platform (WooCommerce or Shopify), and the payment, shipping and integration features you need. Get fixed quotes against the same written feature list, and budget separately for the yearly running costs and per-order charges such as gateway fees, shipping and refused COD parcels.</p>
+<p><strong>Samverse, a Pune-based web studio, prices e-commerce websites in India by scope.</strong> The cost depends mainly on six things: the platform (WooCommerce, Shopify or custom-built), how many products and variations you sell, whether the design is adapted from a theme or built from scratch, payment, cash on delivery and GST invoice needs, shipping rules and delivery areas, and integrations or extra features such as subscriptions or dealer pricing. Get fixed quotes against the same written feature list, and budget separately for yearly running costs and per-order charges such as gateway fees, shipping and refused COD parcels.</p>
 <p>For a regular business site, see <a href="/blog/wordpress-website-cost-india/">how much a WordPress website costs in India</a>.</p>
 
 <p>For a fixed quote on your own store, see my work as a <a href="/woocommerce-developer/">WooCommerce developer in India</a>.</p>
