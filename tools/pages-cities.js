@@ -38,8 +38,8 @@ const cityPage = c => ({
   areaServed: c.areaServed,
   readingFrom: c.readingFrom || 'hire-wordpress-developer',
   stepsTitle: `How to start your ${c.city} website`,
-  steps: startSteps(c.city),
-  faqs: c.faqs.concat(commonFaqs(c.city)),
+  steps: c.steps || startSteps(c.city),
+  faqs: c.skipCommon ? c.faqs : c.faqs.concat(commonFaqs(c.city)),
   call: c.call,
   extra: c.extra,
 });
@@ -262,19 +262,30 @@ const CITIES = [
     eyebrow: 'Agra',
     h1: 'Website development in <span class="grad">Agra</span>: WordPress & Shopify',
     lead: 'I built the websites for Dr. Sunaina Dental Care in Rajpur Chungi and for an interventional pulmonologist at Niramaya Care Center, both in Agra. I build WordPress sites for Agra clinics, hotels and service businesses, and Shopify stores for footwear, leather and food brands.',
-    pains: [
-      ['Clinics and doctors', 'Treatment pages patients understand, doctor credentials, timings and one-tap call, WhatsApp and appointment buttons, as built for two Agra clinics.'],
-      ['Footwear and leather brands', 'Shopify or WooCommerce stores with size variants, COD and shipping across India.'],
-      ['Hotels and travel', 'Websites with rooms, packages and direct enquiries for visitors coming to see the Taj Mahal.'],
-      ['Local search', 'Websites that work with your Google Business Profile for searches like "dentist in Agra".'],
-    ],
     gets: ['Clinic & doctor websites', 'Hospital websites', 'Shopify footwear stores', 'WooCommerce stores', 'Hotel & travel websites', 'Local SEO setup', 'Speed optimization', 'Monthly maintenance'],
     projects: ['Dr. Sunaina Dental Care', 'Dr. Nitish Gupta', 'Dr. Sudhir Arora', 'Southern Flavours'],
     areaServed: ['Agra', 'Mathura', 'Firozabad'],
     readingFrom: 'wordpress-website-development',
+    skipCommon: true,
+    pains: [
+      ['Clinics and doctors', 'Treatment pages patients understand, doctor credentials, timings and one-tap call, WhatsApp and appointment buttons, as built for two Agra clinics.'],
+      ['Footwear and leather makers', 'Agra is one of India\'s main footwear-making centres. Makers selling to retailers and wholesalers need catalogue pages and bulk enquiry forms; direct-to-customer brands need a store with size variants, COD and returns rules.'],
+      ['Hotels, guides and tour operators', 'Taj Mahal visitors, many from abroad, book rooms, drivers and day tours online. Direct enquiry pages with photos, location and WhatsApp reduce reliance on portals, and the October to March season is when they matter most.'],
+      ['Marble inlay and handicrafts', 'Agra marble inlay, leather goods and petha sell as gifts and souvenirs. Product photography, clear shipping and pack information suit a Shopify store.'],
+    ],
+    steps: [
+      ['Tell me about your Agra business', 'Send a WhatsApp note about your clinic, hotel, workshop or brand, and whether customers are local, tourists or wholesale buyers.'],
+      ['Written scope and fixed quote', 'Pages, features and timeline are agreed in writing before work starts.'],
+      ['Check it on your phone', 'The site is built on staging so you can review in Hindi or English from your phone.'],
+      ['Launch under your name', 'Domain, hosting, Google Business Profile links and store logins stay with your business.'],
+    ],
     faqs: [
       ['Which Agra websites have you built?', 'Dr. Sunaina Dental Care & Implant Center in Rajpur Chungi, and the website of an interventional pulmonologist at Niramaya Care Center. Both are in my case studies.'],
       ['Can patients book appointments from my clinic website?', 'Yes. Patients can book through a form, WhatsApp or a call button, and you receive each request straight away. Online payment for consultations can be added if you want it.'],
+      ['Can a footwear manufacturer in Agra sell both wholesale and retail online?', 'Yes. A WooCommerce or Shopify store can serve retail buyers while a separate wholesale enquiry page collects quantities, sizes and GSTIN. Footwear GST rates depend on the price slab, so check invoice setup with your CA.'],
+      ['Can a small hotel near the Taj Mahal get direct bookings?', 'Yes. A fast mobile site with room photos, location, nearby landmarks and WhatsApp enquiry lets travellers contact you directly. Many guests search in English, so English pages come first, with Hindi where useful.'],
+      ['Can I sell petha or handicrafts to customers outside Agra?', 'Yes. Packaged sweets need FSSAI details, shelf-life information and sturdy packaging. Marble and leather items need clear sizes, care notes and breakage or return rules in the shipping policy.'],
+      ['Will the site work in Hindi?', 'Yes. WordPress can carry Hindi pages for local patients and customers, alongside English for tourists and wholesale buyers.'],
     ],
   },
   {
@@ -335,19 +346,30 @@ const CITIES = [
     eyebrow: 'Nagpur & Vidarbha',
     h1: 'Website design in <span class="grad">Nagpur</span>: WordPress & Shopify',
     lead: 'Nagpur sits at the centre of India, with hospitals that draw patients from across Vidarbha, logistics and warehousing firms near MIHAN, manufacturers in Butibori and Hingna, and food brands. I build WordPress websites and Shopify stores for these businesses from Pune, within Maharashtra.',
-    pains: [
-      ['Hospitals and specialists', 'Department and doctor pages, timings and appointment requests that patients from nearby districts can use easily on their phones.'],
-      ['Logistics and warehousing', 'Clear service, location and capacity pages with quote request forms.'],
-      ['Manufacturers', 'Product catalogues with specifications and enquiry buttons for B2B buyers.'],
-      ['Marathi, Hindi and English', 'Separate language pages for the customers you serve.'],
-    ],
     gets: ['Hospital & clinic websites', 'Logistics company websites', 'Manufacturer websites', 'Shopify stores', 'WooCommerce stores', 'Multilingual websites', 'Speed optimization', 'Monthly maintenance'],
     projects: ['Dr. Nitish Gupta', 'Dr. Sunaina Dental Care', 'Vansh Group', 'Sahni Power Solutions'],
     areaServed: ['Nagpur', 'Amravati', 'Wardha'],
-    extra: [{"h":"A Pune web design studio within Maharashtra","p":["Samverse is based in Pune, a few hours from Nagpur, so calls happen in your working hours and a visit is possible when a project needs it. See how sites are planned on <a href=\"/web-design-company-pune/\">web design company in Pune</a>, and for online stores see <a href=\"/ecommerce-website-development-pune/\">ecommerce website development in Pune</a>."]}],
+    skipCommon: true,
+    pains: [
+      ['Hospitals serving Vidarbha', 'Nagpur has many hospitals and specialists, and patients often search from another district before travelling. Department pages with timings, directions and a WhatsApp appointment request suit that journey.'],
+      ['Logistics around MIHAN', 'Nagpur sits at the geographic centre of India, so transport and warehousing firms sell their reach. Route, capacity and service-area pages with a quote form help B2B buyers shortlist you.'],
+      ['Orange and food brands', 'Nagpur oranges carry a Geographical Indication tag. Packaged and processed products suit a Shopify store with weights, FSSAI details and shipping that fits the product.'],
+      ['Marathi, Hindi and English', 'Customers in Nagpur move between Marathi and Hindi, with English for B2B buyers, so key pages can be offered in more than one language.'],
+    ],
+    extra: [{"h":"Working with Nagpur from Pune","p":["Samverse works from Pune and serves Nagpur businesses remotely, which means calls on WhatsApp or video and a private staging link instead of office visits. Nagpur is far from Pune, so nothing in the process depends on being in the same city. For planning notes see <a href=\"/web-design-company-pune/\">web design company in Pune</a>, and for stores see <a href=\"/ecommerce-website-development-pune/\">ecommerce website development in Pune</a>."]}],
+    steps: [
+      ['Share your Nagpur business', 'Send a short WhatsApp note about your hospital, logistics firm, factory or food brand, with your current site if you have one.'],
+      ['Written scope and fixed quote', 'You receive pages, features, timeline and price in writing, with GST shown on the invoice as applicable to your registration.'],
+      ['Review on staging', 'Pages, including Marathi or Hindi versions, are checked on a private link from your phone before anything goes live.'],
+      ['Launch and handover', 'The domain, hosting and logins stay in your business name, and your team gets a short walkthrough.'],
+    ],
     faqs: [
-      ['Do you work with Nagpur businesses?', 'Yes. I\'m based in Pune and work with businesses across Maharashtra and India over WhatsApp, calls and video, with a staging link you can check at any time.'],
-      ['Can patients from nearby towns book appointments on our hospital website?', 'Yes. Each department or doctor page can have its own appointment form or WhatsApp button, and directions and contact details are shown clearly for patients travelling in.'],
+      ['Do you work with Nagpur businesses?', 'Yes. Samverse is based in Pune and works with Nagpur and Vidarbha businesses remotely over WhatsApp, calls and video.'],
+      ['Can patients from other Vidarbha districts book on our hospital website?', 'Yes. Each department or doctor page can have its own appointment form or WhatsApp button, with directions and visiting hours for patients travelling in from towns such as Amravati or Wardha. Treatment text should stay factual and avoid promised outcomes.'],
+      ['What should a logistics or warehousing website in Nagpur show?', 'Service areas, vehicle types or storage capacity, your registered company name and GSTIN, and a quote form that asks for route, load type and volume. Buyers can then compare you without a phone call. Rates can be quoted on request rather than published.'],
+      ['Can my orange or food brand sell outside Maharashtra online?', 'Yes. A Shopify or WooCommerce store can ship packaged products across India with UPI and COD. Fresh fruit needs careful packaging and delivery-time limits, so many brands begin with processed or dry products. Show your FSSAI licence number on the store.'],
+      ['Can the site run in Marathi and Hindi as well as English?', 'Yes. WordPress can hold separate Marathi, Hindi and English pages with their own URLs, so each audience finds its own version in search.'],
+      ['How is a Nagpur website quoted, and who owns it?', 'The quote is based on pages, features and whether you sell online, and arrives in writing before work starts. Domain, hosting, store and payment accounts are opened in your business name, so you keep access whatever happens later.'],
     ],
   },
   {
@@ -408,18 +430,30 @@ const CITIES = [
     eyebrow: 'Kochi & Kerala',
     h1: 'Website developers in <span class="grad">Kochi</span>: WordPress & Shopify',
     lead: 'Kerala businesses sell to travellers and buyers worldwide: homestays and resorts, Ayurveda centres, spice and seafood exporters, and brands shipping across India. I build WordPress websites and Shopify stores that work for both Indian and international visitors.',
-    pains: [
-      ['Homestays and resorts', 'Room pages, galleries and direct booking or enquiry, so you depend less on commission-based portals.'],
-      ['Ayurveda and wellness', 'Treatment and package pages that explain programmes clearly, with enquiries from India and abroad.'],
-      ['Spice and food exporters', 'Product and certification pages for overseas buyers, plus Shopify stores for retail customers.'],
-      ['NRI customers', 'International payments and clear shipping options for Malayali customers abroad.'],
-    ],
     gets: ['Homestay & resort websites', 'Ayurveda centre websites', 'Export catalogue websites', 'Shopify stores', 'WooCommerce stores', 'Multilingual websites', 'Speed optimization', 'Monthly maintenance'],
     projects: ['Southern Flavours', 'Our Temples', 'Studio Agama Interiors', 'Dr. Sunaina Dental Care'],
     areaServed: ['Kochi', 'Thiruvananthapuram', 'Kozhikode'],
+    skipCommon: true,
+    pains: [
+      ['Fort Kochi homestays and stays', 'Room pages, galleries and direct booking or enquiry, so guests can book with you instead of only through commission-based portals.'],
+      ['Ayurveda and wellness', 'Programme pages that explain treatments, duration and what is included, with enquiries from India and abroad. Avoid medical claims you cannot support.'],
+      ['Spice and seafood exporters', 'Kochi is home to the Spices Board of India and MPEDA headquarters, and exporters work from Mattancherry and Willingdon Island. Product, certification and enquiry pages written for overseas buyers fit that trade.'],
+      ['Malayalam and NRI customers', 'Malayalam pages for local customers, English pages with international payment and shipping options for Malayali families abroad.'],
+    ],
+    steps: [
+      ['Tell me who your guests or buyers are', 'Send a WhatsApp note about your stay, clinic, export business or brand, and whether your customers are local, NRI or overseas buyers.'],
+      ['Written scope and fixed quote', 'Pages, languages, payment setup and timeline are listed in writing before work begins.'],
+      ['Review on staging', 'Check English and Malayalam pages, booking or enquiry flow and mobile speed on a private link.'],
+      ['Launch in your name', 'Domain, hosting, store and payment accounts remain registered to your business.'],
+    ],
     faqs: [
       ['Can my resort website take bookings directly?', 'Yes. It can link to a booking engine or take enquiries directly, so guests can book with you and you keep the commission a portal would take.'],
       ['Can my Shopify store sell spices to customers abroad?', 'Yes, where shipping and import rules allow. Shopify can show local currencies and set shipping per country; food items need clear labelling and you should check each destination\'s import requirements.'],
+      ['What do spice or seafood exporters need on a website?', 'Product specifications, certifications you actually hold, packing and port details, and an enquiry form for bulk buyers. Exporters usually need an Import Export Code, and exports are zero-rated under GST (supplied under a LUT or with a refund claim), so confirm invoice details with your CA.'],
+      ['Can the site be in Malayalam and English?', 'Yes. WordPress can run Malayalam and English pages side by side with correct font rendering, so local customers and NRI families each read their own version.'],
+      ['How do NRI customers pay?', 'A payment gateway that accepts international cards lets customers abroad pay in their own currency, and Shopify Markets can show local prices. Check gateway support for each country before launch.'],
+      ['Do Infopark and Kakkanad IT firms need a different kind of site?', 'Yes. Corporate and services sites focus on capabilities, case studies, careers and a clear contact route rather than bookings or stores.'],
+      ['How is a Kochi project quoted, and who owns the site?', 'You receive a written fixed quote first, and everything is registered in your business name. Work is done remotely from Pune.'],
     ],
   },
   {
@@ -431,19 +465,30 @@ const CITIES = [
     eyebrow: 'Nashik',
     h1: 'Website design in <span class="grad">Nashik</span>: WordPress & Shopify',
     lead: 'Nashik is known for its vineyards and wineries, grapes and onion trade, engineering units in Satpur and Ambad, and religious tourism. I\'m based in Pune, a few hours away, and build WordPress websites and Shopify stores for Nashik businesses.',
-    pains: [
-      ['Wineries and agri-tourism', 'Visit, tasting and stay pages with booking enquiries, and age-appropriate presentation of products.'],
-      ['Farm produce brands', 'Shopify or WooCommerce stores for packaged produce, with delivery zones and shipping rules.'],
-      ['Engineering manufacturers', 'Capability and product pages with RFQ forms for OEM buyers.'],
-      ['Close to Pune', 'Near enough to meet in person when a project really needs it.'],
-    ],
     gets: ['Winery & agri-tourism websites', 'Shopify stores', 'WooCommerce stores', 'Manufacturer websites', 'Hotel & stay websites', 'Marathi & English websites', 'Speed optimization', 'Monthly maintenance'],
     projects: ['Vansh Group', 'Southern Flavours', 'Our Temples', 'Dr. Sudhir Arora'],
     areaServed: ['Nashik'],
-    extra: [{"h":"A Pune web design studio within Maharashtra","p":["Samverse is based in Pune, a few hours from Nashik, so calls happen in your working hours and a visit is possible when a project needs it. See how sites are planned on <a href=\"/web-design-company-pune/\">web design company in Pune</a>, and for online stores see <a href=\"/ecommerce-website-development-pune/\">ecommerce website development in Pune</a>."]}],
+    skipCommon: true,
+    pains: [
+      ['Wineries and agri-tourism', 'Visit, tasting, event and stay pages with booking enquiries. Product presentation should respect Maharashtra excise rules and age requirements.'],
+      ['Grape, onion and farm produce', 'Nashik is a major grape and onion district. Packaged produce, raisins and processed foods suit a Shopify or WooCommerce store with delivery zones and packing-based shipping rules.'],
+      ['Engineering and MIDC units', 'Satpur and Ambad units sell to OEMs. Capability and product pages with an RFQ form let buyers shortlist you without a call.'],
+      ['Pilgrim and tourist stays', 'Trimbakeshwar and Panchavati draw large crowds, and Nashik hosts the Simhastha Kumbh Mela, next due in 2027. Hotels and dharamshala-style stays need clear rooms, dates and direct enquiry.'],
+    ],
+    extra: [{"h":"Nashik clients, one Pune studio","p":["Nashik is a few hours from Pune, so a meeting is possible for a bigger project. Day to day, Samverse handles Nashik work remotely over WhatsApp and video, and the staging link lets you check pages from your phone between shifts or vineyard visits."]}],
+    steps: [
+      ['Tell me what you sell or host', 'Send a WhatsApp note about your winery, produce brand, factory or stay, with photos or a current site if you have them.'],
+      ['Scope and fixed quote', 'You get pages, features, timeline and price in writing, before design starts.'],
+      ['Mobile-first review', 'Pages are built on staging and checked on your phone, since most Nashik visitors and buyers will open them there.'],
+      ['Go live in your name', 'Domain, hosting and store logins stay in your business name, with a short training call.'],
+    ],
     faqs: [
       ['Can a winery sell wine online through Shopify?', 'Selling alcohol online in India depends on state excise rules, so most wineries use the website for visits, tastings, events and enquiries rather than direct sales. Merchandise and non-alcoholic products can be sold online normally.'],
-      ['Can you meet us in Nashik?', 'Most projects run on WhatsApp, calls and video, and I\'m based in Pune, so a meeting in Nashik can be arranged when it is needed.'],
+      ['Can you meet us in Nashik?', 'Most projects run on WhatsApp, calls and video, and Samverse is based in Pune, so a meeting in Nashik can be arranged when a project needs it.'],
+      ['Can an onion or grape business sell directly to buyers online?', 'Fresh bulk produce is usually traded through mandis and agents, so the website mainly works for packaged or processed items, direct-to-retailer enquiries and export enquiries. Show FSSAI details and clear pack sizes.'],
+      ['Can a Nashik hotel prepare for Kumbh Mela crowds with its website?', 'The Simhastha Kumbh Mela is expected at Nashik-Trimbakeshwar in 2027. Rooms, rates or enquiry options, location maps and WhatsApp contact can be set up well ahead of the dates, so pilgrims find you directly instead of only through booking portals.'],
+      ['Do engineering units in Satpur or Ambad need more than a brochure site?', 'Usually yes. OEM buyers look for machine lists, tolerances, certifications and a quote form. A structured capability page converts better than a PDF catalogue, and it can also be found through search.'],
+      ['How does pricing and ownership work?', 'You get a written fixed quote before work starts, and the domain, hosting and payment accounts are opened in your business name.'],
     ],
   },
   {
@@ -741,20 +786,23 @@ const guides = {
 `,
   'wordpress-shopify-developer-agra': `
 <h2>Websites for Agra clinics, hotels and brands</h2>
-<p>Agra is where two of my healthcare projects are based, so I know what local patients look for before they book.</p>
+<p>Agra is where two of my healthcare projects are based, so I know what local patients look for before they book. It is also a tourist city and a footwear-making centre, and each audience searches differently.</p>
 <h2>Clinics and doctors in Agra</h2>
 <ul>
 <li><a href="/work/dr-sunaina-dental-care/">Dr. Sunaina Dental Care & Implant Center</a> in Rajpur Chungi: treatments explained in plain language, from cleaning and braces to implants, with booking options.</li>
 <li><a href="/work/dr-nitish-gupta-pulmonologist/">Dr. Nitish Gupta</a>, interventional pulmonologist at Niramaya Care Center: credentials, lung and chest services, diagnostics and appointment booking.</li>
 </ul>
-<p>Both are built to build trust and turn searches like "dentist in Agra" or "chest specialist in Agra" into calls and visits, alongside the clinic's Google Business Profile.</p>
-<h2>Footwear, leather and food brands</h2>
-<p>Agra is a major footwear centre. Shopify or WooCommerce stores with size variants, COD and shipping across India let these brands sell directly.</p>
-<h2>Hotels and travel</h2>
-<p>Hotels and tour operators serving Taj Mahal visitors benefit from direct booking or enquiry pages with clear photos and location details.</p>
+<p>Both are built to turn searches like "dentist in Agra" or "chest specialist in Agra" into calls and visits, alongside the clinic's Google Business Profile.</p>
+<h2>Footwear and leather makers</h2>
+<p>Hing Ki Mandi and the wider Agra footwear cluster supply retailers across India. Makers need a catalogue with sizes and MOQs for wholesale buyers, and direct brands need a store with size variants, COD and a clear returns policy.</p>
+<h2>Hotels, guides and tour operators</h2>
+<p>Visitors to the Taj Mahal, Agra Fort and Fatehpur Sikri often plan from abroad, so English pages, clear photos, location details and WhatsApp enquiry matter most. The main tourist season runs roughly from October to March.</p>
+<h2>Petha, marble inlay and gifts</h2>
+<p>Petha and marble inlay are classic Agra souvenirs. Online sales need FSSAI details and shelf-life information for sweets, and sturdy packaging and return rules for marble and leather.</p>
+<h2>Hindi, GST and payments</h2>
+<p>Hindi pages help local patients and customers, while English serves tourists and wholesale buyers. Retail customers expect UPI and COD, and wholesale buyers expect GSTIN-based invoices.</p>
 <h2>Website development company in Agra: Sanjay Place to Sikandra</h2>
-<p>For a website development company in Agra, the common briefs are clinics and diagnostic centres around Delhi Gate and Kamla Nagar, Sanjay Place offices and traders, hotels and travel firms on Fatehabad Road serving Taj visitors, footwear makers in Hing Ki Mandi and the Sikandra industrial area, and petha and food brands that want to sell beyond the city. I have built two Agra clinic websites, so I know how local patients search before they book.</p>
-<p>Send a note for a fixed quote, or see the <a href="/wordpress-shopify-developer-india/">India page</a>.</p>
+<p>Common briefs come from clinics and diagnostic centres around Delhi Gate and Kamla Nagar, Sanjay Place offices and traders, Fatehabad Road hotels and travel firms, and Sikandra industrial area makers. Work is done remotely from Pune. See the <a href="/wordpress-shopify-developer-india/">India page</a> for the wider service.</p>
 `,
   'wordpress-shopify-developer-kolkata': `
 <h2>Websites for Kolkata businesses</h2>
@@ -797,18 +845,20 @@ const guides = {
 `,
   'wordpress-shopify-developer-nagpur': `
 <h2>Websites for Nagpur and Vidarbha businesses</h2>
-<p>Patients, buyers and partners come to Nagpur from across Vidarbha and central India. A clear website helps them choose you before they travel or call.</p>
+<p>Nagpur is the commercial centre of Vidarbha, and buyers, patients and partners often decide on a business long before they visit. The website is where that decision happens.</p>
 <h2>Hospitals and specialists</h2>
-<p>Department and doctor pages, timings, directions and appointment requests. The <a href="/work/dr-nitish-gupta-pulmonologist/">pulmonologist</a> and <a href="/work/dr-sunaina-dental-care/">dental clinic</a> case studies show how credentials and treatments can be presented so patients trust you.</p>
+<p>Department and doctor pages, timings, directions and appointment requests. The <a href="/work/dr-nitish-gupta-pulmonologist/">pulmonologist</a> and <a href="/work/dr-sunaina-dental-care/">dental clinic</a> case studies show how credentials and treatments can be presented plainly.</p>
 <h2>Logistics and warehousing</h2>
-<p>Services, locations, fleet or capacity and a quote request form. B2B buyers want quick answers and a named contact.</p>
+<p>Nagpur is at the centre of the country, which is why transport and warehousing firms cluster around MIHAN and the Wardha Road. Their sites need service areas, capacity, a named contact and a quote form that captures route and load details.</p>
 <h2>Manufacturers</h2>
-<p>Product pages with specifications and enquiry buttons, like the <a href="/work/vansh-group/">Vansh Group</a> site.</p>
-<p>I'm based in Pune, within Maharashtra, and work with Nagpur businesses remotely. Send a note for a fixed quote, or see the <a href="/wordpress-shopify-developer-india/">India page</a>.</p>
-<h2>Website developer in Nagpur for MIHAN, Butibori and Sitabuldi</h2>
-<p>A website developer in Nagpur gets briefs from logistics and warehousing firms around MIHAN and Wardha Road, manufacturers in Butibori and Hingna MIDC, hospitals and specialists around Dhantoli and Ramdaspeth, and Sitabuldi retailers and orange and food brands selling beyond Vidarbha. Each needs a different site: capacity and quote pages for logistics, product and RFQ pages for factories, doctor and appointment pages for hospitals, and a store for brands.</p>
-<h2>Website development company in Nagpur or one developer?</h2>
-<p>A website development company in Nagpur gives you a local team; a single developer gives you direct contact and usually a lower cost for the same scope. Samverse works with Nagpur businesses remotely from Pune, within Maharashtra, and shares progress on a staging link so you approve each page before launch.</p>
+<p>Butibori and Hingna MIDC units sell to other businesses. Product pages with specifications and enquiry buttons, like the <a href="/work/vansh-group/">Vansh Group</a> site, shorten the path from search to RFQ.</p>
+<h2>Orange and food brands</h2>
+<p>Nagpur oranges have a Geographical Indication tag, and local food brands sell well beyond Vidarbha. A store needs product weights, FSSAI details, delivery-time limits for perishables and UPI plus COD.</p>
+<h2>Language, GST and payments</h2>
+<p>Many Nagpur customers use Marathi and Hindi, so important pages can be offered in both, with English for B2B and out-of-state buyers. B2B customers expect your GSTIN and company details on the site; sales within Maharashtra and sales to other states are taxed differently (CGST and SGST versus IGST), so check invoice setup with your CA.</p>
+<h2>Website developer in Nagpur: where the briefs come from</h2>
+<p>Briefs come from MIHAN and Wardha Road logistics firms, Butibori and Hingna MIDC manufacturers, hospitals and specialists around Dhantoli and Ramdaspeth, and Sitabuldi retailers. Each needs a different site: capacity pages for logistics, specification pages for factories, appointment pages for hospitals, and a store for brands.</p>
+<p>Samverse works with Nagpur businesses remotely from Pune and shares progress on a staging link so you approve every page. Start with a short note, or read the <a href="/wordpress-shopify-developer-india/">India page</a>.</p>
 `,
   'wordpress-shopify-developer-lucknow': `
 <h2>Websites and stores for Lucknow businesses</h2>
@@ -858,33 +908,37 @@ const guides = {
 `,
   'wordpress-shopify-developer-kochi': `
 <h2>Websites for Kochi and Kerala businesses</h2>
-<p>Kerala businesses often serve two audiences at once: local customers and visitors or buyers from abroad, including the large Malayali community overseas.</p>
+<p>Kochi is Kerala's commercial port city, and its businesses often speak to two audiences at once: customers in Kerala and visitors, buyers or relatives abroad, since many Malayali families live overseas.</p>
 <h2>Homestays, resorts and Ayurveda</h2>
-<p>Room or package pages, galleries, location details and direct booking or enquiry. Clear explanations of treatments and programme lengths help international guests decide.</p>
-<h2>Exporters</h2>
-<p>Spice, seafood and coir exporters need product and certification pages written for overseas buyers, with a quick enquiry route.</p>
-<h2>D2C and NRI customers</h2>
-<p>Shopify can show prices in local currencies and set shipping per country, which helps when selling Kerala products to customers abroad.</p>
-<p>See how the <a href="/work/southern-flavours/">Southern Flavours</a> restaurant site in the UK presents South Indian food to an overseas audience. Send a note for a fixed quote, or see the <a href="/wordpress-shopify-developer-india/">India page</a>.</p>
+<p>Fort Kochi and the backwaters bring guests from around the world. Room or package pages, galleries, maps and direct enquiry matter, and Ayurveda centres benefit from clear descriptions of programme length and what is included.</p>
+<h2>Spice, seafood and coir exporters</h2>
+<p>The Spices Board and MPEDA are headquartered in Kochi, and the Mattancherry spice trade is well known. Exporters need product, certification and packing pages written for overseas buyers, with a quick enquiry route.</p>
+<h2>IT and services firms</h2>
+<p>Infopark and Smart City Kochi host many tech and services firms, which need credible corporate sites with case studies, team pages and a clear contact path.</p>
+<h2>Language, GST and payments</h2>
+<p>Malayalam pages suit local customers and English suits NRI and overseas buyers. Domestic orders use UPI, cards and COD; overseas customers need a gateway that accepts international cards. Exports are zero-rated under GST, either under a LUT or with a refund claim, and exporters need an Import Export Code, so confirm the setup with your CA.</p>
+<p>See how the <a href="/work/southern-flavours/">Southern Flavours</a> restaurant site in the UK presents South Indian food to an overseas audience.</p>
 <h2>Website developers in Kochi: what local businesses ask for</h2>
-<p>When businesses look for website developers in Kochi, the briefs usually come from Kakkanad and Infopark IT firms that need corporate sites, Edappally and MG Road retailers that want online stores, Fort Kochi homestays and Ayurveda centres that want direct bookings, and Willingdon Island and Aroor seafood and spice exporters that need product and certification pages for overseas buyers. Samverse is based in Pune and works with Kerala businesses remotely, with a fixed quote first.</p>
-<h2>Website development Kochi: English, Malayalam and NRI audiences</h2>
-<p>Website development in Kochi often means writing for two audiences. Local customers may prefer Malayalam pages, while NRI families and international guests need English pages, prices in their currency and clear shipping or booking terms. WordPress handles separate language pages well, and Shopify Markets can show local currencies for overseas buyers.</p>
+<p>Briefs come from Kakkanad and Infopark IT firms, Edappally and MG Road retailers wanting online stores, Fort Kochi stays and Ayurveda centres wanting direct bookings, and Willingdon Island and Aroor exporters needing overseas-buyer pages.</p>
+<h2>English, Malayalam and NRI audiences</h2>
+<p>WordPress handles separate language pages well, and Shopify Markets can show prices in other currencies. Samverse works with Kerala businesses remotely from Pune, with a written fixed quote first. See the <a href="/wordpress-shopify-developer-india/">India page</a> for the wider service.</p>
 `,
   'wordpress-shopify-developer-nashik': `
 <h2>Websites for Nashik businesses</h2>
-<p>Nashik is close to Pune, and its businesses range from wineries and farm produce brands to engineering units in the MIDC areas and hotels for pilgrims and tourists.</p>
+<p>Nashik combines vineyards, grape and onion farming, MIDC engineering units and pilgrimage tourism in one district, so websites here serve very different buyers.</p>
 <h2>Wineries and agri-tourism</h2>
-<p>Visit and tasting pages, events, stays and booking enquiries. Alcohol sales online depend on state excise rules, so the website usually focuses on visits and enquiries.</p>
-<h2>Farm produce and food brands</h2>
-<p>Packaged produce, raisins and food products can sell through a Shopify or WooCommerce store with delivery zones and shipping rules.</p>
+<p>Visit and tasting pages, events, stays and booking enquiries. Online alcohol sales depend on state excise rules, so the website typically focuses on visits, tastings and enquiries.</p>
+<h2>Produce and food brands</h2>
+<p>Packaged grape products, raisins, spices and processed foods can sell through a Shopify or WooCommerce store with delivery zones. Show FSSAI details and pack sizes clearly, and set shipping by weight and pin code.</p>
 <h2>Engineering units</h2>
-<p>Capability, machinery and product pages with RFQ forms for OEM buyers, like the <a href="/work/vansh-group/">Vansh Group</a> manufacturer site.</p>
-<p>See also the <a href="/wordpress-developer-pune/">Pune page</a>, or send a note for a fixed quote.</p>
-<h2>Website design in Nashik: Satpur, Ambad and College Road</h2>
-<p>Website design in Nashik has to suit very different businesses. Satpur and Ambad MIDC engineering units need clean product and capability pages with RFQ forms; Gangapur Road and Dindori Road wineries need visit, tasting and event pages; College Road and Canada Corner clinics and coaching classes need enquiry-focused service pages; and hotels and travel firms serving Trimbakeshwar and Panchavati visitors need booking pages. The design is kept simple and fast on mobile, with WhatsApp and call buttons on every page.</p>
-<h2>Website design and development for Nashik, close to Pune</h2>
-<p>Nashik is a short trip from Pune, so a larger project can include a meeting, but most run on WhatsApp, calls and staging links. You get a written scope and fixed quote before design starts, and the domain and hosting stay in your name.</p>
+<p>Satpur and Ambad MIDC makers need capability, machinery and product pages with RFQ forms for OEM buyers, like the <a href="/work/vansh-group/">Vansh Group</a> manufacturer site.</p>
+<h2>Pilgrims, tourists and the 2027 Kumbh</h2>
+<p>Trimbakeshwar, Panchavati and the Godavari ghats bring year-round visitors, and the Simhastha Kumbh Mela is expected in 2027. Hotels and stays can prepare direct enquiry pages with maps, room types and WhatsApp contact.</p>
+<h2>Language and payments</h2>
+<p>Most local customers search in Marathi or English; Hindi helps for visitors from other states. UPI, cards and COD cover most buyers, and B2B invoices carry your GSTIN, with CGST and SGST for sales inside Maharashtra and IGST for other states.</p>
+<h2>Website design in Nashik: Satpur, Gangapur Road and College Road</h2>
+<p>Gangapur Road and Dindori Road wineries need visit and event pages, College Road and Canada Corner clinics and coaching classes need enquiry pages, and Satpur or Ambad factories need RFQ pages. Every page keeps WhatsApp and call buttons one tap away on mobile.</p>
+<p>Nashik is a short trip from Pune, so a meeting is possible, though most work runs remotely. See the <a href="/wordpress-developer-pune/">Pune page</a> or send a note for a quote.</p>
 `,
   'wordpress-shopify-developer-coimbatore': `
 <h2>Websites for Coimbatore and Tiruppur</h2>
@@ -920,8 +974,8 @@ const guides = {
 const abroad = require('./pages-abroad');
 
 // Batch 19: glance boxes for every location page, plus an extra section (with service links) where a page had none.
-const glanceFor = who => ({
-  get: 'a WordPress website, WooCommerce store or Shopify store built in your name, with fast mobile pages, enquiry forms and a written scope on a fixed quote.',
+const glanceFor = (who, get) => ({
+  get: get || 'a WordPress website, WooCommerce store or Shopify store built in your name, with fast mobile pages, enquiry forms and a written scope on a fixed quote.',
   who,
 });
 const ex = (h, p) => [{ h, p: [p] }];
@@ -942,21 +996,21 @@ const SUPPLEMENTS = {
     extra: ex('Online stores and catalogues for Surat businesses', `Brands selling across India usually need a store with UPI, cards, COD and shipping rules tested before launch, built on ${L('shopify-developer', 'Shopify')} or ${L('woocommerce-developer', 'WooCommerce')}. Traders who sell by enquiry are better served by a catalogue website.`) },
   'wordpress-shopify-developer-jaipur': { glance: glanceFor('Jaipur hotels, retailers and product brands that want one developer working remotely from Pune.'),
     extra: ex('Hotel websites and online stores for Jaipur', `Hotels and stays need rooms, photos and direct enquiry or booking buttons, and retailers need a store ready for payments and shipping. See ${L('hotel-website-design', 'hotel website design')} and ${L('shopify-developer', 'Shopify store development')}.`) },
-  'wordpress-shopify-developer-agra': { glance: glanceFor('Agra hotels, travel businesses and retailers that want one developer working remotely from Pune.'),
+  'wordpress-shopify-developer-agra': { glance: glanceFor('Agra clinics, footwear and leather makers, hotels and tour operators that want one developer working remotely from Pune.', 'a Hindi and English WordPress site or Shopify store for an Agra clinic, workshop, hotel or brand, with a written scope, a fixed quote and everything registered in your name.'),
     extra: ex('Hotel and travel websites for Agra', `Hotels and tour operators need clear rooms or packages, photos and WhatsApp enquiry buttons that work well on phones. See ${L('hotel-website-design', 'hotel website design')} and ${L('website-for-travel-agencies', 'websites for travel agencies')}.`) },
   'wordpress-shopify-developer-kolkata': { glance: glanceFor('Kolkata clinics, retailers and manufacturers that want one developer working remotely from Pune.'),
     extra: ex('WordPress websites and stores for Kolkata businesses', `Service businesses usually start with ${L('wordpress-website-development', 'WordPress website development')}, and sites that are already live can be kept updated and backed up with ${L('wordpress-maintenance', 'WordPress maintenance')}, all handled remotely from Pune.`) },
   'wordpress-shopify-developer-indore': { glance: glanceFor('Indore manufacturers, coaching institutes and retailers that want one developer working remotely from Pune.'),
     extra: ex('Websites for Indore schools, coaching and businesses', `Coaching institutes and schools need courses, results and admission enquiry forms that are easy to find, and manufacturers need catalogue pages. See ${L('website-for-schools-and-coaching', 'websites for schools and coaching')} and ${L('website-for-manufacturers', 'websites for manufacturers')}.`) },
-  'wordpress-shopify-developer-nagpur': { glance: glanceFor('Nagpur clinics, manufacturers and retailers that want a developer based in Pune, within Maharashtra.') },
+  'wordpress-shopify-developer-nagpur': { glance: glanceFor('Nagpur hospitals, logistics firms, manufacturers and orange or food brands that want a developer working remotely from Pune.', 'a Marathi, Hindi or English WordPress site or Shopify store for a Nagpur or Vidarbha business, with a written scope, a fixed quote and everything registered in your name.') },
   'wordpress-shopify-developer-lucknow': { glance: glanceFor('Lucknow clinics, schools and retailers that want one developer working remotely from Pune.'),
     extra: ex('Clinic and school websites for Lucknow', `Clinics need treatments, timings and call or WhatsApp buttons up front, and schools need admissions and enquiry forms that are easy to use on a phone. See ${L('wordpress-website-for-doctors', 'websites for doctors and clinics')} and ${L('website-for-schools-and-coaching', 'websites for schools and coaching')}.`) },
   'wordpress-shopify-developer-chandigarh': { description: 'Website designing for Chandigarh, Mohali and Panchkula: WordPress and Shopify for consultants, clinics, real estate and D2C brands. Fixed quotes.',
     glance: glanceFor('Chandigarh, Mohali and Panchkula consultants, clinics and brands that want one developer working remotely from Pune.'),
     extra: ex('Consultant and real estate websites for the Tricity', `Consultants need clear services, trust pages and enquiry forms, and property businesses need project pages with photos and lead forms. See ${L('website-for-lawyers-and-consultants', 'websites for lawyers and consultants')} and ${L('real-estate-website-design', 'real estate website design')}.`) },
-  'wordpress-shopify-developer-kochi': { glance: glanceFor('Kochi hotels, clinics and exporters that want one developer working remotely from Pune.'),
+  'wordpress-shopify-developer-kochi': { glance: glanceFor('Kochi homestays, Ayurveda centres, exporters and IT firms that want one developer working remotely from Pune.', 'an English and Malayalam-ready WordPress site or Shopify store for a Kochi or Kerala business, with a written scope, a fixed quote and everything registered in your name.'),
     extra: ex('Hotel and clinic websites for Kochi', `Hotels and stays need rooms, photos and direct enquiry buttons, and clinics need treatments and timings laid out clearly. See ${L('hotel-website-design', 'hotel website design')} and ${L('wordpress-website-for-doctors', 'websites for doctors and clinics')}.`) },
-  'wordpress-shopify-developer-nashik': { glance: glanceFor('Nashik manufacturers, clinics and retailers that want a developer based in Pune, within Maharashtra.') },
+  'wordpress-shopify-developer-nashik': { glance: glanceFor('Nashik wineries, farm produce brands, MIDC manufacturers and hotels that want a developer working from Pune, a few hours away.', 'a WordPress site or Shopify store for a Nashik winery, produce brand, factory or stay, with a written scope, a fixed quote and everything registered in your name.') },
   'wordpress-shopify-developer-coimbatore': { glance: glanceFor('Coimbatore manufacturers, textile businesses and retailers that want one developer working remotely from Pune.'),
     extra: ex('Manufacturer websites and stores for Coimbatore', `Manufacturers usually need a product catalogue with an enquiry on every item, and brands selling direct need a store ready for UPI, COD and shipping. See ${L('website-for-manufacturers', 'websites for manufacturers')} and ${L('woocommerce-developer', 'WooCommerce development')}.`) },
   'wordpress-shopify-developer-ludhiana': { glance: glanceFor('Ludhiana manufacturers, traders and product brands that want one developer working remotely from Pune.'),
