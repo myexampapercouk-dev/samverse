@@ -1,3 +1,5 @@
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js .txt .xml .json
 # samverse.space on Hostinger (Apache/LiteSpeed). Mirrors netlify.toml.
 Options -Indexes
 DirectoryIndex index.html index.php
