@@ -76331,7 +76331,7 @@ fetch('/?wc-ajax=get_refreshed_fragments',{method:'POST'}).then(r=&gt;console.lo
     category: 'Maintenance',
     related: ['elementor-developer', 'wordpress-maintenance', 'wordpress-speed-optimization'],
     body: `
-<p>Elementor mobile view is not working usually because the change was made on the desktop or tablet setting, a cached CSS file is still being served, or the phone is wider than the mobile breakpoint (767px by default) and gets tablet styles. Use <strong>Elementor &gt; Tools &gt; Regenerate Files &amp; Data</strong>, clear every cache, and test on your phone in a private tab.</p>
+<p>Elementor mobile view is not working usually because the change was made on the desktop or tablet setting, a cached CSS file is still being served, or the phone is wider than the mobile breakpoint (767px by default) and gets tablet styles. Regenerate CSS under <strong>Elementor &gt; Tools</strong>, clear every cache and retest.</p>
 <p>If that does not fix it, work through the checks below in order.</p>
 <table><caption>Elementor default breakpoints</caption><thead><tr><th>Device</th><th>Width</th><th>Setting</th></tr></thead><tbody><tr><td>Mobile</td><td>up to 767px</td><td>Site Settings &gt; Layout &gt; Breakpoints</td></tr><tr><td>Tablet</td><td>768px to 1024px</td><td>Same screen</td></tr><tr><td>Desktop</td><td>above 1024px</td><td>Base styles</td></tr></tbody></table>
 <h2>Quick fix: the 5-minute checklist</h2>
@@ -77104,7 +77104,8 @@ fetch('/?wc-ajax=get_refreshed_fragments',{method:'POST'}).then(r=&gt;console.lo
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>If your WordPress featured image is not showing, first check whether one is actually set in the post sidebar, then check your theme's settings, because many themes let you hide featured images on single posts, archives or both. If the image is set and enabled but the space is blank, broken or blurry, the cause is usually missing image sizes, a lazy loading or CDN setting, or a page builder template that doesn't include the featured image.</p>
+<p>If your WordPress featured image is not showing, first check whether one is actually set in the post sidebar, then check your theme's settings, because many themes let you hide featured images on single posts, archives or both.</p>
+<p>If the image is set and enabled but the space is blank, broken or blurry, the cause is usually missing image sizes, a lazy loading or CDN setting, or a page builder template that doesn't include the featured image.</p>
 
 <p>If a custom theme never outputs the image, the template needs this inside the loop:</p>
 <pre><code>&lt;?php if ( has_post_thumbnail() ) { the_post_thumbnail( 'large' ); } ?&gt;</code></pre>
@@ -78275,7 +78276,7 @@ define( 'WP_DEBUG_DISPLAY', false );
     category: 'Guides',
     related: ['wordpress-migration', 'wordpress-website-development', 'wordpress-maintenance'],
     body: `
-<p>To migrate WordPress from localhost to a live server, copy the site's files and database to your hosting, point <code>wp-config.php</code> at the new database, and replace every <code>http://localhost/...</code> address with your real domain using a serialisation-safe search and replace.</p>
+<p>To migrate WordPress from localhost to a live server, copy the site's files and database to your hosting, point <code>wp-config.php</code> at the new database, and replace every <code>http://localhost/...</code> address with your real domain using a serialisation-safe search and replace, then re-save permalinks.</p>
 <p>A migration plugin does all three for most small sites; the manual method suits big sites or plugin upload limits.</p>
 
 <table><caption>Plugin vs manual migration</caption><thead><tr><th></th><th>Migration plugin</th><th>Manual</th></tr></thead><tbody><tr><td>Best for</td><td>Small and medium sites</td><td>Large sites, upload limits</td></tr><tr><td>URL replace</td><td>Automatic</td><td><code>wp search-replace</code></td></tr><tr><td>Skill needed</td><td>Low</td><td>FTP, phpMyAdmin or SSH</td></tr></tbody></table>
