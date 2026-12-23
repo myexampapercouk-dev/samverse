@@ -88,7 +88,7 @@ const PAGES = [
     description: 'WordPress websites for manufacturers and B2B suppliers: product catalogues, RFQ forms and SEO that bring bulk and export enquiries. Shopify for D2C sales.',
     eyebrow: 'For manufacturers, industrial & B2B',
     h1: 'Website design for manufacturers that <span class="grad">brings in B2B enquiries</span>',
-    lead: 'Buyers and procurement teams check your website before they call. I build clear, professional websites for manufacturers and industrial suppliers that show your products and capability, and turn visits into RFQs.',
+    lead: 'Buyers and procurement teams check your website before they call. I build clear, professional websites for manufacturers and industrial suppliers that show your products and capability, and turn visits into RFQs. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need a website for my manufacturing / B2B company.',
     painTitle: 'What your B2B website should do',
     pains: [
@@ -246,7 +246,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'WordPress websites for real estate builders, developers and property agents, with project pages, property listings, floor plans and lead capture forms.',
     eyebrow: 'For builders, developers & property agents',
     h1: "Real estate website development that <span class=\"grad\">generates site visits</span>",
-    lead: 'Property buyers research online long before they call. I build professional real estate websites that showcase your projects, build credibility and capture enquiries from serious buyers.',
+    lead: 'Property buyers research online long before they call. I build professional real estate websites that showcase your projects, build credibility and capture enquiries from serious buyers. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need a real estate website.',
     painTitle: 'What a real estate website needs to do',
     pains: [
@@ -281,7 +281,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'School website design for schools, colleges, coaching centres and tutors, with admissions enquiries, courses, results, galleries and notice boards.',
     eyebrow: 'For schools, colleges & coaching institutes',
     h1: "School website design that <span class=\"grad\">boosts admissions</span>",
-    lead: 'Parents and students compare institutes online before they enquire. I build clear, trustworthy education websites that highlight your results, faculty and courses, and make admission enquiries easy.',
+    lead: 'Parents and students compare institutes online before they enquire. I build clear, trustworthy education websites that highlight your results, faculty and courses, and make admission enquiries easy. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need a website for my school / coaching institute.',
     painTitle: 'What your institute website should do',
     pains: [
@@ -318,7 +318,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'WordPress websites for temples, religious trusts and NGOs, with online donations, event calendars, galleries and information for devotees and supporters.',
     eyebrow: 'For temples, trusts & NGOs',
     h1: "NGO website design for temples, trusts &amp; NGOs that <span class=\"grad\">connects your community</span>",
-    lead: 'Devotees, volunteers and donors look for you online. I build respectful, easy-to-use websites for temples, trusts and NGOs that share your story, events and causes, and make donating simple.',
+    lead: 'Devotees, volunteers and donors look for you online. I build respectful, easy-to-use websites for temples, trusts and NGOs that share your story, events and causes, and make donating simple. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need a website for our temple / trust / NGO.',
     painTitle: 'What your website can do for you',
     pains: [
@@ -388,7 +388,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'Professional WordPress websites for lawyers, law firms, chartered accountants and consultants that build credibility and bring in client consultations.',
     eyebrow: 'For lawyers, CAs & consultants',
     h1: "Lawyer website design for law firms, CAs &amp; consultants that <span class=\"grad\">earn client trust</span>",
-    lead: 'Clients choose professionals they trust. I build clean, credible websites for lawyers, chartered accountants and consultants that present your expertise clearly and turn visitors into consultation requests.',
+    lead: 'Clients choose professionals they trust. I build clean, credible websites for lawyers, chartered accountants and consultants that present your expertise clearly and turn visitors into consultation requests. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need a website for my practice / firm.',
     painTitle: 'What your professional website should do',
     pains: [
@@ -452,7 +452,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'WordPress websites for solar installers, power solution providers and electrical companies: product and service pages, project galleries and quote forms.',
     eyebrow: 'For solar, power & electrical businesses',
     h1: 'Website design for solar &amp; power companies that <span class="grad">brings enquiries</span>',
-    lead: 'Homeowners and businesses compare solar and power companies online before asking for a quote. I build professional websites that explain your solutions, show completed projects and turn visitors into quote requests.',
+    lead: 'Homeowners and businesses compare solar and power companies online before asking for a quote. I build professional websites that explain your solutions, show completed projects and turn visitors into quote requests. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need a website for my solar / power company.',
     painTitle: 'What your website should do',
     pains: [
@@ -979,7 +979,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     description: 'Hire an Elementor developer in India for Elementor Pro pages, Theme Builder templates, WooCommerce layouts, slow or broken site fixes and white-label work.',
     eyebrow: 'Elementor development',
     h1: 'Hire an <span class="grad">Elementor developer</span>',
-    lead: 'Need an Elementor developer? I build and fix Elementor and Elementor Pro sites: pages matched to your design, Theme Builder templates and WooCommerce layouts that stay fast and easy for you to edit.',
+    lead: 'Need an Elementor developer? I build and fix Elementor and Elementor Pro sites: pages matched to your design, Theme Builder templates and WooCommerce layouts that stay fast and easy for you to edit. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need help with an Elementor website.',
     glance: { get: 'Elementor pages and Theme Builder templates built from your design, or an existing Elementor site fixed and sped up, with global styles so you can edit it safely.', who: 'businesses with an Elementor site to build, fix or speed up, and agencies that need Elementor builds under their own brand.' },
     stepsTitle: 'How an Elementor project works',
@@ -1079,7 +1079,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     description: 'Technical and on-page WordPress SEO: site structure, meta tags, schema, sitemaps, speed and Search Console setup so Google can find and rank your pages.',
     eyebrow: 'WordPress SEO',
     h1: 'WordPress SEO services to get your site <span class="grad">ready to rank</span>',
-    lead: 'Great content won\'t rank if Google can\'t understand your site. I fix the technical and on-page SEO of WordPress websites, from structure and meta tags to schema, speed and Search Console.',
+    lead: 'Great content won\'t rank if Google can\'t understand your site. I fix the technical and on-page SEO of WordPress websites, from structure and meta tags to schema, speed and Search Console. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need SEO help for my WordPress site.',
     painTitle: 'What WordPress SEO fixes',
     pains: [
@@ -1152,6 +1152,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'WordPress to Shopify migration <span class="grad">without losing sales or rankings</span>',
     lead: 'Moving a WooCommerce or WordPress store to Shopify means more than copying products. Customers, URLs, redirects, payments and SEO all need to come across, so the store keeps selling and keeps its Google traffic after the switch.',
     wa: 'Hi, I want to move my WordPress / WooCommerce store to Shopify.',
+    stepsTitle: "How the WordPress to Shopify migration runs",
+    steps: [["Audit the current store","List products, variants, customers, orders, pages and every URL that gets Google traffic."],["Set up Shopify on a test copy","Import products, customers and content into Shopify, set up the theme, payments and shipping."],["Map redirects and check SEO","Point every old URL to its new Shopify URL and carry over titles, descriptions and images."],["Launch and monitor","Switch the domain, test checkout and watch Search Console for errors after the move."]],
     painTitle: 'What a migration has to get right',
     pains: [
       ['Products and variants', 'Products, variants, images, prices and stock are exported, cleaned and imported, then checked against the old store.'],
@@ -1185,6 +1187,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'Shopify to WooCommerce migration <span class="grad">without losing sales or rankings</span>',
     lead: 'When you move your store from Shopify to WooCommerce, you get full control of your store and no monthly platform fee, but products, customers, URLs and payments all need to come across properly so the store keeps selling and keeps its Google traffic.',
     wa: 'Hi, I want to move my Shopify store to WooCommerce.',
+    stepsTitle: "How the Shopify to WooCommerce migration runs",
+    steps: [["Export and audit","Export products, variants, customers and orders from Shopify and list the URLs that rank."],["Build WooCommerce on staging","Import the data, set up the theme, payment gateway and shipping rules on a staging site."],["Redirect old URLs","Map Shopify's /products/ and /collections/ URLs to the new WooCommerce URLs with 301 redirects."],["Go live and check","Move the domain, test orders end to end and monitor Search Console after launch."]],
     painTitle: 'What a migration has to get right',
     pains: [
       ['Products and variants', 'Products, variants, images, prices, stock and collections are exported from Shopify, cleaned and imported into WooCommerce, then checked against the old store.'],
@@ -1216,7 +1220,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     description: 'Move your WordPress site to new hosting or a new domain with zero downtime and no lost SEO. Also Wix, HTML and other platforms migrated to WordPress.',
     eyebrow: 'Website migration & hosting',
     h1: 'WordPress migration &amp; hosting setup <span class="grad">without the headache</span>',
-    lead: 'Changing hosts, domains or platforms can break websites and lose rankings. I migrate WordPress sites safely, and move sites from Wix, HTML and other platforms onto WordPress, with zero downtime and SEO preserved.',
+    lead: 'Changing hosts, domains or platforms can break websites and lose rankings. I migrate WordPress sites safely, and move sites from Wix, HTML and other platforms onto WordPress, with zero downtime and SEO preserved. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
     wa: 'Hi, I need to migrate my website.',
     painTitle: 'Migrations I handle',
     pains: [
@@ -1251,6 +1255,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'Interior designer website design that <span class="grad">shows your projects</span> and wins briefs',
     lead: 'Clients choose an interior designer by looking at finished spaces. I build portfolio-first WordPress websites where each project tells its story, images load fast on phones, and enquiries arrive with the scope and city already filled in.',
     wa: 'Hi, I need a website for my interior design / architecture studio.',
+    stepsTitle: "How your studio website gets built",
+    steps: [["Pick the projects","Choose the finished projects to show and gather photos, scope and location for each."],["Plan the pages","Set up services, a project page for each case and an enquiry form asking scope and city."],["Design and build","Build a fast, portfolio-first WordPress site with images compressed for phones."],["Launch with local SEO","Go live with Search Console, a sitemap and your Google Business Profile linked."]],
     painTitle: 'What an interior design website should do',
     pains: [
       ['Let the work sell', 'Project pages with large, sharp photos, the brief, the space type and the city, not a single crowded gallery.'],
@@ -1283,6 +1289,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'Travel website design that <span class="grad">turns browsers into bookings</span>',
     lead: 'Travellers compare packages, check itineraries and ask questions on WhatsApp before they book. I build fast travel and tour websites with clear package pages, day-by-day itineraries and enquiry and booking buttons on every screen.',
     wa: 'Hi, I need a website for my travel agency / tours.',
+    stepsTitle: "How your travel website gets built",
+    steps: [["List your packages","Share the packages, itineraries, prices and photos you want online."],["Structure the pages","Each package gets its own page with a day-by-day itinerary and inclusions."],["Build with enquiry buttons","WhatsApp, call and enquiry buttons on every package so travellers can ask before booking."],["Launch and get found","Go live with SEO basics, a sitemap and Search Console set up."]],
     painTitle: 'What a travel website should do',
     pains: [
       ['Show packages clearly', 'Package pages with duration, inclusions, exclusions, day-by-day itinerary, photos and dates, so travellers do not need to ask the basics.'],
@@ -1316,6 +1324,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'Salon website design that <span class="grad">fills your appointment book</span>',
     lead: 'People search "salon near me", check the services and photos, then call or message. I build fast salon and spa websites with a clear service menu, booking by WhatsApp or an online calendar, and local SEO so nearby customers find you.',
     wa: 'Hi, I need a website for my salon / spa.',
+    stepsTitle: "How your salon website gets built",
+    steps: [["Share your service menu","Send the services, prices, timings and salon photos."],["Plan booking","Choose WhatsApp booking or an online calendar for appointments."],["Design and build","A fast, mobile-first site with the service menu and booking button on every page."],["Launch with local SEO","Go live with your Google Business Profile linked so nearby customers find you."]],
     painTitle: 'What a salon website should do',
     pains: [
       ['Answer "what do you offer?"', 'A service menu with durations and, if you choose, your own prices, grouped into hair, skin, nails, spa and bridal.'],
@@ -1347,6 +1357,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'Gym website design that <span class="grad">turns visitors into trial sign-ups</span>',
     lead: 'Before joining, people want to see the space, the timings, the trainers and the plans. I build gym and studio websites with a live timetable, clear membership options and a trial pass form that lands in your WhatsApp.',
     wa: 'Hi, I need a website for my gym / fitness studio.',
+    stepsTitle: "How your gym website gets built",
+    steps: [["Gather the details","Share timings, trainers, membership plans and photos of the space."],["Plan the pages","Timetable, plans, trainer profiles and a trial pass form."],["Design and build","A fast, mobile-first site with the trial form sending enquiries to WhatsApp."],["Launch with local SEO","Go live with Search Console and your Google Business Profile linked."]],
     painTitle: 'What a gym website should do',
     pains: [
       ['Make timings clear', 'A class timetable and opening hours your staff can update, readable on any phone.'],
@@ -1380,6 +1392,8 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     h1: 'Jewellery website design that <span class="grad">builds trust and sells</span>',
     lead: 'Jewellery buyers need close-up photos, clear purity and weight details and a reason to trust you before they visit or pay. I build catalogue websites and online stores for jewellers on WooCommerce or Shopify, with store visit booking and secure UPI payments.',
     wa: 'Hi, I need a website / online store for my jewellery business.',
+    stepsTitle: "How your jewellery website gets built",
+    steps: [["Choose catalogue or store","Decide between a catalogue with store-visit booking or a full online store on WooCommerce or Shopify."],["Prepare products","Collect close-up photos, purity, weight and pricing details for each piece."],["Build and set up payments","Build the site with product pages, store visit booking and secure UPI payments."],["Launch and test","Test enquiries and payments on phones, then go live with SEO basics set up."]],
     painTitle: 'What a jewellery website should do',
     pains: [
       ['Show each piece properly', 'Zoomable product photos, and weight, purity, stone and hallmark details on every product.'],

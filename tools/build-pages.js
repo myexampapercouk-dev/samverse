@@ -1095,6 +1095,13 @@ ${JSON.stringify(schema, null, 2)}
     <section class="section">
       <div class="container cs-grid">
         <div class="cs-main">
+${(() => { const sec = h => ((w.sections || []).find(x => x.h === h) || { p: [''] }).p[0]; const first = t => (t.match(/^.*?[.!?](?=\s|$)/) || [t])[0]; const svc = bySlug[(w.related || [])[0]];
+  return `          <div class="cs-summary tut-need">
+            <p><strong>The problem:</strong> ${esc(first(sec('The problem')))}</p>
+            <p><strong>What was built:</strong> ${esc(w.built.slice(0, 3).join('; '))}.</p>
+            <p><strong>What changed:</strong> ${esc(first(sec('The result')))}</p>
+            <p>${svc ? `<a href="/${svc.slug}/" class="link-inline">See ${esc(svc.nav)} →</a> ` : ''}<a href="#contact" class="link-inline">Get a free quote for a similar site</a></p>
+          </div>`; })()}
           <h2>About the client</h2>
           <p>${esc(w.client)}</p>
           <h2>What the website needed to do</h2>
