@@ -3800,7 +3800,7 @@ Facts to check:    Warranty terms, service areas</code></pre>
     category: 'Industries',
     related: ['hotel-website-design', 'wordpress-seo-services', 'website-redesign'],
     body: `
-<p>Direct bookings come from guests who already like your property and are deciding where to pay. Many of them found you on an OTA or Google Maps, then searched your name to check you out, so your website has to beat the OTA listing on the things that matter at that moment: real photos, clear room details, trustworthy policies, a quick way to check availability and a reason to book with you. The aim is not to leave the OTAs, which still bring guests who have never heard of you, but to win more of the guests who are already looking for you.</p>
+<p>Direct bookings come from guests who already like your property and are deciding where to pay. To win them, your website has to beat the OTA listing with real photos, clear room details, trustworthy policies, a quick availability check and a reason to book direct. Keep the OTAs for new guests; use the website to capture the ones already searching your name.</p>
 <p>That is the job of a <a href="/hotel-website-design/">hotel website</a>: room pages, a booking enquiry form, WhatsApp booking or a booking engine, galleries, policies, a nearby attractions guide, guest reviews and travel SEO. This guide covers the direct booking side: where guests drift back to the OTA, and what to change so they don't.</p>
 
 <h2>Why guests go back to the OTA, and what to fix</h2>
@@ -4452,7 +4452,7 @@ Facts to check:    Warranty terms, service areas</code></pre>
     category: 'Industries',
     related: ['website-for-schools-and-coaching', 'wordpress-seo-services', 'website-redesign'],
     body: `
-<p>Parents looking at a school or coaching institute website want quick, checkable answers to a short list of questions: what results do students really get, who will teach my child, what does it cost in total, is it safe, do the timings and location work for us, and can we see a class or the campus before deciding? Students, especially for coaching, add their own: batch size, doubt sessions, tests and study material. A website that answers all of these clearly, and makes the next step easy, gets the enquiry while others are still being compared.</p>
+<p>Parents looking at a school or coaching institute website want quick, checkable answers to a short list of questions: what results do students really get, who will teach my child, what does it cost in total, is it safe, do the timings and location work for us, and can we see a class or the campus before deciding? A website that answers these clearly, and makes the next step easy, gets the enquiry while others are still being compared.</p>
 <p>That is how I approach <a href="/website-for-schools-and-coaching/">websites for schools and coaching institutes</a>: course and batch pages, an admission enquiry form, results and toppers, faculty profiles, a notice board and events, galleries, a downloadable prospectus and local SEO. This guide looks at the site from the family's side: what they check, what reassures them and what makes them close the tab.</p>
 
 <h2>How families compare institutes</h2>
@@ -4856,7 +4856,7 @@ Facts to check:    Warranty terms, service areas</code></pre>
     category: 'Agencies',
     related: ['figma-to-wordpress', 'elementor-developer', 'wordpress-developer-for-agencies'],
     body: `
-<p>To prepare a Figma file for a WordPress build, name your colour, type and spacing styles (or variables) by role, use auto layout on every section, card and button, and turn repeated elements into components with all their states. Design desktop and mobile frames for the homepage and each unique template, note your content width and how layouts should stack, export icons as SVG with photos at full resolution, confirm the fonts have a web licence, use real content, and document interactions. Then share a page and template list so the developer quotes and builds exactly what you designed.</p>
+<p>To prepare a Figma file for a WordPress build, name your colour, type and spacing styles (or variables) by role, use auto layout on every section, card and button, and turn repeated elements into components with all their states. Design desktop and mobile frames for each unique template, export icons as SVG, confirm web font licences, and share a page and template list so the developer quotes and builds exactly what you designed.</p>
 <p>A tidy file is the biggest factor in how close the live site gets to your design and how many revision rounds it takes. It is also what I review first when a designer or agency sends a file for <a href="/figma-to-wordpress/">Figma to WordPress conversion</a>: questions and gaps go back in one list before anything is quoted. This guide is the designer's side of that handover. For how the build itself can be done, see <a href="/blog/figma-to-wordpress-approaches/">Elementor, block theme or custom theme</a>.</p>
 
 <h2>Why file preparation matters</h2>
@@ -6175,7 +6175,7 @@ example.com.        TXT    "v=spf1 include:spf.mail-provider.example ~all"</code
     category: 'Industries',
     related: ['website-for-solar-and-power-companies', 'website-for-manufacturers', 'landing-page-design'],
     body: `
-<p>SEO for generator hire comes down to matching how buyers search: a page for each capacity band, titles that use "on rent" and "hire" with your city, and a complete Google Business Profile. Then the site has to turn that visit into a call, because an equipment or generator rental website gets enquiries when buyers can find the exact capacity they need, see that you serve their area, and ask for a quote in seconds. In practice that means a page for each capacity band or equipment type, titles that match "on rent" and "hire" searches with your city, a complete Google Business Profile, and FAQs written in the words customers actually use.</p>
+<p>SEO for generator hire comes down to matching how buyers search: a page for each capacity band or equipment type, titles that use "on rent" and "hire" with your city, a complete Google Business Profile, and FAQs in customers' own words. Then each page must turn the visit into a call, with service areas shown and a quote form that takes seconds.</p>
 <p>Below is how I'd structure one, using the generator rental website I built for Sahni Power Solutions as a worked example. It's the same approach I use for <a href="/website-for-solar-and-power-companies/">websites for solar and power companies</a>, and for other rental businesses through <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 
 <h2>What rental buyers need to know in the first minute</h2>
@@ -18956,7 +18956,6 @@ cf-cache-status: HIT</code></pre>
     related: ['wordpress-website-development', 'wordpress-migration', 'wordpress-maintenance'],
     body: `
 <p>WordPress Multisite is a built-in WordPress feature that runs a network of websites from one installation. The sites share the same WordPress core, themes, plugins and user accounts, but each has its own content and settings. It suits one team managing many similar sites, such as franchise outlets, branches or departments. For a few unrelated sites, a multilingual site or several locations of one business, a single site or separate installations is usually simpler.</p>
-<p>Multisite neither helps nor hurts SEO: Google treats each site separately, so set up the SEO plugin, sitemap and Search Console per site.</p>
 <p>On SEO, Multisite itself neither helps nor hurts rankings: Google sees each site in the network as a separate website. What matters is how the network is structured and whether each site is set up properly.</p>
 
 <h2>What is a WordPress Multisite?</h2>
@@ -20930,7 +20929,7 @@ Sitemap: https://example.com/sitemap_index.xml</code></pre>
 <p>Use only one sitemap generator: when an SEO plugin is active it normally switches off the core sitemap, but a separate sitemap plugin on top can create a second, conflicting set. List the full https address on the live domain, submit the same address in Search Console, and re-check both after a migration or domain change.</p>
 
 <h2>Robots.txt WordPress setups: good, risky and broken</h2>
-<p>Most robots.txt problems I find on WordPress sites fall into one of three patterns. Compare yours with these.</p>
+<p>Most robots.txt problems Samverse finds on WordPress sites fall into one of three patterns. Compare yours with these.</p>
 <table>
   <thead><tr><th>File contains</th><th>Verdict</th><th>Why</th></tr></thead>
   <tbody>
@@ -21010,7 +21009,7 @@ Disallow: /</code></pre>
   </tbody>
 </table>
 <p>Keep the robots.txt file in the same family as your <a href="/blog/xml-sitemaps-explained/">XML sitemap</a>, <a href="/blog/301-vs-302-redirects/">redirects</a> and <a href="/blog/orphan-pages-fix/">orphan page</a> checks: together they decide what Google can find and crawl.</p>
-<p><strong>What I check on client sites:</strong> that yourdomain/robots.txt loads, has no leftover "Disallow: /", lists the right sitemap, and that Search Console's robots.txt report (Settings &gt; robots.txt) shows no fetch errors.</p>
+<p><strong>What Samverse checks on client sites:</strong> that yourdomain/robots.txt loads, has no leftover "Disallow: /", lists the right sitemap, and that Search Console's robots.txt report (Settings &gt; robots.txt) shows no fetch errors.</p>
 
 <h2>When to get help</h2>
 <p>Get help when important pages show "Blocked by robots.txt" or "Indexed, though blocked by robots.txt", when a staging rule reached the live site, or when store filter URLs are eating crawl effort. <a href="/wordpress-seo-services/">WordPress SEO services</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
@@ -21183,7 +21182,7 @@ Disallow: /</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'woocommerce-developer', 'website-redesign'],
     body: `
-<p><strong>Short answer:</strong> duplicate content is the same or very similar text available at more than one URL, and the "duplicate content penalty" is largely a myth. Google does not punish a site for ordinary duplication; it picks one version to show and filters the rest. Only deliberate copying, scraping or mass-produced near-identical pages can lead to spam action. The practical risk is quieter: diluted signals and the wrong URL ranking.</p>
+<p>Duplicate content is the same or very similar text available at more than one URL, and the "duplicate content penalty" is largely a myth. Google does not punish a site for ordinary duplication; it picks one version to show and filters the rest. Only deliberate copying, scraping or mass-produced near-identical pages can lead to spam action. The practical risk is quieter: diluted signals and the wrong URL ranking.</p>
 
 <h2>What is duplicate content?</h2>
 <p>Duplicate content is the same, or very similar, content available at more than one URL. It comes in a few forms:</p>
@@ -21348,7 +21347,7 @@ Disallow: /</code></pre>
     body: `
 <p>The difference between a 301 and a 302 redirect is that a 301 means a page has moved permanently, while a 302 means it has moved temporarily and the original URL will return. For SEO, use a 301 whenever the change is permanent, such as a new URL, a deleted page with a replacement or a domain change, so Google moves the old page's signals to the new address and shows the new URL in results.</p>
 
-<p><strong>Short answer:</strong> 301 = permanent, pass signals and replace the old URL. 302 = temporary, keep the old URL in Google's index. If you are not sure which you need, ask "will the old URL ever be used again?" If the answer is no, use a 301.</p>
+<p>If you are not sure which you need, ask "will the old URL ever be used again?" If the answer is no, use a 301.</p>
 
 <h2>302 vs 301 redirect: the difference in one table</h2>
 <table>
@@ -21892,7 +21891,7 @@ Disallow: /</code></pre>
     related: ['wordpress-seo-services', 'hire-wordpress-developer', 'website-redesign'],
     body: `
 <p>The clearest signs of a bad SEO service are guaranteed rankings, packages selling hundreds of backlinks, "secret" methods they won't explain, keeping your Google accounts in their name, reports full of vanity metrics, and long contracts with no clear deliverables. A good SEO provider explains what they'll do and why, starts with an audit of your site, measures results in Search Console clicks and real enquiries, and makes sure you own every account. If a pitch sounds too good to be true, it is.</p>
-<p>Below are the red flags in detail, the scams aimed at small businesses in India, what a fair monthly SEO retainer should include, and the questions to ask before you sign. I offer <a href="/wordpress-seo-services/">WordPress SEO services</a> myself, so use these questions on me too.</p>
+<p>Below are the red flags in detail, the scams aimed at small businesses in India, what a fair monthly SEO retainer should include, and the questions to ask before you sign. Samverse offers <a href="/wordpress-seo-services/">WordPress SEO services</a> too, so use these questions on Samverse as well.</p>
 
 <h2>SEO red flags to watch for</h2>
 <ol>
@@ -21986,7 +21985,7 @@ Disallow: /</code></pre>
   <li><strong>Accounts held by the agency</strong>, so when you stop paying you lose the Search Console, Analytics or Business Profile history.</li>
   <li><strong>Reports full of screenshots</strong> but no access to your own data, so you cannot check the numbers yourself.</li>
 </ul>
-<p>The fix is the same each time: own your accounts, ask what will change on your site each month and judge progress on enquiries and real queries in Search Console. If your site is on WordPress, the technical side of SEO is often where results start, which is what my WordPress SEO services focus on. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> to fix the site issues an SEO audit uncovers.</p>
+<p>The fix is the same each time: own your accounts, ask what will change on your site each month and judge progress on enquiries and real queries in Search Console. If your site is on WordPress, the technical side of SEO is often where results start, which is what Samverse's WordPress SEO services focus on. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> to fix the site issues an SEO audit uncovers.</p>
 
 <h2>Quick check: is your SEO work checkable?</h2>
 <ol>
@@ -22306,7 +22305,7 @@ Category:       Dentist</code></pre>
     related: ['wordpress-seo-services', 'wordpress-website-for-doctors', 'website-for-restaurants'],
     body: `
 <p>To handle a negative Google review well, reply publicly within a day or two, keep it short and calm, thank the customer, acknowledge their experience, apologise for anything that genuinely went wrong, and offer to sort it out by phone or email. Don't argue, don't share private details and don't offer anything in exchange for removing the review. If a review breaks Google's policies, such as a fake review from someone who was never a customer, you can report it, but an honest bad experience will stay, so your reply is what future customers will judge.</p>
-<p>Reviews sit right next to your business name in Maps and local results, so they shape whether people call you. As part of my <a href="/wordpress-seo-services/">WordPress SEO services</a> I help businesses set up and improve their Google Business Profile, and the rule I follow there is simple: reviews come from real customers you ask, never bought or written for you. This guide covers the other half, what to do when a real customer is unhappy, with templates you can adapt.</p>
+<p>Reviews sit right next to your business name in Maps and local results, so they shape whether people call you. As part of its <a href="/wordpress-seo-services/">WordPress SEO services</a> Samverse helps businesses set up and improve their Google Business Profile, and the rule there is simple: reviews come from real customers you ask, never bought or written for you. This guide covers the other half, what to do when a real customer is unhappy, with templates you can adapt.</p>
 
 <h2>Why your reply matters more than the review</h2>
 <p>One negative review among many good ones rarely puts people off. What they notice is how you respond. A defensive reply makes a small complaint look like a pattern; a calm, specific one shows how you treat customers when something goes wrong, which is exactly what a cautious buyer wants to know. Reply to every negative review, even the unfair ones, because you are writing for the next hundred readers as much as for the reviewer.</p>
@@ -22424,7 +22423,7 @@ Category:       Dentist</code></pre>
     related: ['woocommerce-developer', 'wordpress-seo-services', 'landing-page-design'],
     body: `
 <p>A product description that sells answers a shopper's questions in the order they ask them: what it is and who it's for, why it's worth buying, the exact details and specifications, how to use and care for it, and what happens about delivery and returns. Write it yourself rather than copying the manufacturer's text, lead with the main benefit, put the facts in bullets and a specifications table, and use the words customers search with naturally, without repeating them for Google.</p>
-<p>When I set up a store through <a href="/woocommerce-developer/">WooCommerce development</a>, the product template, attributes and specification layout are planned before products go in; the product facts and descriptions come from you, because you know the products best. This guide gives you a framework for writing them.</p>
+<p>When Samverse sets up a store through <a href="/woocommerce-developer/">WooCommerce development</a>, the product template, attributes and specification layout are planned before products go in; the product facts and descriptions come from you, because you know the products best. This guide gives you a framework for writing them.</p>
 <p>The description is one part of the product page. For photos, prices, delivery details and layout, see <a href="/blog/woocommerce-product-page-optimization/">WooCommerce product page optimization</a>. All product examples below are fictional.</p>
 
 <h2>Short description vs description in WooCommerce</h2>
@@ -22552,8 +22551,8 @@ Category:       Dentist</code></pre>
     category: 'Guides',
     related: ['wordpress-migration', 'wordpress-website-development', 'wordpress-maintenance'],
     body: `
-<p>For most small businesses, the choice comes down to four business email options. Google Workspace is the best fit if your team already uses Gmail, Google Docs and Drive. Microsoft 365 suits businesses that rely on Outlook, Word and Excel. Zoho Mail is the budget option, popular in India, with a small free plan. Email included with your web hosting, such as Hostinger's, is the cheapest but the least independent. My general advice: keep email separate from website hosting, so a hosting problem or a move never takes your email down.</p>
-<p>Below I compare the options on cost model, features and the catches, then cover setup and switching. Email problems often surface when a website changes host, and checking that site emails actually arrive is part of every health check on my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>.</p>
+<p>For most small businesses, the choice comes down to four business email options. Google Workspace is the best fit if your team already uses Gmail, Google Docs and Drive. Microsoft 365 suits businesses that rely on Outlook, Word and Excel. Zoho Mail is the budget option, popular in India, with a small free plan. Email included with your web hosting, such as Hostinger's, is the cheapest but the least independent. Samverse's general advice: keep email separate from website hosting, so a hosting problem or a move never takes your email down.</p>
+<p>Email problems often surface when a website changes host, and checking that site emails actually arrive is part of every health check on Samverse's <a href="/wordpress-maintenance/">WordPress maintenance plans</a>.</p>
 
 <h2>Business email options compared</h2>
 <p>Plans, storage and prices change often, so treat this as a guide and check each provider's current pricing page.</p>
@@ -22631,7 +22630,7 @@ Zoho Mail (India): v=spf1 include:zoho.in ~all</code></pre>
 <p>Contact forms and WooCommerce order emails are sent by your website, not your mailbox. Send them through an authenticated SMTP service or your email provider, or they often land in spam; see <a href="/blog/wordpress-not-sending-emails-smtp/">WordPress not sending emails</a>.</p>
 
 <h2>Practical setups by team size</h2>
-<p>Most small businesses in India fall into one of a few patterns. These are the setups I usually suggest; the provider matters less than getting the structure right.</p>
+<p>Most small businesses in India fall into one of a few patterns. These are the setups Samverse usually suggests; the provider matters less than getting the structure right.</p>
 <h3>A sole owner or two partners</h3>
 <p>One paid mailbox per person is enough. Add aliases such as info@, sales@ and accounts@ to the owner's mailbox so every public address lands in one place. Use a different address on the website contact page from the one you use for banking and government portals, so spam aimed at the public address never buries important mail.</p>
 <h3>A team of three to fifteen</h3>
@@ -22682,7 +22681,7 @@ Zoho Mail (India): v=spf1 include:zoho.in ~all</code></pre>
     related: ['wordpress-speed-optimization', 'website-redesign', 'wordpress-seo-services'],
     body: `
 <p>Start with PageSpeed Insights: the top section shows field data from real Chrome users, and the bottom shows a Lighthouse lab test with suggested fixes. Use the Core Web Vitals report in Search Console to track your whole site over time, and GTmetrix or WebPageTest when you need a waterfall chart showing exactly which file is slow. Make decisions on Core Web Vitals from field data, not on a single lab score.</p>
-<p>Scores jump between runs and between tools because each one measures different things in different conditions. Once you know what each tool is for, the numbers stop being confusing. These are the tools I use on every <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> job, including the before-and-after PageSpeed Insights report.</p>
+<p>Scores jump between runs and between tools because each one measures different things in different conditions. Once you know what each tool is for, the numbers stop being confusing. These are the tools Samverse uses on every <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> job, including the before-and-after PageSpeed Insights report.</p>
 
 <h2>Lab data vs field data</h2>
 <table>
@@ -22727,7 +22726,7 @@ lighthouse https://www.example.com --preset=desktop --view</code></pre>
 <p>Check the test location. A test from North America shows what overseas visitors experience, not your customers in India. Which locations you can choose depends on your account type at the time of writing, so pick the closest available and keep it the same for every comparison.</p>
 
 <h2>WebPageTest</h2>
-<p>WebPageTest is the most detailed of the free tools. You choose the location, browser and connection speed, it records a filmstrip of the page appearing, and it tests both a first visit and a repeat visit, which shows how well caching works. Run three tests and look at the median result rather than the best or worst. It's the tool I reach for when the other reports don't explain why a page feels slow.</p>
+<p>WebPageTest is the most detailed of the free tools. You choose the location, browser and connection speed, it records a filmstrip of the page appearing, and it tests both a first visit and a repeat visit, which shows how well caching works. Run three tests and look at the median result rather than the best or worst. It's the tool to reach for when the other reports don't explain why a page feels slow.</p>
 
 <h2>CrUX and the Core Web Vitals report</h2>
 <p>The Chrome UX Report (CrUX) is Google's public dataset of real-user performance from Chrome users who share usage statistics. It feeds the field data in PageSpeed Insights and Search Console, and Google's CrUX Vis tool shows how a site's numbers have changed over months.</p>
@@ -22939,7 +22938,7 @@ lighthouse https://www.example.com --preset=desktop --view</code></pre>
     related: ['wordpress-maintenance', 'wordpress-malware-removal', 'wordpress-seo-services'],
     body: `
 <p>Most domain renewal and SEO scam emails follow a pattern: an official-sounding company you've never dealt with warns that your domain is expiring or your site has problems, and asks you to pay through a link. Your domain can only be renewed by the registrar you bought it from, so any invoice from another company is at best an overpriced sales pitch and at worst a scam. Check by logging into your registrar account directly, never through the email.</p>
-<p>Below are the most common types aimed at website owners, with the giveaways for each and what to do if you've already clicked or paid. Most of these work because owners aren't sure who their registrar and host are; on my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>, domain, hosting and WordPress accounts stay in the client's name, which makes a fake notice much easier to recognise.</p>
+<p>Below are the most common types aimed at website owners, with the giveaways for each and what to do if you've already clicked or paid. Most of these work because owners aren't sure who their registrar and host are; on Samverse's <a href="/wordpress-maintenance/">WordPress maintenance plans</a>, domain, hosting and WordPress accounts stay in the client's name, which makes a fake notice much easier to recognise.</p>
 
 <h2>Common domain and SEO scam emails at a glance</h2>
 <table>
@@ -28787,7 +28786,7 @@ Last checked:</code></pre>
 <p>Testimonials are common on other service websites, but in therapy they are awkward. Asking a client for one can affect the therapeutic relationship, and even an anonymous quote can be recognised by someone who knows them. Many professional codes discourage soliciting them. A site without testimonials is entirely normal for a counselling practice. If your Google Business Profile receives reviews, take advice on whether and how to respond, because a reply can confirm that someone is your client.</p>
 
 <h2>Articles that help without advising</h2>
-<p>Short articles on topics like sleep and stress, supporting a grieving friend, or what to expect from couples counselling help readers and bring in searches. Keep them general, avoid advice for individual situations, and add the crisis notice to each. One realistic example of tone: the Dr. Sudhir Arora site I built, for a doctor offering mind-body wellness education and online consultations, makes clear that the programme does not replace psychiatric care or a medical diagnosis. You can read about that build in the <a href="/work/dr-sudhir-arora/">Dr. Sudhir Arora case study</a>.</p>
+<p>Short articles on topics like sleep and stress, supporting a grieving friend, or what to expect from couples counselling help readers and bring in searches. Keep them general, avoid advice for individual situations, and add the crisis notice to each. One realistic example of tone: the Dr. Sudhir Arora site Samverse built, for a doctor offering mind-body wellness education and online consultations, makes clear that the programme does not replace psychiatric care or a medical diagnosis. You can read about that build in the <a href="/work/dr-sudhir-arora/">Dr. Sudhir Arora case study</a>.</p>
 
 <h2>Design for a reader who is not at their best</h2>
 <p>Use calm colours, generous spacing, readable type and short paragraphs. Avoid autoplay video, pop-ups and countdown offers. Make the contact route easy to find on every page, and check that the site works for people using screen readers; <a href="/blog/website-accessibility-basics/">website accessibility basics</a> covers the essentials.</p>
