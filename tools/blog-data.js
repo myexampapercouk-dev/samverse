@@ -18687,7 +18687,7 @@ cf-cache-status: HIT</code></pre>
     related: ['wordpress-seo-services', 'wordpress-website-development', 'website-redesign'],
     body: `
 <p>You can use AI tools to help write your business website, as long as a person who knows the business checks every fact, adds real experience and takes responsibility for what is published. Google's guidance, at the time of writing, is that it rewards helpful content however it is produced, while using automation to churn out pages mainly to rank breaks its spam policies. Unedited AI text tends to be generic and sometimes wrong, and customers notice both.</p>
-<p>In my <a href="/wordpress-seo-services/">WordPress SEO services</a> I don't write your blog, but I do tell you which pages or answers are missing and what each should cover. Whoever drafts those pages, you, a writer or an AI tool, the same rules decide whether they help: accuracy, first-hand experience and a clear answer to a real question. This guide is about using AI tools responsibly on a business website.</p>
+<p>Samverse's <a href="/wordpress-seo-services/">WordPress SEO services</a> don't include blog writing, but they do show which pages or answers are missing and what each should cover. Whoever drafts those pages, you, a writer or an AI tool, the same rules decide whether they help: accuracy, first-hand experience and a clear answer to a real question.</p>
 <p>Much of this comes down to E-E-A-T, Google's shorthand for experience, expertise, authoritativeness and trust; <a href="/blog/eeat-explained-small-business/">E-E-A-T explained for small business websites</a> covers it in plain English.</p>
 
 <h2>What Google says about AI-generated content</h2>
@@ -18895,7 +18895,7 @@ cf-cache-status: HIT</code></pre>
 <h2>Common combinations</h2>
 <ul>
   <li><strong>DIY management with professional maintenance.</strong> Often the best value for small businesses. Your team updates content and posts news; a developer handles the technical side.</li>
-  <li><strong>Maintenance plus SEO.</strong> A maintenance plan keeps the site healthy, while separate SEO work improves rankings. On my side, technical and on-page SEO is covered by <a href="/wordpress-seo-services/">WordPress SEO services</a>; content writing would come from you or a writer.</li>
+  <li><strong>Maintenance plus SEO.</strong> A maintenance plan keeps the site healthy, while separate SEO work improves rankings. At Samverse, technical and on-page SEO is covered by <a href="/wordpress-seo-services/">WordPress SEO services</a>; content writing would come from you or a writer.</li>
   <li><strong>Full management.</strong> One provider or agency handles everything, typically for larger businesses with an ongoing marketing budget.</li>
 </ul>
 
@@ -18956,7 +18956,7 @@ cf-cache-status: HIT</code></pre>
     related: ['wordpress-website-development', 'wordpress-migration', 'wordpress-maintenance'],
     body: `
 <p>WordPress Multisite is a built-in WordPress feature that runs a network of websites from one installation. The sites share the same WordPress core, themes, plugins and user accounts, but each has its own content and settings. It suits one team managing many similar sites, such as franchise outlets, branches or departments. For a few unrelated sites, a multilingual site or several locations of one business, a single site or separate installations is usually simpler.</p>
-<blockquote><strong>Short answer:</strong> Use WordPress Multisite when one team runs many similar sites that share themes, plugins and users, such as franchise or branch sites. It neither helps nor hurts SEO: Google treats each site separately, so set up the SEO plugin, sitemap and Search Console per site. Slowness usually comes from network-activated plugins, a shared database and weak hosting.</blockquote>
+<p>Multisite neither helps nor hurts SEO: Google treats each site separately, so set up the SEO plugin, sitemap and Search Console per site.</p>
 <p>On SEO, Multisite itself neither helps nor hurts rankings: Google sees each site in the network as a separate website. What matters is how the network is structured and whether each site is set up properly.</p>
 
 <h2>What is a WordPress Multisite?</h2>
@@ -19061,7 +19061,7 @@ define( 'PATH_CURRENT_SITE', '/' );</code></pre></li>
 </ol>
 <h2>What WordPress multisite development services include</h2>
 <p>A proper multisite project covers planning the structure (subdomain or subdirectory, domain mapping), choosing themes and plugins that work network-wide, user roles for site admins, SEO setup per site, hosting with backups that can restore a single site, and documentation so your team can add new sites. Before asking for a quote, prepare the list of sites, who will edit each, what is shared and what differs, and ask whether separate installs might be simpler.</p>
-<p><strong>What I check on client sites:</strong> in Network Admin &gt; Plugins, which plugins are network-activated and whether every site needs them; on each site, the Reading setting, the SEO plugin's sitemap and the site's Search Console property; and in Tools &gt; Site Health &gt; Info, the PHP version, memory limit and whether a persistent object cache is in use.</p>
+<p><strong>What Samverse checks on client sites:</strong> in Network Admin &gt; Plugins, which plugins are network-activated and whether every site needs them; on each site, the Reading setting, the SEO plugin's sitemap and the site's Search Console property; and in Tools &gt; Site Health &gt; Info, the PHP version, memory limit and whether a persistent object cache is in use.</p>
 
 <h2>When to get help</h2>
 <p>Get help when several sites share one install and one plugin breaks them all, when you need to split a network into separate sites, or when you are planning a multi-brand build. <a href="/wordpress-website-development/">WordPress website development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
@@ -19078,7 +19078,7 @@ define( 'PATH_CURRENT_SITE', '/' );</code></pre></li>
 <h3>Should I use Multisite for a multilingual website?</h3>
 <p>Usually not. A multilingual plugin on a single site keeps translations linked, shares media and settings, and is easier to manage. Multisite per language can work for large organisations whose language sites have very different content and teams.</p>
 <h3>Why is my WordPress Multisite slow, and how do I speed it up?</h3>
-<p>Common causes are hosting that is too small for the whole network, too many network-activated plugins, no persistent object cache, a database bloated by many sites, and WP-Cron running on every site. I cover the fixes in why WordPress Multisite is slow. Profile the slowest sites first; the fix is often caching and hosting rather than splitting the network.</p>
+<p>Common causes are hosting that is too small for the whole network, too many network-activated plugins, no persistent object cache, a database bloated by many sites, and WP-Cron running on every site. Profile the slowest sites first; the fix is often caching and hosting rather than splitting the network.</p>
 `,
   },
   {
@@ -19470,7 +19470,7 @@ define( 'PATH_CURRENT_SITE', '/' );</code></pre></li>
     related: ['landing-page-design', 'woocommerce-developer', 'wordpress-speed-optimization'],
     body: `
 <p>A festival campaign on your website works best when it lives on one permanent page per festival, goes live several weeks before people start buying, and has its offer, deadlines and delivery cut-offs stated clearly. Behind it you need coupons or sale prices scheduled in advance, a site that stays fast when traffic rises, and tracking on every link you share, so you know whether Instagram, WhatsApp broadcasts or Google Ads brought the orders and enquiries.</p>
-<p>Campaign pages are what my <a href="/landing-page-design/">landing page design</a> service is built for: one clear message and one goal, a lead form and WhatsApp, a thank-you page, and GA4 events, Meta Pixel and Google Ads conversion tracking set up so you can see what each campaign produced. For online stores, festival offers run on coupons, scheduled sale prices and a checkout that holds up under load, which is part of <a href="/woocommerce-developer/">WooCommerce store development</a>.</p>
+<p>Campaign pages are what the Samverse <a href="/landing-page-design/">landing page design</a> service is built for: one clear message and one goal, a lead form and WhatsApp, a thank-you page, and GA4 events, Meta Pixel and Google Ads conversion tracking set up so you can see what each campaign produced. For online stores, festival offers run on coupons, scheduled sale prices and a checkout that holds up under load, which is part of <a href="/woocommerce-developer/">WooCommerce store development</a>.</p>
 <p>This guide covers planning a season end to end, for shops, service businesses and B2B companies alike.</p>
 
 <h2>An Indian campaign calendar</h2>
@@ -20710,7 +20710,7 @@ curl -sI https://yourstore.in/collections/old-collection | grep -iE "^(HTTP|loca
     related: ['wordpress-seo-services', 'wordpress-migration', 'website-redesign'],
     body: `
 <p>An XML sitemap is a file that lists the URLs on your website you want search engines to crawl and index, usually with the date each page last changed. It helps Google discover pages, especially on a new site, a large site or pages with few internal links, but it does not force Google to index or rank anything. On WordPress the sitemap is generated for you, by WordPress itself or by an SEO plugin such as Yoast or Rank Math; your job is to keep it clean, submit it in Search Console and check what Google does with the URLs in it.</p>
-<p>In the audit that starts my <a href="/wordpress-seo-services/">WordPress SEO services</a>, the sitemap is one of three lists I compare, alongside what a crawler finds by following links and what Search Console reports as indexed, because a sitemap full of redirects, noindexed pages or staging URLs sends Google mixed signals about which pages matter. Below: what goes in a sitemap, how WordPress builds one, how to submit it and how to read the reports afterwards.</p>
+<p>In the audit that starts Samverse's <a href="/wordpress-seo-services/">WordPress SEO services</a>, the sitemap is one of three lists compared, alongside what a crawler finds by following links and what Search Console reports as indexed, because a sitemap full of redirects, noindexed pages or staging URLs sends Google mixed signals about which pages matter. Below: what goes in a sitemap, how WordPress builds one, how to submit it and how to read the reports afterwards.</p>
 <p>If Search Console already shows an error for your sitemap, start with <a href="/blog/search-console-sitemap-couldnt-fetch/">sitemap "couldn't fetch" explained</a>, then come back here to clean up what the sitemap lists.</p>
 
 <blockquote><strong>Short answer:</strong> An XML sitemap lists the URLs you want search engines to crawl, with when each last changed. WordPress builds one at /wp-sitemap.xml; Yoast and Rank Math replace it with /sitemap_index.xml. Keep only indexable, canonical pages that return 200 in it, submit it under Indexing &gt; Sitemaps in Search Console and list it in robots.txt.</blockquote>
