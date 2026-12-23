@@ -42073,7 +42073,8 @@ add_action( 'after_setup_theme', function () {
     category: 'Industries',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>A yoga studio website should show which style suits a visitor, reassure beginners and people with health concerns, list class times (including online batches across time zones), and let them book. Workshops, retreats and teacher training each need their own page, because each is a different purchase with different questions. Our guide to <a href="/blog/website-for-gyms-fitness-studios/">websites for gyms and fitness studios</a> covers general fitness businesses; this one is only about yoga studios, independent yoga teachers and yoga schools.</p>
+<p>A yoga studio website should show which style suits a visitor, reassure beginners and people with health concerns, list class times (including online batches across time zones), and let them book. Workshops, retreats and teacher training each need their own page.</p>
+<p>Our guide to <a href="/blog/website-for-gyms-fitness-studios/">websites for gyms and fitness studios</a> covers general fitness businesses; this one is only about yoga studios, independent yoga teachers and yoga schools.</p>
 
 <h2>Studio, independent teacher or training school?</h2>
 <p><strong>Booking setup checklist:</strong> install a booking plugin such as Amelia or Simply Schedule Appointments, create each class as a service with capacity (e.g. a mat count), set the time zone under Settings &gt; General so online students see correct times, and connect Razorpay for drop-in or package payments.</p>
@@ -42400,7 +42401,7 @@ add_action( 'after_setup_theme', function () {
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-malware-removal'],
     body: `
-<p>To secure a WooCommerce store, first apply the general WordPress hardening every site needs, then add the store-specific layer: let your payment gateway handle card details so they never touch your server, give staff their own Shop Manager accounts with two-factor login, keep WooCommerce and every payment-related plugin updated, protect the checkout from card-testing bots, and check payments in the gateway dashboard before you ship.</p>
+<p>To secure a WooCommerce store, apply general WordPress hardening, then let your payment gateway handle card details so they never touch your server, give staff their own Shop Manager accounts with two-factor login, keep WooCommerce and payment plugins updated, protect the checkout from card-testing bots, and check payments in the gateway dashboard before you ship.</p>
 <p>Samverse builds and looks after stores as a <a href="/woocommerce-developer/">WooCommerce developer</a>, including payment gateways such as Razorpay, PayU and Cashfree. If you think your store is already compromised, see <a href="/wordpress-malware-removal/">hacked site repair</a>: stores get extra checks on the checkout page, payment settings, admin users and order emails, followed by a test order.</p>
 <p>The <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a> covers updates, logins, file permissions, backups and firewalls for any site. This checklist only covers what's different about a store.</p>
 
