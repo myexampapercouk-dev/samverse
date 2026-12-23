@@ -29231,9 +29231,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'landing-page-design', 'elementor-developer'],
     body: `
-<p>Contact Form 7, WPForms, Gravity Forms, Fluent Forms and Elementor Pro's form widget all handle a standard contact or quote form well. The real differences are whether entries are stored in the dashboard, which spam protection is built in, and whether conditional logic, file uploads, multi-step forms and integrations come free or in a paid plan. Choose by the forms your site actually needs, and whatever you pick, pair it with SMTP and spam protection, because those decide whether enquiries reach you.</p>
-<blockquote><strong>Short answer:</strong> For most business websites, Contact Form 7, WPForms, Gravity Forms, Fluent Forms and Elementor Pro Forms all handle a contact or quote form well. Choose by what you need: stored entries, built-in spam protection, conditional logic, file uploads or CRM integrations. Whatever you pick, add SMTP and spam protection, because they decide whether enquiries arrive.</blockquote>
-<p>Every site I build through <a href="/wordpress-website-development/">WordPress website development</a> includes contact forms and a WhatsApp button, tested before launch to make sure the emails arrive, and the form plugin is chosen to fit the site rather than out of habit. For forms on ad campaign pages, with conversion tracking on every submission, see <a href="/landing-page-design/">landing page design</a>.</p>
+<p>Contact Form 7, WPForms, Gravity Forms, Fluent Forms and Elementor Pro Forms all handle a standard contact or quote form. The real differences are entry storage in the dashboard, built-in spam protection, and whether conditional logic, file uploads, multi-step forms and integrations are free or paid. Whatever you choose, add SMTP so enquiries actually arrive.</p>
+<p>Every site Samverse builds through <a href="/wordpress-website-development/">WordPress website development</a> includes contact forms and a WhatsApp button, tested before launch to make sure the emails arrive, and the form plugin is chosen to fit the site rather than out of habit. For forms on ad campaign pages, with conversion tracking on every submission, see <a href="/landing-page-design/">landing page design</a>.</p>
 <p>The plugins below are listed alphabetically, not ranked. Features and pricing change, so treat the details as correct at the time of writing and check each plugin's current plans before you decide.</p>
 
 <h2>What a business form plugin needs to do</h2>
@@ -29339,10 +29338,19 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
   <li><strong>Protect file uploads</strong> by limiting file types and sizes.</li>
 </ul>
 <p>See <a href="/blog/dpdp-act-website-basics/">DPDP Act basics for websites</a> for the wider picture.</p>
-<p><strong>What I check on client sites:</strong> where entries are stored and who can see them, that each form sends a test email through SMTP to the right inbox, the spam protection in use, and that the privacy link under the form works.</p>
+<p><strong>What Samverse checks on client sites:</strong> where entries are stored and who can see them, that each form sends a test email through SMTP to the right inbox, the spam protection in use, and that the privacy link under the form works.</p>
 
 <h2>When to get help</h2>
 <p>Get help when leads have gone missing, when you need conditional logic, payments or CRM syncing, or when your form plugin is slowing pages. <a href="/wordpress-website-development/">WordPress website development</a> sets up forms with SMTP and tests delivery, and <a href="/landing-page-design/">landing page design</a> covers lead forms for ads. <a href="/#contact">Get in touch</a> with the plugin you use and what happens when you submit a test.</p>
+
+<h2>Form plugin setup checklist</h2>
+<ul>
+  <li>Install WP Mail SMTP and send a test from <strong>WP Mail SMTP &rarr; Tools &rarr; Email Test</strong>.</li>
+  <li>Add Cloudflare Turnstile or reCAPTCHA v3 in the plugin's spam settings.</li>
+  <li>Turn on entry storage (Contact Form 7 needs Flamingo for this).</li>
+  <li>Set the notification "From" address to an email on your own domain.</li>
+  <li>Submit a real test from a phone and confirm it lands in the inbox, not spam.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>Which WordPress form plugin is free?</h3>
@@ -29478,8 +29486,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'Industries',
     related: ['wordpress-website-development', 'wordpress-speed-optimization', 'wordpress-seo-services'],
     body: `
-<p>A photographer's website is judged twice: once on the photos, and once on how fast those photos appear on a phone. Clients want to see work in their style, complete stories rather than a few highlights, a sense of packages and price, and an easy way to check whether you are free on their date. The sites that win bookings organise galleries by specialism, keep huge images fast with the right sizes and lazy loading, deliver work through private proofing galleries, and use an enquiry form that asks for the date, city and venue up front.</p>
-<p>If you'd like this built properly, my <a href="/wordpress-website-development/">WordPress website development</a> service covers custom design, speed optimisation, on-page SEO and schema, contact forms and WhatsApp, and a site you can update yourself. If your current portfolio is already live but slow, <a href="/wordpress-speed-optimization/">WordPress speed optimisation</a> includes image compression, resizing and WebP, lazy loading and a before-and-after report. For the general principles of curating creative work, see <a href="/blog/portfolio-website-freelancers-creatives/">portfolio websites for freelancers and creatives</a>; this guide covers what is specific to photographers.</p>
+<p>A photographer's website should load full-size photos fast on a phone, organise galleries by specialism, show complete shoots rather than a few highlights, give a sense of packages, and use an enquiry form that asks for the date, city and venue. Private proofing galleries handle client delivery separately from the public portfolio.</p>
+<p>If you'd like this built properly, Samverse's <a href="/wordpress-website-development/">WordPress website development</a> service covers custom design, speed optimisation, on-page SEO and schema, contact forms and WhatsApp, and a site you can update yourself. If your current portfolio is already live but slow, <a href="/wordpress-speed-optimization/">WordPress speed optimisation</a> includes image compression, resizing and WebP, lazy loading and a before-and-after report. For the general principles of curating creative work, see <a href="/blog/portfolio-website-freelancers-creatives/">portfolio websites for freelancers and creatives</a>; this guide covers what is specific to photographers.</p>
 
 <h2>What clients check before they enquire</h2>
 <table>
@@ -29502,7 +29510,7 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
   <li><strong>Complete stories:</strong> for weddings, publish full stories from individual weddings, from getting ready to the reception, with a short write-up of the venue, the events and how you worked; couples want to know you can cover a whole day, not just take one great portrait</li>
   <li><strong>Captions that help people match your work to their plans:</strong> by venue type, city, season or style, such as "Haldi in a courtyard, Jodhpur" or "Studio product shots on white"</li>
 </ul>
-<p>Captioning is a small habit that helps visitors and search engines. <a href="/work/studio-agama-interiors/">Studio Agama Interiors</a>, an interior design studio I built a site for, captions its project images by style and room, such as "The Minimalist: Modern Interior", so a homeowner can see quickly whether the studio suits their taste. A photographer's galleries work the same way.</p>
+<p>Captioning is a small habit that helps visitors and search engines. <a href="/work/studio-agama-interiors/">Studio Agama Interiors</a>, an interior design studio Samverse built a site for, captions its project images by style and room, such as "The Minimalist: Modern Interior", so a homeowner can see quickly whether the studio suits their taste. A photographer's galleries work the same way.</p>
 
 <h2>Portfolio performance: big images, fast pages</h2>
 <p>Photography sites are the heaviest small business websites there are, and a gallery that loads slowly on mobile data loses the couple before they see your best frame.</p>
@@ -29520,7 +29528,7 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
   <li>Masonry layouts look good but can shift as images load if sizes are not reserved</li>
   <li>Embed films from YouTube or Vimeo with a thumbnail until someone clicks play, rather than uploading video files to your hosting</li>
 </ul>
-<p>Good hosting matters more for photographers than for most businesses, and a CDN can help if your clients are spread across cities or countries.</p>
+<p>A CDN can help if your clients are spread across cities or countries.</p>
 
 <h2>Client proofing and delivery galleries</h2>
 <p>Private galleries for proofing and delivery make a photographer look organised and save endless file transfers. A good setup lets clients view their photos behind a password, mark favourites for the album, leave comments, and download web-size or full-resolution files, with an expiry date after which the gallery is archived.</p>
@@ -29592,6 +29600,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 
 <h2>When to get help</h2>
 <p>Get help when galleries are slow on mobile, when enquiries go missing, or when you want separate pages for each type of shoot. <a href="/wordpress-website-development/">WordPress website development</a> covers this kind of site, with a written scope before work starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+
+<h2>Image settings checklist for photographers</h2>
+<ul>
+  <li>Export gallery images at 2048px on the long edge, WebP, quality around 80.</li>
+  <li>In <strong>Settings &rarr; Media</strong>, keep WordPress's default sizes so <code>srcset</code> serves smaller files to phones.</li>
+  <li>Leave native lazy loading on, but exclude the first (hero) image so it loads immediately.</li>
+  <li>Give every image a descriptive file name and alt text, e.g. <code>pune-wedding-haldi-ceremony.webp</code>.</li>
+  <li>Test a gallery page in PageSpeed Insights on mobile before launch.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>How do I keep a photography website fast with so many images?</h3>
@@ -30567,9 +30584,7 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'landing-page-design', 'wordpress-website-development'],
     body: `
-<p>Search intent is the goal behind a search: whether the person wants to learn something, find a specific site, compare options, buy or hire, or find something nearby. Google ranks the type of page that best satisfies that goal, so matching intent (for example, a service page for "hire WordPress developer" and a guide for "how to speed up WordPress") matters more than how many times a keyword appears.</p>
-<blockquote><strong>Short answer:</strong> Search intent is the goal behind a search: to learn, to find a specific site, to compare options, to buy or hire, or to find something nearby. Google ranks the page type that best meets that goal, so check what already ranks and match it: a guide for "how to" searches, a service page for "hire" searches.</blockquote>
-<p>This guide explains the main types of search intent with examples, shows how to read intent from Google's results, and gives a practical check you can run before writing or rewriting any page.</p>
+<p>Search intent is the goal behind a search: to learn, to find a specific site, to compare options, to buy or hire, or to find something nearby. Google ranks the page type that best meets that goal, so matching intent matters more than repeating a keyword. Check what already ranks, then build that type of page.</p>
 
 <h2>The main types of search intent</h2>
 <table>
@@ -30668,10 +30683,19 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
   </tbody>
 </table>
 <p>The same topic can need several pages: a guide to rank for the "how to" search, and a service page for people ready to hire, linked to each other.</p>
-<p><strong>What I check on client sites:</strong> the top five results for the main query before rewriting a page, whether our page type matches them, and the Search Console queries a page already gets, which often reveal a different intent than the one it was written for.</p>
+<p><strong>What Samverse checks on client sites:</strong> the top five results for the main query before rewriting a page, whether our page type matches them, and the Search Console queries a page already gets, which often reveal a different intent than the one it was written for.</p>
 
 <h2>When to get help</h2>
 <p>Get help when pages rank for the wrong queries, when two pages compete for one search, or when you want existing pages audited for intent. <a href="/wordpress-seo-services/">WordPress SEO services</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+
+<h2>Five-minute intent check</h2>
+<ul>
+  <li>Search the keyword in an incognito window with your target city set.</li>
+  <li>Note the page type of the top five results: guide, service page, product, list or tool.</li>
+  <li>Note SERP features: map pack, People Also Ask, videos or shopping results.</li>
+  <li>In Search Console, open <strong>Performance &rarr; Search results</strong>, filter by the page, and see which queries it already gets.</li>
+  <li>Match the dominant page type; if your page is a different type, build a new page instead of rewriting.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>What is search intent in SEO?</h3>
@@ -30702,9 +30726,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-website-development', 'website-redesign'],
     body: `
-<p>A pillar page in WordPress is a broad page, usually built as a WordPress Page rather than a post, that covers a topic as a whole and links out to detailed blog posts, each answering one specific question, with every post linking back to it. For most business sites the pillar is the service page you want to rank, and the posts form the topic cluster around it.</p>
-<p>Organised this way, your content shows visitors and search engines that you cover the subject properly, instead of scattering unrelated posts.</p>
-<p>Site structure and internal linking are part of my <a href="/wordpress-seo-services/">WordPress SEO services</a>, alongside titles, schema and Search Console. This guide explains how to plan a cluster yourself and build it in WordPress.</p>
+<p>A pillar page in WordPress is a broad page, usually a WordPress Page rather than a post, that covers a topic as a whole and links to detailed posts, each answering one specific question, with every post linking back. For most business sites the pillar is the service page you want to rank.</p>
+<p>Site structure and internal linking are part of Samverse's <a href="/wordpress-seo-services/">WordPress SEO services</a>, alongside titles, schema and Search Console. </p>
 <p>Clusters depend on two other skills: choosing what to write about, covered in <a href="/blog/keyword-research-small-business/">keyword research for small businesses</a>, and linking pages well, covered in <a href="/blog/internal-linking-explained/">internal linking explained</a>.</p>
 
 <h2>The parts of a topic cluster</h2>
@@ -30818,6 +30841,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 
 <h2>When to get help</h2>
 <p>Get help when blog posts do not link to the service they support, when posts overlap, or when you want a content plan built around what you sell. <a href="/wordpress-seo-services/">WordPress SEO services</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+
+<h2>Building the cluster in WordPress: checklist</h2>
+<ul>
+  <li>Create the pillar under <strong>Pages &rarr; Add New</strong> with a short slug, e.g. <code>/wordpress-speed-optimization/</code>.</li>
+  <li>Create a category for the cluster posts under <strong>Posts &rarr; Categories</strong>.</li>
+  <li>In each post, link to the pillar in the first 150 words with descriptive anchor text.</li>
+  <li>From the pillar, link to every cluster post in the relevant section.</li>
+  <li>Add a breadcrumb (Yoast or Rank Math) so each post shows its path to the pillar.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>How do I create a pillar page in WordPress?</h3>
@@ -31235,9 +31267,9 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'website-for-startups', 'wordpress-website-development'],
     body: `
-<p>A clear returns and refunds policy for an Indian WooCommerce store says which products can be returned or exchanged, within how many days of delivery, in what condition, how customers ask for a return, who pays for return shipping, and how and when refunds are paid, including for cash on delivery orders. Publish it on its own page, link it from the footer, product pages, checkout and order emails, and issue every refund from the WooCommerce order screen so your stock, totals and records stay correct.</p>
-<p>Shoppers check the returns policy before buying from a brand they don't know, so it is as much a trust signal as a legal page. When I set up a store through <a href="/woocommerce-developer/">WooCommerce development</a>, payments are tested end to end before launch, and the training call covers how to process orders and issue refunds; the policy wording itself needs your approval and, ideally, your lawyer's check.</p>
-<p>This guide covers the policy and the process. For cash on delivery rules and reducing refused parcels, see <a href="/blog/woocommerce-cash-on-delivery-india/">cash on delivery in WooCommerce</a>.</p>
+<p>A WooCommerce returns and refunds policy for an Indian store states which products can be returned, within how many days, in what condition, how to request a return, who pays return shipping, and how refunds are paid, including for COD orders. Link it from the footer, product pages and checkout, and refund from the order screen.</p>
+<p>When Samverse sets up a store through <a href="/woocommerce-developer/">WooCommerce development</a>, payments are tested end to end before launch, and the training call covers how to process orders and issue refunds; the policy wording itself needs your approval and, ideally, your lawyer's check.</p>
+<p> For cash on delivery rules and reducing refused parcels, see <a href="/blog/woocommerce-cash-on-delivery-india/">cash on delivery in WooCommerce</a>.</p>
 
 <h2>What the rules expect</h2>
 <p>India's Consumer Protection (E-Commerce) Rules, 2020 generally expect online sellers to display clear information about returns, refunds, exchanges, warranties, delivery and shipping, and how customers can raise a complaint, before they buy. The rules also generally don't allow a seller to refuse a return or refund when goods are defective, not as described, or delivered late against the stated schedule. Consumer law, payment network rules and your gateway's terms all change, so check the current position with a lawyer before you publish, and don't copy another store's policy without checking it fits how you work; <a href="/blog/website-terms-and-conditions/">website terms and conditions</a> explains why copied templates cause problems.</p>
@@ -31332,6 +31364,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 <h2>When to get help</h2>
 <p>Get help when refunds made in WooCommerce aren't reaching the gateway, when you need partial returns or exchanges, or when your policy and checkout terms don't match. <a href="/woocommerce-developer/">WooCommerce development</a> covers refund flows, order emails and policy pages, and <a href="/wordpress-maintenance/">WordPress maintenance</a> keeps the gateway plugin updated. <a href="/#contact">Get in touch</a> with your gateway name and a description of the issue.</p>
 
+<h2>Refund settings path in WooCommerce</h2>
+<ul>
+  <li>Go to <strong>WooCommerce &rarr; Orders</strong>, open the order, click <strong>Refund</strong>.</li>
+  <li>Enter quantities per line item; tick <strong>Restock refunded items</strong> if the product is resellable.</li>
+  <li>Use <strong>Refund via [gateway]</strong> for online payments; use <strong>Refund manually</strong> for COD or bank transfers.</li>
+  <li>Add a private note with the UPI or bank reference for manual refunds.</li>
+  <li>Set the policy page under <strong>Settings &rarr; Privacy</strong> or link it in <strong>Appearance &rarr; Menus</strong> (footer).</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>Is a returns and refunds policy mandatory for online stores in India?</h3>
 <p>The e-commerce rules generally expect online sellers to display return, refund, exchange and complaint information clearly, and payment gateways usually check for a refund policy. Ask a lawyer what applies to your business.</p>
@@ -31358,8 +31399,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     related: ['woocommerce-developer', 'wordpress-website-development', 'wordpress-speed-optimization'],
     body: `
 <p>Product-type variations in WooCommerce come from setting the Product type dropdown in the Product data box to Variable product, adding attributes such as size or colour with "Used for variations" ticked, then generating the variations. Each combination can then have its own price, SKU, stock level and image, all on one product page.</p>
+<p>Need variable products, swatches and stock set up across a large catalogue? Samverse handles it as part of <a href="/woocommerce-developer/">WooCommerce development</a>, remotely from Pune.</p>
 <p>So instead of 20 separate products for a T-shirt in five sizes and four colours, you get one product where customers choose their option.</p>
-<p>The quick version: set the product type to "Variable product", add attributes such as Size and Colour, tick "Used for variations", generate the variations, then give each one a price, SKU, stock and image. A variation with no price won't be sold, so don't skip that step. The rest of this guide covers each step properly, plus bulk editing, swatches, performance limits and SEO.</p>
 
 <h2>WooCommerce product variants: what they are</h2>
 <p>WooCommerce product variants are the individual options of a Variable product, such as a Medium Blue T-shirt. Each variant is built from attributes marked "Used for variations" and can have its own price, SKU, stock level, weight and image. Customers pick the options on one product page instead of browsing separate products.</p>
@@ -31498,6 +31539,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 <p>Get help when variations show the wrong price or image, when a product has too many combinations, or when you need variation swatches built. <a href="/woocommerce-developer/">WooCommerce development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <p>To show variable products on any page, use the <a href="/blog/woocommerce-shortcodes/">WooCommerce shortcodes</a> such as [products] with a category or attribute filter.</p>
+<h2>Variation setup checklist</h2>
+<ul>
+  <li><strong>Products &rarr; Attributes</strong>: create global attributes (Size, Colour) so filters work across products.</li>
+  <li>Product data &rarr; <strong>Attributes</strong>: add the attribute, tick <strong>Used for variations</strong>, save.</li>
+  <li>Product data &rarr; <strong>Variations</strong> &rarr; <strong>Generate variations</strong>.</li>
+  <li>Use <strong>Bulk actions &rarr; Set regular prices</strong>, then edit exceptions individually.</li>
+  <li>Set a default form value so the price shows before a customer picks an option.</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>What are product-type variations in WooCommerce?</h3>
 <p>They are the options you create after setting a product's type to Variable product. You add attributes such as size and colour, then WooCommerce creates a variation for each combination, and each variation can have its own price, SKU, stock and image.</p>
@@ -31523,8 +31573,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'website-for-manufacturers', 'wordpress-maintenance'],
     body: `
-<p>WooCommerce has inventory management built in. Turn on stock management under WooCommerce, Settings, Products, Inventory, then give each product or variation a SKU and a stock quantity, and set your low-stock and out-of-stock thresholds, backorder rules and notification emails. For a store that sells only on its website, that's usually all you need. If you also sell from a shop, on marketplaces or keep stock in Tally, you need a sync routine or tool so the website never sells something you don't have.</p>
-<p>Order and stock management is part of every store I set up as a <a href="/woocommerce-developer/">WooCommerce developer</a>, along with importing your existing product list from a spreadsheet. This guide shows you how to set it up yourself and how to fix the problems that cause overselling.</p>
+<p>WooCommerce has inventory management built in. Turn on stock management under WooCommerce, Settings, Products, Inventory, then give each product or variation a SKU and stock quantity, and set low-stock thresholds, backorder rules and notification emails. If you also sell offline or on marketplaces, add a sync routine so the website never oversells.</p>
+<p>Order and stock management is part of every store Samverse sets up as a <a href="/woocommerce-developer/">WooCommerce developer</a>, along with importing your existing product list from a spreadsheet. </p>
 <p>Menu names below match recent WooCommerce versions; WooCommerce is moving to a new product editor, so some screens may look different on your store.</p>
 
 <h2>Step 1: Turn on stock management for the store</h2>
@@ -31630,6 +31680,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 
 <p>Related fixes: <a href="/blog/woocommerce-not-sending-order-emails/">WooCommerce not sending order emails</a> and <a href="/blog/woocommerce-rest-api-401-error/">the WooCommerce REST API 401 error</a>.</p>
 
+<h2>Inventory settings path</h2>
+<ul>
+  <li><strong>WooCommerce &rarr; Settings &rarr; Products &rarr; Inventory</strong>: tick <strong>Enable stock management</strong>.</li>
+  <li>Set <strong>Hold stock (minutes)</strong> to 60 so unpaid orders release stock.</li>
+  <li>Set the low stock threshold (e.g. 3) and the notification recipient.</li>
+  <li>Per product: <strong>Inventory</strong> tab &rarr; SKU, <strong>Track stock quantity</strong>, quantity, backorders.</li>
+  <li>Check <strong>Analytics &rarr; Stock</strong> weekly for low and out-of-stock items.</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>How do I manage stock in WooCommerce?</h3>
 <p>Turn on Manage stock under WooCommerce, Settings, Products, Inventory, then open each product, tick Manage stock on its Inventory tab and enter the quantity and a SKU. Set the low-stock threshold and notification email so you know when to reorder.</p>
@@ -31656,8 +31715,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     related: ['woocommerce-developer', 'landing-page-design', 'website-for-startups'],
     body: `
 <p>WooCommerce has three coupon discount types: a percentage discount off the cart or selected products, a fixed cart discount that takes one amount off the whole order, and a fixed product discount that takes an amount off each qualifying item. Any of them can also grant free shipping, and usage restrictions decide who can use the code and on what.</p>
-<p>Discounts can bring first-time buyers, clear old stock and recover abandoned carts. Used carelessly, they train customers never to pay full price and eat into your profits, so it pays to pick the right type for each offer.</p>
-<p><strong>In short:</strong> WooCommerce has three coupon discount types, percentage discount, fixed cart discount and fixed product discount, and any coupon can also grant free shipping. You create them under Marketing, then Coupons, and control who can use them with usage restrictions and limits. Automatic discounts and "buy one, get one" offers need an extension. Menu names can change between versions, so check WooCommerce's current docs if something has moved.</p>
+<p>Samverse sets up coupons, sale rules and checkout testing as part of <a href="/woocommerce-developer/">WooCommerce development</a>.</p>
+<p>Discounts can bring first-time buyers, clear old stock and recover abandoned carts. Pick the type that fits each offer.</p>
 
 <h2>The three WooCommerce coupon discount types</h2>
 <table>
@@ -31783,6 +31842,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 <h2>When to get help</h2>
 <p>Get help when coupons stack or apply where they should not, when discounts break tax totals, or when you need custom offer rules. <a href="/woocommerce-developer/">WooCommerce development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
+<h2>Coupon creation path</h2>
+<ul>
+  <li><strong>Marketing &rarr; Coupons &rarr; Add coupon</strong>; enter the code.</li>
+  <li><strong>General</strong>: choose the discount type, amount, free shipping and expiry date.</li>
+  <li><strong>Usage restriction</strong>: minimum spend, products or categories, <strong>Individual use only</strong>, <strong>Exclude sale items</strong>.</li>
+  <li><strong>Usage limits</strong>: limit per coupon and per user.</li>
+  <li>Test the code in a private window with a real cart before announcing it.</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>What are the coupon discount types in WooCommerce?</h3>
 <p>Three: percentage discount, fixed cart discount and fixed product discount. Free shipping is a separate tick box that can be added to any of them.</p>
@@ -31810,11 +31878,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-seo-services', 'landing-page-design'],
     body: `
-<p>Samverse connects WooCommerce stores to Google Merchant Center so products can show in free Google Shopping listings.</p>
-
-<p>To show your WooCommerce products on Google for free, create a Google Merchant Center account, verify your website, and sync your products using the free Google for WooCommerce extension (previously called Google Listings &amp; Ads) or a feed plugin. Then set your shipping and return details, make sure prices (including GST) and stock match your product pages, and fix anything Merchant Center flags. Approved products can appear as free listings in the Shopping tab and other Google surfaces, and the same data powers Shopping ads later.</p>
-<p>Here's the full setup, which sync method to choose, the product data Google needs, and how to fix the disapprovals that trip up most Indian stores. If you'd rather have it set up and tested for you, that's part of my <a href="/woocommerce-developer/">WooCommerce development</a> work.</p>
-<blockquote><strong>Short answer:</strong> To use Google Merchant Center for WooCommerce, create a Merchant Center account, verify your domain and sync products with the free Google for WooCommerce extension or a feed plugin. Set shipping and returns, keep GST-inclusive prices and stock identical to your product pages, then fix anything Merchant Center flags so products are approved for free listings.</blockquote>
+<p>To show WooCommerce products on Google for free, create a Google Merchant Center account, verify your site, and sync products with the free Google for WooCommerce extension or a feed plugin. Set shipping and returns, make sure prices (including GST) and stock match your product pages, then fix anything Merchant Center flags.</p>
+<p>If you'd rather have it set up and tested for you, that's part of Samverse's <a href="/woocommerce-developer/">WooCommerce development</a> work.</p>
 
 <h2>What Google Merchant Center for WooCommerce does</h2>
 <p>Merchant Center is where Google stores your product information. Once your products are approved, they can show with an image, price and store name when people search for what you sell.</p>
@@ -31936,6 +32001,15 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
 
 <h2>When to get help</h2>
 <p>If products keep getting disapproved, the account is suspended for misrepresentation, or stock stops syncing, get the store and feed reviewed together. Then add <a href="/blog/google-ads-conversion-tracking-setup/">conversion tracking</a> and reuse the feed in a <a href="/blog/meta-catalog-instagram-shopping-woocommerce/">Meta catalogue</a>. Merchant Center setup and store fixes are part of <a href="/woocommerce-developer/">WooCommerce development</a>. Send the details through the <a href="/#contact">contact form</a> for a fixed quote.</p>
+
+<h2>Merchant Center setup checklist</h2>
+<ul>
+  <li>Install <strong>Plugins &rarr; Add New &rarr; Google for WooCommerce</strong> and connect your Google account.</li>
+  <li>In Merchant Center, verify and claim the domain under <strong>Settings &rarr; Business info &rarr; Website</strong>.</li>
+  <li>Add shipping and return policies under <strong>Settings &rarr; Shipping and returns</strong>.</li>
+  <li>Make sure each product has a GTIN or brand + MPN, a clear image and an in-stock status.</li>
+  <li>Check <strong>Products &rarr; Needs attention</strong> after 3&ndash;5 days and fix disapprovals.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>How do I connect WooCommerce to Google Merchant?</h3>
@@ -32136,8 +32210,8 @@ hosting and domain fees, premium licences, ongoing SEO</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal', 'wordpress-migration'],
     body: `
-<p>When your website is down, first check whether it's down for everyone or just you: open it on your phone using mobile data and run it through an online "is it down" checker. If it's down for everyone, read the error message, because it tells you which layer failed. Then check, in order, your domain and DNS, your hosting account (outages, suspension and resource limits), your SSL certificate, and finally recent changes to the site itself, such as plugin updates.</p>
-<p>Working through those checks in order usually finds the cause quickly, and it stops you restoring backups or reinstalling WordPress when the real problem is an unpaid renewal. Below is the full sequence, what each error means and who to contact. If you'd rather have someone watching the site and get told about outages before customers notice, uptime monitoring and off-site backups are part of my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>.</p>
+<p>When your website is down, first check whether it's down for everyone or just you: open it on mobile data and use an online "is it down" checker. If it's down for everyone, read the error message, then check in order: domain and DNS, hosting account, SSL certificate, and recent changes such as plugin updates.</p>
+<p>Working through those checks in order usually finds the cause quickly, and it stops you restoring backups or reinstalling WordPress when the real problem is an unpaid renewal.  If you'd rather have someone watching the site and get told about outages before customers notice, uptime monitoring and off-site backups are part of Samverse's <a href="/wordpress-maintenance/">WordPress maintenance plans</a>.</p>
 
 <h2>Step 1: Is it down for everyone, or just you?</h2>
 <p>A surprising number of "outages" are local. Before changing anything:</p>
@@ -32267,8 +32341,8 @@ dig yourdomain.com +short</code></pre>
     category: 'Guides',
     related: ['wordpress-maintenance', 'wordpress-migration', 'hire-wordpress-developer'],
     body: `
-<p>If your domain name has expired, you can usually still get it back. Most registrars give a grace period after the expiry date when you can renew at the normal price, followed by a redemption period when the original owner can restore it for an extra fee. Only after that is the domain deleted and released for anyone to register. Log in to your registrar today, renew it, and then check that your website and email come back.</p>
-<p>An expired domain is one of the most avoidable outages a business website can have. The uptime monitoring in my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> flags a site that stops loading quickly, but renewing is down to whoever controls the registrar account, so it's worth knowing exactly where your domain sits and who can log in.</p>
+<p>If your domain has expired, you can usually still get it back. Most registrars give a grace period where you renew at the normal price, then a redemption period where the owner can restore it for an extra fee. Only after that is it released. Log in to your registrar today, renew, then check your website and email.</p>
+<p>The uptime monitoring in Samverse's <a href="/wordpress-maintenance/">WordPress maintenance plans</a> flags a site that stops loading quickly, but renewing is down to whoever controls the registrar account, so it's worth knowing exactly where your domain sits and who can log in.</p>
 <p>Exact periods and fees depend on the domain extension (.com, .in, .co.in and so on) and on your registrar, so treat the timings below as typical, and check your registrar's own policy for your domain.</p>
 
 <h2>The expired domain timeline</h2>
@@ -32366,6 +32440,15 @@ dig yourdomain.com +short</code></pre>
 <h2>When to get help</h2>
 <p>Get help when the domain was in a developer's account, when the site or email does not come back after renewal, or when you want renewals managed. <a href="/wordpress-maintenance/">WordPress maintenance</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
+<h2>Command-line checks after renewing</h2>
+<ul>
+  <li>Check expiry and status: <code>whois yourdomain.com | grep -iE "expir|status"</code>.</li>
+  <li>Confirm nameservers: <code>dig NS yourdomain.com +short</code>.</li>
+  <li>Confirm the site points to your host: <code>dig A yourdomain.com +short</code>.</li>
+  <li>Confirm email routing: <code>dig MX yourdomain.com +short</code>.</li>
+  <li>Turn on auto-renew and add a backup card in the registrar dashboard.</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>How can I get my expired domain name back?</h3>
 <p>Log in to your registrar and renew it. During the grace period this is usually at the normal price; during the redemption period you pay a restoration fee as well. If you can't access the account, contact the registrar's support with proof of ownership.</p>
@@ -32391,8 +32474,8 @@ dig yourdomain.com +short</code></pre>
     category: 'Guides',
     related: ['wordpress-migration', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>To transfer a domain to another registrar: check it's eligible (usually more than 60 days since it was registered or last transferred), copy all its DNS records, unlock it at your current registrar, get the authorisation (EPP) code, then start the transfer at the new registrar and approve it. For .com and similar domains, a transfer usually completes within about five to seven days, and your website and email stay online as long as the DNS records keep working throughout.</p>
-<p>People move domains for better renewal prices, a cleaner dashboard, all their services in one place, or to get a domain out of an old developer's account. Below is the full process with the checks that prevent downtime. If you're moving hosting or email at the same time, that's the part that usually goes wrong, and it's what my <a href="/wordpress-migration/">WordPress migration</a> service handles: DNS and email records, the site itself and a tested switch-over.</p>
+<p>To transfer a domain: check it's eligible (usually 60+ days since registration or last transfer), copy all DNS records, unlock it, get the EPP code, then start the transfer at the new registrar and approve it. For .com domains it usually completes in five to seven days, and the site and email stay online if DNS keeps working.</p>
+<p>People move domains for better renewal prices, a cleaner dashboard, all their services in one place, or to get a domain out of an old developer's account. If you're moving hosting or email at the same time, that's the part that usually goes wrong, and it's what Samverse's <a href="/wordpress-migration/">WordPress migration</a> service handles: DNS and email records, the site itself and a tested switch-over.</p>
 
 <h2>Transferring a domain vs changing nameservers</h2>
 <p>These are often confused, and you may not need a transfer at all:</p>
@@ -32500,6 +32583,15 @@ dig yourdomain.com +short</code></pre>
 <h2>When to get help</h2>
 <p>Get help when email or the website could break during the move, when DNS records are not documented, or when the domain is in someone else's account. <a href="/wordpress-maintenance/">WordPress maintenance</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
+<h2>Pre-transfer commands</h2>
+<ul>
+  <li>Export every record: <code>dig yourdomain.com ANY +noall +answer</code>, plus <code>dig MX</code>, <code>dig TXT</code> and <code>dig CNAME www.yourdomain.com</code>.</li>
+  <li>Check lock status: <code>whois yourdomain.com | grep -i status</code> (look for <code>clientTransferProhibited</code>).</li>
+  <li>Lower TTLs to 300 seconds a day before you switch nameservers.</li>
+  <li>Make sure the admin email on WHOIS reaches you; approval links go there.</li>
+  <li>After completion, re-run the <code>dig</code> checks and compare.</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>How long does a domain transfer take?</h3>
 <p>For .com and other generic domains, usually about five to seven days, and often faster if you approve it at the old registrar. Other extensions, including .in, follow their own registry's rules, so check with the new registrar.</p>
@@ -32525,8 +32617,8 @@ dig yourdomain.com +short</code></pre>
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'wordpress-maintenance', 'woocommerce-developer'],
     body: `
-<p>A slow WordPress admin is usually caused by plugins doing heavy work on every dashboard screen, slow requests to outside servers, large amounts of autoloaded data in the database, background tasks such as Heartbeat and WP-Cron, or hosting without enough resources. Because the dashboard is never page-cached, every click runs WordPress, your plugins and their database queries live, so these problems show up in wp-admin long before visitors notice them.</p>
-<p>The fix starts with measuring, not guessing. Below is how I diagnose a slow dashboard, the fixes in the order I'd try them, and the settings and code involved. A slow dashboard is one of the signs I list for needing a <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> job rather than another plugin.</p>
+<p>A slow WordPress admin is usually caused by heavy plugins, slow requests to outside servers, large autoloaded options in the database, background tasks such as Heartbeat and WP-Cron, or underpowered hosting. The dashboard is never page-cached, so every click runs WordPress and its plugins live, and these problems show up in wp-admin first.</p>
+<p>The fix starts with measuring, not guessing. A slow dashboard is one of the signs Samverse lists for needing a <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> job rather than another plugin.</p>
 <p>If the public pages are slow as well, start with <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow?</a>, which covers front-end causes and caching.</p>
 
 <h2>Why the dashboard is slow when the site is fast</h2>
@@ -32568,7 +32660,7 @@ dig yourdomain.com +short</code></pre>
 <h3>Check the server</h3>
 <p>Tools &gt; Site Health &gt; Info shows your PHP version and memory limits. Your hosting panel's resource usage page shows whether you're hitting CPU, memory or process limits, which on shared hosting makes the admin slow or briefly unavailable.</p>
 
-<h2>Fixes, in the order I'd try them</h2>
+<h2>Fixes, in the order Samverse tries them</h2>
 <h3>1. Remove or replace heavy plugins</h3>
 <p>Query Monitor usually points to one or two plugins doing far more than the rest: security suites running scans, statistics plugins that store and chart every visit inside WordPress, backup plugins running during working hours, social feed plugins, and plugins that haven't been updated in years. Remove what you don't need, replace heavy plugins with lighter alternatives, and move scheduled scans and backups to the middle of the night.</p>
 
@@ -32627,9 +32719,18 @@ wp transient delete --expired</code></pre>
 <p>In the first list, look for many events whose next run is in the past, or hooks from plugins you have already removed: both mean WP-Cron is falling behind or running leftovers. The second command clears expired transients, which some plugins leave in the options table. On WooCommerce stores, also open <strong>Tools &gt; Scheduled Actions</strong> and check the Pending and Failed tabs for a large backlog.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the dashboard stays slow after the checks above, when editors time out while saving, or when a WooCommerce store's orders screen takes too long to load. I can profile the dashboard, find the plugin, query or server limit responsible, and fix it in tested steps. See <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</p>
+<p>Get help when the dashboard stays slow after the checks above, when editors time out while saving, or when a WooCommerce store's orders screen takes too long to load. Samverse can profile the dashboard, find the plugin, query or server limit responsible, and fix it in tested steps. See <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</p>
 
 <p>Related fixes: <a href="/blog/pclzip-err-bad-format-wordpress-fix/">the PCLZIP_ERR_BAD_FORMAT error</a> and <a href="/blog/wordpress-redis-connection-error-fix/">the WordPress Redis connection error</a>.</p>
+
+<h2>Admin speed checklist</h2>
+<ul>
+  <li>Install Query Monitor and open a slow screen; check the <strong>Queries by Component</strong> and <strong>HTTP API Calls</strong> panels.</li>
+  <li>Check autoload size in <strong>Tools &rarr; Site Health &rarr; Info &rarr; Database</strong>, or with WP-CLI <code>wp option list --autoload=on --format=total_bytes</code>.</li>
+  <li>Deactivate plugins one at a time on staging and time the dashboard.</li>
+  <li>Replace WP-Cron with a server cron and add <code>define('DISABLE_WP_CRON', true);</code> to wp-config.php.</li>
+  <li>Ask your host for PHP 8.2+, OPcache and object caching (Redis).</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>Why is my WordPress admin so slow when the site is fast?</h3>
@@ -32656,9 +32757,9 @@ wp transient delete --expired</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-seo-services'],
     body: `
-<p>To remove deceptive site warning screens ("Deceptive site ahead" in Chrome), open the Security issues report in Google Search Console, delete the phishing pages it lists along with whatever let the attacker in, then click Request Review. Once Google confirms the site is clean, Chrome and other browsers using Google Safe Browsing stop showing the red screen, usually within a few days for phishing.</p>
-<p>Most of the time the cause is a hacked site: someone has uploaded a fake bank, courier, webmail or payment login page into your hosting account and is sending people to it from emails or text messages. If you want it handled for you, my <a href="/wordpress-malware-removal/">WordPress malware removal service</a> covers finding the phishing kit, cleaning the site, hardening it and help with the Google review.</p>
-<p>This guide is about the full-screen browser warning. If Google shows "This site may be hacked" under your listing in search results instead, see <a href="/blog/this-site-may-be-hacked-google/">removing the "This site may be hacked" label</a>. If you are not yet sure what the attacker did, the <a href="/blog/signs-wordpress-site-hacked/">signs of a hacked WordPress site</a> are a good place to start.</p>
+<p>To remove the "Deceptive site ahead" warning, open Security issues in Google Search Console, delete the phishing pages it lists and close whatever let the attacker in, then click Request Review. Once Google confirms the site is clean, Chrome and other Safe Browsing browsers stop showing the red screen, usually within a few days.</p>
+<p>Most of the time the cause is a hacked site: someone has uploaded a fake bank, courier, webmail or payment login page into your hosting account and is sending people to it from emails or text messages. If you want it handled for you, Samverse's <a href="/wordpress-malware-removal/">WordPress malware removal service</a> covers finding the phishing kit, cleaning the site, hardening it and help with the Google review.</p>
+<p> If Google shows "This site may be hacked" under your listing in search results instead, see <a href="/blog/this-site-may-be-hacked-google/">removing the "This site may be hacked" label</a>. If you are not yet sure what the attacker did, the <a href="/blog/signs-wordpress-site-hacked/">signs of a hacked WordPress site</a> are a good place to start.</p>
 
 <h2>How to remove deceptive site warning: quick checklist</h2>
 <table>
@@ -32765,6 +32866,15 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
 <h2>When to get help</h2>
 <p>Get help when you cannot find the phishing files, when the warning returns after a review, or when the same server sends email for your business. <a href="/wordpress-malware-removal/">WordPress malware removal</a> covers finding the phishing pages, closing the way in and the Google review, and you can <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> to secure and maintain the site afterwards.</p>
 
+<h2>Cleanup checklist before requesting review</h2>
+<ul>
+  <li>Find recently changed files: <code>find . -type f -mtime -14 -name "*.php"</code> from the site root.</li>
+  <li>Search for phishing kits: <code>grep -rli "password" --include=*.html --include=*.php wp-content/uploads</code>.</li>
+  <li>Change hosting, FTP, database and all WordPress admin passwords.</li>
+  <li>Update core, themes and plugins; delete unused ones.</li>
+  <li>Check the URLs Search Console listed return 404 or 410 before you click Request Review.</li>
+</ul>
+
 <h2>FAQs</h2>
 <h3>How do I remove deceptive site warning from my website?</h3>
 <p>Find the flagged URLs in Search Console's Security issues report, delete the phishing pages and the backdoor or weak login that let them in, update everything and change passwords, then click Request Review. Chrome stops warning once Google confirms the site is clean.</p>
@@ -32788,9 +32898,9 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-website-development'],
     body: `
-<p>To secure your WordPress login, give every administrator, editor and shop manager their own account with a long, unique password from a password manager, turn on two-factor authentication (2FA) for anyone who can change the site, limit failed login attempts, and add a bot check such as Cloudflare Turnstile to the login form. Passkeys are the strongest option where your plugins support them. Changing the login URL cuts bot noise, but it isn't real protection on its own.</p>
-<p>If unknown admin accounts have already appeared, someone may already have got in, and this becomes a cleanup first. Resetting passwords and users is part of my <a href="/wordpress-malware-removal/">WordPress malware removal service</a>, along with removing whatever the attacker left behind.</p>
-<p>Login security is one part of the wider <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a>. This guide goes into the login itself in more depth.</p>
+<p>To secure your WordPress login, give every admin, editor and shop manager their own account with a long, unique password, turn on two-factor authentication for anyone who can change the site, limit failed login attempts, and add a bot check such as Cloudflare Turnstile. Passkeys are strongest where supported. Changing the login URL only cuts bot noise.</p>
+<p>If unknown admin accounts have already appeared, someone may already have got in, and this becomes a cleanup first. Resetting passwords and users is part of Samverse's <a href="/wordpress-malware-removal/">WordPress malware removal service</a>, along with removing whatever the attacker left behind.</p>
+<p>Login security is one part of the wider <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a>. </p>
 
 <h2>Login protections, by how much they help</h2>
 <table>
@@ -32894,7 +33004,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
 <p>For one-off jobs, create the account when the work starts and delete it, or downgrade it, when it ends. Some security and user plugins can create temporary logins that expire automatically. Ask any freelancer or agency to use their own email address on the account, with 2FA switched on, so a reset never goes to a shared inbox.</p>
 <h3>Hosting, DNS and email logins too</h3>
 <p>Your WordPress login is only one key. Hosting control panels, the domain registrar, Cloudflare and the email admin console can all be used to take over a site. Keep these in the business's name, turn on 2FA on each, and store the recovery codes somewhere safe that isn't the same phone.</p>
-<p>If you're an agency handing client sites to a developer, the same rules apply in both directions; I work this way with <a href="/wordpress-developer-for-agencies/">agencies that outsource WordPress development</a>, using named accounts and removing access once a project is handed over.</p>
+<p>If you're an agency handing client sites to a developer, the same rules apply in both directions; Samverse works this way with <a href="/wordpress-developer-for-agencies/">agencies that outsource WordPress development</a>, using named accounts and removing access once a project is handed over.</p>
 
 <h2>Quick check</h2>
 <p>List every user who can change the site and check each has 2FA turned on:</p>
@@ -32904,6 +33014,15 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 
 <h2>When to get help</h2>
 <p>If unknown admin accounts have appeared, you're locked out, or you think someone has logged in without permission, treat it as a possible hack, not a login settings problem. Cleanup and access review are part of <a href="/wordpress-malware-removal/">WordPress malware removal</a>. Send the details through the <a href="/#contact">contact form</a> for a fixed quote.</p>
+
+<h2>Login audit checklist</h2>
+<ul>
+  <li>List administrators: <code>wp user list --role=administrator</code>; remove anyone unknown.</li>
+  <li>In <strong>Users &rarr; All Users</strong>, downgrade anyone who doesn't need Administrator.</li>
+  <li>Turn on 2FA in your security plugin (Wordfence: <strong>Wordfence &rarr; Login Security</strong>).</li>
+  <li>Block XML-RPC if you don't use the app or Jetpack.</li>
+  <li>Add <code>define('DISALLOW_FILE_EDIT', true);</code> to wp-config.php.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>What is the best way to secure a WordPress login?</h3>
@@ -32930,7 +33049,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Pricing',
     related: ['hire-wordpress-developer', 'wordpress-website-development', 'website-redesign'],
     body: `
-<p>Why are website quotes different? Because each developer is usually pricing a different job: a lightly edited template or a custom design, your text or theirs, ten unique layouts or three, testing and SEO setup or none. To compare them fairly, send everyone the same written brief, put every quote into one comparison sheet line by line, ask the same follow-up questions, and compare the total cost over three years rather than the build price alone.</p>
+<p>Website quotes differ because each developer is usually pricing a different job: a lightly edited template or custom design, your text or theirs, ten layouts or three, testing and SEO setup or none. To compare fairly, send everyone the same brief, line up quotes in one sheet, ask the same questions, and compare three-year cost.</p>
 
 <div class="quick-fix">
 <p><strong>Short answer (4 steps):</strong></p>
@@ -32941,7 +33060,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   <li>Compare what is included, not just the total.</li>
 </ol>
 </div>
-<p>When you <a href="/hire-wordpress-developer/">hire me as your WordPress developer</a>, you get a written scope, a fixed price and a timeline, usually within 24 hours of sending your requirements, and the scope lists what is excluded as well as what is included. Whoever you choose, the method below makes any set of quotes comparable.</p>
+<p>When you <a href="/hire-wordpress-developer/">hire Samverse as your WordPress developer</a>, you get a written scope, a fixed price and a timeline, usually within 24 hours of sending your requirements, and the scope lists what is excluded as well as what is included. Whoever you choose, the method below makes any set of quotes comparable.</p>
 
 <h2>Why are website quotes different? The short answer</h2>
 <p>Website quotes differ because each one prices a different job. One may be a ready theme with your logo; another includes custom design, copywriting, SEO setup, speed work, training and a year of support. Ask every supplier for the same written scope, page list and post-launch terms, then compare line by line.</p>
@@ -33221,8 +33340,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'website-redesign', 'figma-to-wordpress'],
     body: `
-<p>Clear website feedback is one consolidated list from one decision-maker, where each point names the page, the device and browser, what you see, what you expected and how important it is, with a screenshot. Separate bugs from new requests, explain the problem rather than only the fix you have in mind, and send everything for a round together by the agreed date. Vague notes like "make it pop" or a stream of separate messages lead to guesswork, rework and delays.</p>
-<p>In my <a href="/wordpress-website-development/">WordPress website development</a> projects, key page designs are shared for your feedback before the full build, and the site is then built on a staging link you can check on your own phone. The written scope says how many revision rounds are included. On a <a href="/website-redesign/">website redesign</a>, you review real pages on staging rather than mock-ups, and one consolidated list from one decision-maker keeps rounds short.</p>
+<p>Clear website feedback is one consolidated list from one decision-maker. Each point names the page, device and browser, what you see, what you expected and its priority, with a screenshot. Separate bugs from new requests, describe the problem rather than only your fix, and send each round together by the agreed date.</p>
+<p>In Samverse <a href="/wordpress-website-development/">WordPress website development</a> projects, key page designs are shared for your feedback before the full build, and the site is then built on a staging link you can check on your own phone. The written scope says how many revision rounds are included. On a <a href="/website-redesign/">website redesign</a>, you review real pages on staging rather than mock-ups, and one consolidated list from one decision-maker keeps rounds short.</p>
 <p>The same approach works with any designer or developer. For what counts as a fix and what counts as new work, see <a href="/blog/website-bug-vs-change-request/">bug or change request?</a>, and for how revision rounds are agreed up front, the <a href="/blog/website-design-contract-checklist/">website design contract checklist</a>.</p>
 
 <h2>What good feedback looks like</h2>
@@ -33543,21 +33662,10 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Agencies',
     related: ['wordpress-developer-for-agencies', 'hire-wordpress-developer', 'figma-to-wordpress'],
     body: `
-<p>To outsource WordPress development to India safely, choose a developer or small team by their live work and how they communicate, start with one small paid test task, put scope, milestones, ownership and an NDA in writing, keep hosting and licences in your or your client's name, and check every delivery against a fixed QA list. Below: a checklist for choosing a developer, what actually drives the cost, and which projects outsource best.</p>
+<p>To outsource WordPress development to India safely, choose a developer by live work and communication, start with one small paid test task, put scope, milestones, ownership and an NDA in writing, keep hosting and licences in your or your client's name, and check every delivery against a fixed QA list.</p>
 
-<div class="quick-fix">
-<p><strong>Short answer (4 steps):</strong></p>
-<ol>
-  <li>Shortlist developers by live work and how clearly they reply.</li>
-  <li>Start with one small paid test task.</li>
-  <li>Put scope, milestones, ownership and an NDA in writing.</li>
-  <li>Keep hosting and licences in your or your client name.</li>
-</ol>
-</div>
-<p>If you run an agency and want a dependable partner rather than a marketplace hire, see how I work as a <a href="/wordpress-developer-for-agencies/">white-label WordPress developer for agencies</a>.</p>
+<p>If you run an agency and want a dependable partner rather than a marketplace hire, see how Samverse works as a <a href="/wordpress-developer-for-agencies/">white-label WordPress developer for agencies</a>.</p>
 
-<h2>Outsource WordPress development to India: the short answer</h2>
-<p>To outsource WordPress development to India well, pick a developer who shows live sites similar to yours, agree a written scope with fixed milestones, keep the hosting and domain in your own name, and test on a staging copy before anything goes live. Time zones help: work done overnight is ready for review in the morning.</p>
 
 <h2>Why agencies outsource WordPress work to India</h2>
 <ul>
@@ -33565,7 +33673,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   <li><strong>Experience</strong> with WordPress, Elementor, WooCommerce and custom themes, at competitive rates compared with many Western markets</li>
   <li><strong>Useful time zones:</strong> overlap with the UK, Europe and Australia, and overnight progress for US agencies</li>
 </ul>
-<p><strong>Real example:</strong> I built the website for <a href="/work/southern-flavours/">Southern Flavours</a>, a restaurant in Solihull, UK, working remotely from India.</p>
+<p><strong>Real example:</strong> Samverse built the website for <a href="/work/southern-flavours/">Southern Flavours</a>, a restaurant in Solihull, UK, working remotely from Pune, India.</p>
 
 <h2>WordPress outsourcing projects that work well, and ones to keep close</h2>
 <table>
@@ -33695,13 +33803,13 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 
 
 <h2>When to get help</h2>
-<p>I work white-label for agencies under NDA: Figma, XD and PDF designs built in Elementor or the block editor, WooCommerce stores, speed fixes and ongoing maintenance, with fixed quotes and direct communication. See <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a> or <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a>; Shopify builds are covered under <a href="/shopify-developer/">Shopify development</a>. <a href="/#contact">Send your next brief</a> for a quote.</p>
+<p>Samverse works white-label for agencies under NDA: Figma, XD and PDF designs built in Elementor or the block editor, WooCommerce stores, speed fixes and ongoing maintenance, with fixed quotes and direct communication. See <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a> or <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a>; Shopify builds are covered under <a href="/shopify-developer/">Shopify development</a>. <a href="/#contact">Send your next brief</a> for a quote.</p>
 
 <div class="fix-cta">
 <p><strong>Want this done for you?</strong> See <a href="/wordpress-developer-for-agencies/">white-label WordPress development for agencies</a> for what is included, or <a href="https://wa.me/917417049145" target="_blank" rel="noopener">message Samverse on WhatsApp</a> with your site address for a fixed quote.</p>
 </div>
 
-<p>I work with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
+<p>Samverse works with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
 
 <h2>FAQs</h2>
 
@@ -33736,12 +33844,9 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Guides',
     related: ['hire-wordpress-developer', 'figma-to-wordpress', 'wordpress-website-development'],
     body: `
-<p>Samverse sums it up: a web designer decides how your site looks and flows, while a web developer builds it and makes it work, and many small business sites need someone who can do both.</p>
-<p>WordPress developer vs web designer comes down to look versus function. A web designer decides how a website looks and how visitors move through it: layout, typography, colours, imagery and the user experience, usually designed in a tool such as Figma. A web developer turns that design into a working website and makes everything function: pages, forms, payments, integrations, speed, security and hosting. A WordPress developer is a web developer who specialises in WordPress. For most small business websites, one person who does both well is enough; you need a developer specifically for fixes, speed, security, online stores and custom features.</p>
+<p>A web designer decides how a website looks and how visitors move through it: layout, typography, colours and user experience, usually in Figma. A web developer turns that design into a working site: pages, forms, payments, speed, security and hosting. For most small business websites, one person who does both well is enough.</p>
 
-<blockquote><strong>Short answer:</strong> A web designer for WordPress plans how the site looks and works for visitors: layout, colours, fonts and page flow, usually in Figma. A WordPress developer builds it: theme, plugins, forms, payments, speed and security. For a small business site, one person who does both is usually enough; for custom features or a store, involve a developer.</blockquote>
-
-<p>I'm a freelance WordPress developer. I can build from your designer's Figma files, or adapt a quality theme to your brand when budget matters more than a fully custom design. If you want to <a href="/hire-wordpress-developer/">hire a WordPress developer</a>, you deal directly with the person doing the work.</p>
+<p>Samverse is a WordPress development studio working remotely from Pune. Samverse can build from your designer's Figma files, or adapt a quality theme to your brand when budget matters more than a fully custom design. If you want to <a href="/hire-wordpress-developer/">hire a WordPress developer</a>, you deal directly with the person doing the work.</p>
 <p>For a closer look at the developer side alone, see <a href="/blog/what-does-wordpress-developer-do/">what a WordPress developer actually does</a>.</p>
 
 <h2>Web designer vs web developer: the key differences</h2>
@@ -33804,7 +33909,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     <tr><td>Regular updates and maintenance</td><td>A developer, usually on a monthly plan</td></tr>
   </tbody>
 </table>
-<p>On cost, my <a href="/blog/wordpress-website-cost-india/">WordPress website cost guide</a> puts most professionally built small business sites in India at ₹15,000 to ₹40,000. A fully custom design from a separate designer usually costs more than a developer adapting a theme, because you're paying for two specialists' time.</p>
+<p>On cost, the Samverse <a href="/blog/wordpress-website-cost-india/">WordPress website cost guide</a> puts most professionally built small business sites in India at ₹15,000 to ₹40,000. A fully custom design from a separate designer usually costs more than a developer adapting a theme, because you're paying for two specialists' time.</p>
 
 <h2>Designer or developer? A 5-question checklist</h2>
 <p>Answer these in order. The first "yes" usually tells you who to call first:</p>
@@ -33903,7 +34008,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Guides',
     related: ['hire-wordpress-developer', 'wordpress-website-development', 'wordpress-maintenance'],
     body: `
-<p>WordPress powers a large share of the world's websites, and it's designed so non-technical people can manage their own content. So what does a WordPress developer do that you can't? Quite a lot, as it turns out, especially when your website matters to your business. This guide explains what a WordPress developer is, the different kinds, what they do day to day, the skills involved, how the role differs from a web designer, and how to hire one.</p>
+<p>A WordPress developer builds, customises, fixes and maintains websites made with WordPress: business sites and online stores, custom themes and plugins, speed and security work, integrations and repairs when things break. You can edit content yourself; structure, features, performance and security are development work.</p>
 
 <h2>What is a WordPress developer?</h2>
 <p>A WordPress developer is someone who builds, customises, fixes and looks after websites made with WordPress. That can mean building a complete business website or online store, writing a custom theme or plugin, or keeping an existing site fast, secure and working.</p>
@@ -34019,7 +34124,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   <li>Guaranteed Google rankings, or a vague scope with no written agreement</li>
 </ul>
 
-<p>To see what finished projects look like, browse my <a href="/work/">WordPress portfolio and case studies</a>, with live sites for agencies, manufacturers, healthcare and directory businesses.</p>
+<p>To see what finished projects look like, browse the Samverse <a href="/work/">WordPress portfolio and case studies</a>, with live sites for agencies, manufacturers, healthcare and directory businesses.</p>
 
 <h2>Quick check: what does your site need now?</h2>
 <ol>
@@ -34035,7 +34140,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 
 <p>Related Shopify guides: <a href="/blog/check-if-website-is-shopify-or-wordpress/">how to check if a site is Shopify or WordPress</a>.</p>
 
-<p>I work with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
+<p>Samverse works with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
 
 <h2>FAQs</h2>
 <h3>What is a WordPress developer in simple terms?</h3>
@@ -34175,9 +34280,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Guides',
     related: ['elementor-developer', 'wordpress-speed-optimization', 'wordpress-website-development'],
     body: `
-<p>The best theme for Elementor is a lightweight, well-maintained one that matches how your site is built. If you have Elementor Pro and design the header, footer, blog templates and shop pages in its Theme Builder, Hello Elementor is usually the simplest choice, because it adds almost nothing of its own. If you use free Elementor, a theme such as Astra, GeneratePress, Kadence or Blocksy is better, because it handles the header, footer and blog layouts that free Elementor can't design.</p>
-<blockquote><strong>Short answer:</strong> The best theme for Elementor is a lightweight, well-maintained one that fits how you build. With Elementor Pro and its Theme Builder, Hello Elementor is usually best because it adds almost nothing. With free Elementor, choose Astra, GeneratePress, Kadence or Blocksy, which handle the header, footer and blog layouts free Elementor cannot design.</blockquote>
-<p>When I review a site for <a href="/elementor-developer/">Elementor development</a> work, the theme is one of the first things I check, alongside the Elementor and Pro versions and the add-ons, because it decides where headers, footers and templates live and how much code loads on every page. The client sites in my case studies are all built with Elementor, on themes from Hello Elementor and Astra to OceanWP and specialised directory and magazine themes. Features move between free and paid versions, so treat the details as correct at the time of writing.</p>
+<p>The best theme for Elementor is a lightweight, well-maintained one that fits how you build. With Elementor Pro's Theme Builder, Hello Elementor is usually simplest because it adds almost nothing. With free Elementor, choose Astra, GeneratePress, Kadence or Blocksy, which handle the header, footer and blog layouts free Elementor cannot design.</p>
+<p>When Samverse reviews a site for <a href="/elementor-developer/">Elementor development</a> work, the theme is one of the first things checked, alongside the Elementor and Pro versions and the add-ons, because it decides where headers, footers and templates live and how much code loads on every page. The client sites in Samverse case studies are all built with Elementor, on themes from Hello Elementor and Astra to OceanWP and specialised directory and magazine themes. Features move between free and paid versions, so treat the details as correct at the time of writing.</p>
 
 <h2>Why the theme still matters with Elementor</h2>
 <p>Elementor designs the content area of your pages. The theme still provides the frame around it: the base CSS loaded on every page, the header and footer unless Elementor Pro replaces them, blog and archive pages, the 404 page, WooCommerce styling and the default fonts and widths. A heavy theme adds weight to every page and can clash with Elementor's styles; a lean one stays out of the way. Most of an Elementor site's weight usually comes from how pages are built, add-on packs and images, so a light theme helps but won't rescue a slow build; see <a href="/blog/why-elementor-sites-slow/">why Elementor sites get slow</a>.</p>
@@ -34201,11 +34305,11 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     <tr><td>Blocksy</td><td>Header builder in the free version, more in Pro</td><td>Useful shop extras, many in the paid version</td><td>Design-led sites that want modern defaults</td></tr>
   </tbody>
 </table>
-<p>All five work with Elementor's own full-width and canvas page layouts, and the four with more options add per-page controls for titles, sidebars and containers. I'm deliberately not quoting speed scores: results depend far more on hosting, plugins and how pages are built than on the theme, and synthetic tests of empty themes say little about a real site.</p>
+<p>All five work with Elementor's own full-width and canvas page layouts, and the four with more options add per-page controls for titles, sidebars and containers. This guide deliberately doesn't quote speed scores: results depend far more on hosting, plugins and how pages are built than on the theme, and synthetic tests of empty themes say little about a real site.</p>
 
 <h2>Theme by theme</h2>
 <h3>Hello Elementor</h3>
-<p>Made by Elementor as a near-blank canvas. It loads very little and has almost no settings of its own, which is ideal when Elementor Pro's Theme Builder handles every template. On free Elementor it can feel bare, because anything beyond the basic header and footer settings needs Pro. <a href="/work/studio-agama-interiors/">Studio Agama Interiors</a> is an example I built with Elementor Pro on Hello Elementor.</p>
+<p>Made by Elementor as a near-blank canvas. It loads very little and has almost no settings of its own, which is ideal when Elementor Pro's Theme Builder handles every template. On free Elementor it can feel bare, because anything beyond the basic header and footer settings needs Pro. <a href="/work/studio-agama-interiors/">Studio Agama Interiors</a> is an example Samverse built with Elementor Pro on Hello Elementor.</p>
 <h3>Astra</h3>
 <p>A lightweight theme with a free header and footer builder, extensive Customizer options and a large library of Elementor starter templates. It works well with free Elementor and with Pro, and its WooCommerce integration is strong. <a href="/work/sahni-power-solutions/">Sahni Power Solutions</a>, a generator rental site, runs Elementor on Astra.</p>
 <h3>GeneratePress</h3>
@@ -34245,14 +34349,14 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 </ol>
 
 <h2>Choosing an Elementor theme for an Indian business site</h2>
-<p>Most of my Elementor projects in India are for service businesses and small stores where the site is edited by the owner or a staff member after launch. That changes which theme makes sense:</p>
+<p>Most Samverse Elementor projects in India are for service businesses and small stores where the site is edited by the owner or a staff member after launch. That changes which theme makes sense:</p>
 <ul>
   <li><strong>Who edits after launch:</strong> if the team is comfortable only in Elementor, keep the header, footer and templates in Elementor so everything is edited in one place.</li>
   <li><strong>Mobile speed on real networks:</strong> many visitors browse on mid-range phones and mobile data, so a lightweight theme and fewer add-on plugins matter more than extra demo layouts.</li>
   <li><strong>WooCommerce:</strong> if you sell online with UPI and COD, choose a theme with solid WooCommerce styling or plan to build shop templates in Elementor Pro.</li>
   <li><strong>Licences you own:</strong> buy premium themes and Elementor Pro in your own account, so renewals and updates do not depend on a developer.</li>
 </ul>
-<p>If you are unsure, start with a lightweight theme and keep custom code in a child theme. For a build or a cleanup of an existing Elementor site, see my Elementor developer service, or <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for a theme switch on staging.</p>
+<p>If you are unsure, start with a lightweight theme and keep custom code in a child theme. For a build or a cleanup of an existing Elementor site, see the Samverse Elementor developer service, or <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for a theme switch on staging.</p>
 
 <h2>How to set up Hello Elementor properly</h2>
 <p>Hello Elementor is fast because it does almost nothing, so you have to build the parts a normal theme provides.</p>
@@ -34265,7 +34369,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   <li>Test on a phone: menu, sticky header and footer links.</li>
 </ol>
 <p>If you don't have Elementor Pro, skip Hello and use one of the other themes instead.</p>
-<p><strong>What I check on client sites:</strong> which theme and version is active, whether a child theme is used, where the header and footer are built, and how many theme and add-on files load on a typical page.</p>
+<p><strong>What Samverse checks on client sites:</strong> which theme and version is active, whether a child theme is used, where the header and footer are built, and how many theme and add-on files load on a typical page.</p>
 
 <h2>When to get help</h2>
 <p>Get help when a heavy theme slows the site, when switching theme might break layouts, or when you need a clean Elementor build. <a href="/elementor-developer/">Elementor development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
@@ -34544,8 +34648,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Industries',
     related: ['website-for-restaurants', 'woocommerce-developer', 'landing-page-design'],
     body: `
-<p>A cloud kitchen website is not there to replace the delivery apps. It is there to win the orders you should not be paying commission on: repeat customers, office and party orders, and people who find your brand on Google or Instagram. The sites that work show each brand's menu on proper web pages, make ordering direct easy through WhatsApp or online checkout, are clear about delivery areas and timings, display FSSAI details, and give customers a real reason to order direct next time.</p>
-<p>My <a href="/website-for-restaurants/">websites for restaurants, cafes and food brands</a> cover exactly these pieces: a mobile-friendly menu you update yourself, WhatsApp ordering for simple setups or full WooCommerce ordering with online payments and delivery areas, ordering that pauses outside kitchen hours, and your FSSAI number on ordering pages. This guide is about the delivery-only model, where there is no dining room to fill and every order arrives by phone.</p>
+<p>A cloud kitchen website wins the orders you shouldn't pay app commission on: repeat customers, office and party orders, and people who find your brand on Google or Instagram. It needs each brand's menu on real web pages, easy direct ordering via WhatsApp or checkout, clear delivery areas and timings, FSSAI details and a reason to reorder direct.</p>
+<p>Samverse <a href="/website-for-restaurants/">websites for restaurants, cafes and food brands</a> cover exactly these pieces: a mobile-friendly menu you update yourself, WhatsApp ordering for simple setups or full WooCommerce ordering with online payments and delivery areas, ordering that pauses outside kitchen hours, and your FSSAI number on ordering pages. This guide is about the delivery-only model, where there is no dining room to fill and every order arrives by phone.</p>
 
 <h2>Delivery apps or your own ordering site?</h2>
 <p>For most cloud kitchens the honest answer is both, with different jobs:</p>
@@ -34577,7 +34681,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 <p>The simplest start: the menu lives on your website, and an "Order on WhatsApp" button opens a chat with a pre-filled message. A small cart that sends the chosen dishes, quantities and delivery address to WhatsApp saves typing for both sides. You confirm the order and delivery time, send a UPI payment link or QR code, and dispatch. It costs nothing extra to run, but every order is handled by hand, so it suits smaller menus and lower volumes. <a href="/blog/whatsapp-on-business-website/">Adding WhatsApp to your business website</a> covers buttons, pre-filled messages and tracking.</p>
 
 <h3>Online ordering with payment</h3>
-<p>Once WhatsApp orders become hard to keep up with, a proper ordering system pays for itself in staff time. A WooCommerce menu can handle add-ons and portion sizes, combos, UPI and card payments, delivery areas, minimum order values, delivery fees and time slots, and it can stop taking orders outside kitchen hours or when you switch it off on a busy evening. New orders can reach the kitchen by email, WhatsApp or SMS notification. For <a href="/work/southern-flavours/">Southern Flavours</a>, an Indian restaurant in the UK, I built a WooCommerce shop listing more than 100 dishes in 13 categories, each with a price, a quantity control and an Add to Cart button, alongside a newsletter sign-up that lets the restaurant reach regulars directly.</p>
+<p>Once WhatsApp orders become hard to keep up with, a proper ordering system pays for itself in staff time. A WooCommerce menu can handle add-ons and portion sizes, combos, UPI and card payments, delivery areas, minimum order values, delivery fees and time slots, and it can stop taking orders outside kitchen hours or when you switch it off on a busy evening. New orders can reach the kitchen by email, WhatsApp or SMS notification. For <a href="/work/southern-flavours/">Southern Flavours</a>, an Indian restaurant in the UK, Samverse built a WooCommerce shop listing more than 100 dishes in 13 categories, each with a price, a quantity control and an Add to Cart button, alongside a newsletter sign-up that lets the restaurant reach regulars directly.</p>
+<p><strong>Delivery areas in WooCommerce:</strong> go to <em>WooCommerce &rarr; Settings &rarr; Shipping &rarr; Add shipping zone</em>, name the zone (for example "Kharadi 5 km"), click <em>Limit to specific ZIP/postcodes</em> and list the PIN codes you deliver to. Add a <em>Flat rate</em> method for the delivery fee and a <em>Free shipping</em> method with a minimum order amount, so checkout refuses addresses outside your area.</p>
 
 <h3>Pickup and takeaway</h3>
 <p>If customers can collect from your kitchen, offer it at checkout with clear pickup instructions, especially if the kitchen is hard to find in a commercial building. Pickup orders cost you nothing in delivery.</p>
@@ -34680,8 +34785,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Industries',
     related: ['real-estate-website-design', 'landing-page-design', 'wordpress-seo-services'],
     body: `
-<p>A real estate project microsite is a focused website, or section of one, for a single housing or commercial project, built to turn ad clicks and brochure requests into site visits. It should cover the project overview, configurations with carpet areas, floor plans, amenities, a location map with real distances, a starting price or a clear price-on-request option, the RERA registration details, a brochure download and site-visit booking. Every enquiry, call and WhatsApp click should be tracked back to the campaign that produced it.</p>
-<p>Project pages are the core of my <a href="/real-estate-website-design/">real estate website design</a> work: galleries, floor plans, amenities, location maps and RERA details on every project, with site-visit forms and brochure downloads that capture serious buyers. For most projects, I suggest project pages on the developer's main site plus focused <a href="/landing-page-design/">landing pages</a> for ad campaigns, and a separate microsite when a large launch has its own budget. This guide covers how to decide, what to include and how to measure what works.</p>
+<p>A real estate project microsite is a focused site for one housing or commercial project, built to turn ad clicks into site visits. It needs configurations with carpet areas, floor plans, amenities, a location map, a starting price or price on request, RERA details, a brochure download and site-visit booking, with every enquiry tracked to its campaign.</p>
+<p>Project pages are the core of Samverse <a href="/real-estate-website-design/">real estate website design</a> work: galleries, floor plans, amenities, location maps and RERA details on every project, with site-visit forms and brochure downloads that capture serious buyers. For most projects, Samverse suggests project pages on the developer's main site plus focused <a href="/landing-page-design/">landing pages</a> for ad campaigns, and a separate microsite when a large launch has its own budget. This guide covers how to decide, what to include and how to measure what works.</p>
 
 <h2>Microsite, landing page or project page on the main site?</h2>
 <p>These terms get used loosely, so it's worth being precise about what each one is for:</p>
@@ -34730,7 +34835,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 
 <h2>Lead capture: forms, brochures and site visits</h2>
 <ul>
-  <li><strong>Short enquiry forms:</strong> name, phone, configuration and budget as dropdowns. Every extra field costs enquiries on a phone. <a href="/work/studio-agama-interiors/">Studio Agama Interiors</a>, an interior design studio I built a site for, asks for project stage, budget and time frame, so the team knows what each lead needs before calling; the same idea works for property buyers.</li>
+  <li><strong>Short enquiry forms:</strong> name, phone, configuration and budget as dropdowns. Every extra field costs enquiries on a phone. <a href="/work/studio-agama-interiors/">Studio Agama Interiors</a>, an interior design studio Samverse built a site for, asks for project stage, budget and time frame, so the team knows what each lead needs before calling; the same idea works for property buyers.</li>
   <li><strong>A gated brochure:</strong> ask only for name, phone and email, then send the brochure to the email given, which also confirms the address is real. A brochure PDF should still be findable and well titled; see <a href="/blog/seo-for-pdfs-brochures/">SEO for PDFs and brochures</a>.</li>
   <li><strong>Site-visit booking</strong> with a preferred date and time, so your sales team calls to confirm a slot rather than starting from scratch.</li>
   <li><strong>Tap-to-call and WhatsApp</strong> on every screen, with the project name already in the WhatsApp message.</li>
@@ -34788,9 +34893,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Industries',
     related: ['hotel-website-design', 'wordpress-website-development', 'landing-page-design'],
     body: `
-<p>Samverse explains it simply: a hotel booking engine takes direct bookings on your own website, and a channel manager keeps rooms and rates in sync across OTAs so you avoid double bookings.</p>
-<p>A booking engine channel manager setup is two connected tools with different jobs. The booking engine is the booking system on your own website, so guests can book and pay you directly without OTA commission. A channel manager sits between you and the OTAs, keeping rates and availability in sync everywhere so the same room isn't sold twice. Together, the booking engine sells direct, and the channel manager keeps every channel, including your booking engine, up to date.</p>
-<p>Hotels, resorts and homestays usually run both alongside a property management system (PMS), selling on their own website as well as Booking.com, MakeMyTrip, Agoda and Airbnb. Many providers sell the three together, which is why they get confused. This guide explains each one, how they connect, what to check before choosing and the mistakes behind overbookings.</p>
+<p>A hotel booking engine is the booking system on your own website, so guests book and pay you directly without OTA commission. A channel manager sits between you and the OTAs, keeping rates and availability in sync everywhere so the same room isn't sold twice. Together, one sells direct and the other keeps every channel up to date.</p>
+<p>Hotels, resorts and homestays usually run both alongside a property management system (PMS), selling on their own website as well as Booking.com, MakeMyTrip, Agoda and Airbnb. Many providers sell the three together, which is why they get confused.</p>
 
 <h2>Booking engine vs channel manager vs PMS</h2>
 <table>
@@ -34952,7 +35056,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
 <h3>Can guests pay by UPI through a hotel booking engine?</h3>
 <p>Many booking engines used in India support UPI through an integrated payment gateway. Confirm which gateways are supported and where the money settles before you sign.</p>
 
-<p>Planning a new hotel or homestay website, or want your booking engine to sit properly inside the one you have? I build fast, mobile-friendly hotel websites designed around direct bookings. See <a href="/hotel-website-design/">hotel website design</a>.</p>
+<p>Planning a new hotel or homestay website, or want your booking engine to sit properly inside the one you have? Samverse builds fast, mobile-friendly hotel websites designed around direct bookings. See <a href="/hotel-website-design/">hotel website design</a>.</p>
 <h3>How do a PMS, channel manager and booking engine work together?</h3>
 <p>The PMS holds rooms, guests and billing, the channel manager pushes availability and rates to OTAs and pulls their bookings back, and the booking engine sells direct on your website. With two-way sync, a booking anywhere updates the inventory everywhere.</p>
 `,
@@ -35077,9 +35181,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Growth',
     related: ['wordpress-website-for-doctors', 'landing-page-design', 'wordpress-website-development'],
     body: `
-<p>To add online appointment booking to your website, choose one of four routes: a booking request form or WhatsApp button that your staff confirm, an embedded scheduling service such as Calendly, a WordPress booking plugin such as Amelia, Bookly or Simply Schedule Appointments, or the booking widget from the clinic, salon or gym software you already use. The right one depends on whether you need real-time slots, several staff, payments and records. Whichever you choose, the setup and the reminders matter more than the tool.</p>
-<p>For clinics, I can start with an appointment enquiry form that emails the clinic and opens WhatsApp, or connect the booking system the clinic already uses; see <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a>. For salons, consultants, tutors and other service businesses, booking is part of a normal <a href="/wordpress-website-development/">WordPress website build</a>.</p>
-<p>Below: how the options compare, what I've built for real clinics and a restaurant, how to set booking up so it doesn't double-book, and how to cut no-shows with reminders and deposits.</p>
+<p>To add online appointment booking to your website, pick one of four routes: a request form or WhatsApp button your staff confirm, an embedded scheduler such as Calendly, a WordPress plugin such as Amelia, Bookly or Simply Schedule Appointments, or the booking widget from software you already use. Choose by slots, staff, payments and records.</p>
+<p>For clinics, Samverse can start with an appointment enquiry form that emails the clinic and opens WhatsApp, or connect the booking system the clinic already uses; see <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a>. For salons, consultants, tutors and other service businesses, booking is part of a normal <a href="/wordpress-website-development/">WordPress website build</a>.</p>
 
 <h2>Four ways to take appointments online</h2>
 <table>
@@ -35092,7 +35195,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   </tbody>
 </table>
 
-<h2>What I've built: booking requests that suit small practices</h2>
+<h2>What Samverse has built: booking requests that suit small practices</h2>
 <p>Real-time booking isn't always the best answer. Many doctors run sessions rather than fixed slots, emergencies change the day, and reception already keeps a diary. For those practices, a well-built booking request works better than a calendar that pretends the schedule is fixed.</p>
 <ul>
   <li><strong>Dr. Nitish Gupta, pulmonologist in Agra:</strong> a "Book an Appointment" button in the top bar on every page leads to a form that asks for name, email, phone, a preferred date and a time slot, with the dropdown listing the clinic's morning and evening sessions. The clinic receives a requested date and session, not a bare "please call me". See the <a href="/work/dr-nitish-gupta-pulmonologist/">Dr. Nitish Gupta case study</a>.</li>
@@ -35206,9 +35309,9 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-seo-services'],
     body: `
-<p>To remove malware from WordPress, contain the site, back it up, reset every password, replace WordPress core, plugins and themes with clean copies, then hunt down the backdoors in uploads, the database and scheduled tasks and close the hole the attacker used. Deleting one bad file is not enough: attackers usually leave several ways back in, so a quick clean-up often gets reinfected within days.</p>
-<p>This is the step-by-step process I follow, including the part many guides skip: getting Google's warnings removed afterwards. If you are not comfortable working with files and databases, use it to understand what a proper clean-up involves and get help, because a mistake in the wrong file can take the whole site offline.</p>
-<p>This guide is for doing the clean-up yourself. If you prefer to hand it over, my <a href="/wordpress-malware-removal/">WordPress malware removal service</a> takes care of the clean-up and hardens the site afterwards.</p>
+<p>To remove malware from WordPress, contain the site, back it up, reset every password, replace WordPress core, plugins and themes with clean copies, then hunt down the backdoors in uploads, the database and scheduled tasks and close the hole the attacker used. Deleting one bad file is not enough: attackers usually leave several ways back in.</p>
+<p>This is the step-by-step process Samverse follows, including the part many guides skip: getting Google's warnings removed afterwards. If you are not comfortable working with files and databases, use it to understand what a proper clean-up involves and get help, because a mistake in the wrong file can take the whole site offline.</p>
+<p>This guide is for doing the clean-up yourself. If you prefer to hand it over, the Samverse <a href="/wordpress-malware-removal/">WordPress malware removal service</a> takes care of the clean-up and hardens the site afterwards.</p>
 
 <h2>Before you start: clean or restore?</h2>
 <p>If you have a backup from before the infection, and you're confident of when the infection started, restoring it can be the fastest route. The catch is that many infections sit unnoticed for weeks, so recent backups are often infected too. Restoring also doesn't fix how the attacker got in.</p>
@@ -35350,7 +35453,19 @@ wp user list --role=administrator --fields=ID,user_login,user_email,user_registe
 <p>The first command should normally return nothing; a few security plugins drop an empty <code>index.php</code>, but any other PHP file in uploads is a strong sign of a backdoor. The second lists every administrator with the date they were added: an account you do not recognise, or one created around the time of the hack, should be removed once you have noted its details for your records.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the site keeps getting reinfected, when Google or your host has flagged it, when it takes payments, or when you are not sure which files are safe to delete. My <a href="/wordpress-malware-removal/">WordPress malware removal</a> service cleans the site, removes the backdoors, closes the entry point and prepares the Google review. To keep it updated and monitored afterwards, see <a href="/wordpress-maintenance/">WordPress maintenance</a>.</p>
+<h2>What to replace and what to inspect</h2>
+<table>
+  <thead><tr><th>Location</th><th>Action</th></tr></thead>
+  <tbody>
+    <tr><td>wp-admin and wp-includes</td><td>Replace with a fresh copy of the same WordPress version</td></tr>
+    <tr><td>Plugins and themes</td><td>Delete and reinstall from WordPress.org or the vendor account</td></tr>
+    <tr><td>wp-content/uploads</td><td>Search for .php files; uploads should not contain any</td></tr>
+    <tr><td>wp-config.php and .htaccess</td><td>Compare line by line with a clean default</td></tr>
+    <tr><td>Database (wp_options, wp_users, wp_posts)</td><td>Look for unknown admins, script tags and changed siteurl or home values</td></tr>
+    <tr><td>Cron jobs</td><td>Review hosting cron and WP-Cron events for tasks you did not create</td></tr>
+  </tbody>
+</table>
+<p>Get help when the site keeps getting reinfected, when Google or your host has flagged it, when it takes payments, or when you are not sure which files are safe to delete. The Samverse <a href="/wordpress-malware-removal/">WordPress malware removal</a> service cleans the site, removes the backdoors, closes the entry point and prepares the Google review. To keep it updated and monitored afterwards, see <a href="/wordpress-maintenance/">WordPress maintenance</a>.</p>
 
 <h2>FAQs</h2>
 
@@ -35383,7 +35498,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email,user_registe
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-speed-optimization'],
     body: `
-<p>A WordPress hacked redirect happens when malware injected into your site sends some visitors to spam pages (gambling, dating, fake prizes or "your phone has a virus" warnings) instead of your content. If your WordPress site is redirecting to spam and you didn't set the redirect up, assume redirect malware: the code usually targets mobile visitors arriving from Google while hiding from logged-in admins, which is why the site looks normal when you check it yourself.</p>
+<p>A WordPress hacked redirect is malware injected into your site that sends some visitors to spam pages, such as gambling, fake prizes or virus warnings. If you didn't set the redirect up, assume malware: it usually targets mobile visitors from Google and hides from logged-in admins, so the site looks normal when you check.</p>
 <blockquote><strong>Short answer:</strong> To fix a WordPress hacked redirect, confirm it on a phone from a Google result, take a backup and change every password. Then clean .htaccess, wp-config.php, theme files, the database and rogue plugins or cron jobs, reinstall core and plugins from clean copies, purge every cache and patch the hole the attacker used.</blockquote>
 
 <h2>My WordPress website is redirecting: what to do in the first hour</h2>
@@ -35517,7 +35632,7 @@ wp option get home</code></pre>
 
 <h2>When to get help</h2>
 <p>Get help straight away if the redirect returns within days of cleaning, Google shows a "This site may be hacked" warning, or the site takes payments, because checkout pages may be affected too.</p>
-<p>If your site is redirecting visitors right now and you need it stopped quickly, I can find the redirect code, remove the backdoors behind it, close the entry point and help with the Google review, for stores as well as business sites. See <a href="/wordpress-malware-removal/">WordPress malware removal</a>. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+<p>If your site is redirecting visitors right now and you need it stopped quickly, Samverse can find the redirect code, remove the backdoors behind it, close the entry point and help with the Google review, for stores as well as business sites. See <a href="/wordpress-malware-removal/">WordPress malware removal</a>. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
 
@@ -35821,8 +35936,8 @@ wp db search "eval(" --all-tables</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-website-development'],
     body: `
-<p>If your host says your account is sending spam, or you're getting bounce messages for emails you never sent, the cause is usually one of three things: a mailer script uploaded to the website after a hack, a mailbox or SMTP password that has been stolen and used to send through your server, or a form or plugin being abused to email strangers. Ask your host to pause outgoing mail, use the mail logs and message headers to find which one it is, fix it, and only then deal with blacklists.</p>
-<p>Mailer scripts usually sit in PHP files in uploads or old plugin folders, and finding them is part of a proper cleanup. If you would rather hand it over, my <a href="/wordpress-malware-removal/">WordPress malware removal service</a> finds and removes them along with the backdoor that put them there.</p>
+<p>If your host says your account is sending spam, the cause is usually a mailer script uploaded after a hack, a stolen mailbox or SMTP password, or an abused form or plugin. Ask your host to pause outgoing mail, use the mail logs and headers to find which one, fix it, and only then deal with blacklists.</p>
+<p>Mailer scripts usually sit in PHP files in uploads or old plugin folders, and finding them is part of a proper cleanup. If you would rather hand it over, the Samverse <a href="/wordpress-malware-removal/">WordPress malware removal service</a> finds and removes them along with the backdoor that put them there.</p>
 <p>If your host has already suspended the whole account, start with <a href="/blog/hosting-suspended-malware/">what to do when hosting is suspended for malware</a>. This guide covers the email side: tracing the source, stopping it and repairing your sending reputation.</p>
 
 <h2>Is it really your server?</h2>
@@ -36217,7 +36332,8 @@ wp theme list --update=available</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'elementor-developer'],
     body: `
-<p>Nulled WordPress themes and plugins are dangerous because they are premium products with the licence check removed, shared on unofficial sites where anyone can add hidden code before uploading them. A &quot;nulled&quot; WordPress theme or plugin is that cracked copy, offered free or cheaply. Search for &quot;nulled WordPress&quot; and you'll find whole sites offering thousands of pirated themes and plugins. It's tempting to save on licence fees, and some site owners don't even know they have one, because a previous developer installed it. But nulled software is one of the most common ways small business sites end up hacked.</p>
+<p>Nulled WordPress themes and plugins are dangerous because they are premium products with the licence check removed, shared on unofficial sites where anyone can add hidden code first. They miss security updates, often carry backdoors or spam links, and are one of the most common ways small business sites get hacked.</p>
+<p>Some site owners don't even know they have one, because a previous developer installed it.</p>
 
 <h2>What "nulled" actually means</h2>
 <p>Premium themes and plugins normally check a licence key so the developer can deliver updates and support to paying customers. A nulled copy has that check removed or faked. Whoever does the removing has full control of the code, and nothing stops them adding their own code at the same time.</p>
@@ -36500,8 +36616,8 @@ wp plugin verify-checksums --all</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-migration', 'wordpress-maintenance'],
     body: `
-<p>If your host has suspended your account for malware, its scanner (or an abuse report) found malicious files, spam scripts or phishing pages somewhere in your hosting account, and it switched the account off to protect the server and other customers. You can usually get it back: ask the host for the scan report and temporary access, clean every site in the account, close the hole the attacker used, and then ask the host to re-scan and reinstate it.</p>
-<p>The process is much the same whether your host is a large shared host or a small reseller. If you would rather hand it over, my <a href="/wordpress-malware-removal/">WordPress malware removal service</a> covers suspended accounts: I clean the site, and then you or I ask the host to review and reactivate it.</p>
+<p>If your host suspended your account for malware, its scanner or an abuse report found malicious files, spam scripts or phishing pages in the account. You can usually get it back: ask for the scan report and temporary access, clean every site, close the hole the attacker used, then ask the host to re-scan and reinstate it.</p>
+<p>If you would rather hand it over, the Samverse <a href="/wordpress-malware-removal/">WordPress malware removal service</a> covers suspended accounts: Samverse cleans the site, and then you or Samverse asks the host to review and reactivate it.</p>
 <p>This guide covers the suspension itself: the notice, getting access, the reinstatement request and preventing a repeat. For the cleanup in depth, see <a href="/blog/remove-malware-wordpress-step-by-step/">how to remove malware from WordPress step by step</a>, and if you are not yet sure what the attacker did, start with the <a href="/blog/signs-wordpress-site-hacked/">signs of a hacked WordPress site</a>.</p>
 
 <h2>What your host's suspension email means</h2>
@@ -36593,7 +36709,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
 </ol>
 
 <h2>How to avoid another suspension</h2>
-<p>The same habits that stop hacks stop suspensions: regular updates with a backup first, off-site backups you've tested, as few plugins as the site needs, no nulled software, strong passwords with two-factor authentication, and no forgotten installs sitting in the account. If nobody in your business has time for that every month, my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> cover updates, off-site backups, security scans and uptime monitoring.</p>
+<p>The same habits that stop hacks stop suspensions: regular updates with a backup first, off-site backups you've tested, as few plugins as the site needs, no nulled software, strong passwords with two-factor authentication, and no forgotten installs sitting in the account. If nobody in your business has time for that every month, Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a> cover updates, off-site backups, security scans and uptime monitoring.</p>
 
 <h3>Should you change hosts?</h3>
 <p>Not straight away. Moving an infected site just moves the problem, and the new host's scanner may suspend it too. Clean first. If suspensions keep happening, support was slow or unhelpful, or your plan puts many sites under one hosting user with no isolation, a better host may be worth it; see <a href="/blog/choose-wordpress-hosting-india/">how to choose WordPress hosting in India</a>.</p>
@@ -36604,7 +36720,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
 <p>Uploads should not contain PHP, apart from an occasional empty <code>index.php</code>. Note each folder that shows up: an old test site or forgotten subdomain is often where the infection started.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the account holds several sites, when the host's report lists dozens of files, when it was suspended before, or when email on the same hosting is down too. My <a href="/wordpress-malware-removal/">WordPress malware removal and hardening</a> service covers suspended accounts: I clean the sites and close the way in, and then you or I ask the host to review and reinstate the account. Send the host's notice to start.</p>
+<p>Get help when the account holds several sites, when the host's report lists dozens of files, when it was suspended before, or when email on the same hosting is down too. The Samverse <a href="/wordpress-malware-removal/">WordPress malware removal and hardening</a> service covers suspended accounts: Samverse cleans the sites and closes the way in, and then you or Samverse asks the host to review and reinstate the account. Send the host's notice to start.</p>
 
 <h2>FAQs</h2>
 <h3>Why did my hosting provider suspend my account for malware?</h3>
@@ -36632,8 +36748,8 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
     related: ['wordpress-malware-removal', 'wordpress-seo-services', 'wordpress-maintenance'],
     body: `
 <p>To remove "This site may be hacked" from Google, confirm the problem in Search Console's <strong>Security issues</strong> report, lock out the attacker, clean the site completely and close the way they got in, then <strong>request a review</strong>. Once Google confirms the site is clean, the label is removed from results.</p>
-<p>Google shows this label when it believes a third party may have changed pages on your site or added new spam pages, often in other languages or stuffed with pharmacy, gambling or counterfeit-goods keywords. It makes searchers far less likely to click, so it is worth fixing quickly. The steps below cover each stage, how long it can take and how to stop it happening again.</p>
-<p>If the warning is already showing in search results and you need the site cleaned and a review requested, see my <a href="/wordpress-malware-removal/">WordPress malware removal service</a>.</p>
+<p>Google shows this label when it believes a third party may have changed pages on your site or added new spam pages, often in other languages or stuffed with pharmacy, gambling or counterfeit-goods keywords. It makes searchers far less likely to click, so it is worth fixing quickly.</p>
+<p>If the warning is already showing in search results and you need the site cleaned and a review requested, see the Samverse <a href="/wordpress-malware-removal/">WordPress malware removal service</a>.</p>
 
 <h2>What the warning means</h2>
 <ul>
@@ -36755,7 +36871,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
 <p>A clean site returns <code>200</code>, or a normal redirect to your own https address. A <code>location</code> pointing at an unknown domain means the hack is still active. Repeat it on two or three inner pages, and also check <strong>Settings &gt; Users and permissions</strong> in Search Console for owners you did not add.</p>
 
 <h2>When to get help</h2>
-<p>Get help when you cannot find the hacked content, when the label returns after a review, or when the site takes payments or stores customer details. My <a href="/wordpress-malware-removal/">WordPress malware removal</a> service cleans the site, closes the entry point, prepares the review request and helps you recover traffic afterwards. For monthly updates and monitoring once it is clean, see <a href="/wordpress-maintenance/">WordPress maintenance</a>.</p>
+<p>Get help when you cannot find the hacked content, when the label returns after a review, or when the site takes payments or stores customer details. The Samverse <a href="/wordpress-malware-removal/">WordPress malware removal</a> service cleans the site, closes the entry point, prepares the review request and helps you recover traffic afterwards. For monthly updates and monitoring once it is clean, see <a href="/wordpress-maintenance/">WordPress maintenance</a>.</p>
 
 <h2>FAQs</h2>
 <h3>How long does it take to remove "This site may be hacked"?</h3>
@@ -36782,8 +36898,8 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>The correct WordPress file permissions for most sites are 755 for folders, 644 for files and a tighter 600 or 440 for wp-config.php, with every file owned by your hosting account's user. Those settings let WordPress update itself and save uploads, while stopping other users on the server from changing your files. Never set anything to 777, even when a forum post suggests it as a quick fix.</p>
-<p>The rest of this guide explains what the numbers mean, how to check and change them in cPanel, FileZilla or over SSH, and what the common permission errors are telling you. If you'd rather not touch the server yourself, I can check and fix permissions and ownership as part of a <a href="/wordpress-maintenance/">WordPress maintenance plan</a>, which starts with a health check of your site.</p>
+<p>The correct WordPress file permissions for most sites are 755 for folders, 644 for files and a tighter 600 or 440 for wp-config.php, with every file owned by your hosting account's user. Those settings let WordPress update itself and save uploads, while stopping other users on the server from changing your files. Never set anything to 777.</p>
+<p>If you'd rather not touch the server yourself, Samverse can check and fix permissions and ownership as part of a <a href="/wordpress-maintenance/">WordPress maintenance plan</a>, which starts with a health check of your site.</p>
 <p>Permissions are one part of hardening a site, not the whole of it. For the bigger picture, see the <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a>.</p>
 
 <h2>Recommended WordPress file permissions</h2>
