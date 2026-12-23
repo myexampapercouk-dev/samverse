@@ -1481,7 +1481,7 @@ const motionVer = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROO
 // Hostinger CDN ignores query strings, so put the version in the file name (assets/v/) to bust its cache.
 const VDIR = path.join(ROOT, 'assets', 'v');
 fs.mkdirSync(VDIR, { recursive: true });
-for (const old of fs.readdirSync(VDIR)) fs.unlinkSync(path.join(VDIR, old));
+// Keep older versions so cached HTML never points at a missing file.
 fs.copyFileSync(path.join(ROOT, 'style.min.css'), path.join(VDIR, `style.${cssVer}.css`));
 if (jsOk) fs.copyFileSync(path.join(ROOT, 'script.min.js'), path.join(VDIR, `script.${jsVer}.js`));
 fs.copyFileSync(path.join(ROOT, 'assets/hero-3d.js'), path.join(VDIR, `hero-3d.${motionVer}.js`));
