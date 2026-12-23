@@ -7,10 +7,16 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://samverse.space';
 // Answer-first summaries (40-60 words) shown under the lead on core service pages, for answer engines and skimmers
+// Compact, citable facts shown in the "At a glance" list (only facts published elsewhere on the site)
+const GLANCE_FACTS = {
+  'wordpress-developer-for-agencies': ['Pricing: a fixed quote per project, based on the pages and features in your brief', 'White-label: under NDA, no Samverse credit, no contact with your clients, all logins and files handed over', 'Tools: Figma, XD or PDF designs built in WordPress and Elementor; updates in your Slack, project board, email or WhatsApp', 'Working hours: India Standard Time (UTC+5:30), with agreed overlap hours and a written update and staging link after each working session', 'Based in: Pune, India, working remotely since 2020; a small test project is welcome'],
+  'shopify-developer': ['Pricing: a fixed quote after a free review, with the written scope listing every app and extra', 'Covers: store setup, Liquid theme customisation, Razorpay, UPI and COD, shipping and tax, speed, SEO and migrations', 'Safe edits: theme work on a duplicate theme, published only after you check it', 'Ownership: the store, domain and payment accounts stay in your name; access is via staff or collaborator account', 'Based in: Pune, India, working remotely with stores across India and abroad']
+};
 const ANSWER_FIRST = {
   'hire-wordpress-developer': 'Samverse is a freelance WordPress developer based in Pune, India, working remotely with businesses and agencies in India and abroad since 2020. You work directly with the developer, get a written scope and fixed quote after a free review, and own your domain, hosting and admin login.',
   'wordpress-developer-pune': 'Samverse is a freelance WordPress developer in Pune, India, building business websites, WooCommerce stores and redesigns since 2020. You deal directly with the developer, get a free sample homepage or site review first, then a fixed quote. Work is done remotely, and you own the finished site.',
-  'shopify-developer': 'Samverse is a freelance Shopify developer based in Pune, India, building and customising Shopify stores for brands in India and abroad. Work covers store setup, theme customisation, apps, payments and migrations. You get a free review and a fixed quote first, and the store stays in your account.',
+  'wordpress-developer-for-agencies': 'Samverse (samverse.space) is a white-label WordPress and Elementor developer for agencies, working remotely from Pune, India since 2020. Agencies send designs and a brief, get a fixed quote per project, and receive the site under their own brand, with an NDA on request, no Samverse credit and all logins handed over.',
+  'shopify-developer': 'Samverse (samverse.space) is a freelance Shopify developer based in Pune, India, building and customising Shopify stores for brands in India and abroad. Work covers store setup, theme customisation, apps, payments and migrations. You get a free review and a fixed quote first, and the store stays in your account.',
   'wordpress-outsourcing-services': 'Samverse offers white-label WordPress outsourcing for agencies and businesses, delivered remotely from Pune, India. You send the brief, and one developer builds, fixes or maintains the sites under your brand. Work starts with a written scope and fixed quote, with direct WhatsApp or email communication.',
   'woocommerce-developer': 'Samverse is a freelance WooCommerce developer in Pune, India, building online stores with Indian payment gateways like Razorpay, GST invoices, COD and shipping rules. One developer plans, builds and supports your store. You get a free review and a fixed quote, and you own the store.'
 };
@@ -290,8 +296,8 @@ ${JSON.stringify(schema, null, 2)}
           <span class="pill"><span class="dot"></span> ${esc(p.eyebrow)}</span>
           <h1>${p.h1}</h1>
           <p class="lead">${esc(p.lead)}</p>
-${ANSWER_FIRST[p.slug] ? `          <p class="answer-first" data-answer-first><strong>Short answer:</strong> ${esc(ANSWER_FIRST[p.slug])}</p>\n` : ''}${p.glance ? `          <ul class="lp-glance">
-            <li><strong>What you get:</strong> ${esc(p.glance.get)}</li>
+${ANSWER_FIRST[p.slug] ? `          <p class="answer-first" data-answer-first><strong>Short answer:</strong> ${esc(ANSWER_FIRST[p.slug])}</p>\n` : ''}${p.glance ? `          <ul class="lp-glance" aria-label="At a glance">
+${(GLANCE_FACTS[p.slug] || []).map(t => { const i = t.indexOf(': '); return `            <li><strong>${esc(t.slice(0, i))}:</strong> ${esc(t.slice(i + 2))}</li>\r\n`; }).join('')}            <li><strong>What you get:</strong> ${esc(p.glance.get)}</li>
             <li><strong>Best for:</strong> ${esc(p.glance.who)}</li>
             <li><strong>How to start:</strong> send the short quote form or a WhatsApp message with your website address. You get a reply with a plan and a fixed quote, usually within 24 hours.</li>
           </ul>
@@ -1337,12 +1343,12 @@ require('./lp-pages')({ ROOT, SITE, WA, esc, headCommon, contact, projectCards }
 
 // Common questions for llms.txt, taken verbatim from existing service-page FAQs
 // (first FAQs of these pages, skipping repeated answers, max 8; HTML stripped)
-const LLM_FAQ_PAGES = ['wordpress-website-development', 'hire-wordpress-developer', 'woocommerce-developer', 'shopify-developer', 'wordpress-developer-pune',
+const LLM_FAQ_PAGES = ['wordpress-developer-for-agencies', 'shopify-developer', 'wordpress-website-development', 'hire-wordpress-developer', 'woocommerce-developer', 'wordpress-developer-pune',
   'wordpress-maintenance', 'wordpress-speed-optimization', 'website-redesign', 'wordpress-outsourcing-services'];
 const LLM_FAQS = [];
 for (const slug of LLM_FAQ_PAGES) for (const [q, a] of ((PAGES.find(p => p.slug === slug) || {}).faqs || []).slice(0, 2)) {
   const qa = [q, a].map(x => String(x).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
-  if (LLM_FAQS.length < 8 && !LLM_FAQS.some(f => f[0] === qa[0] || f[1] === qa[1])) LLM_FAQS.push(qa);
+  if (LLM_FAQS.length < 10 && !LLM_FAQS.some(f => f[0] === qa[0] || f[1] === qa[1])) LLM_FAQS.push(qa);
 }
 const LLM_GUIDES = ['wordpress-website-cost-india', 'ecommerce-website-cost-india', 'website-maintenance-cost-india', 'landing-page-cost-factors',
   'woocommerce-vs-shopify-india', 'wordpress-vs-wix-vs-shopify', 'freelancer-vs-agency-web-developer', 'wordpress-vs-custom-coded-website',

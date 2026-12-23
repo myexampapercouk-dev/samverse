@@ -66,6 +66,18 @@
 - [Australia](https://samverse.space/wordpress-shopify-developer-australia/)
 
 ## Common questions
+### Who owns the site and code at the end?
+Your agency or your client, as you decide. Nothing is credited to Samverse, all logins and files are handed over at the end, and my access is removed once the project is signed off.
+
+### Do you work under NDA?
+Yes. I'm happy to sign an NDA, and I never contact your clients directly or add my credit to the sites I build for you.
+
+### Do you build Shopify stores for Pune businesses?
+Yes. Samverse is based in Pune and sets up Shopify stores for Pune and PCMC brands as well as sellers across India. If you are comparing ecommerce website development companies in Pune, see ecommerce website development in Pune and WooCommerce stores too, since the right platform depends on your catalogue and budget.
+
+### What do I get at handover?
+A store in your own Shopify account with a completed launch checklist, a walkthrough of adding products and processing orders, and a note of every app installed and why. My staff or collaborator access can then be removed whenever you choose.
+
 ### How much does a WordPress website cost?
 It depends on the scope: the number of pages, the features and how much content or setup is involved. After a free review of your needs you get a fixed quote, so the price is agreed before any work starts.
 
@@ -77,12 +89,6 @@ Yes. Samverse takes ongoing WordPress work such as updates, fixes, new pages and
 
 ### Are you an ecommerce website development company in India?
 No. Samverse is a freelance developer based in Pune, not a company, which is an alternative to hiring an ecommerce agency in India. You deal directly with the person building your WooCommerce or Shopify store, and you get a fixed quote after a free review.
-
-### Do you build Shopify stores for Pune businesses?
-Yes. Samverse is based in Pune and sets up Shopify stores for Pune and PCMC brands as well as sellers across India. If you are comparing ecommerce website development companies in Pune, see ecommerce website development in Pune and WooCommerce stores too, since the right platform depends on your catalogue and budget.
-
-### What do I get at handover?
-A store in your own Shopify account with a completed launch checklist, a walkthrough of adding products and processing orders, and a note of every app installed and why. My staff or collaborator access can then be removed whenever you choose.
 
 ### How do I choose a top web development company in Pune?
 Look at live sites they have built, ask who will actually do the work, check that the domain and hosting stay in your name, and compare fixed written quotes rather than hourly estimates. Samverse is a Pune-based freelance studio, so you deal directly with the developer who builds your site.
