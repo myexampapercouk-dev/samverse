@@ -63652,7 +63652,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
   <li><strong>Check the sites are still cared for.</strong> Broken pages or an expired SSL certificate say something about aftercare.</li>
   <li><strong>Read their Google reviews,</strong> and ask to speak to a past client if you can.</li>
 </ol>
-<p>You can practise on my own <a href="/work/">portfolio of case studies</a>, which links to live sites such as Dr. Sunaina Dental Care, a dental clinic in Agra, and Vansh Group, an electronics OEM.</p>
+<p>You can practise on the Samverse <a href="/work/">portfolio of case studies</a>, which links to live sites such as Dr. Sunaina Dental Care, a dental clinic in Agra, and Vansh Group, an electronics OEM.</p>
 
 <h2>Step 4: ask the right questions in the first conversation</h2>
 <ul>
@@ -64651,7 +64651,7 @@ wp db check</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'landing-page-design'],
     body: `
-<p>If your business is not showing on Google Maps, it is usually for one of five reasons: the profile is not verified, it has been suspended, it is set up with the wrong category or address, it is a service-area business with a hidden address, or it exists but ranks too low for the searches you are trying. Start by searching your exact business name; if it appears, the problem is ranking, not visibility.</p>
+<p>If your business is not showing on Google Maps, it is usually for one of five reasons: the profile is not verified, it has been suspended, it is set up with the wrong category or address, it is a service-area business with a hidden address, or it ranks too low. Search your exact business name; if it appears, the problem is ranking.</p>
 <p>Samverse handles this as part of <a href="/wordpress-seo-services/">local SEO services</a>, remotely from Pune.</p>
 <p><strong>Where to check:</strong> Google Maps app &gt; your profile picture &gt; Your Business Profiles, or search your business name in Google while signed in to open the owner panel. Look for "Get verified", "Suspended" or "Edits under review".</p>
 
@@ -68231,7 +68231,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     category: 'Guides',
     related: ['wordpress-website-development', 'elementor-developer'],
     body: `
-<p>In WordPress, shortcodes vs blocks comes down to this: a shortcode is a text tag in square brackets that a plugin replaces with output when the page loads, while a block is a visual component in the block editor that you can see and edit in place. Page-builder widgets, such as Elementor's, are similar to blocks but only work inside that builder. Use blocks for new content.</p>
+<p>In WordPress, shortcodes vs blocks comes down to this: a shortcode is a text tag in square brackets that a plugin replaces with output when the page loads, while a block is a visual component in the block editor that you can see and edit in place. Builder widgets work only inside their builder. Use blocks for new content.</p>
 <p>To find every post still using a shortcode, run this WP-CLI command (replace the tag):</p>
 <pre><code>wp post list --post_type=post,page --s="[contact-form" --fields=ID,post_title,post_type</code></pre>
 <p>Restructuring old shortcode content is part of Samverse <a href="/wordpress-website-development/">WordPress website development</a> work.</p>
@@ -68984,7 +68984,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     category: 'Guides',
     related: ['wordpress-migration', 'wordpress-speed-optimization'],
     body: `
-<p>For most small business websites in India, good shared hosting or an entry cloud plan is enough. Move to a VPS when you need control and have someone to manage the server, and choose managed WordPress hosting when you want speed, backups and updates handled for you. The right answer depends on your traffic, your store size and who will look after the server.</p>
+<p>For most small business websites in India, good shared hosting or an entry cloud plan is enough. Move to a VPS when you need control and have someone to manage the server, and choose managed WordPress hosting when you want speed, backups and updates handled for you.</p>
 <p><strong>Check before upgrading:</strong> in wp-admin go to Tools &gt; Site Health &gt; Info &gt; Server for PHP version and memory limit, and in your hosting panel check CPU and entry-process usage for limit hits. Samverse handles moves through <a href="/wordpress-migration/">WordPress migration</a>.</p>
 
 <h2>Shared vs VPS vs managed WordPress hosting: the short answer</h2>
