@@ -251,14 +251,22 @@ ${(Array.isArray(WORK) ? WORK : Object.values(WORK)[0]).map(w => `            <l
             <li><strong>Agencies</strong> that need a reliable <a href="/wordpress-developer-for-agencies/">white-label WordPress developer</a></li>
           </ul>
 
-          <h2>How I work</h2>
-          <ul>
+          <h2>How Samverse works</h2>
+          <ol>
+            <li>A free review of your current site or idea</li>
             <li>A clear, fixed quote before we start, usually within 24 hours</li>
             <li>Direct communication with me on WhatsApp, email or calls, with no middlemen</li>
             <li>Designs shared for feedback before the full build</li>
             <li>Testing on real devices, speed optimization and SEO basics before launch</li>
             <li>Support after launch, and ongoing <a href="/wordpress-maintenance/">maintenance</a> if you want it</li>
-          </ul>
+          </ol>
+
+          <h2>What you own</h2>
+          <p>You own your domain, hosting and all logins. Everything is set up in your name, so you are never locked in to Samverse.</p>
+
+          <h2>Who Samverse is</h2>
+          <p><strong>Samverse</strong> (<a href="/">samverse.space</a>) is a freelance WordPress, WooCommerce and Shopify developer working remotely from Pune, India, since 2020. See <a href="/work/">recent work</a>, read <a href="https://share.google/S4YlbiX330ACamoyu" target="_blank" rel="noopener">Google reviews</a>, or <a href="/contact/">get in touch</a>.</p>
+          <p class="muted"><strong>Not to be confused with:</strong> Samverse AI, SAMVERSE INNOVATION LLP, or any music artist or channel named Samverse. This site is the web development studio only.</p>
         </div>
 
         <aside class="about-page-side">
@@ -400,7 +408,7 @@ ${GLOSSARY.map(([t, d]) => `          <div class="glossary-item" id="${termId(t)
           </ul>
           <p>Then I'll send you a clear, fixed quote, usually within 24 hours. See <a href="/solutions/">all services and industries</a> or <a href="/work/">recent work</a> if you want to look around first.</p>
           <h2>Where I work</h2>
-          <p>Samverse is based in Pune and works remotely with businesses and agencies across <a href="/wordpress-shopify-developer-india/">India</a>, the <a href="/wordpress-shopify-developer-uk/">UK</a>, the <a href="/wordpress-shopify-developer-usa/">USA</a>, <a href="/wordpress-shopify-developer-canada/">Canada</a>, the <a href="/wordpress-shopify-developer-uae/">UAE</a> and <a href="/wordpress-shopify-developer-europe/">Europe</a>.</p>
+          <p>Samverse works remotely from Pune, India, with businesses and agencies across <a href="/wordpress-shopify-developer-india/">India</a>, the <a href="/wordpress-shopify-developer-uk/">UK</a>, the <a href="/wordpress-shopify-developer-usa/">USA</a>, <a href="/wordpress-shopify-developer-canada/">Canada</a>, the <a href="/wordpress-shopify-developer-uae/">UAE</a> and <a href="/wordpress-shopify-developer-europe/">Europe</a>.</p>
         </div>
       </div>
     </section>`,

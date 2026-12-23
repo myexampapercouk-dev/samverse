@@ -25,6 +25,8 @@ const WA = '917417049145';
 const index = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// FAQ answers: escape text but keep internal links written as <a href="/...">...</a>
+const faqHtml = a => esc(a).replace(/&lt;a href=&quot;(\/[^&"]*)&quot;&gt;(.*?)&lt;\/a&gt;/g, '<a href="$1">$2</a>');
 const between = (start, end) => {
   const a = index.indexOf(start);
   const b = index.indexOf(end, a);
@@ -233,7 +235,7 @@ const render = p => {
         ],
       },
       {
-        '@type': 'FAQPage', mainEntity: p.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+        '@type': 'FAQPage', mainEntity: p.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })),
       },
     ],
   };
@@ -394,7 +396,7 @@ ${projectCards(p.projects)}
           <h2>Common questions</h2>
         </div>
         <div class="faq reveal">
-${p.faqs.map(([q, a]) => `          <details>\n            <summary>${esc(q)}</summary>\n            <p>${esc(a)}</p>\n          </details>`).join('\n')}
+${p.faqs.map(([q, a]) => `          <details>\n            <summary>${esc(q)}</summary>\n            <p>${faqHtml(a)}</p>\n          </details>`).join('\n')}
         </div>
       </div>
     </section>
