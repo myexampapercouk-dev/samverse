@@ -75076,8 +75076,12 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 
 <p>Changing a Shopify theme does not move your products, collections, pages or blog posts, so their URLs stay the same. What can change is everything the theme controls: title tags, headings, structured data, internal links, the text and images placed in sections, custom templates and app embeds. Build the new theme as an unpublished copy, check those items against the current store, publish in a quiet period and watch Search Console for a few weeks, and rankings normally hold.</p>
 
-<p>This guide covers that process step by step. It applies to a move to a new theme and to a major redesign of the current one. If you would rather have the switch handled for you, it is a regular part of my <a href="/shopify-developer/">Shopify theme and customisation work</a>, done on an unpublished theme so the live store keeps selling throughout. For redesigns on any platform, <a href="/blog/redesign-website-without-losing-rankings/">redesigning a website without losing rankings</a> covers the wider method.</p>
+<p>The steps apply to a new theme and to a major redesign of the current one. If you would rather have the switch handled for you, it is a regular part of Samverse's <a href="/shopify-developer/">Shopify theme and customisation work</a>, done on an unpublished theme so the live store keeps selling throughout. For redesigns on any platform, <a href="/blog/redesign-website-without-losing-rankings/">redesigning a website without losing rankings</a> covers the wider method.</p>
 
+<pre><code># Export current titles and H1s before switching (run on your own store)
+curl -s https://yourstore.com/sitemap_products_1.xml | grep -o '&lt;loc&gt;[^&lt;]*' | sed 's/&lt;loc&gt;//' &gt; urls.txt
+while read u; do echo "$u | $(curl -s "$u" | grep -o '&lt;title&gt;[^&lt;]*' | head -1)"; done &lt; urls.txt &gt; titles-before.txt</code></pre>
+<p>Run the same loop against the theme preview link after the rebuild and compare the two files line by line.</p>
 <h2>What a theme change touches, and what it leaves alone</h2>
 <table>
 <thead><tr><th>Item</th><th>Stored in</th><th>Effect of a theme change</th></tr></thead>
@@ -75158,7 +75162,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 </ol>
 <p><a href="/blog/google-search-console-reports-explained/">Search Console reports explained</a> shows which reports to watch.</p>
 
-<p>If you would rather hand the switch to someone, the guide to <a href="/blog/hire-shopify-developer-india/">hiring a Shopify developer in India</a> explains what to ask before you choose. A theme change is also a good moment to fix other things. <a href="/blog/shopify-store-cost-india/">What a Shopify store costs in India</a> covers paid theme and app costs, and the guide to moving from WooCommerce to Shopify covers the bigger job when the platform changes too. For a theme switch handled with SEO checks, see my <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
+<p>If you would rather hand the switch to someone, the guide to <a href="/blog/hire-shopify-developer-india/">hiring a Shopify developer in India</a> explains what to ask before you choose. A theme change is also a good moment to fix other things. <a href="/blog/shopify-store-cost-india/">What a Shopify store costs in India</a> covers paid theme and app costs, and the guide to moving from WooCommerce to Shopify covers the bigger job when the platform changes too. For a theme switch handled with SEO checks, see Samverse's <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
 
 <h2>Quick check: compare before you publish</h2>
 <ol>
@@ -75325,8 +75329,9 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 
 <blockquote><strong>Short answer:</strong> If the WordPress update button is missing, first check you are logged in as an administrator (on multisite, a Super Admin in Network Admin). Then look in wp-config.php for <code>DISALLOW_FILE_MODS</code> or <code>AUTOMATIC_UPDATER_DISABLED</code>, check for update-blocking plugins or host-managed updates, and renew expired premium plugin licences.</blockquote>
 
-<p>A site that cannot be updated is a security risk. Note that WordPress checks for new versions about twice a day, so a release from this morning may not show yet: click <strong>Dashboard &gt; Updates &gt; Check again</strong> before assuming something is blocked.</p>
+<p>WordPress checks for new versions about twice a day, so a release from this morning may not show yet: click <strong>Dashboard &gt; Updates &gt; Check again</strong> before assuming something is blocked.</p>
 
+<table><caption>Where to check when the update button is missing</caption><thead><tr><th>Cause</th><th>Where to look</th></tr></thead><tbody><tr><td>Not an administrator</td><td>Users &gt; Profile &gt; Role</td></tr><tr><td>Updates disabled</td><td>wp-config.php: <code>DISALLOW_FILE_MODS</code>, <code>AUTOMATIC_UPDATER_DISABLED</code></td></tr><tr><td>Plugin blocking updates</td><td>Plugins: Easy Updates Manager, security plugins</td></tr><tr><td>Host-managed updates</td><td>Hosting panel &gt; WordPress manager</td></tr><tr><td>Expired licence</td><td>Plugin or theme licence page</td></tr></tbody></table>
 <h2>Quick diagnosis table</h2>
 <table>
   <thead><tr><th>What you see</th><th>Likely cause</th><th>Where to check</th></tr></thead>
@@ -75440,9 +75445,11 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p>A Shopify pincode checker is a small box on the product page where a shopper in India enters their pin code and sees whether you deliver there, an estimated delivery time and whether cash on delivery is available. Shopify does not include one by default, so you add it with an app or a theme section, feed it a pin code list or your courier's serviceability data, and back it up with matching rules at checkout.</p>
-<p>Indian shoppers check delivery before they buy, especially for COD orders and heavier items. Answering that on the product page saves a chat, a failed checkout or a refused parcel. This guide covers how the checker works, the options for adding it, keeping the data right and testing it. If you want it built into your theme, it is a common job in my <a href="/shopify-developer/">Shopify development work</a>.</p>
+<p>A Shopify pincode checker is a small box on the product page where a shopper in India enters their pin code and sees whether you deliver there, an estimated delivery time and whether cash on delivery is available. Shopify has none built in, so you add one with an app or theme section.</p>
+<p>Feed it a pin code list or your courier's serviceability data, and back it up with matching rules at checkout.</p>
+<p>Answering delivery questions on the product page saves a chat, a failed checkout or a refused parcel. If you want it built into your theme, it is a common job in Samverse's <a href="/shopify-developer/">Shopify development work</a>.</p>
 
+<p>Settings path to keep checkout in line with the checker: <strong>Shopify admin &gt; Settings &gt; Shipping and delivery &gt; Shipping &gt; General shipping rates &gt; Manage</strong>, then restrict zones or rates to the same pin codes the checker approves.</p>
 <h2>What a Shopify pincode checker does</h2>
 <p>A good checker answers three questions in one line after the shopper types six digits:</p>
 <ul>
@@ -75483,7 +75490,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 </ol>
 
 <h2>Keep the checker and checkout in agreement</h2>
-<p>The most common problem I see is a checker that says yes while the checkout says no, or the other way round. Shoppers trust neither after that. Three rules prevent it:</p>
+<p>The most common problem Samverse sees is a checker that says yes while the checkout says no, or the other way round. Shoppers trust neither after that. Three rules prevent it:</p>
 <ul>
 <li><strong>One source of truth.</strong> Use the same pin code list for the checker, the COD rules and your courier settings, and update all three together.</li>
 <li><strong>Enforce at checkout.</strong> The product page message is information, not a rule. Shopify's checkout, shipping settings and COD app must block orders you cannot fulfil.</li>
@@ -75535,9 +75542,11 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p>To set up WhatsApp ordering on a Shopify store in India, add a click-to-chat button for questions, connect a WhatsApp Business Platform app for order confirmations and COD checks, and keep Shopify checkout as the place where orders are actually placed and paid. Orders taken inside a chat should still be created in Shopify, usually as a draft order with a payment link, so stock, invoices and shipping stay in one place.</p>
-<p>Indian shoppers are used to asking a seller a question on WhatsApp before they buy, and many small brands began by selling only through chats. This guide covers how to bring that habit into a Shopify store without losing the order records, GST invoices and courier bookings that Shopify gives you. When the store needs theme changes or app setup, that is the kind of job I take on through my <a href="/shopify-developer/">Shopify development service</a>.</p>
+<p>To set up WhatsApp ordering on a Shopify store in India, add a click-to-chat button for questions, connect a WhatsApp Business Platform app for order confirmations and COD checks, and keep Shopify checkout as the place where orders are actually placed and paid.</p>
+<p>Orders taken inside a chat should still be created in Shopify, usually as a draft order with a payment link, so stock, invoices and shipping stay in one place.</p>
+<p>This guide covers how to bring chat selling into a Shopify store without losing the order records, GST invoices and courier bookings that Shopify gives you. When the store needs theme changes or app setup, that is the kind of job Samverse takes on through its <a href="/shopify-developer/">Shopify development service</a>.</p>
 
+<p>Draft order path: <strong>Shopify admin &gt; Orders &gt; Drafts &gt; Create order</strong>, add the products and customer, then <strong>Send invoice</strong> to get a checkout link you can paste into the WhatsApp chat.</p>
 <h2>Three ways WhatsApp fits a Shopify store</h2>
 <p>"WhatsApp ordering" means different things to different store owners. It helps to separate the three jobs, because each needs different tools.</p>
 <table>
@@ -75651,9 +75660,11 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer', 'wordpress-developer-pune'],
     body: `
-<p>If WordPress revisions are not showing, the usual reasons are simple: the post has only been saved once, revisions are disabled or limited in wp-config.php, a database cleanup plugin has deleted them, or the content type (or page builder) does not use WordPress revisions. Work through the checks below in order and you will usually find the cause in a few minutes.</p>
-<p>This guide is for business owners and editors who want to restore an earlier version of a page or post, and for anyone who has noticed the Revisions option has vanished from the editor.</p>
+<p>If WordPress revisions are not showing, the usual reasons are simple: the post has only been saved once, revisions are disabled or limited in wp-config.php, a database cleanup plugin has deleted them, or the content type (or page builder) does not use WordPress revisions.</p>
 
+<p>Quick WP-CLI check of how many revisions a post has (replace 123 with the post ID):</p>
+<pre><code>wp post list --post_type=revision --post_parent=123 --format=count
+wp config get WP_POST_REVISIONS</code></pre>
 <h2>Where WordPress revisions normally appear</h2>
 <p>In the block editor (Gutenberg), open the post or page, make sure the <strong>Post</strong> or <strong>Page</strong> tab is selected in the right sidebar, and look for <strong>Revisions</strong> with a number next to it. Clicking it opens the revisions screen, where you can compare versions with a slider and restore one.</p>
 <p>In the classic editor, revisions appear in the <strong>Publish</strong> box as &quot;Revisions: number&quot; with a Browse link, and optionally in a Revisions box below the editor. If that box is missing, open <strong>Screen Options</strong> at the top right of the screen and tick Revisions.</p>
@@ -75748,7 +75759,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     related: ['wordpress-maintenance', 'hire-wordpress-developer', 'wordpress-developer-pune'],
     body: `
 <p>A website AMC (annual maintenance contract) is a yearly agreement in which a developer or agency keeps your website updated, backed up, secure and working, and makes an agreed amount of small changes. Whether an AMC is good value depends almost entirely on what is written in the contract: scope, response times, exclusions and exit terms.</p>
-<p>This guide explains what a website AMC contract in India should cover, so you can compare offers and avoid paying every year for a vague promise.</p>
+<p>Clause checklist before you sign:</p>
+<ul><li>Named list of tasks (updates, backups, uptime checks, security scans) and how often</li><li>Hours or number of small changes included per month</li><li>Response time for site-down issues versus normal requests</li><li>Where backups are stored and how long they are kept</li><li>What is excluded and how extra work is quoted</li><li>Exit terms: handover of logins, files and database</li></ul>
 <h2>What is a website AMC?</h2>
 <p>AMC is a familiar term in India for equipment such as lifts, ACs and computers. For websites it means the same idea: a fixed yearly fee for routine care, paid upfront or in instalments, instead of paying each time something is needed. Many businesses are offered a website AMC by the developer who built the site, often starting a year after launch.</p>
 <p>An AMC is different from:</p>
@@ -75907,8 +75919,10 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['shopify-developer', 'wordpress-shopify-developer-india', 'woocommerce-developer'],
     body: `
-<p>If your Shopify domain is not connecting, the cause is almost always DNS: the root domain is not pointing to Shopify's A record, the www subdomain is not a CNAME to Shopify, or an old record is still sending visitors to your previous host. Fix those records at the company that manages your DNS, wait for them to update, then press Verify connection in Shopify.</p>
-<p>This guide covers the exact checks for domains bought from GoDaddy, Hostinger, BigRock, Namecheap and similar registrars in India, plus the SSL, redirect and email problems that appear after the domain finally connects.</p>
+<p>If your Shopify domain is not connecting, the cause is almost always DNS: the root domain is not pointing to Shopify's A record, the www subdomain is not a CNAME to Shopify, or an old record is still sending visitors to your previous host. Fix them at your DNS provider, then press Verify connection in Shopify.</p>
+<p>Below are the checks for domains bought from GoDaddy, Hostinger, BigRock, Namecheap and similar registrars in India, plus the SSL, redirect and email problems that appear after the domain finally connects.</p>
+<table><caption>DNS records Shopify expects</caption><thead><tr><th>Type</th><th>Name</th><th>Value</th></tr></thead><tbody><tr><td>A</td><td>@</td><td>23.227.38.65</td></tr><tr><td>CNAME</td><td>www</td><td>shops.myshopify.com</td></tr><tr><td>AAAA (remove old)</td><td>@</td><td>Delete any record pointing to the previous host</td></tr></tbody></table>
+<p>Check what the internet sees with <code>nslookup yourdomain.in</code> and <code>nslookup www.yourdomain.in</code>.</p>
 <h2>Shopify domain not connecting: the quick fix</h2>
 <p>Work through these steps in order. Most stores are fixed by the first three.</p>
 <ol>
@@ -76022,8 +76036,9 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['shopify-developer', 'wordpress-shopify-developer-india', 'woocommerce-developer'],
     body: `
-<p>If your Shopify emails are going to spam, start with the sender email: use an address on your own domain (such as orders@yourbrand.in), not a Gmail or Yahoo address, then authenticate that domain in Shopify by adding the DNS records it shows you. Add a DMARC record for the domain. These three steps fix most cases of order confirmations, shipping updates and Shopify Email campaigns landing in spam or not arriving.</p>
+<p>If your Shopify emails are going to spam, start with the sender email: use an address on your own domain (such as orders@yourbrand.in), not a Gmail or Yahoo address, then authenticate that domain in Shopify by adding the DNS records it shows you. Then add a DMARC record. These three steps fix most spam cases.</p>
 <p>Below is the full fix, the checks to run when emails still go missing, and how to keep customers in India receiving order and COD confirmation emails reliably.</p>
+<table><caption>Records to add at your DNS provider</caption><thead><tr><th>Record</th><th>Example</th></tr></thead><tbody><tr><td>Sender address</td><td><strong>Settings &gt; Notifications &gt; Sender email</strong>: orders@yourbrand.in</td></tr><tr><td>Shopify DKIM (CNAME)</td><td>Copy the exact names and values shown under <strong>Settings &gt; Notifications &gt; Authenticate</strong></td></tr><tr><td>DMARC (TXT)</td><td><code>_dmarc</code> = <code>v=DMARC1; p=none; rua=mailto:you@yourbrand.in</code></td></tr></tbody></table>
 <h2>Shopify emails going to spam: the quick fix</h2>
 <ol>
 <li><strong>Set a sender email on your domain.</strong> In Shopify admin, open the Notifications settings (in some admin versions the sender email sits under Store details) and set the sender email to an address on your own domain.</li>
@@ -76130,8 +76145,10 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>If WooCommerce add to cart is not working, first check three things: that the cart, checkout and my account pages are excluded from every cache, that no JavaScript error appears in the browser console when you click the button, and that the product has a price, stock and (for variable products) a selected variation. These cover most cases of buttons that do nothing, carts that stay empty and mini carts that never update.</p>
-<p>Below is a symptom-by-symptom fix list, followed by a safe testing routine you can use on a live Indian store without losing orders.</p>
+<p>If WooCommerce add to cart is not working, first check three things: that the cart, checkout and my account pages are excluded from every cache, that no JavaScript error appears in the browser console when you click the button, and that the product has a price, stock and (for variable products) a selected variation.</p>
+<pre><code>// Browser console test: does the AJAX endpoint respond?
+fetch('/?wc-ajax=get_refreshed_fragments',{method:'POST'}).then(r=&gt;console.log(r.status))</code></pre>
+<p>A 200 means WooCommerce is answering; a 403 or 500 points to a firewall, cache or PHP error.</p>
 <h2>WooCommerce add to cart not working: match the symptom</h2>
 <table>
 <thead><tr><th>What you see</th><th>Most likely cause</th></tr></thead>
@@ -76248,7 +76265,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     related: ['elementor-developer', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
 <p>An Elementor header or footer is not showing because the Theme Builder template is still a draft, has no display condition, or the page uses the Elementor Canvas layout, which hides both on purpose. Open <strong>Templates &gt; Theme Builder</strong>, check the template is published with the condition <strong>Include &gt; Entire Site</strong>, and check the page layout.</p>
-<p>Those three checks fix most cases. The rest of this guide covers what to do when they do not, including duplicate headers, a theme header showing instead of yours and footers that vanish only on some pages.</p>
+<p>If those checks do not help, the sections below cover duplicate headers, a theme header showing instead of yours and footers that vanish only on some pages.</p>
+<table><caption>Symptom and where to fix it</caption><thead><tr><th>Symptom</th><th>Fix path</th></tr></thead><tbody><tr><td>No header anywhere</td><td>Templates &gt; Theme Builder &gt; Header: Publish, condition Include &gt; Entire Site</td></tr><tr><td>Missing on one page</td><td>Edit page &gt; Page Settings &gt; Page Layout: not Elementor Canvas</td></tr><tr><td>Theme header shows instead</td><td>Check theme compatibility or use Hello Elementor</td></tr><tr><td>Two headers</td><td>Disable the theme header in Customizer or the theme options</td></tr></tbody></table>
 <h2>Quick fix: check these first</h2>
 <ol><li>Go to <strong>Templates &gt; Theme Builder &gt; Header</strong> (or Footer). Confirm the status is Published, not Draft.</li><li>Open the template's <strong>Edit Conditions</strong> and add <strong>Include &gt; Entire Site</strong>, unless you want it only on some pages.</li><li>Go to <strong>Plugins</strong> and confirm Elementor Pro is active. Theme Builder templates do not work with the free plugin alone.</li><li>Use <strong>Elementor &gt; Tools &gt; Regenerate Files &amp; Data</strong>, then clear your caching plugin, server cache and CDN.</li><li>Open the page in a private tab to see what logged-out visitors see.</li></ol>
 <figure class="step-shot"><img src="/assets/blog/elementor-header-footer-not-showing-step-1.svg" alt="Elementor header not showing fix: Theme Builder publish settings with Include Entire Site condition" width="960" height="560" loading="lazy" decoding="async"><figcaption>Step 2: In the template's publish settings, set the condition to Include, Entire Site, then click Save & Close.</figcaption></figure>
@@ -76314,7 +76332,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     related: ['elementor-developer', 'wordpress-maintenance', 'wordpress-speed-optimization'],
     body: `
 <p>Elementor mobile view is not working usually because the change was made on the desktop or tablet setting, a cached CSS file is still being served, or the phone is wider than the mobile breakpoint (767px by default) and gets tablet styles. Use <strong>Elementor &gt; Tools &gt; Regenerate Files &amp; Data</strong>, clear every cache, and test on your phone in a private tab.</p>
-<p>If it does not, work through the checks below in order. Each one rules out a cause before you start changing the design.</p>
+<p>If that does not fix it, work through the checks below in order.</p>
+<table><caption>Elementor default breakpoints</caption><thead><tr><th>Device</th><th>Width</th><th>Setting</th></tr></thead><tbody><tr><td>Mobile</td><td>up to 767px</td><td>Site Settings &gt; Layout &gt; Breakpoints</td></tr><tr><td>Tablet</td><td>768px to 1024px</td><td>Same screen</td></tr><tr><td>Desktop</td><td>above 1024px</td><td>Base styles</td></tr></tbody></table>
 <h2>Quick fix: the 5-minute checklist</h2>
 <ol><li>In the editor, check which device icon is active at the bottom of the left panel (or in the top bar in newer versions). Settings with a small device icon next to them only apply to that device.</li><li>Click Update, then go to Elementor, Tools, General and use Regenerate CSS and Data (older versions call it Regenerate Files and Data).</li><li>Clear your caching plugin (LiteSpeed Cache, WP Rocket, W3 Total Cache and similar), any server cache in hPanel or cPanel, and Cloudflare if you use it.</li><li>Open the page on your phone in a private or incognito tab so the phone browser cache does not hide the change.</li><li>If it still looks wrong, temporarily switch Elementor, Settings, Performance or Features options back to their defaults and test again.</li></ol>
 <p>If you want the background on why caches cause so much confusion, see <a href="/blog/wordpress-changes-not-showing/">why WordPress changes are not showing</a>. The rest of this guide covers problems that are specific to Elementor responsive editing.</p>
@@ -76383,7 +76402,9 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     related: ['elementor-developer', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
 <p>Elementor is not saving changes because the save request is failing on the server, most often from a PHP memory limit, a firewall or ModSecurity rule (403), or a plugin conflict. The error code on screen tells you which one, so note it before you reload.</p>
-<p>Copy important text to a document and check the Revisions panel first so you do not lose work. Most sites are fixed by the first four steps below.</p>
+<p>Copy important text to a document and check the Revisions panel first so you do not lose work.</p>
+<p>Raise the PHP memory limit by adding this to <code>wp-config.php</code> above the "stop editing" line:</p>
+<pre><code>define( 'WP_MEMORY_LIMIT', '256M' );</code></pre>
 <h2>Quick fix: try these first</h2>
 <ol><li>Note the exact message: Server Error 500, 403 Forbidden, 413, Request Timeout, or the <strong>Update</strong> button simply spinning.</li><li>Open <strong>History &gt; Revisions</strong> in the editor and make sure a recent version exists before you reload.</li><li>Raise the WordPress memory limit to 256M in wp-config.php (or ask your host).</li><li>Pause the security plugin firewall, or ask your host whether ModSecurity blocked the request, then save again.</li><li>Turn on <strong>Elementor &gt; Tools &gt; General &gt; Safe Mode</strong> and try saving. If it works, a plugin or the theme is the conflict.</li><li>If it started after an update, use <strong>Elementor &gt; Tools &gt; Version Control</strong> to roll back one version while you investigate.</li></ol>
 <figure class="step-shot"><img src="/assets/blog/elementor-not-saving-changes-step-1.svg" alt="Elementor not saving changes fix: wp-config.php with WP_MEMORY_LIMIT set to 256M" width="960" height="560" loading="lazy" decoding="async"><figcaption>Step 3: In your host's File Manager, add the WP_MEMORY_LIMIT line above "stop editing" in wp-config.php, then save and retry the Elementor update.</figcaption></figure>
@@ -76452,7 +76473,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     related: ['woocommerce-developer', 'wordpress-speed-optimization', 'wordpress-maintenance'],
     body: `
 <p>If WooCommerce product images are the wrong size, blurry, cropped or uneven on the shop page, the usual cause is a mismatch between your uploaded photos, the WooCommerce image settings and the image sizes your theme asks for. Changing a setting does not resize images already uploaded, so old thumbnails also need to be regenerated.</p>
-<p>Start with the quick fixes below; they solve most stores.</p>
+<p>Settings path: <strong>Appearance &gt; Customize &gt; WooCommerce &gt; Product Images</strong>. Then regenerate old thumbnails:</p>
+<pre><code>wp media regenerate --yes</code></pre>
 <h2>Quick fix: try these first</h2>
 <ol>
 <li>Go to Appearance, Customize, WooCommerce, Product Images and set "Thumbnail cropping" to 1:1 or a custom ratio that matches your photos.</li>
@@ -76543,7 +76565,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     related: ['woocommerce-developer', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
 <p>If WooCommerce shipping is not showing at checkout, the store could not match the customer's address to a shipping zone that has an enabled shipping method, or a rule on that method (weight, shipping class, minimum order or a coupon requirement) removed every rate. The message is usually "No shipping options were found" or "There are no shipping options available".</p>
-<p>The fix is almost always in WooCommerce, Settings, Shipping. Work through the checks below in order; most stores are fixed by the first three.</p>
+<p>The fix is almost always in <strong>WooCommerce &gt; Settings &gt; Shipping</strong>.</p>
+<p>Zone checklist: the customer's state or pin code is listed in a zone; that zone has at least one enabled method; no "Locations not covered by your other zones" gap; the product has weight and a shipping class if your rates depend on them.</p>
 <h2>Quick fix: try these first</h2>
 <ol>
 <li>Open WooCommerce, Settings, Shipping and confirm at least one zone covers the customer's country, state or pin code.</li>
@@ -76645,8 +76668,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>If WooCommerce stock is not updating, the store is not reducing (or restoring) quantities when orders change. The usual causes are stock management being off for the product, orders that never reach a status that reduces stock (for example payments stuck in Pending), stock set on the parent product instead of the variations, or a sync plugin or cache overwriting the numbers.</p>
-<p>Work through the checks below in order; the first three fix most stores.</p>
+<p>If WooCommerce stock is not updating, the store is not reducing (or restoring) quantities when orders change. Usual causes: stock management off for the product, orders that never reach a status that reduces stock (for example payments stuck in Pending), stock set on the parent product instead of the variations, or a sync plugin or cache overwriting the numbers.</p>
+<p>Settings path: <strong>WooCommerce &gt; Settings &gt; Products &gt; Inventory &gt; Enable stock management</strong>, then on each product <strong>Product data &gt; Inventory &gt; Track stock quantity</strong>.</p>
 <h2>Quick fix: try these first</h2>
 <ol>
 <li>Go to WooCommerce, Settings, Products, Inventory and confirm "Enable stock management" is ticked.</li>
@@ -76733,8 +76756,9 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['shopify-developer', 'wordpress-shopify-developer-india', 'woocommerce-developer'],
     body: `
-<p>If your Shopify checkout is not working, start by placing a test order yourself in a private browser window. In most Indian stores the cause is one of five things: the payment provider is not fully activated, a shipping zone does not cover the customer's address, an app or theme script is breaking the cart, a discount or inventory setting is blocking the order, or the store is still behind its password page.</p>
+<p>If your Shopify checkout is not working, place a test order in a private window. Usual causes: the payment provider is not fully activated, a shipping zone does not cover the customer's address, an app or theme script is breaking the cart, a discount or inventory setting is blocking the order, or the store is still behind its password page.</p>
 <p>This guide gives the checks in the order that finds the fault fastest, then covers the less obvious causes: COD rules, UPI payments that fail, pincodes with no shipping rate and apps that change the cart.</p>
+<p>Test-order path: <strong>Settings &gt; Payments</strong>, enable the test or Bogus gateway, place an order, then switch it off.</p>
 <h2>Shopify checkout not working: the quick fix</h2>
 <ol>
 <li><strong>Reproduce it.</strong> Open the store in an incognito window on your phone, add a product, and go as far as you can. Note the exact step where it fails and the exact message on screen. Take a screenshot.</li>
@@ -76856,8 +76880,8 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'E-commerce',
     related: ['shopify-developer', 'wordpress-shopify-developer-india', 'woocommerce-developer'],
     body: `
-<p>If your Shopify products are disapproved in Google Merchant Center, open Merchant Center, go to the products section and read the exact issue Google lists for each product. In Indian stores the usual causes are a price or availability mismatch between the feed and the product page, missing GTIN or brand details, missing shipping or return settings, unverified contact details, or a website that fails Google's checks on policies and checkout.</p>
-<p>This guide explains how the Shopify to Google connection works, how to read the disapproval reasons, and how to fix the most common ones without re-sending the same broken data.</p>
+<p>If your Shopify products are disapproved in Google Merchant Center, read the exact issue Google lists under <strong>Products &gt; Needs attention</strong>. Usual causes are a price or availability mismatch between the feed and the product page, missing GTIN or brand details, missing shipping or return settings, unverified contact details, or a website that fails Google's checks on policies and checkout.</p>
+<p>Pre-resubmit checklist: price and stock on the page match the feed; GTIN or "no GTIN" is set; shipping and returns are set in Merchant Center; contact page, refund policy and phone number are visible on the store.</p>
 <h2>Shopify Google Merchant Center products disapproved: the quick fix</h2>
 <ol>
 <li><strong>Find the reason.</strong> In Merchant Center, open Products and filter by disapproved or limited items. Click one product to see the specific issue, which attribute is affected and whether it applies to free listings, Shopping ads or both.</li>
@@ -77080,9 +77104,10 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>Short answer from Samverse: a WordPress featured image that is not showing is usually hidden by the theme or page builder template, not set on the post, or blocked by a caching or lazy-load setting.</p>
-<p>If your WordPress featured image is not showing, first check whether one is actually set in the post sidebar, then check your theme's settings, because many themes let you hide featured images on single posts, archives or both. If the image is set and enabled but the space is blank, broken or blurry, the cause is usually missing image sizes, a lazy loading or CDN setting, or a page builder template that doesn't include the featured image. Wrong images on WhatsApp or Facebook shares are a separate issue with Open Graph tags.</p>
+<p>If your WordPress featured image is not showing, first check whether one is actually set in the post sidebar, then check your theme's settings, because many themes let you hide featured images on single posts, archives or both. If the image is set and enabled but the space is blank, broken or blurry, the cause is usually missing image sizes, a lazy loading or CDN setting, or a page builder template that doesn't include the featured image.</p>
 
+<p>If a custom theme never outputs the image, the template needs this inside the loop:</p>
+<pre><code>&lt;?php if ( has_post_thumbnail() ) { the_post_thumbnail( 'large' ); } ?&gt;</code></pre>
 <h2>WordPress featured image not showing: quick diagnosis</h2>
 <table>
   <thead><tr><th>Where it's missing</th><th>Likely cause</th><th>First check</th></tr></thead>
@@ -77194,8 +77219,11 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>If your WordPress menu is not showing, the menu usually exists but is not assigned to the theme's menu location, or your theme has changed and now builds its header with a Navigation block or a page builder. If the menu shows but your changes are not appearing, a cache is serving the old version. If items disappear when you click Save Menu, a server limit called max_input_vars is cutting the save short. Each has a quick fix, set out below.</p>
+<p>If your WordPress menu is not showing, the menu usually exists but is not assigned to the theme's menu location, or your theme has changed and now builds its header with a Navigation block or a page builder. If the menu shows but your changes are not appearing, a cache is serving the old version.</p>
+<p>If items disappear when you click Save Menu, the server limit max_input_vars is cutting the save short.</p>
 
+<p>Raise it in <code>.htaccess</code> or <code>php.ini</code> (ask your host if neither works):</p>
+<pre><code>php_value max_input_vars 5000</code></pre>
 <h2>WordPress menu not showing: quick diagnosis</h2>
 <table>
   <thead><tr><th>Symptom</th><th>Likely cause</th><th>Where to fix</th></tr></thead>
@@ -78123,10 +78151,10 @@ define( 'WP_DEBUG_DISPLAY', false );
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-speed-optimization', 'woocommerce-developer'],
     body: `
-<p>Short answer from Samverse: a 503 service unavailable error on WordPress means the server is overloaded or deliberately offline, most often from a stuck .maintenance file, a heavy plugin or hosting resource limits.</p>
 <p>A WordPress 503 Service Unavailable error means the server is reachable but cannot handle the request right now, usually because the site is stuck in maintenance mode, the hosting account has hit its CPU or process limits, a plugin or cron job is overloading PHP, bots are flooding the site, or the host itself is down.</p>
 <p>Unlike a 500 error, a 503 is often temporary. If it clears after a few minutes and comes back at busy times, the cause is almost always resources, not broken code.</p>
 
+<table><caption>503 cause and first check</caption><thead><tr><th>Cause</th><th>First check</th></tr></thead><tbody><tr><td>Stuck maintenance mode</td><td>Delete <code>.maintenance</code> in the site root</td></tr><tr><td>Resource limits</td><td>Hosting panel &gt; resource usage (CPU, entry processes)</td></tr><tr><td>Heavy plugin</td><td>Rename <code>wp-content/plugins</code> and reload</td></tr><tr><td>Bot flood</td><td>Access logs for one IP or user agent</td></tr><tr><td>Host outage</td><td>Host status page</td></tr></tbody></table>
 <h2>First, two quick checks</h2>
 <ol>
 <li><strong>Is it the whole site or one page?</strong> Open the homepage, a blog post and <code>/wp-admin/</code>. If only the admin or checkout fails, a plugin running there is the likely cause.</li>
@@ -78190,6 +78218,7 @@ define( 'WP_DEBUG_DISPLAY', false );
 <p>"Error establishing a Redis connection" means WordPress has an object cache drop-in (<code>wp-content/object-cache.php</code>) that tells it to use Redis, but it cannot reach the Redis server, usually because Redis has stopped, the host or port in <code>wp-config.php</code> is wrong after a migration, or the drop-in was left behind on a server without Redis.</p>
 <p>Your posts and orders are safe. Redis only stores temporary copies of database results, so the quickest way to get the site back is to remove the drop-in; then fix Redis and switch caching back on.</p>
 
+<table><caption>Redis error: quick decision table</caption><thead><tr><th>Situation</th><th>Action</th></tr></thead><tbody><tr><td>Need the site up now</td><td>Delete or rename <code>wp-content/object-cache.php</code></td></tr><tr><td>Redis installed but stopped</td><td><code>sudo systemctl restart redis</code></td></tr><tr><td>Moved hosts</td><td>Check <code>WP_REDIS_HOST</code> and <code>WP_REDIS_PORT</code> in wp-config.php</td></tr><tr><td>New host has no Redis</td><td>Keep the drop-in removed</td></tr></tbody></table>
 <h2>Get the site back online first</h2>
 <ol>
 <li><strong>Open File Manager or SFTP</strong> and go to <code>/wp-content/</code>.</li>
@@ -78247,8 +78276,9 @@ define( 'WP_DEBUG_DISPLAY', false );
     related: ['wordpress-migration', 'wordpress-website-development', 'wordpress-maintenance'],
     body: `
 <p>To migrate WordPress from localhost to a live server, copy the site's files and database to your hosting, point <code>wp-config.php</code> at the new database, and replace every <code>http://localhost/...</code> address with your real domain using a serialisation-safe search and replace.</p>
-<p>A migration plugin does all three for you, and works for most small sites. The manual method is for big sites or when a plugin's upload limit gets in the way. Both are below, followed by the checks people forget on launch day.</p>
+<p>A migration plugin does all three for most small sites; the manual method suits big sites or plugin upload limits.</p>
 
+<table><caption>Plugin vs manual migration</caption><thead><tr><th></th><th>Migration plugin</th><th>Manual</th></tr></thead><tbody><tr><td>Best for</td><td>Small and medium sites</td><td>Large sites, upload limits</td></tr><tr><td>URL replace</td><td>Automatic</td><td><code>wp search-replace</code></td></tr><tr><td>Skill needed</td><td>Low</td><td>FTP, phpMyAdmin or SSH</td></tr></tbody></table>
 <h2>Before you start</h2>
 <ul>
 <li>Hosting with a domain connected and SSL issued. Install the free certificate first so the live address is <code>https://</code> from day one.</li>
@@ -78448,9 +78478,10 @@ define( 'WP_DEBUG_DISPLAY', false );
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-maintenance'],
     body: `
-<p>WooCommerce is not sending order emails because the notification is switched off, the order never reached the status that triggers it, or your server's default PHP mail is being blocked or sent to spam.</p>
+<p>WooCommerce is not sending order emails because the notification is switched off, the order never reached the status that triggers it, or your server's default PHP mail is being blocked or sent to spam. Check <strong>WooCommerce &gt; Settings &gt; Emails</strong> first, then the order notes, then mail delivery.</p>
 <p>The third cause is the most common. WordPress sends mail through PHP's <code>mail()</code> function unless you tell it otherwise, and many hosts limit it or receiving servers distrust it. The fixes below go from quickest to most involved.</p>
 
+<table><caption>Which email fires on which status</caption><thead><tr><th>Email</th><th>Triggered when</th></tr></thead><tbody><tr><td>New order (admin)</td><td>Pending to Processing or On hold</td></tr><tr><td>Processing order</td><td>Payment received</td></tr><tr><td>Completed order</td><td>Status set to Completed</td></tr><tr><td>On-hold order</td><td>Bank transfer or cheque orders</td></tr></tbody></table>
 <h2>First, find out which emails are missing</h2>
 <ul>
 <li><strong>Only the admin "New order" email is missing:</strong> usually a wrong recipient address or the shop's own inbox filtering it.</li>
@@ -78502,8 +78533,8 @@ define( 'WP_DEBUG_DISPLAY', false );
     related: ['woocommerce-developer', 'wordpress-maintenance'],
     body: `
 <p>WooCommerce shows an error saving settings, or quietly reverts them, because something between your browser and the database blocks the save: a security firewall, a caching layer, a conflicting plugin, an expired login session, or a server limit on how much data a form can send.</p>
-<p>Work through the fixes in order. Most stores are sorted by fix 2 or 3.</p>
 
+<table><caption>Fast diagnosis</caption><thead><tr><th>Symptom</th><th>Likely cause</th></tr></thead><tbody><tr><td>403 on save</td><td>Firewall or ModSecurity rule</td></tr><tr><td>Settings revert after reload</td><td>Object or page cache</td></tr><tr><td>Long tables lose rows</td><td>max_input_vars too low</td></tr><tr><td>Logged out on save</td><td>Expired session or cookie domain</td></tr></tbody></table>
 <h2>How to fix WooCommerce settings that won't save</h2>
 <ol>
 <li><strong>Reload, log in again and retry.</strong> WordPress forms carry a security token (a nonce) that expires. If the page was open for hours, the save is rejected. Log out, log back in, open the settings fresh and save again. Also try a private browser window to rule out an extension such as an ad blocker.</li>
@@ -78548,6 +78579,9 @@ define( 'WP_DEBUG_DISPLAY', false );
 <p>The WooCommerce REST API returns a 401 Unauthorized error because WordPress didn't receive valid credentials: the server stripped the Authorization header, the request used plain HTTP, the keys are wrong or revoked, or the key belongs to a user without permission.</p>
 <p>The error usually comes with a code such as <code>woocommerce_rest_cannot_view</code> ("Sorry, you cannot list resources"), <code>woocommerce_rest_authentication_error</code> or <code>woocommerce_rest_cannot_create</code>. The code tells you whether WooCommerce saw your keys at all.</p>
 
+<p>Test the keys from a terminal (HTTPS only):</p>
+<pre><code>curl -u ck_xxx:cs_xxx https://yourstore.com/wp-json/wc/v3/system_status</code></pre>
+<p>If curl works but your app gets 401, the app is not sending the Authorization header.</p>
 <h2>Read the error code first</h2>
 <ul>
 <li><strong><code>woocommerce_rest_cannot_view</code> or <code>cannot_create</code>:</strong> WooCommerce treated the request as coming from nobody, or from a user who can't do that. Most often the keys never arrived.</li>
