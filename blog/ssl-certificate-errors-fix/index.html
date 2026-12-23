@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.a56d0770.css">
+  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -305,7 +305,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
 <p>If the site shows "too many redirects" right after you enabled HTTPS and it uses Cloudflare, check the SSL/TLS mode. Flexible mode talks to your server over http while WordPress redirects to https, so they bounce visitors back and forth. With a valid certificate on the server, Full (strict) fixes it. See <a href="/blog/too-many-redirects-error-fix/">ERR_TOO_MANY_REDIRECTS</a> and the <a href="/blog/cloudflare-wordpress-setup-guide/">Cloudflare setup guide</a>.</p>
 
 <h3>Warnings after moving hosts</h3>
-<p>Most hosts can only issue a free certificate once the domain points to them, so for a short window after the DNS switch visitors can reach the new server before its certificate exists. Plan for it: lower the DNS TTL beforehand, switch, and issue the certificate straight away, or use Cloudflare or DNS validation to have it ready. This step belongs in every migration plan; see <a href="/blog/migrate-website-to-hostinger/">migrating WordPress to Hostinger</a> or my <a href="/wordpress-migration/">WordPress migration service</a>.</p>
+<p>Most hosts can only issue a free certificate once the domain points to them, so for a short window after the DNS switch visitors can reach the new server before its certificate exists. Plan for it: lower the DNS TTL beforehand, switch, and issue the certificate straight away, or use Cloudflare or DNS validation to have it ready. This step belongs in every migration plan; see <a href="/blog/migrate-website-to-hostinger/">migrating WordPress to Hostinger</a> or the Samverse <a href="/wordpress-migration/">WordPress migration service</a>.</p>
 
 <h2 id="do-ssl-errors-hurt-seo">Do SSL errors hurt SEO?</h2>
 <p>HTTPS is a light ranking signal, but that isn't the real risk. A full-page warning stops almost every visitor, enquiry and sale until it's fixed, and Google's crawler has trouble with an invalid certificate too. After fixing it or moving to HTTPS:</p>
@@ -331,7 +331,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
 <p>Check three things: <code>notAfter</code> is in the future, the <code>subjectAltName</code> list includes both <code>example.com</code> and <code>www.example.com</code>, and the issuer is a public authority such as Let's Encrypt rather than a self-signed or hosting placeholder certificate. Run it for the www and non-www names; if Cloudflare is in front, you are seeing Cloudflare's certificate, not your host's.</p>
 
 <h2 id="when-to-get-help">When to get help</h2>
-<p>Get help when the warning stays after reissuing the certificate, when the site loops between http and https, or when the problem started after a host or domain change. I can find the cause, fix the certificate and redirects, and clean up mixed content without breaking the site. See <a href="/wordpress-maintenance/">WordPress maintenance</a> for ongoing care, or <a href="/wordpress-migration/">WordPress migration</a> if the problem started after a move.</p>
+<p>Get help when the warning stays after reissuing the certificate, when the site loops between http and https, or when the problem started after a host or domain change. Samverse can find the cause, fix the certificate and redirects, and clean up mixed content without breaking the site. See <a href="/wordpress-maintenance/">WordPress maintenance</a> for ongoing care, or <a href="/wordpress-migration/">WordPress migration</a> if the problem started after a move.</p>
 
 <p>If your site has no certificate at all yet, follow the tutorial on <a href="/tutorials/install-ssl-wordpress/">how to install an SSL certificate on WordPress</a>, from the hosting panel to forcing HTTPS.</p>
 

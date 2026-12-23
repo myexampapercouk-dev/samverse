@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.a56d0770.css">
+  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -232,7 +232,7 @@
             </ul>
           </div>
 <p>Elementor is usually slow because of how a site was built with it, not because of Elementor itself. The common causes are deeply nested sections and containers, several add-on packs loading scripts on every page, full-size images, animations everywhere, too many fonts and icon libraries, a heavy theme underneath and weak hosting. Most of these can be fixed without rebuilding the site or switching builders.</p>
-<p>All the client sites in my case studies are built with Elementor, on themes from Hello Elementor to Astra and OceanWP, so this is the toolset I spend my time building with and fixing. If you want it done for you, see <a href="/elementor-developer/">Elementor development</a> for builds and repairs, or <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> when hosting, caching and the database need work too.</p>
+<p>The client sites in the Samverse case studies are built with Elementor, on themes from Hello Elementor to Astra and OceanWP. If you want it done for you, see <a href="/elementor-developer/">Elementor development</a> for builds and repairs, or <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> when hosting, caching and the database need work too.</p>
 <p>If the whole site is slow and you're not sure Elementor is to blame, start with the main guide, <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow?</a>, which covers hosting, plugins and every other cause.</p>
 
 <h2 id="is-elementor-slow-or-is-it-your-site">Is Elementor slow, or is it your site?</h2>
@@ -268,7 +268,7 @@
 <p>Older Elementor sites were built with sections, columns and inner sections, and every level adds wrapper elements. A page built as sections inside columns inside sections can end up with thousands of elements, which phones take longer to lay out. Flexbox containers do the same job with far fewer wrappers. Recent versions include a Convert option that turns an old section into a container, but check the result closely, because spacing and widths often need tidying afterwards.</p>
 
 <h3>Add-on packs</h3>
-<p>Two or three add-on plugins installed "just in case" is one of the most common things I find on slow Elementor sites. Many load their CSS and scripts on every page whether their widgets are used or not. Keep one well-coded pack at most, and use its widget manager to switch off everything you don't use. Elementor has its own Element Manager in the dashboard menu, where you can disable unused core and Pro widgets too.</p>
+<p>Two or three add-on plugins installed "just in case" is one of the most common problems on slow Elementor sites. Many load their CSS and scripts on every page whether their widgets are used or not. Keep one well-coded pack at most, and use its widget manager to switch off everything you don't use. Elementor has its own Element Manager in the dashboard menu, where you can disable unused core and Pro widgets too.</p>
 
 <h3>Images and backgrounds</h3>
 <p>Background images on sections and containers are easy to upload at full camera size and forget. Resize each image to the largest size it's shown at, compress it and serve WebP. Don't lazy-load the main hero image, because that delays LCP; lazy-load what sits further down the page. See <a href="/blog/image-optimization-wordpress/">image optimization for WordPress</a>.</p>
