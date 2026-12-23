@@ -17,7 +17,11 @@ function injectLinks(posts) {
 function build(ctx) {
   const { ROOT, SITE, headCommon, header, footer, contact, waFloat, esc, fmtDate, readMins, plainText, postFaqs, bySlug, WA } = ctx;
   const out = [];
-  const body = tu => tu.body(tu.slug).trim();
+  const mistakesHtml = tu => tu.mistakes ? `<h2>Common mistakes</h2>\n<ul>\n${tu.mistakes.map(m => `  <li>${esc(m)}</li>`).join('\n')}\n</ul>\n<p>Prefer to skip the mistakes? See <a href="/${tu.service}/">the matching service page</a>.</p>\n` : '';
+  const body = tu => { let h = tu.body(tu.slug).trim();
+    if (tu.introAdd) { const i = h.indexOf('</p>'); h = h.slice(0, i) + ' ' + esc(tu.introAdd) + h.slice(i); }
+    const m = mistakesHtml(tu); if (m) { const fi = h.search(/<h2>Troubleshooting<\/h2>|<h2>FAQs<\/h2>/); h = fi > 0 ? h.slice(0, fi) + m + h.slice(fi) : h + m; }
+    return h; };
 
   const renderTutorial = tu => {
     const url = `${SITE}/tutorials/${tu.slug}/`;
