@@ -340,14 +340,14 @@
       var words = h2 ? splitWords(h2) : [];
       var cards = [].slice.call(sec.querySelectorAll('.reveal')).filter(function (c) { return c !== head && below(c); });
       cards.forEach(function (c) { c.classList.add('in'); });
-      gsap.set(words, { yPercent: 110 });
-      if (eb) gsap.set(eb, { opacity: 0, letterSpacing: '.6em' });
+      gsap.set(words, { y: 24 });
+      if (eb) gsap.set(eb, { letterSpacing: '.6em' });
       gsap.set(line, { scaleX: 0 });
-      gsap.set(ps, { y: 20, opacity: 0 });
-      gsap.set(cards, { y: 70, opacity: 0, rotateX: 8, transformPerspective: 900, clipPath: 'inset(12% 0% 0% 0% round 18px)' });
+      gsap.set(ps, { y: 20 });
+      gsap.set(cards, { y: 70, rotateX: 8, transformPerspective: 900 });
       var tl = gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 72%' }, defaults: { ease: OUT } });
       if (eb) tl.to(eb, { opacity: 1, letterSpacing: '.18em', duration: 1.2 }, 0);
-      tl.to(words, { yPercent: 0, duration: 1.1, stagger: 0.06 }, 0.1)
+      tl.to(words, { y: 0, duration: 1.1, stagger: 0.06 }, 0.1)
         .to(line, { scaleX: 1, duration: 1.1, ease: IO }, 0.35)
         .to(ps, { y: 0, opacity: 1, duration: 0.9 }, 0.45)
         .to(cards, { y: 0, opacity: 1, rotateX: 0, clipPath: 'inset(0% 0% 0% 0% round 18px)', duration: 1.15, stagger: { each: 0.09, from: 'start' }, clearProps: 'transform,clipPath' }, 0.55);
@@ -393,7 +393,7 @@
     var foot = document.querySelector('.footer');
     if (foot && below(foot)) {
       var cols = foot.querySelectorAll('.container > *');
-      gsap.from(cols, { y: 40, opacity: 0, duration: 1, stagger: 0.1, ease: OUT, scrollTrigger: { trigger: foot, start: 'top 88%' } });
+      gsap.from(cols, { y: 40, duration: 1, stagger: 0.1, ease: OUT, scrollTrigger: { trigger: foot, start: 'top 88%' } });
     }
     // Tilt the 3D object as the hero scrolls away
     gsap.to(scrollSpin, { v: 1.2, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
