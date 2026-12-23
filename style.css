@@ -374,8 +374,8 @@ strong.footer-h { display: block; }
 /* Floating WhatsApp */
 .wa-float {
   position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; align-items: center; gap: 8px;
-  padding: 12px 18px 12px 14px; border-radius: 999px; background: #25D366; color: #fff; font-weight: 600; font-size: .95rem;
-  box-shadow: 0 12px 30px -8px rgba(37, 211, 102, .6); transition: transform .25s;
+  padding: 12px 18px 12px 14px; border-radius: 999px; background: #0E7A3E; color: #fff; font-weight: 600; font-size: .95rem;
+  box-shadow: 0 12px 30px -8px rgba(14, 122, 62, .5); transition: transform .25s;
 }
 .wa-float:hover { transform: translateY(-3px); }
 .wa-float svg { width: 24px; height: 24px; fill: #fff; }
