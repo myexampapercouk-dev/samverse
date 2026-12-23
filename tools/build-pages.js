@@ -1453,16 +1453,23 @@ const SKIP = new Set(['.git', 'node_modules', 'docs', 'tools', '.claude', 'demo'
 const NOINDEX_SLUGS = new Set(POSTS.filter(p => p.noindex).map(p => p.slug));
 let cssPages = 0;
 const motionVer = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/hero-3d.js'))).digest('hex').slice(0, 8);
+// Hostinger CDN ignores query strings, so put the version in the file name (assets/v/) to bust its cache.
+const VDIR = path.join(ROOT, 'assets', 'v');
+fs.mkdirSync(VDIR, { recursive: true });
+for (const old of fs.readdirSync(VDIR)) fs.unlinkSync(path.join(VDIR, old));
+fs.copyFileSync(path.join(ROOT, 'style.min.css'), path.join(VDIR, `style.${cssVer}.css`));
+if (jsOk) fs.copyFileSync(path.join(ROOT, 'script.min.js'), path.join(VDIR, `script.${jsVer}.js`));
+fs.copyFileSync(path.join(ROOT, 'assets/hero-3d.js'), path.join(VDIR, `hero-3d.${motionVer}.js`));
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.isDirectory()) { if (!SKIP.has(e.name)) walk(path.join(dir, e.name)); continue; }
     if (!e.name.endsWith('.html')) continue;
     const f = path.join(dir, e.name);
     const s = fs.readFileSync(f, 'utf8');
-    let out = s.replace(/\/style\.min\.css(\?v=[0-9a-f]+)?"/g, `/style.min.css?v=${cssVer}"`);
-    if (jsOk) out = out.replace(/\/script(?:\.min)?\.js(\?v=[0-9a-z]+)?"/g, `/script.min.js?v=${jsVer}"`);
+    let out = s.replace(/\/(?:assets\/v\/style\.[0-9a-f]+\.css|style\.min\.css(\?v=[0-9a-f]+)?)"/g, `/assets/v/style.${cssVer}.css"`);
+    if (jsOk) out = out.replace(/\/(?:assets\/v\/script\.[0-9a-f]+\.js|script(?:\.min)?\.js(\?v=[0-9a-z]+)?)"/g, `/assets/v/script.${jsVer}.js"`);
     // Site-wide motion layer (three.js + GSAP), lazy-loaded after page load
-    out = out.replace(/\s*<script src="\/assets\/hero-3d\.js[^"]*" defer><\/script>/g, '').replace(/<\/body>/, `  <script src="/assets/hero-3d.js?v=${motionVer}" defer></script>\n</body>`);
+    out = out.replace(/\s*<script src="\/assets\/(?:v\/)?hero-3d[.a-z0-9]*\.js[^"]*" defer><\/script>/g, '').replace(/<\/body>/, `  <script src="/assets/v/hero-3d.${motionVer}.js" defer></script>\n</body>`);
     const rel = '/' + path.relative(ROOT, f).replace(/\\/g, '/').replace(/index\.html$/, '');
     const t = (out.match(/<title>([\s\S]*?)<\/title>/) || [])[1], d = (out.match(/<meta name="description" content="([^"]*)"/) || [])[1];
     if (t && t.length > 60) seoWarn.push(`title ${t.length} chars: ${rel}`);
