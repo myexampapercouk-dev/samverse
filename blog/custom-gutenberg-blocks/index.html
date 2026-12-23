@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -222,6 +222,7 @@
               <li><a href="#performance-maintenance-and-handover">Performance, maintenance and handover</a></li>
               <li><a href="#quick-check-before-you-build-a-custom-block">Quick check: before you build a custom block</a></li>
               <li><a href="#when-to-get-help">When to get help</a></li>
+              <li><a href="#minimal-block-json-for-a-native-block">Minimal block.json for a native block</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
@@ -233,8 +234,7 @@
               <li>Plan the block library like a design system: name blocks clearly, restrict what editors can change with theme.json and locking, and document every block at handover.</li>
             </ul>
           </div>
-<p>Custom Gutenberg blocks are reusable content components you build for the WordPress block editor so clients can add a pricing table, team grid or enquiry banner without touching code. For an agency, the right choice is usually the lightest one that works: a block pattern for fixed layouts, a synced pattern for content that must stay identical everywhere, an ACF block for structured fields rendered in PHP, and a native block registered with block.json when you need live previews and rich interaction.</p>
-<p>This guide walks through each option, how to decide between them on a real project, and how to stop editors breaking a design you spent weeks perfecting. It is written for agencies who hand WordPress builds to clients and want them to stay tidy for years.</p>
+<p>Custom Gutenberg blocks are reusable components for the WordPress block editor, so clients can add a pricing table, team grid or enquiry banner without code. Pick the lightest option that works: a block pattern for fixed layouts, a synced pattern for identical content everywhere, an ACF block for structured fields, or a native block.json block for live previews.</p>
 
 <h2 id="the-four-options-at-a-glance">The four options at a glance</h2>
 <table>
@@ -311,7 +311,7 @@
 <h2 id="performance-maintenance-and-handover">Performance, maintenance and handover</h2>
 <p>Custom blocks can be faster than page builders, but only if you build them carefully. Register scripts only for blocks that need them, avoid loading slider libraries on every page, and use server rendering for anything that queries posts. Our guide to <a href="/blog/elementor-vs-gutenberg/">Elementor vs Gutenberg</a> explains why block-based builds tend to produce lighter pages.</p>
 <p>At handover, document each block: what it is for, which fields it has, and any limits. Include it in your <a href="/blog/agency-developer-handoff-checklist/">developer handoff checklist</a>, and agree who updates the block plugin when WordPress changes. Treat the block library as code with version control, a changelog and a staging test before each release.</p>
-<p>If you need a block library built for an agency project, I build ACF and native blocks as part of <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a>, and you can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for one-off block work.</p>
+<p>If you need a block library built for an agency project, Samverse builds ACF and native blocks as part of <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a>, and you can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for one-off block work.</p>
 
 <h2 id="quick-check-before-you-build-a-custom-block">Quick check: before you build a custom block</h2>
 <ol>
@@ -324,6 +324,23 @@
 
 <h2 id="when-to-get-help">When to get help</h2>
 <p>Get help when patterns and core blocks are not enough, when clients break layouts, or when you need blocks built to a design. <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+
+<h2 id="minimal-block-json-for-a-native-block">Minimal block.json for a native block</h2>
+<p>A native block starts with a <code>block.json</code> file in its own folder, registered from your plugin with <code>register_block_type( __DIR__ . '/build/pricing-card' );</code>:</p>
+<pre><code>{
+  "apiVersion": 3,
+  "name": "agency/pricing-card",
+  "title": "Pricing card",
+  "category": "design",
+  "attributes": {
+    "plan": { "type": "string" },
+    "price": { "type": "string" }
+  },
+  "supports": { "html": false, "color": { "background": true } },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css"
+}</code></pre>
+<p>Scaffold the folder with <code>npx @wordpress/create-block pricing-card</code>, then run <code>npm run build</code> before deploying.</p>
 
 <p>Samverse builds custom blocks inside its <a href="/wordpress-theme-development/">WordPress theme development</a> work.</p>
 
@@ -388,6 +405,7 @@
               <li><a href="#performance-maintenance-and-handover">Performance, maintenance and handover</a></li>
               <li><a href="#quick-check-before-you-build-a-custom-block">Quick check: before you build a custom block</a></li>
               <li><a href="#when-to-get-help">When to get help</a></li>
+              <li><a href="#minimal-block-json-for-a-native-block">Minimal block.json for a native block</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </nav>
@@ -499,7 +517,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -515,7 +533,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -531,7 +549,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -551,7 +569,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -564,7 +582,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

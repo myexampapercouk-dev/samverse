@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-01">
   <script type="application/ld+json">
@@ -185,7 +185,7 @@
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
               <span>By <a href="/about/">Samverse</a> · Updated <time datetime="2026-11-07">7 November 2026</time></span>
-              <span>Published <time datetime="2026-10-01">1 October 2026</time> · 11 min read</span>
+              <span>Published <time datetime="2026-10-01">1 October 2026</time> · 10 min read</span>
             </div>
             <div class="share share-top">
               <a href="https://wa.me/?text=Error%20Establishing%20a%20Database%20Connection%20in%20WordPress%3A%20A%20Diagnosis%20Order%20That%20Finds%20the%20Cause%2C%20What%20to%20Tell%20Your%20Host%2C%20and%20How%20to%20Stop%20It%20Coming%20Back%20https%3A%2F%2Fsamverse.space%2Fblog%2Ferror-establishing-database-connection-fix%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
@@ -225,8 +225,13 @@
               <li>A short, specific message to your host and uptime monitoring with a keyword check turn a long outage into a short one.</li>
             </ul>
           </div>
-<p>"Error establishing a database connection" means WordPress tried to log in to its MySQL or MariaDB database and failed, so it has nothing to build the page from. Your posts, pages and orders are usually still there. The quickest route to a fix is to check causes in a fixed order: is the database server running, are the four connection details in wp-config.php correct, do those details work when tested outside WordPress, is the hosting account hitting a limit, and only then, are tables damaged or does the database need restoring.</p>
-<p>If you would rather hand it to someone, this is exactly the kind of outage my <a href="/wordpress-maintenance/">WordPress maintenance</a> plans are set up to catch.</p>
+<p>"Error establishing a database connection" means WordPress tried to log in to its MySQL or MariaDB database and failed, so it has nothing to build the page from. Your posts, pages and orders are usually still there. Fix it by checking, in order: the database server, the four details in wp-config.php, the hosting limits, then damaged tables.</p>
+<p>The four lines to compare against your hosting panel's database page:</p>
+<pre><code>define( 'DB_NAME', 'your_database_name' );
+define( 'DB_USER', 'your_database_user' );
+define( 'DB_PASSWORD', 'your_database_password' );
+define( 'DB_HOST', 'localhost' );</code></pre>
+<p>If you would rather hand it to someone, this is exactly the kind of outage Samverse <a href="/wordpress-maintenance/">WordPress maintenance</a> plans are set up to catch.</p>
 <p>A note before you touch anything: download a copy of wp-config.php and take a database export if phpMyAdmin will open. With those two, every step below can be undone.</p>
 
 <p>If the message mentions Redis rather than the database, it is an object cache problem; see <a href="/blog/wordpress-redis-connection-error-fix/">error establishing a Redis connection</a>.</p>
@@ -442,7 +447,7 @@ wp db check</code></pre>
       <div class="container">
         <div class="section-head reveal"><span class="eyebrow">Keep reading</span><h2>More articles</h2></div>
         <div class="post-grid reveal">
-          <a class="post-card" href="/blog/website-down-what-to-do/"><img class="post-card-img" src="/assets/og/blog-website-down-what-to-do.webp" alt="Website Down or Not Opening? What to Check and Do, in the Right Order" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Website Down or Not Opening? What to Check and Do, in the Right Order</h3><p>Website down or not opening? Check if it's down for everyone, read the error, then check domain and DNS, hosting limits, SSL and recent changes, in order.</p><span class="post-card-meta">27 September 2026 · 10 min read</span></a>
+          <a class="post-card" href="/blog/website-down-what-to-do/"><img class="post-card-img" src="/assets/og/blog-website-down-what-to-do.webp" alt="Website Down or Not Opening? What to Check and Do, in the Right Order" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Website Down or Not Opening? What to Check and Do, in the Right Order</h3><p>Website down or not opening? Check if it's down for everyone, read the error, then check domain and DNS, hosting limits, SSL and recent changes, in order.</p><span class="post-card-meta">27 September 2026 · 9 min read</span></a>
           <a class="post-card" href="/blog/wordpress-redis-connection-error-fix/"><img class="post-card-img" src="/assets/og/blog-wordpress-redis-connection-error-fix.webp" alt="&quot;Error Establishing a Redis Connection&quot; in WordPress: What It Means and How to Fix It" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>&quot;Error Establishing a Redis Connection&quot; in WordPress: What It Means and How to Fix It</h3><p>Fix &quot;Error establishing a Redis connection&quot; in WordPress: Redis stopped, wrong host or port after a migration, a leftover object-cache.php or memory.</p><span class="post-card-meta">11 November 2026 · 4 min read</span></a>
           <a class="post-card" href="/blog/wordpress-500-internal-server-error-fix/"><img class="post-card-img" src="/assets/og/blog-wordpress-500-internal-server-error-fix.webp" alt="500 Internal Server Error in WordPress: How to Find the Cause and Fix It" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>500 Internal Server Error in WordPress: How to Find the Cause and Fix It</h3><p>Fix a 500 internal server error in WordPress: read the error log, turn on WP_DEBUG_LOG safely, reset .htaccess, find the faulty plugin, check PHP limits.</p><span class="post-card-meta">11 October 2026 · 9 min read</span></a>
         </div>
@@ -525,7 +530,7 @@ wp db check</code></pre>
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -541,7 +546,7 @@ wp db check</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -557,7 +562,7 @@ wp db check</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -577,7 +582,7 @@ wp db check</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -590,7 +595,7 @@ wp db check</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

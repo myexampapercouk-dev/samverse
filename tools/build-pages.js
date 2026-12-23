@@ -823,17 +823,17 @@ const postCard = x => `<a class="post-card" href="/blog/${x.slug}/">${cardImg(x)
 // Topic groups on /blog/ (each post's `category` maps to one group; unknown categories fall into Guides)
 // Each group also gets its own hub page at /blog/topic/<id>/ (seoTitle and seoDesc are used there)
 const BLOG_TOPICS = [
-  { id: 'planning', name: 'Planning & costs', cats: ['Pricing', 'Guides'], intro: 'What websites cost, how long they take, which platform to choose and how to brief a developer.',
+  { id: 'planning', hub: 'This topic covers what a website costs in India, how long a build takes, choosing between WordPress, WooCommerce and Shopify, and how to brief and hire a developer. Each guide is written for business owners planning a new site or redesign. When you are ready to build, see <a href="/wordpress-website-development/">WordPress website development</a>.', name: 'Planning & costs', cats: ['Pricing', 'Guides'], intro: 'What websites cost, how long they take, which platform to choose and how to brief a developer.',
     seoTitle: 'Website Planning & Cost Guides | Samverse Blog', seoDesc: 'Guides on website costs, timelines, platforms, briefs, domains, hosting, contracts and hiring a developer, written for business owners in India.' },
-  { id: 'seo-growth', name: 'SEO & growth', cats: ['SEO', 'Growth'], intro: 'Get found on Google, turn visitors into enquiries and measure what works.',
+  { id: 'seo-growth', hub: 'This topic covers getting found on Google: on-page and local SEO, Google Search Console, analytics, content and turning website visitors into calls and enquiries. The guides suit small businesses doing their own SEO or checking an agency\'s work. For hands-on help, see <a href="/wordpress-seo-services/">WordPress SEO services</a>.', name: 'SEO & growth', cats: ['SEO', 'Growth'], intro: 'Get found on Google, turn visitors into enquiries and measure what works.',
     seoTitle: 'SEO & Website Growth Guides | Samverse Blog', seoDesc: 'Practical guides to ranking on Google, local SEO, analytics, content and turning website visitors into enquiries, for small businesses in India.' },
-  { id: 'speed-security', name: 'Speed, security & maintenance', cats: ['Speed', 'Security', 'Maintenance'], intro: 'Keep your WordPress site fast, safe and running smoothly.',
+  { id: 'speed-security', hub: 'This topic covers keeping a WordPress site fast, secure and healthy: caching, Core Web Vitals, plugin and PHP updates, backups, hosting choices and cleaning up malware. Use these guides to fix common problems yourself or know what to ask for. For ongoing care, see <a href="/wordpress-maintenance/">WordPress maintenance</a>.', name: 'Speed, security & maintenance', cats: ['Speed', 'Security', 'Maintenance'], intro: 'Keep your WordPress site fast, safe and running smoothly.',
     seoTitle: 'WordPress Speed, Security and Maintenance Guides | Samverse', seoDesc: 'How to keep a WordPress site fast, secure and well maintained: caching, Core Web Vitals, updates, PHP, backups, malware clean-up and hosting.' },
-  { id: 'ecommerce', name: 'E-commerce', cats: ['E-commerce'], intro: 'Selling online with WooCommerce: payments, platforms and launch checklists.',
+  { id: 'ecommerce', hub: 'This topic covers selling online with WooCommerce and Shopify in India: payment gateways, GST, shipping, cash on delivery, product pages, store SEO and launch checklists. The guides help you plan a store or improve one that is already live. To build or fix a store, see <a href="/woocommerce-developer/">WooCommerce development</a>.', name: 'E-commerce', cats: ['E-commerce'], intro: 'Selling online with WooCommerce: payments, platforms and launch checklists.',
     seoTitle: 'WooCommerce & E-commerce Guides | Samverse Blog', seoDesc: 'Guides to selling online in India with WooCommerce: payments, GST, shipping, cash on delivery, product pages, SEO and launching a store.' },
-  { id: 'industries', name: 'Industry guides', cats: ['Industries'], intro: 'What websites need to do for clinics, manufacturers, real estate, hotels, schools and more.',
+  { id: 'industries', hub: 'This topic covers what a website needs to do in specific industries, from clinics, manufacturers and real estate to hotels, schools, salons and retailers. Each guide lists the pages, features and trust signals that sector\'s customers look for. To see every industry Samverse builds for, see <a href="/solutions/">services and industries</a>.', name: 'Industry guides', cats: ['Industries'], intro: 'What websites need to do for clinics, manufacturers, real estate, hotels, schools and more.',
     seoTitle: 'Website Guides by Industry | Samverse Blog', seoDesc: 'What a website needs to do for clinics, manufacturers, real estate, hotels, schools, salons, retailers and dozens of other Indian businesses.' },
-  { id: 'agencies', noindex: true, name: 'For agencies', cats: ['Agencies'], intro: 'White-label WordPress delivery and design handoff for agencies and designers.',
+  { id: 'agencies', hub: 'This topic covers working with a white-label WordPress developer: Figma-to-WordPress handoff, delivery workflows, communication and quality checks for digital agencies, designers and freelancers who resell websites. Use these guides to plan outsourced builds. For partnership details, see <a href="/wordpress-developer-for-agencies/">WordPress developer for agencies</a>.', noindex: true, name: 'For agencies', cats: ['Agencies'], intro: 'White-label WordPress delivery and design handoff for agencies and designers.',
     seoTitle: 'WordPress Guides for Agencies and Designers | Samverse Blog', seoDesc: 'White-label WordPress development and Figma-to-WordPress handoff guides for digital agencies, designers and freelancers.' },
 ];
 const knownCats = BLOG_TOPICS.flatMap(t => t.cats);
@@ -982,7 +982,7 @@ ${JSON.stringify(schema, null, 2)}
     <section class="section" style="padding-top:10px">
       <div class="container">
 ${topicNav(t)}
-${sectors ? `        <nav class="sector-nav" aria-label="Industries by sector">
+${t.hub ? `        <p class="topic-hub-intro">${t.hub}</p>\n` : ''}${sectors ? `        <nav class="sector-nav" aria-label="Industries by sector">
 ${sectors.map(g => `          <a href="#${g.id}">${esc(g.name)} <span>${g.items.length}</span></a>`).join('\n')}
         </nav>
 ${sectors.map(g => `        <section class="topic-group" id="${g.id}">

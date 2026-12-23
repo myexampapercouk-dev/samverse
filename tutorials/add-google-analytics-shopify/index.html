@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-11">
   <script type="application/ld+json">
@@ -235,13 +235,14 @@
               <li><a href="#step-4-connect-the-ga4-property">Step 4: Connect the GA4 property</a></li>
               <li><a href="#step-5-check-it-in-realtime">Step 5: Check it in Realtime</a></li>
               <li><a href="#step-6-link-search-console-and-set-key-events">Step 6: Link Search Console and set key events</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#part-2-add-google-search-console-to-shopify">Part 2: Add Google Search Console to Shopify</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
 <h2 id="how-do-i-add-google-analytics-4-to-shopify">How do I add Google Analytics 4 to Shopify?</h2>
-<p><strong>Short answer:</strong> Install the Google &amp; YouTube app, connect your Google account, then pick or create a GA4 property in its settings. Shopify then sends page views and purchase events for you.</p>
+<p><strong>Short answer:</strong> Install the Google &amp; YouTube app, connect your Google account, then pick or create a GA4 property in its settings. Shopify then sends page views and purchase events for you. It takes about 20 minutes and needs no theme code for standard tracking.</p>
 <div class="tut-need">
   <p><strong>Time required:</strong> 20 to 30 minutes, plus up to a day for reports to fill in</p>
   <p><strong>What you'll need:</strong></p>
@@ -306,6 +307,14 @@
   <li>Set data retention to the longest option under <strong>Admin &gt; Data collection and modification &gt; Data retention</strong>.</li>
 </ul>
 
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+  <li>Keeping old hard-coded gtag code, which counts every visit twice</li>
+  <li>Connecting the wrong GA4 property or Google account</li>
+  <li>Checking reports straight away instead of Realtime (standard reports lag 24 to 48 hours)</li>
+  <li>Not marking purchase as a key event</li>
+</ul>
+<p>Prefer to skip the mistakes? See <a href="/shopify-developer/">the matching service page</a>.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
   <li><strong>GA4 shows no purchases:</strong> check that only one GA4 connection is active (the app or a manual tag, not both), and that test orders were placed after the connection. Realtime in GA4 shows events within minutes.</li>
@@ -419,6 +428,7 @@
               <li><a href="#step-4-connect-the-ga4-property">Step 4: Connect the GA4 property</a></li>
               <li><a href="#step-5-check-it-in-realtime">Step 5: Check it in Realtime</a></li>
               <li><a href="#step-6-link-search-console-and-set-key-events">Step 6: Link Search Console and set key events</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#part-2-add-google-search-console-to-shopify">Part 2: Add Google Search Console to Shopify</a></li>
               <li><a href="#faqs">FAQs</a></li>
@@ -522,7 +532,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -538,7 +548,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -554,7 +564,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -574,7 +584,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -587,7 +597,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

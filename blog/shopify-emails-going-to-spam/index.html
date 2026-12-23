@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-31">
   <script type="application/ld+json">
@@ -193,7 +193,7 @@
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
               <span>By <a href="/about/">Samverse</a> · Updated <time datetime="2026-11-09">9 November 2026</time></span>
-              <span>Published <time datetime="2026-10-31">31 October 2026</time> · 8 min read</span>
+              <span>Published <time datetime="2026-10-31">31 October 2026</time> · 9 min read</span>
             </div>
             <div class="share share-top">
               <a href="https://wa.me/?text=Shopify%20Emails%20Going%20to%20Spam%3F%20Fixing%20Order%20Confirmations%20and%20Notifications%20With%20Sender%20Email%20and%20Domain%20Authentication%20https%3A%2F%2Fsamverse.space%2Fblog%2Fshopify-emails-going-to-spam%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
@@ -233,8 +233,9 @@
               <li>Simple, text-led templates with accurate order details, a clear reply-to address and a clean marketing list keep order emails and newsletters out of spam.</li>
             </ul>
           </div>
-<p>If your Shopify emails are going to spam, start with the sender email: use an address on your own domain (such as orders@yourbrand.in), not a Gmail or Yahoo address, then authenticate that domain in Shopify by adding the DNS records it shows you. Add a DMARC record for the domain. These three steps fix most cases of order confirmations, shipping updates and Shopify Email campaigns landing in spam or not arriving.</p>
+<p>If your Shopify emails are going to spam, start with the sender email: use an address on your own domain (such as orders@yourbrand.in), not a Gmail or Yahoo address, then authenticate that domain in Shopify by adding the DNS records it shows you. Then add a DMARC record. These three steps fix most spam cases.</p>
 <p>Below is the full fix, the checks to run when emails still go missing, and how to keep customers in India receiving order and COD confirmation emails reliably.</p>
+<table><caption>Records to add at your DNS provider</caption><thead><tr><th>Record</th><th>Example</th></tr></thead><tbody><tr><td>Sender address</td><td><strong>Settings &gt; Notifications &gt; Sender email</strong>: orders@yourbrand.in</td></tr><tr><td>Shopify DKIM (CNAME)</td><td>Copy the exact names and values shown under <strong>Settings &gt; Notifications &gt; Authenticate</strong></td></tr><tr><td>DMARC (TXT)</td><td><code>_dmarc</code> = <code>v=DMARC1; p=none; rua=mailto:you@yourbrand.in</code></td></tr></tbody></table>
 <h2 id="shopify-emails-going-to-spam-the-quick-fix">Shopify emails going to spam: the quick fix</h2>
 <ol>
 <li><strong>Set a sender email on your domain.</strong> In Shopify admin, open the Notifications settings (in some admin versions the sender email sits under Store details) and set the sender email to an address on your own domain.</li>
@@ -495,7 +496,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -511,7 +512,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -527,7 +528,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -547,7 +548,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -560,7 +561,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

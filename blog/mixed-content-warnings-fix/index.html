@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -248,7 +248,7 @@
               <li>An .htaccess HTTPS redirect or upgrade-insecure-requests header helps, but does not replace fixing the old links.</li>
             </ul>
           </div>
-<p>To fix a mixed content warning in WordPress, find every resource still loading over HTTP on your HTTPS pages, then update those URLs to HTTPS at the source. The usual culprits are old image links stored in the database, hard-coded URLs in theme files or page builder settings, and external scripts or embeds. A careful database search-and-replace, a check of your theme and plugins, and a site-wide HTTPS redirect fix most mixed content errors within an hour or two.</p>
+<p>To fix mixed content warnings in WordPress, find every resource still loading over HTTP on your HTTPS pages and change it to HTTPS at the source. Usual culprits are old image URLs in the database, hard-coded theme or page builder URLs, and external embeds. A database search-and-replace plus a site-wide HTTPS redirect fixes most cases.</p>
 <p>This guide explains what mixed content is, how to find it, how to fix it safely and how to stop it coming back after a migration or SSL setup.</p>
 
 <blockquote><strong>Short answer:</strong> To fix a mixed content warning in WordPress, find every file still loading over HTTP on your HTTPS pages using the browser console, then change those URLs to HTTPS at the source: the addresses under Settings &gt; General, a database search-and-replace, theme files and page builder settings. Then force HTTPS site-wide and clear every cache.</blockquote>
@@ -452,7 +452,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
         <div class="post-grid reveal">
           <a class="post-card" href="/blog/too-many-redirects-error-fix/"><img class="post-card-img" src="/assets/og/blog-too-many-redirects-error-fix.webp" alt="ERR_TOO_MANY_REDIRECTS in WordPress: How to Fix the Redirect Loop, Step by Step" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>ERR_TOO_MANY_REDIRECTS in WordPress: How to Fix the Redirect Loop, Step by Step</h3><p>Fix ERR_TOO_MANY_REDIRECTS in WordPress: clear cookies, check Cloudflare SSL mode, site URLs, .htaccess rules and redirect plugins, and trace the chain.</p><span class="post-card-meta">28 September 2026 · 10 min read</span></a>
           <a class="post-card" href="/blog/elementor-not-loading-fix/"><img class="post-card-img" src="/assets/og/blog-elementor-not-loading-fix.webp" alt="Elementor Stuck on Loading or &quot;Preview Could Not Be Loaded&quot;? How to Fix the Elementor Loading Problem" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Elementor Stuck on Loading or &quot;Preview Could Not Be Loaded&quot;? How to Fix the Elementor Loading Problem</h3><p>Elementor stuck on loading forever? Step-by-step fixes for PHP memory, plugin conflicts, mod_security, caching and CDN, the editor loader setting and PHP.</p><span class="post-card-meta">28 September 2026 · 10 min read</span></a>
-          <a class="post-card" href="/blog/wordpress-backup-plugins-compared/"><img class="post-card-img" src="/assets/og/blog-wordpress-backup-plugins-compared.webp" alt="WordPress Backup Plugins Compared: Host Backups, UpdraftPlus, BlogVault and More" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>WordPress Backup Plugins Compared: Host Backups, UpdraftPlus, BlogVault and More</h3><p>Which WordPress backup plugin is best for an Indian business site or WooCommerce store? Host backups, UpdraftPlus, BlogVault, Jetpack and others compared.</p><span class="post-card-meta">1 October 2026 · 9 min read</span></a>
+          <a class="post-card" href="/blog/wordpress-backup-plugins-compared/"><img class="post-card-img" src="/assets/og/blog-wordpress-backup-plugins-compared.webp" alt="WordPress Backup Plugins Compared: Host Backups, UpdraftPlus, BlogVault and More" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>WordPress Backup Plugins Compared: Host Backups, UpdraftPlus, BlogVault and More</h3><p>Which WordPress backup plugin is best for an Indian business site or WooCommerce store? Host backups, UpdraftPlus, BlogVault, Jetpack and others compared.</p><span class="post-card-meta">1 October 2026 · 8 min read</span></a>
         </div>
       </div>
     </section>
@@ -533,7 +533,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -549,7 +549,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -565,7 +565,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -585,7 +585,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -598,7 +598,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

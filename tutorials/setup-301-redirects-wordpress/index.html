@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-10">
   <script type="application/ld+json">
@@ -190,7 +190,7 @@
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
               <a href="/about/">Samverse</a>
-              <span><time datetime="2026-11-10">10 November 2026</time> · 6 min read</span>
+              <span><time datetime="2026-11-10">10 November 2026</time> · 7 min read</span>
             </div>
           </div>
         </div>
@@ -209,12 +209,13 @@
               <li><a href="#step-5-use-a-regex-redirect-for-a-url-pattern">Step 5: Use a regex redirect for a URL pattern</a></li>
               <li><a href="#step-6-test-every-redirect">Step 6: Test every redirect</a></li>
               <li><a href="#which-redirects-you-actually-need">Which redirects you actually need</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
 <h2 id="how-do-i-set-up-a-301-redirect-in-wordpress">How do I set up a 301 redirect in WordPress?</h2>
-<p><strong>Short answer:</strong> Install the Redirection plugin, go to Tools &gt; Redirection, enter the old URL as the source and the new URL as the target, keep the type as 301 and click Add Redirect. Test it in a private window.</p>
+<p><strong>Short answer:</strong> Install the Redirection plugin, go to Tools &gt; Redirection, enter the old URL as the source and the new URL as the target, keep the type as 301 and click Add Redirect. Test it in a private window. A 301 tells Google the move is permanent, so rankings follow the new URL.</p>
 <div class="tut-need">
   <p><strong>Time required:</strong> 15 minutes for a few redirects; longer for a full redesign map</p>
   <p><strong>What you'll need:</strong></p>
@@ -294,6 +295,14 @@
 <p>Pages with no traffic, no links and no close replacement can simply return a 404 (or 410 if you removed them on purpose). That is normal and does not harm the rest of the site.</p>
 <p>Keep one master list (a spreadsheet with old URL, new URL and date) alongside the plugin. When the site is redesigned again, you will need it to update old redirects so they point straight at the newest URLs instead of forming chains. Also add a helpful 404 page with search and key links, for the visits that slip through.</p>
 
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+  <li>Using a 302 for a permanent move</li>
+  <li>Creating redirect chains (A to B to C) instead of pointing straight to the final URL</li>
+  <li>Redirecting every old page to the home page</li>
+  <li>Testing while logged in or with a cached browser instead of a private window</li>
+</ul>
+<p>Prefer to skip the mistakes? See <a href="/wordpress-migration/">the matching service page</a>.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
   <li><strong>Redirect loop ("too many redirects"):</strong> a rule points back at itself or chains with another. Check the source and target, and remove duplicate rules in <code>.htaccess</code> or your SEO plugin.</li>
@@ -349,6 +358,7 @@
               <li><a href="#step-5-use-a-regex-redirect-for-a-url-pattern">Step 5: Use a regex redirect for a URL pattern</a></li>
               <li><a href="#step-6-test-every-redirect">Step 6: Test every redirect</a></li>
               <li><a href="#which-redirects-you-actually-need">Which redirects you actually need</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
@@ -451,7 +461,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -467,7 +477,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -483,7 +493,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -503,7 +513,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -516,7 +526,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

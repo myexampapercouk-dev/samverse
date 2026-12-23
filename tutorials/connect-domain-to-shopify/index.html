@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-10">
   <script type="application/ld+json">
@@ -208,12 +208,13 @@
               <li><a href="#step-4-verify-the-connection-and-set-the-primary-domain">Step 4: Verify the connection and set the primary domain</a></li>
               <li><a href="#step-5-check-email-redirects-and-search-console">Step 5: Check email, redirects and Search Console</a></li>
               <li><a href="#moving-from-wordpress-or-another-platform-plan-the-switch">Moving from WordPress or another platform? Plan the switch</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
 <h2 id="how-do-i-connect-my-domain-to-shopify">How do I connect my domain to Shopify?</h2>
-<p><strong>Short answer:</strong> In Shopify go to Settings &gt; Domains &gt; Connect existing domain, then at your registrar point the A record to Shopify's IP and the www CNAME to <code>shops.myshopify.com</code>. Verify in Shopify once DNS updates.</p>
+<p><strong>Short answer:</strong> In Shopify go to Settings &gt; Domains &gt; Connect existing domain, then at your registrar point the A record to Shopify's IP and the www CNAME to <code>shops.myshopify.com</code>. Verify in Shopify once DNS updates. DNS changes usually show within a few hours, though they can take up to 48.</p>
 <div class="tut-need">
   <p><strong>Time required:</strong> 15 minutes of work, then up to 48 hours for DNS to update (often much less)</p>
   <p><strong>What you'll need:</strong></p>
@@ -283,6 +284,14 @@
 </ul>
 <p>Switch on a quiet day and time, not during a sale or festival campaign, and test checkout on the live domain once the padlock appears.</p>
 
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+  <li>Deleting MX records and breaking your business email</li>
+  <li>Leaving an old A record next to the Shopify one</li>
+  <li>Forgetting to set the new domain as primary in Settings &gt; Domains</li>
+  <li>Not adding the new domain to Google Search Console</li>
+</ul>
+<p>Prefer to skip the mistakes? See <a href="/shopify-developer/">the matching service page</a>.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
   <li><strong>Shopify says the domain is not connected:</strong> remove any old or duplicate A and AAAA records for <code>@</code>, and make sure the www CNAME has no extra dot or typo.</li>
@@ -337,6 +346,7 @@
               <li><a href="#step-4-verify-the-connection-and-set-the-primary-domain">Step 4: Verify the connection and set the primary domain</a></li>
               <li><a href="#step-5-check-email-redirects-and-search-console">Step 5: Check email, redirects and Search Console</a></li>
               <li><a href="#moving-from-wordpress-or-another-platform-plan-the-switch">Moving from WordPress or another platform? Plan the switch</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
@@ -439,7 +449,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -455,7 +465,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -471,7 +481,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -491,7 +501,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -504,7 +514,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

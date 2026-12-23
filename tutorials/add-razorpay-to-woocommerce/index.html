@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-10">
   <script type="application/ld+json">
@@ -209,12 +209,13 @@
               <li><a href="#step-5-add-the-razorpay-webhook">Step 5: Add the Razorpay webhook</a></li>
               <li><a href="#step-6-place-a-test-order-then-go-live">Step 6: Place a test order, then go live</a></li>
               <li><a href="#after-launch-what-to-check-in-the-first-week">After launch: what to check in the first week</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
 <h2 id="how-do-i-integrate-razorpay-with-woocommerce">How do I integrate Razorpay with WooCommerce?</h2>
-<p><strong>Short answer:</strong> Install the official Razorpay for WooCommerce plugin, paste your Key ID and Key Secret in WooCommerce &gt; Settings &gt; Payments &gt; Razorpay, add the webhook, and test in Test Mode before going live.</p>
+<p><strong>Short answer:</strong> Install the official Razorpay for WooCommerce plugin, paste your Key ID and Key Secret in WooCommerce &gt; Settings &gt; Payments &gt; Razorpay, add the webhook, and test in Test Mode before going live. It takes about 30 to 45 minutes once your Razorpay account is activated.</p>
 <div class="tut-need">
   <p><strong>Time required:</strong> 30 to 45 minutes (plus Razorpay account activation, which can take a few days)</p>
   <p><strong>What you'll need:</strong></p>
@@ -306,6 +307,14 @@
 </ul>
 <p>Also keep the plugin updated. Payment plugins change with WooCommerce's checkout, and an outdated version is a common reason Razorpay disappears from the block checkout after a WooCommerce update. Update on a staging copy first if your store is busy.</p>
 
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+  <li>Pasting live keys while still testing, or test keys after going live</li>
+  <li>Skipping the webhook, so paid orders stay stuck on Pending payment</li>
+  <li>Typing the webhook secret differently in Razorpay and WooCommerce</li>
+  <li>Going live without one real low-value payment and refund test</li>
+</ul>
+<p>Prefer to skip the mistakes? See <a href="/woocommerce-developer/">the matching service page</a>.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
   <li><strong>Razorpay missing on the block checkout:</strong> update the plugin to the latest version, which supports the Checkout block. If it still does not appear, switch the Checkout page back to the classic shortcode as a test.</li>
@@ -361,6 +370,7 @@
               <li><a href="#step-5-add-the-razorpay-webhook">Step 5: Add the Razorpay webhook</a></li>
               <li><a href="#step-6-place-a-test-order-then-go-live">Step 6: Place a test order, then go live</a></li>
               <li><a href="#after-launch-what-to-check-in-the-first-week">After launch: what to check in the first week</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
@@ -463,7 +473,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -479,7 +489,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -495,7 +505,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -515,7 +525,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -528,7 +538,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

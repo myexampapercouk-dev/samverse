@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-10-31">
   <script type="application/ld+json">
@@ -233,7 +233,9 @@
             </ul>
           </div>
 <p>Elementor is not saving changes because the save request is failing on the server, most often from a PHP memory limit, a firewall or ModSecurity rule (403), or a plugin conflict. The error code on screen tells you which one, so note it before you reload.</p>
-<p>Copy important text to a document and check the Revisions panel first so you do not lose work. Most sites are fixed by the first four steps below.</p>
+<p>Copy important text to a document and check the Revisions panel first so you do not lose work.</p>
+<p>Raise the PHP memory limit by adding this to <code>wp-config.php</code> above the "stop editing" line:</p>
+<pre><code>define( 'WP_MEMORY_LIMIT', '256M' );</code></pre>
 <h2 id="quick-fix-try-these-first">Quick fix: try these first</h2>
 <ol><li>Note the exact message: Server Error 500, 403 Forbidden, 413, Request Timeout, or the <strong>Update</strong> button simply spinning.</li><li>Open <strong>History &gt; Revisions</strong> in the editor and make sure a recent version exists before you reload.</li><li>Raise the WordPress memory limit to 256M in wp-config.php (or ask your host).</li><li>Pause the security plugin firewall, or ask your host whether ModSecurity blocked the request, then save again.</li><li>Turn on <strong>Elementor &gt; Tools &gt; General &gt; Safe Mode</strong> and try saving. If it works, a plugin or the theme is the conflict.</li><li>If it started after an update, use <strong>Elementor &gt; Tools &gt; Version Control</strong> to roll back one version while you investigate.</li></ol>
 <figure class="step-shot"><img src="/assets/blog/elementor-not-saving-changes-step-1.svg" alt="Elementor not saving changes fix: wp-config.php with WP_MEMORY_LIMIT set to 256M" width="960" height="560" loading="lazy" decoding="async"><figcaption>Step 3: In your host's File Manager, add the WP_MEMORY_LIMIT line above "stop editing" in wp-config.php, then save and retry the Elementor update.</figcaption></figure>
@@ -371,9 +373,9 @@
       <div class="container">
         <div class="section-head reveal"><span class="eyebrow">Keep reading</span><h2>More articles</h2></div>
         <div class="post-grid reveal">
-          <a class="post-card" href="/blog/elementor-header-footer-not-showing/"><img class="post-card-img" src="/assets/og/blog-elementor-header-footer-not-showing.webp" alt="Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear</h3><p>Elementor header or footer not showing? Fix display conditions, theme support, Pro licence issues and caching, with the checks in the right order.</p><span class="post-card-meta">31 October 2026 · 8 min read</span></a>
+          <a class="post-card" href="/blog/elementor-header-footer-not-showing/"><img class="post-card-img" src="/assets/og/blog-elementor-header-footer-not-showing.webp" alt="Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear</h3><p>Elementor header or footer not showing? Fix display conditions, theme support, Pro licence issues and caching, with the checks in the right order.</p><span class="post-card-meta">31 October 2026 · 9 min read</span></a>
           <a class="post-card" href="/blog/wordpress-changes-not-showing/"><img class="post-card-img" src="/assets/og/blog-wordpress-changes-not-showing.webp" alt="WordPress Changes Not Showing on Your Website? Every Cause, From Caches to the Wrong Template" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>WordPress Changes Not Showing on Your Website? Every Cause, From Caches to the Wrong Template</h3><p>Edits saved but the live site looks the same? Confirm the save, clear browser, plugin, server and CDN caches, then rule out the wrong template.</p><span class="post-card-meta">28 September 2026 · 11 min read</span></a>
-          <a class="post-card" href="/blog/wordpress-admin-bar-dashboard-missing-fix/"><img class="post-card-img" src="/assets/og/blog-wordpress-admin-bar-dashboard-missing-fix.webp" alt="WordPress Admin Bar or Dashboard Menus Missing? Fixing &quot;Sorry, You Are Not Allowed to Access This Page&quot;" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>WordPress Admin Bar or Dashboard Menus Missing? Fixing &quot;Sorry, You Are Not Allowed to Access This Page&quot;</h3><p>WordPress admin bar or dashboard menus missing? Check your profile setting, user role, plugins, caching, table prefix and security plugin settings.</p><span class="post-card-meta">11 October 2026 · 9 min read</span></a>
+          <a class="post-card" href="/blog/wordpress-admin-bar-dashboard-missing-fix/"><img class="post-card-img" src="/assets/og/blog-wordpress-admin-bar-dashboard-missing-fix.webp" alt="WordPress Admin Bar or Dashboard Menus Missing? Fixing &quot;Sorry, You Are Not Allowed to Access This Page&quot;" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>WordPress Admin Bar or Dashboard Menus Missing? Fixing &quot;Sorry, You Are Not Allowed to Access This Page&quot;</h3><p>WordPress admin bar or dashboard menus missing? Check your profile setting, user role, plugins, caching, table prefix and security plugin settings.</p><span class="post-card-meta">11 October 2026 · 8 min read</span></a>
         </div>
       </div>
     </section>
@@ -454,7 +456,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -470,7 +472,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -486,7 +488,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -506,7 +508,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -519,7 +521,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-11-11">
   <script type="application/ld+json">
@@ -209,12 +209,13 @@
               <li><a href="#step-5-run-the-first-backup">Step 5: Run the first backup</a></li>
               <li><a href="#step-6-check-the-files-reached-google-drive">Step 6: Check the files reached Google Drive</a></li>
               <li><a href="#step-7-test-a-restore">Step 7: Test a restore</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
 <h2 id="how-do-i-back-up-wordpress-with-updraftplus">How do I back up WordPress with UpdraftPlus?</h2>
-<p><strong>Short answer:</strong> Install UpdraftPlus, open Settings &gt; UpdraftPlus Backups, set a schedule for files and database, connect remote storage such as Google Drive, and click Backup Now once to test.</p>
+<p><strong>Short answer:</strong> Install UpdraftPlus, open Settings &gt; UpdraftPlus Backups, set a schedule for files and database, connect remote storage such as Google Drive, and click Backup Now once to test. The free version is enough for most small business sites.</p>
 <div class="tut-need">
   <p><strong>Time required:</strong> 15 to 20 minutes, plus the first backup run</p>
   <p><strong>What you'll need:</strong></p>
@@ -274,6 +275,14 @@
 <h2 id="step-7-test-a-restore">Step 7: Test a restore</h2>
 <p>A backup is only proven when it restores. Restore it on a staging copy or a test install, not on the live site: in Existing backups click <strong>Restore</strong>, choose the components and follow the steps. Repeat the test every few months and after big changes.</p>
 
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+  <li>Keeping backups only on the same server as the site</li>
+  <li>Scheduling files but forgetting the database (or the other way round)</li>
+  <li>Never running a test restore</li>
+  <li>Keeping too few copies to go back before a problem started</li>
+</ul>
+<p>Prefer to skip the mistakes? See <a href="/wordpress-maintenance/">the matching service page</a>.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
   <li><strong>Restoring from an UpdraftPlus backup:</strong> on the same site, go to Existing Backups and click Restore, choosing database, plugins, themes and uploads. On a fresh install, install UpdraftPlus, use Upload backup files or Rescan remote storage, then restore.</li>
@@ -329,6 +338,7 @@
               <li><a href="#step-5-run-the-first-backup">Step 5: Run the first backup</a></li>
               <li><a href="#step-6-check-the-files-reached-google-drive">Step 6: Check the files reached Google Drive</a></li>
               <li><a href="#step-7-test-a-restore">Step 7: Test a restore</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
               <li><a href="#troubleshooting">Troubleshooting</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
@@ -431,7 +441,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -447,7 +457,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -463,7 +473,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -483,7 +493,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -496,7 +506,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

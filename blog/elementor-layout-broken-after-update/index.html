@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-28">
   <script type="application/ld+json">
@@ -225,6 +225,7 @@
               <li><a href="#how-to-update-elementor-without-breaking-the-layout">How to update Elementor without breaking the layout</a></li>
               <li><a href="#quick-check-elementor-version-match-and-safe-mode">Quick check: Elementor version match and safe mode</a></li>
               <li><a href="#when-to-get-help">When to get help</a></li>
+              <li><a href="#regenerate-elementor-css-with-wp-cli">Regenerate Elementor CSS with WP-CLI</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
@@ -353,7 +354,7 @@
   <li>Check one page of every type on desktop and mobile: home, a service page, a blog post, an archive, the header and footer, popups and forms, and shop, product and checkout pages on a store.</li>
   <li>Repeat on the live site.</li>
 </ol>
-<p>The core of that routine, a backup before updates, testing afterwards and a rollback if something breaks, is what my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> do every month.</p>
+<p>The core of that routine, a backup before updates, testing afterwards and a rollback if something breaks, is what the Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a> do every month.</p>
 
 <h2 id="quick-check-elementor-version-match-and-safe-mode">Quick check: Elementor version match and safe mode</h2>
 <ol>
@@ -367,6 +368,13 @@
 <p>Get help when the layout is still broken after regenerating CSS and clearing caches, when there is no recent backup, or when a rollback would mean leaving a security fix uninstalled. <a href="/elementor-developer/">Elementor development</a> covers fixing broken layouts and conflicts, and <a href="/wordpress-maintenance/">WordPress maintenance</a> covers tested updates every month. <a href="/#contact">send your website address</a> and the versions you updated for a free review and a fixed quote.</p>
 
 <p>Related fixes: <a href="/blog/pclzip-err-bad-format-wordpress-fix/">the PCLZIP_ERR_BAD_FORMAT error</a> and <a href="/blog/wordpress-menu-not-showing-fix/">WordPress menu not showing</a>.</p>
+
+<h2 id="regenerate-elementor-css-with-wp-cli">Regenerate Elementor CSS with WP-CLI</h2>
+<p>If the dashboard is too broken to use, the same reset works over SSH with WP-CLI, which Elementor supports:</p>
+<pre><code>wp elementor flush-css
+wp elementor update db
+wp cache flush</code></pre>
+<p>Then purge your caching plugin, server cache and CDN, and check the page logged out.</p>
 
 <p>If updates keep breaking the layout, Samverse can rebuild it cleanly in its <a href="/website-redesign/">website redesign</a> service.</p>
 
@@ -432,6 +440,7 @@
               <li><a href="#how-to-update-elementor-without-breaking-the-layout">How to update Elementor without breaking the layout</a></li>
               <li><a href="#quick-check-elementor-version-match-and-safe-mode">Quick check: Elementor version match and safe mode</a></li>
               <li><a href="#when-to-get-help">When to get help</a></li>
+              <li><a href="#regenerate-elementor-css-with-wp-cli">Regenerate Elementor CSS with WP-CLI</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </nav>
@@ -462,7 +471,7 @@
         <div class="post-grid reveal">
           <a class="post-card" href="/blog/wordpress-changes-not-showing/"><img class="post-card-img" src="/assets/og/blog-wordpress-changes-not-showing.webp" alt="WordPress Changes Not Showing on Your Website? Every Cause, From Caches to the Wrong Template" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>WordPress Changes Not Showing on Your Website? Every Cause, From Caches to the Wrong Template</h3><p>Edits saved but the live site looks the same? Confirm the save, clear browser, plugin, server and CDN caches, then rule out the wrong template.</p><span class="post-card-meta">28 September 2026 · 11 min read</span></a>
           <a class="post-card" href="/blog/elementor-not-loading-fix/"><img class="post-card-img" src="/assets/og/blog-elementor-not-loading-fix.webp" alt="Elementor Stuck on Loading or &quot;Preview Could Not Be Loaded&quot;? How to Fix the Elementor Loading Problem" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Elementor Stuck on Loading or &quot;Preview Could Not Be Loaded&quot;? How to Fix the Elementor Loading Problem</h3><p>Elementor stuck on loading forever? Step-by-step fixes for PHP memory, plugin conflicts, mod_security, caching and CDN, the editor loader setting and PHP.</p><span class="post-card-meta">28 September 2026 · 10 min read</span></a>
-          <a class="post-card" href="/blog/elementor-header-footer-not-showing/"><img class="post-card-img" src="/assets/og/blog-elementor-header-footer-not-showing.webp" alt="Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear</h3><p>Elementor header or footer not showing? Fix display conditions, theme support, Pro licence issues and caching, with the checks in the right order.</p><span class="post-card-meta">31 October 2026 · 8 min read</span></a>
+          <a class="post-card" href="/blog/elementor-header-footer-not-showing/"><img class="post-card-img" src="/assets/og/blog-elementor-header-footer-not-showing.webp" alt="Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear" width="1200" height="630" loading="lazy"><span class="work-tag">Maintenance</span><h3>Elementor Header or Footer Not Showing? How to Fix Theme Builder Templates That Do Not Appear</h3><p>Elementor header or footer not showing? Fix display conditions, theme support, Pro licence issues and caching, with the checks in the right order.</p><span class="post-card-meta">31 October 2026 · 9 min read</span></a>
         </div>
       </div>
     </section>
@@ -543,7 +552,7 @@
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -559,7 +568,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -575,7 +584,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -595,7 +604,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -608,7 +617,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>

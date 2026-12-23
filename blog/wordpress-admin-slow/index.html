@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/v/style.d9a614c4.css">
+  <link rel="stylesheet" href="/assets/v/style.dd868a18.css">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-27">
   <script type="application/ld+json">
@@ -214,10 +214,11 @@
               <li><a href="#why-the-dashboard-is-slow-when-the-site-is-fast">Why the dashboard is slow when the site is fast</a></li>
               <li><a href="#common-causes-at-a-glance">Common causes at a glance</a></li>
               <li><a href="#how-to-find-the-cause">How to find the cause</a></li>
-              <li><a href="#fixes-in-the-order-i-d-try-them">Fixes, in the order I'd try them</a></li>
+              <li><a href="#fixes-in-the-order-samverse-tries-them">Fixes, in the order Samverse tries them</a></li>
               <li><a href="#woocommerce-admin-and-page-builder-editors">WooCommerce admin and page builder editors</a></li>
               <li><a href="#quick-check-overdue-cron-jobs-and-expired-transients">Quick check: overdue cron jobs and expired transients</a></li>
               <li><a href="#when-to-get-help">When to get help</a></li>
+              <li><a href="#admin-speed-checklist">Admin speed checklist</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </details>
@@ -229,8 +230,8 @@
               <li>The usual fixes are removing or replacing heavy plugins, slowing Heartbeat, cleaning autoloaded data, adding object caching and moving to hosting with enough resources.</li>
             </ul>
           </div>
-<p>A slow WordPress admin is usually caused by plugins doing heavy work on every dashboard screen, slow requests to outside servers, large amounts of autoloaded data in the database, background tasks such as Heartbeat and WP-Cron, or hosting without enough resources. Because the dashboard is never page-cached, every click runs WordPress, your plugins and their database queries live, so these problems show up in wp-admin long before visitors notice them.</p>
-<p>The fix starts with measuring, not guessing. Below is how I diagnose a slow dashboard, the fixes in the order I'd try them, and the settings and code involved. A slow dashboard is one of the signs I list for needing a <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> job rather than another plugin.</p>
+<p>A slow WordPress admin is usually caused by heavy plugins, slow requests to outside servers, large autoloaded options in the database, background tasks such as Heartbeat and WP-Cron, or underpowered hosting. The dashboard is never page-cached, so every click runs WordPress and its plugins live, and these problems show up in wp-admin first.</p>
+<p>The fix starts with measuring, not guessing. A slow dashboard is one of the signs Samverse lists for needing a <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> job rather than another plugin.</p>
 <p>If the public pages are slow as well, start with <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow?</a>, which covers front-end causes and caching.</p>
 
 <h2 id="why-the-dashboard-is-slow-when-the-site-is-fast">Why the dashboard is slow when the site is fast</h2>
@@ -279,7 +280,7 @@
 <h3>Check the server</h3>
 <p>Tools &gt; Site Health &gt; Info shows your PHP version and memory limits. Your hosting panel's resource usage page shows whether you're hitting CPU, memory or process limits, which on shared hosting makes the admin slow or briefly unavailable.</p>
 
-<h2 id="fixes-in-the-order-i-d-try-them">Fixes, in the order I'd try them</h2>
+<h2 id="fixes-in-the-order-samverse-tries-them">Fixes, in the order Samverse tries them</h2>
 <h3>1. Remove or replace heavy plugins</h3>
 <p>Query Monitor usually points to one or two plugins doing far more than the rest: security suites running scans, statistics plugins that store and chart every visit inside WordPress, backup plugins running during working hours, social feed plugins, and plugins that haven't been updated in years. Remove what you don't need, replace heavy plugins with lighter alternatives, and move scheduled scans and backups to the middle of the night.</p>
 
@@ -338,9 +339,18 @@ wp transient delete --expired</code></pre>
 <p>In the first list, look for many events whose next run is in the past, or hooks from plugins you have already removed: both mean WP-Cron is falling behind or running leftovers. The second command clears expired transients, which some plugins leave in the options table. On WooCommerce stores, also open <strong>Tools &gt; Scheduled Actions</strong> and check the Pending and Failed tabs for a large backlog.</p>
 
 <h2 id="when-to-get-help">When to get help</h2>
-<p>Get help when the dashboard stays slow after the checks above, when editors time out while saving, or when a WooCommerce store's orders screen takes too long to load. I can profile the dashboard, find the plugin, query or server limit responsible, and fix it in tested steps. See <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</p>
+<p>Get help when the dashboard stays slow after the checks above, when editors time out while saving, or when a WooCommerce store's orders screen takes too long to load. Samverse can profile the dashboard, find the plugin, query or server limit responsible, and fix it in tested steps. See <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</p>
 
 <p>Related fixes: <a href="/blog/pclzip-err-bad-format-wordpress-fix/">the PCLZIP_ERR_BAD_FORMAT error</a> and <a href="/blog/wordpress-redis-connection-error-fix/">the WordPress Redis connection error</a>.</p>
+
+<h2 id="admin-speed-checklist">Admin speed checklist</h2>
+<ul>
+  <li>Install Query Monitor and open a slow screen; check the <strong>Queries by Component</strong> and <strong>HTTP API Calls</strong> panels.</li>
+  <li>Check autoload size in <strong>Tools &rarr; Site Health &rarr; Info &rarr; Database</strong>, or with WP-CLI <code>wp option list --autoload=on --format=total_bytes</code>.</li>
+  <li>Deactivate plugins one at a time on staging and time the dashboard.</li>
+  <li>Replace WP-Cron with a server cron and add <code>define('DISABLE_WP_CRON', true);</code> to wp-config.php.</li>
+  <li>Ask your host for PHP 8.2+, OPcache and object caching (Redis).</li>
+</ul>
 
 <p>If you would rather not clean up plugins and the database yourself, Samverse handles this in its <a href="/wordpress-maintenance/">WordPress maintenance</a> service.</p>
 
@@ -395,10 +405,11 @@ wp transient delete --expired</code></pre>
               <li><a href="#why-the-dashboard-is-slow-when-the-site-is-fast">Why the dashboard is slow when the site is fast</a></li>
               <li><a href="#common-causes-at-a-glance">Common causes at a glance</a></li>
               <li><a href="#how-to-find-the-cause">How to find the cause</a></li>
-              <li><a href="#fixes-in-the-order-i-d-try-them">Fixes, in the order I'd try them</a></li>
+              <li><a href="#fixes-in-the-order-samverse-tries-them">Fixes, in the order Samverse tries them</a></li>
               <li><a href="#woocommerce-admin-and-page-builder-editors">WooCommerce admin and page builder editors</a></li>
               <li><a href="#quick-check-overdue-cron-jobs-and-expired-transients">Quick check: overdue cron jobs and expired transients</a></li>
               <li><a href="#when-to-get-help">When to get help</a></li>
+              <li><a href="#admin-speed-checklist">Admin speed checklist</a></li>
               <li><a href="#faqs">FAQs</a></li>
             </ol>
           </nav>
@@ -510,7 +521,7 @@ wp transient delete --expired</code></pre>
           <p>Tell me about it and I'll reply within 24 hours with a plan and a quote.</p>
         </div>
         <div class="footer-cta-actions">
-          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">WhatsApp Me</a>
+          <a href="https://wa.me/917417049145?text=Hi%2C%20I%20found%20you%20on%20samverse.space%20and%20have%20a%20project." class="btn btn-light" target="_blank" rel="noopener">Chat on WhatsApp</a>
           <a href="mailto:samverse9719@gmail.com?subject=WordPress%20project%20enquiry" class="btn btn-outline-light">Send an Email</a>
         </div>
       </div>
@@ -526,7 +537,7 @@ wp transient delete --expired</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Explore</h3>
+          <strong class="footer-h">Explore</strong>
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/#services">Services</a></li>
@@ -542,7 +553,7 @@ wp transient delete --expired</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Services</h3>
+          <strong class="footer-h">Services</strong>
           <ul>
             <li><a href="/wordpress-maintenance/">WordPress Maintenance</a></li>
             <li><a href="/wordpress-speed-optimization/">Speed Optimization</a></li>
@@ -562,7 +573,7 @@ wp transient delete --expired</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Industries</h3>
+          <strong class="footer-h">Industries</strong>
           <ul>
             <li><a href="/wordpress-developer-for-agencies/">White-label for Agencies</a></li>
             <li><a href="/wordpress-website-for-doctors/">Doctors &amp; Clinics</a></li>
@@ -575,7 +586,7 @@ wp transient delete --expired</code></pre>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-h">Get in touch</h3>
+          <strong class="footer-h">Get in touch</strong>
           <ul class="footer-contact">
             <li><a href="tel:+917417049145">+91 74170 49145</a></li>
             <li><a href="mailto:samverse9719@gmail.com">samverse9719@gmail.com</a></li>
