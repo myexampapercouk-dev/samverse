@@ -451,7 +451,7 @@ module.exports = [
 <p>The full walkthrough is in <a href="/blog/wordpress-admin-slow/">why the WordPress admin is slow</a>.</p>
 
 <h2>Slow only on mobile or after an update?</h2>
-<p><strong>Mobile:</strong> lower mobile scores are normal. If real visitors find pages slow on phones, check hero sliders, background videos and heavy JavaScript first. See <a href="/blog/wordpress-site-slow-on-mobile-fix/">fixing a WordPress site that is slow on mobile</a>.</p>
+<p><strong>Mobile:</strong> lower mobile scores are normal. If real visitors find pages slow on phones, check hero sliders, background videos and heavy JavaScript first. See <a href="/blog/why-is-my-wordpress-site-slow/">fixing a WordPress site that is slow on mobile</a>.</p>
 <p><strong>After an update:</strong> clear every cache (plugin, server and CDN), give background database upgrades time to finish, then use the Health Check &amp; Troubleshooting plugin on staging to disable plugins one at a time and find the culprit. Roll that plugin back until a fix is released.</p>
 
 <h2>WordPress site slow on Hostinger? What to check</h2>
@@ -2478,7 +2478,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
 <p>If you offer COD as well, set its rules at the same time; see <a href="/blog/woocommerce-cash-on-delivery-india/">Cash on Delivery in WooCommerce</a>.</p>
 
 <h2>Taking payments without a full store</h2>
-<p>Not every site needs a cart. Consultants, clinics, coaching institutes and event organisers can use a payment form that collects details and payment in one step, or a payment page or button from the gateway. Booking deposits work the same way; <a href="/blog/online-appointment-booking-website/">online appointment booking</a> covers taking deposits alongside bookings. NGOs and trusts have extra steps for 80G receipts and foreign donations; see <a href="/blog/ngo-website-donations-80g/">online donations for NGOs</a>.</p>
+<p>Not every site needs a cart. Consultants, clinics, coaching institutes and event organisers can use a payment form that collects details and payment in one step, or a payment page or button from the gateway. Booking deposits work the same way; <a href="/blog/online-appointment-booking-website/">online appointment booking</a> covers taking deposits alongside bookings. NGOs and trusts have extra steps for 80G receipts and foreign donations; see <a href="/blog/temple-ngo-website-online-donations/">online donations for NGOs</a>.</p>
 
 <p>Launching a full store? Use the <a href="/blog/woocommerce-store-launch-checklist/">WooCommerce launch checklist</a> before going live.</p>
 
@@ -4574,7 +4574,7 @@ Facts to check:    Warranty terms, service areas</code></pre>
     related: ['website-for-temples-and-ngos', 'woocommerce-developer', 'wordpress-maintenance'],
     body: `
 <p>To accept online donation to temples, trusts or NGOs on your own website, gather your registration documents and a bank account in the organisation's name, apply to a payment gateway such as Razorpay, Cashfree, PayU or Instamojo, add the policy pages gateways check, and build a donation form with suggested amounts and purposes. Send an automatic acknowledgement after each payment, add a UPI QR code for devotees at the temple, test everything in the gateway's test mode, then make a small real donation before you announce it.</p>
-<p>This is the hands-on setup, step by step. If you'd like it done for you as part of a complete site, with timings, events, donations and receipts, see my <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. For the tax side in more depth, <a href="/blog/ngo-website-donations-80g/">80G receipts, FCRA and payment setup</a> covers what your CA will ask about.</p>
+<p>This is the hands-on setup, step by step. If you'd like it done for you as part of a complete site, with timings, events, donations and receipts, see my <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. For the tax side in more depth, <a href="/blog/temple-ngo-website-online-donations/">80G receipts, FCRA and payment setup</a> covers what your CA will ask about.</p>
 
 <h2>UPI QR, payment gateway or bank details?</h2>
 <p>Most organisations end up offering all three, with one as the main route:</p>
@@ -14411,7 +14411,7 @@ lighthouse https://www.example.com --throttling.cpuSlowdownMultiplier=6 --view</
   <li><strong>Popups</strong> shouldn't cover the content while the page is still loading.</li>
   <li><strong>Checkout</strong> should stay light, and payment webhooks should be set up so an order paid by UPI is still marked as paid if the customer's connection drops on the way back from their UPI app.</li>
 </ul>
-<p>If the site is fast on desktop but still slow on phones after all this, <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a> covers the mobile-only causes, such as hidden builder sections and mobile menus.</p>
+<p>If the site is fast on desktop but still slow on phones after all this, <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a> covers the mobile-only causes, such as hidden builder sections and mobile menus.</p>
 
 <h2>A quick checklist</h2>
 <ol>
@@ -16073,7 +16073,7 @@ cf-cache-status: HIT</code></pre>
   <li>Fewer third-party scripts, such as chat widgets, trackers and embedded social feeds</li>
   <li>Page caching and hosting close to your visitors, with a CDN where it helps</li>
 </ul>
-<p><a href="/blog/website-speed-indian-mobile-networks/">Website speed on Indian mobile networks</a> explains how to test the way your customers browse, and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress slow on mobile but fast on desktop</a> covers the usual culprits.</p>
+<p><a href="/blog/website-speed-indian-mobile-networks/">Website speed on Indian mobile networks</a> explains how to test the way your customers browse, and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress slow on mobile but fast on desktop</a> covers the usual culprits.</p>
 
 <h2>Mobile-first in WordPress and Elementor</h2>
 <ul>
@@ -22767,7 +22767,7 @@ lighthouse https://www.example.com --preset=desktop --view</code></pre>
   <li><strong>High CLS:</strong> images without dimensions, late fonts, banners and sliders; see <a href="/blog/fix-cls-layout-shift/">fixing layout shift</a>.</li>
   <li><strong>Slow server response:</strong> hosting, caching and heavy plugins; see <a href="/blog/reduce-server-response-time-ttfb/">reducing TTFB</a>.</li>
   <li><strong>"Reduce unused CSS/JavaScript":</strong> worth fixing only where it affects real loading; see <a href="/blog/reduce-unused-css-javascript-wordpress/">what to fix and what to ignore</a>.</li>
-  <li><strong>Fast on desktop, slow on mobile:</strong> see <a href="/blog/wordpress-site-slow-on-mobile-fix/">site slow on mobile</a>.</li>
+  <li><strong>Fast on desktop, slow on mobile:</strong> see <a href="/blog/why-is-my-wordpress-site-slow/">site slow on mobile</a>.</li>
 </ul>
 
 <h2>Don't chase a score of 100</h2>
@@ -34961,6 +34961,7 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
   },
   {
     slug: 'ngo-website-donations-80g',
+    noindex: true,
     seoTitle: 'NGO Website Donations: 80G Receipts, FCRA and Payments',
     title: 'Online Donations for NGOs and Trusts: Donation Pages, 80G Receipts, FCRA, Transparency and Volunteers',
     description: 'NGO donation websites explained: cause pages, payment gateways, 80G receipts and FCRA with your CA, transparency pages, volunteer forms and impact stories.',
@@ -42183,7 +42184,7 @@ add_action( 'after_setup_theme', function () {
 <li>Test pincode checkers, shipping calculators and COD plugins for slow requests, since they often run on product pages.</li>
 <li>Test on a mid-range Android phone, not just a fast laptop.</li>
 </ul>
-<p>Our guide to <a href="/blog/wordpress-site-slow-on-mobile-fix/">fixing a WordPress site that is slow on mobile</a> goes into more detail.</p>
+<p>Our guide to <a href="/blog/why-is-my-wordpress-site-slow/">fixing a WordPress site that is slow on mobile</a> goes into more detail.</p>
 
 <h2>Step 10: Keep the store fast after launch</h2>
 <p>Speed slips as plugins, banners and tracking scripts are added. Re-test key pages after every major update, review plugins every few months and watch Search Console's Core Web Vitals report. See the <a href="/blog/wordpress-maintenance-checklist/">WooCommerce maintenance checklist</a>.</p>
@@ -62079,7 +62080,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
 <li>Three or four of your most common services as quick links.</li>
 </ol>
 <p>Then keep a sticky bar at the bottom of the screen with Call and WhatsApp on every page. Test the buttons on a real phone: the call link should open the dialler with the number filled in, and the WhatsApp link should open a chat with a short pre-filled message such as &quot;Hi, I need a plumber for&quot;. The guide on <a href="/blog/whatsapp-on-business-website/">adding WhatsApp to a business website</a> covers the setup.</p>
-<p>Speed matters here more than almost anywhere. A heavy theme with sliders and large images can take several seconds to load on a mobile network, and urgent customers will go back to Google and call the next result. Keep pages light; see <a href="/blog/wordpress-site-slow-on-mobile-fix/">fixing a WordPress site that is slow on mobile</a>.</p>
+<p>Speed matters here more than almost anywhere. A heavy theme with sliders and large images can take several seconds to load on a mobile network, and urgent customers will go back to Google and call the next result. Keep pages light; see <a href="/blog/why-is-my-wordpress-site-slow/">fixing a WordPress site that is slow on mobile</a>.</p>
 
 <h2>Service pages that match searches</h2>
 <p>People search for the problem, not &quot;plumbing services&quot;. Create a page for each main service you offer, such as:</p>
@@ -72964,6 +72965,7 @@ or a cookie name starts with:
   },
   {
     slug: 'wordpress-site-slow-on-mobile-fix',
+    noindex: true,
     seoTitle: "WordPress Slow on Mobile but Fast on Desktop? Fixes",
     title: 'WordPress Site Slow on Mobile but Fast on Desktop? Causes and Fixes',
     description: "WordPress site slow on mobile but fast on desktop? Find the cause, then fix sliders, images, third-party scripts, popups and fonts for Indian phones.",
@@ -73345,7 +73347,7 @@ or a cookie name starts with:
 <h2>When to get help</h2>
 <p>Get help when your account has lost its Administrator role and no other admin exists, or when unknown admin users appear. That may be a hack and needs <a href="/wordpress-malware-removal/">WordPress malware removal</a>. For access and role fixes, see <a href="/wordpress-maintenance/">WordPress maintenance and support</a>, or <a href="/#contact">send the details through the contact form</a>.</p>
 
-<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Why are my WordPress admin bar or dashboard menus missing?</h3>
@@ -76081,7 +76083,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <h2>How to test mobile layouts properly</h2>
 <p>The editor preview is a resized desktop browser. It does not behave exactly like a phone: fonts render differently, the address bar changes the viewport height and touch menus behave differently. Before you sign off a change:</p>
 <ul><li>Test on at least one real Android phone and one iPhone if you can.</li><li>Use a private tab, so you are not logged in and see the cached page that visitors see.</li><li>Test both portrait and landscape.</li><li>Load the page on mobile data, not office Wi-Fi, because slow loading can make layouts jump.</li><li>Check forms, menus, WhatsApp and call buttons, which matter most on phones.</li></ul>
-<p>Most visitors to Indian business sites arrive on phones, so a layout that only looks right on desktop costs enquiries. If your site is also slow on phones, read <a href="/blog/wordpress-site-slow-on-mobile-fix/">why a WordPress site can be slow on mobile but fast on desktop</a>. If text or buttons move while the page loads, fix the image and font sizes that cause layout shift.</p>
+<p>Most visitors to Indian business sites arrive on phones, so a layout that only looks right on desktop costs enquiries. If your site is also slow on phones, read <a href="/blog/why-is-my-wordpress-site-slow/">why a WordPress site can be slow on mobile but fast on desktop</a>. If text or buttons move while the page loads, fix the image and font sizes that cause layout shift.</p>
 <h2>How to stop mobile problems coming back</h2>
 <ul><li>Build with containers and flexbox rather than fixed-width columns.</li><li>Set font sizes in global typography with mobile values, instead of on each widget.</li><li>Avoid duplicate desktop and mobile sections; use responsive settings on one element.</li><li>Make design changes on a <a href="/blog/staging-sites-explained/">staging site</a> and check all devices before pushing live.</li><li>After every Elementor update, check the home page, a service page and the contact page on a phone.</li></ul>
 <h2>Quick check: after the fix</h2>
@@ -76897,7 +76899,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <h2>When to get help</h2>
 <p>Get help when images are missing across the whole site after a migration, when thumbnails are the wrong size everywhere, or when the theme template does not support featured images. <a href="/wordpress-maintenance/">WordPress maintenance and support</a> covers fixes like these. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a>, or <a href="/#contact">send the details through the contact form</a>.</p>
 
-<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Why is my WordPress featured image not showing?</h3>
@@ -77020,7 +77022,7 @@ define( 'WP_AUTO_UPDATE_CORE', false );</code></pre>
 <h2>When to get help</h2>
 <p>Get help when the menu disappeared after a theme or builder update, when the mobile menu will not open, or when the header was built in a page builder you cannot edit. <a href="/wordpress-maintenance/">WordPress maintenance and support</a> covers fixes like these. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a>, or <a href="/#contact">send the details through the contact form</a>.</p>
 
-<p>Related fixes: <a href="/blog/elementor-not-saving-changes/">Elementor not saving changes</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-not-saving-changes/">Elementor not saving changes</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Why is my WordPress menu not showing?</h3>
@@ -77772,7 +77774,7 @@ define( 'WP_DEBUG_DISPLAY', false );
 </ol>
 <p>If you'd rather someone else watched logs, updates and backups each month, that is part of our <a href="/wordpress-maintenance/">WordPress maintenance service</a>.</p>
 
-<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Where is the WordPress error log by default?</h3>
@@ -77837,7 +77839,7 @@ define( 'WP_DEBUG_DISPLAY', false );
 </ul>
 <p>If plugin installs and updates keep failing, our <a href="/wordpress-maintenance/">WordPress maintenance service</a> takes care of updates and backups for you.</p>
 
-<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a>, <a href="/blog/wordpress-admin-bar-dashboard-missing-fix/">WordPress admin bar or dashboard missing</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a>, <a href="/blog/wordpress-admin-bar-dashboard-missing-fix/">WordPress admin bar or dashboard missing</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>What does PCLZIP_ERR_BAD_FORMAT (-10) mean?</h3>
@@ -77897,7 +77899,7 @@ define( 'WP_DEBUG_DISPLAY', false );
 </ul>
 <p>If 503s keep returning at busy times, our <a href="/wordpress-speed-optimization/">WordPress speed optimisation service</a> looks at caching, cron, bots and hosting together.</p>
 
-<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-header-footer-not-showing/">Elementor header or footer not showing</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>What is the difference between a 500 and a 503 error in WordPress?</h3>
@@ -77960,7 +77962,7 @@ define( 'WP_DEBUG_DISPLAY', false );
 </ul>
 <p>If you're adding Redis for speed, it helps logged-in users, WooCommerce and busy admin screens most; see <a href="/blog/woocommerce-speed-optimization/">WooCommerce speed optimisation</a> for where it fits.</p>
 
-<p>Related fixes: <a href="/blog/elementor-not-saving-changes/">Elementor not saving changes</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/wordpress-site-slow-on-mobile-fix/">WordPress site slow on mobile</a>.</p>
+<p>Related fixes: <a href="/blog/elementor-not-saving-changes/">Elementor not saving changes</a>, <a href="/blog/wordpress-error-log-location/">where to find the WordPress error log</a> and <a href="/blog/why-is-my-wordpress-site-slow/">WordPress site slow on mobile</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Will I lose data if I delete object-cache.php?</h3>

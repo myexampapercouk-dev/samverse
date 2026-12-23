@@ -286,7 +286,7 @@ module.exports = {
 <li>You have tried two or three optimization plugins and the site got slower, or started breaking.</li>
 <li>There is a long pause before anything appears at all. That is usually server response time, which no image plugin can fix; see <a href="/blog/reduce-server-response-time-ttfb/">how to reduce TTFB</a>.</li>
 <li>The WordPress dashboard is slow too, not just the public pages.</li>
-<li>The site feels fine on office Wi-Fi but crawls on a phone. <a href="/blog/wordpress-site-slow-on-mobile-fix/">Slow on mobile but fast on desktop</a> covers the usual reasons.</li>
+<li>The site feels fine on office Wi-Fi but crawls on a phone. <a href="/blog/why-is-my-wordpress-site-slow/">Slow on mobile but fast on desktop</a> covers the usual reasons.</li>
 <li>Your store slows down during sales, or cart and checkout lag while other pages feel quick.</li>
 <li>Search Console lists URLs as "Poor" or "Needs improvement" in its Core Web Vitals report.</li>
 </ul>
@@ -1921,7 +1921,7 @@ module.exports = {
 <li><strong>80G only where it applies.</strong> If the trust holds a valid 80G registration, the page says so and the form collects the name, address and PAN your CA needs. The certificate donors use for the deduction, Form 10BE, is issued after the trust files its statement of donations, so the website receipt is an acknowledgement, and should say so. Without 80G, state clearly that donations are not eligible for the deduction.</li>
 <li><strong>Foreign donations.</strong> Temples, trusts and NGOs generally need FCRA registration to accept money from foreign sources, received in the designated FCRA bank account. Without it, the form asks donors to confirm they are Indian citizens. Take professional advice on this.</li>
 </ul>
-<p><a href="/blog/ngo-website-donations-80g/">80G receipts, FCRA and payment setup</a> goes into more detail. Gateways ask for registration documents and a bank account in the organisation's name before they activate, so start early.</p>
+<p><a href="/blog/temple-ngo-website-online-donations/">80G receipts, FCRA and payment setup</a> goes into more detail. Gateways ask for registration documents and a bank account in the organisation's name before they activate, so start early.</p>
 <h2>Timings, festivals, sevas and live darshan</h2>
 <p>Timings are usually the first thing devotees look for, so they sit on the homepage and on their own page, with a row for each aarti or darshan and a notice area for festival changes. Each festival gets its own page or event entry with dates, special timings and crowd arrangements, published well ahead so people find it when they search. <a href="/blog/seasonal-festival-campaigns-website/">Planning for festival peaks</a> covers the busy weeks.</p>
 <p>If you offer sevas or pooja bookings, a form with the seva, date, devotee's name and gotra, paid through the same gateway, saves phone calls. Prasad by post needs delivery areas and charges set up properly. A live darshan or aarti stream works best embedded from YouTube, loading only when tapped, so the page stays fast.</p>
