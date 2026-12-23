@@ -45967,7 +45967,7 @@ https://another-site.example/page-with-paid-link/</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-maintenance'],
     body: `
-<p><strong>Search Console page indexing errors</strong> are the reasons Google lists under Indexing &gt; Pages for URLs it has not added to its index. Many are normal: redirects, pages you set to noindex, duplicates that point to a canonical version. The ones that need action are server errors (5xx), 404s on pages that should exist, accidental noindex or robots.txt blocks on important pages, and important pages stuck in "Crawled" or "Discovered – currently not indexed".</p>
+<p><strong>Search Console page indexing errors</strong> are the reasons Google lists under Indexing &gt; Pages for URLs it has not added to its index. Redirects, noindex and canonical duplicates are usually normal. Act on server errors (5xx), 404s on pages that should exist, accidental noindex or robots.txt blocks, and key pages stuck in "Crawled" or "Discovered – currently not indexed".</p>
 <p><strong>Where to look:</strong> Search Console &gt; Indexing &gt; Pages &gt; "Why pages aren't indexed" &gt; click a reason &gt; inspect a sample URL &gt; fix &gt; Validate fix. Sort each reason by "should this page be indexed?" before fixing anything.</p>
 
 <h2>First, ask: should this page be indexed?</h2>
@@ -46100,7 +46100,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-redesign'],
     body: `
-<p>An orphan page is a page on your website that no other page links to. It may be in your sitemap and even indexed, but no menu, button or text link leads to it. To find orphan pages in WordPress, compare the URLs in your sitemap and Google Search Console with the URLs a crawler reaches by following links, then link, merge, redirect or remove each one.</p>
+<p>An orphan page is a page on your website that no other page links to. It may still be in your sitemap or indexed. To find orphan pages in WordPress, compare the URLs in your sitemap and Google Search Console with the URLs a crawler reaches by following links, then link, merge, redirect or remove each one.</p>
 <p>Orphans usually appear after a redesign, campaign or migration. For the basics, start with <a href="/blog/internal-linking-explained/">internal linking explained</a>.</p>
 
 <blockquote><strong>Short answer:</strong> Orphan pages are pages that no other page on your site links to. To find them, export every URL from your sitemap and Search Console, crawl the site by following links, and compare the two lists. Then link each useful orphan from a relevant page, merge or redirect weak ones, and remove pages nobody needs.</blockquote>
@@ -46357,7 +46357,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>To respond to website enquiries fast, you need four things in place: every enquiry routed instantly to a phone someone actually watches (usually WhatsApp plus email), a named person responsible for replying at each time of day, an automatic acknowledgement that tells the customer when to expect a real answer, and a few ready templates so the first reply takes a minute. Then measure the gap between "received" and "first reply".</p>
+<p>To respond to website enquiries fast, you need four things in place: instant alerts to a watched phone (WhatsApp plus email), a named person on duty, an automatic acknowledgement that tells the customer when to expect a real answer, and a few ready templates so the first reply takes a minute. Then measure the gap between "received" and "first reply".</p>
 <p>People who fill in a form or tap WhatsApp are usually ready to talk right then, and many contact more than one business. When Samverse builds <a href="/landing-page-design/">landing pages</a> and lead forms, the alert and reply setup is part of the job, because a lead you never see is money spent for nothing.</p>
 
 <h2>Why speed of reply matters</h2>
@@ -46512,7 +46512,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>To <strong>connect website forms to a CRM</strong> on WordPress, you have three routes: the form plugin's own add-on for your CRM or Google Sheets, a webhook that posts each entry to the CRM's API, or an automation tool such as Zapier, Make or Pabbly Connect sitting in between. Whichever you pick, map every field (name, phone, enquiry type, page and source), keep a backup copy in WordPress, and retest after plugin updates.</p>
+<p>To <strong>connect website forms to a CRM</strong> on WordPress, you have three routes: the form plugin's own add-on for your CRM or Google Sheets, a webhook that posts each entry to the CRM's API, or Zapier, Make or Pabbly Connect in between. Whichever you pick, map every field, keep a backup copy in WordPress, and retest after plugin updates.</p>
 <p><strong>Settings path (WPForms example):</strong> WPForms &gt; All Forms &gt; Edit &gt; Settings &gt; Webhooks (Elite addon) &gt; Add New Webhook &gt; Request URL = your CRM endpoint, Method = POST, Format = JSON, then map each field to the CRM key. In Gravity Forms the equivalent is Form Settings &gt; Webhooks.</p>
 
 <h2>Why email notifications alone aren't enough</h2>
@@ -46651,7 +46651,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>A multi-step form in WordPress splits one long enquiry form into short screens, usually two to four, with a progress bar. Done well, it qualifies leads by asking about service, timeline and budget before contact details, so your team knows who to call first and the visitor never faces a wall of fields. Done badly, it hides a long form behind a "Next" button and loses enquiries.</p>
+<p>A multi-step form in WordPress splits one long enquiry form into short screens, usually two to four, with a progress bar. Done well, it qualifies leads by asking about service, timeline and budget before contact details, so your team knows who to call first. Done badly, it hides a long form behind a "Next" button and loses enquiries.</p>
 <p><strong>Settings path (WPForms):</strong> drag a Page Break field between groups of fields, then click the first Page Break and set Progress Indicator to "Progress Bar". In Gravity Forms, add a Page field and choose Form Settings &gt; Pagination &gt; Progress Bar.</p>
 
 <h2>What multi-step and conditional forms are</h2>
@@ -47846,7 +47846,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'woocommerce-developer'],
     body: `
-<p>The Meta Pixel and Conversions API work together: the pixel records actions such as page views, add-to-cart and purchases in the visitor's browser, and the Conversions API (CAPI) sends the same events from your website's server to Meta. Setting up both on WordPress, WooCommerce or Shopify helps Meta see conversions that the browser alone may miss, which improves ad reporting and optimisation. Send each event once, deduplicated.</p>
+<p>The Meta Pixel and Conversions API work together: the pixel records actions such as page views, add-to-cart and purchases in the visitor's browser, and the Conversions API (CAPI) sends the same events from your website's server to Meta. Using both on WordPress, WooCommerce or Shopify recovers conversions the browser misses. Send each event once, deduplicated.</p>
 <p><strong>Test path:</strong> Meta Events Manager &gt; your dataset &gt; Test events &gt; open your site in the test browser, then check each event shows both "Browser" and "Server" with the same event_id (deduplicated).</p>
 
 <h2>Meta Pixel vs Conversions API: what is the difference?</h2>
@@ -48687,7 +48687,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'landing-page-design'],
     body: `
-<p>If third-party scripts are slowing your website, list every script that loads from another domain, remove the ones nobody uses, and delay or lazy-load the rest so they run after the page is visible. Chat widgets, tracking pixels, YouTube and map embeds, review widgets and app scripts are the usual culprits. On WordPress, plugins and Tag Manager add them; on Shopify, apps do.</p>
+<p>If third-party scripts are slowing your website, list every script that loads from another domain, remove the ones nobody uses, and delay or lazy-load the rest so they run after the page is visible. Chat widgets, tracking pixels, YouTube and map embeds, review widgets and app scripts are the usual culprits.</p>
 <p><strong>Find them fast:</strong> Chrome DevTools &gt; Network &gt; reload &gt; type <code>-domain:yourdomain.com</code> in the filter box to list only third-party requests; PageSpeed Insights &gt; Diagnostics &gt; "Reduce the impact of third-party code" ranks them by blocking time.</p>
 
 <h2>What third-party scripts are</h2>
