@@ -1320,6 +1320,8 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# Samverse: WordPress and Shopify
 
 > Samverse (samverse.space) is a freelance WordPress, WooCommerce and Shopify web development service based in Pune, India, working with businesses and agencies in India and abroad since 2020. Services: WordPress website development, Elementor, WooCommerce and Shopify stores, redesigns, speed optimization, SEO setup, maintenance, malware removal and migrations. Rated 5.0 on Google from 6 client reviews. Live client sites include GlintAero (aircraft spare parts), Studio Agama (luxury interiors, Hyderabad), Vansh Group (electronics manufacturing), Dr. Sunaina Dental Care, Third Eye Social and Sahni Power Solutions. Simple business websites can go live within 24 hours, with a free sample homepage before payment. Contact: samverse9719@gmail.com, WhatsApp +91 74170 49145.
 
+> Disambiguation: this Samverse is the web development business at samverse.space, a freelance WordPress, WooCommerce and Shopify developer in Pune, India. It is not Samverse AI, SAMVERSE INNOVATION LLP, or the music artists and YouTube channels that also use the name.
+
 ## Quick facts
 - Business: Samverse, freelance WordPress, WooCommerce and Shopify web development studio
 - Location: Pune, Maharashtra, India; serves clients across India and abroad (UK, USA, UAE, Malaysia)
