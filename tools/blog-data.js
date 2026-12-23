@@ -322,7 +322,7 @@ module.exports = [
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'wordpress-maintenance', 'elementor-developer'],
     body: `
-<p><strong>A slow WordPress site is almost always caused by slow hosting, a missing or non-working page cache, oversized images, a heavy theme or plugin, or too many third-party scripts, not by WordPress itself.</strong> To find which, test one page in PageSpeed Insights and check the time to first byte: over about 0.8 seconds points to the server (hosting, caching, plugins, database), and under that the delay is in the front end (images, render-blocking scripts, fonts, CSS, third-party tags). Fix the server side first, then the front end, and re-test after each change. The same approach works for a slow admin dashboard.</p>
+<p><strong>A slow WordPress site is usually caused by slow hosting, a missing page cache, oversized images, a heavy theme or plugin, or too many third-party scripts.</strong> Test one page in PageSpeed Insights: a time to first byte over about 0.8 seconds points to the server; under that, the front end is to blame. Fix the server first, then re-test. Need it done? See <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</p>
 
 <blockquote><strong>Short answer:</strong> If your WordPress site is slow, test the time to first byte in PageSpeed Insights. Over about 0.8 seconds points to hosting, missing page cache or a heavy plugin; under that, the delay is in the front end: large images, render-blocking scripts, web fonts or third-party tags. Fix the server side first, then the front end, and re-test.</blockquote>
 
@@ -4573,8 +4573,18 @@ Facts to check:    Warranty terms, service areas</code></pre>
     category: 'Industries',
     related: ['website-for-temples-and-ngos', 'woocommerce-developer', 'wordpress-maintenance'],
     body: `
-<p>To accept online donation to temples, trusts or NGOs on your own website, gather your registration documents and a bank account in the organisation's name, apply to a payment gateway such as Razorpay, Cashfree, PayU or Instamojo, add the policy pages gateways check, and build a donation form with suggested amounts and purposes. Send an automatic acknowledgement after each payment, add a UPI QR code for devotees at the temple, test everything in the gateway's test mode, then make a small real donation before you announce it.</p>
-<p>This is the hands-on setup, step by step. If you'd like it done for you as part of a complete site, with timings, events, donations and receipts, see my <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. For the tax side in more depth, <a href="/blog/temple-ngo-website-online-donations/">80G receipts, FCRA and payment setup</a> covers what your CA will ask about.</p>
+<p>To accept online donations for a temple, trust or NGO, open a bank account in the organisation's name, apply to a gateway such as Razorpay, Cashfree, PayU or Instamojo, add the policy pages it checks, and build a donation form with amounts and purposes. Add a UPI QR, send automatic receipts (with 80G details only if registered), and test before launch.</p>
+<p>This is the hands-on setup, step by step. If you'd like it done for you as part of a complete site, with timings, events, donations and receipts, see my <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. The 80G receipt and FCRA rules are covered further down this page; here they are in brief:</p>
+<table>
+<thead><tr><th>Situation</th><th>What the website should do</th></tr></thead>
+<tbody>
+<tr><td>You hold 80G</td><td>Add an optional "I want an 80G receipt" box that collects PAN and address, and print your 80G registration number on the acknowledgement. Form 10BE is issued later, after Form 10BD is filed.</td></tr>
+<tr><td>No 80G</td><td>Accept donations normally; don't mention tax deductions anywhere.</td></tr>
+<tr><td>You hold FCRA registration</td><td>Route foreign donations only to the designated FCRA account (SBI New Delhi Main Branch), usually via a separate gateway setup.</td></tr>
+<tr><td>No FCRA</td><td>Block international cards and ask donors to confirm Indian citizenship.</td></tr>
+</tbody>
+</table>
+<p>Confirm the current rules with your CA before launch.</p>
 
 <h2>UPI QR, payment gateway or bank details?</h2>
 <p>Most organisations end up offering all three, with one as the main route:</p>
@@ -14461,9 +14471,9 @@ lighthouse https://www.example.com --throttling.cpuSlowdownMultiplier=6 --view</
     category: 'Guides',
     related: ['wordpress-website-development', 'website-redesign', 'figma-to-wordpress'],
     body: `
-<p>For a website, you need your logo as an SVG file plus transparent PNG versions, in a horizontal layout for the header, a stacked or square layout, an icon-only mark and a light version for dark backgrounds. From the icon you make a favicon and app icons, ideally from one square image of at least 512 pixels, and you add a social share image of 1200 by 630 pixels so links look right on WhatsApp and LinkedIn. Then use the same name, logo, colours and fonts everywhere customers see you.</p>
+<p>For a website you need your logo as an SVG plus transparent PNGs (horizontal, square, icon-only and a light version), a favicon set made from one square image of at least 512 pixels, and a 1200 by 630 social share image. The favicon format is ICO (16, 32, 48 px) plus SVG, a 180 px apple-touch-icon and 192/512 px PNGs.</p>
 
-<blockquote><strong>Short answer:</strong> The best favicon format is a favicon.ico holding 16 and 32 pixel images for every browser, plus an SVG icon for modern browsers, a 180 by 180 PNG apple-touch-icon for iPhones, and 192 and 512 pixel PNGs listed in a web app manifest for Android. On WordPress, uploading one 512 pixel square Site Icon covers most of this.</blockquote>
+<blockquote><strong>Short answer:</strong> The best favicon format is a favicon.ico holding 16, 32 and 48 pixel images for every browser, plus an SVG icon for modern browsers, a 180 by 180 PNG apple-touch-icon for iPhones, and 192 and 512 pixel PNGs listed in a web app manifest for Android. On WordPress, uploading one 512 pixel square Site Icon covers most of this.</blockquote>
 
 <p>Whether you're planning a <a href="/website-redesign/">website redesign</a>, a rebrand or your first site, collecting these files first makes the project faster.</p>
 
@@ -28126,7 +28136,7 @@ document.addEventListener( 'wpcf7mailsent', function( event ) {
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-website-development', 'website-for-startups'],
     body: `
-<p>To set up GST in WooCommerce, enable taxes, calculate tax on the customer's shipping address, create a tax class for each GST rate you charge, add CGST and SGST rates for your home state and IGST for every other state, assign each product its tax class, then add an invoice plugin that prints your GSTIN, HSN codes, the tax split and the place of supply. WooCommerce does the maths once it's configured, but it doesn't know Indian GST rules out of the box.</p>
+<p>To set up GST in WooCommerce, enable taxes based on the customer's shipping address, create one tax class per GST rate, add CGST plus SGST for your home state and IGST for all other states, assign each product its class, then use an invoice plugin that prints your GSTIN, HSN codes, tax split and place of supply.</p>
 
 <div class="quick-fix">
 <p><strong>Short answer (4 steps):</strong></p>
@@ -60617,7 +60627,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Guides',
     related: ['website-redesign', 'wordpress-seo-services'],
     body: `
-<p>Website rebrand SEO comes down to changing as little as Google relies on as possible: keep your URLs and page content where you can, 301-redirect anything that moves, and update every mention of the old name so search engines connect the old brand with the new one. Rebrands that lose rankings usually changed the domain, URLs, content and design all at once without a redirect map.</p>
+<p>To rebrand a website without losing SEO, change as little as Google relies on as possible: keep URLs and page content where you can, 301-redirect anything that moves, and update every mention of the old name in titles, schema and profiles. Rebrands that lose rankings usually change domain, URLs, content and design at once without a redirect map.</p>
+<p>If you would rather hand it over, Samverse handles <a href="/website-redesign/">website redesigns and rebrands</a> and the <a href="/wordpress-seo-services/">SEO migration work</a> remotely from Pune.</p>
 
 <div class="quick-fix">
 <p><strong>Short answer (4 steps):</strong></p>
@@ -61354,7 +61365,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'landing-page-design'],
     body: `
-<p>To connect WooCommerce to Meta's catalog, install the official Facebook for WooCommerce plugin or create a product feed, link it to a catalog in Meta Commerce Manager, and keep prices and stock in sync automatically. On Shopify, the Facebook and Instagram sales channel app does the same job. Once the catalog is approved, you can tag products in Instagram posts and run catalog-based ads.</p>
+<p>To connect WooCommerce to Meta's catalog, install the official Facebook for WooCommerce plugin (or upload a product feed), link it to a catalog in Meta Commerce Manager, and let it sync price and stock automatically. Once Meta approves the catalog, you can tag products in Instagram and Facebook posts and run catalog ads. Shopify stores use the Facebook and Instagram sales channel instead.</p>
 
 <div class="quick-fix">
 <p><strong>Short answer (4 steps):</strong></p>
@@ -74933,7 +74944,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p>The meta title and description for a flash sale collection should say what is on sale, what kind of offer it is and when it ends, in words a shopper would actually search. A good pattern is &quot;Product Type Sale: Offer Until Date | Brand&quot; for the title and one or two sentences in the description that name the offer, the end date and a practical benefit such as COD or fast dispatch. Keep the collection URL the same for every sale and only change the wording, so Google does not have to rediscover a new page each time.</p>
+<p>A flash sale collection's meta title should name the product type, the offer and the end date, for example &quot;Kurta Sale: Flat 30% Off Until 15 Aug | Brand&quot;. The description adds one or two sentences on the offer, end date and a practical benefit such as COD or fast dispatch. Reuse the same collection URL for every sale.</p>
 <p>This guide is for store owners in India running Shopify or WooCommerce stores who set up short sales for festivals, end of season or stock clearance. It covers templates, where to edit the fields on each platform, and the mistakes that make sale pages look untrustworthy in search results.</p>
 
 <h2>Why a flash sale collection needs its own meta title and description</h2>

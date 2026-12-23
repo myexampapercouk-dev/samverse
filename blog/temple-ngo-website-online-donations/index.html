@@ -237,8 +237,18 @@
               <li>Test in the gateway's test mode, make one small real donation, and reconcile donations with the trust's accounts every month.</li>
             </ul>
           </div>
-<p>To accept online donation to temples, trusts or NGOs on your own website, gather your registration documents and a bank account in the organisation's name, apply to a payment gateway such as Razorpay, Cashfree, PayU or Instamojo, add the policy pages gateways check, and build a donation form with suggested amounts and purposes. Send an automatic acknowledgement after each payment, add a UPI QR code for devotees at the temple, test everything in the gateway's test mode, then make a small real donation before you announce it.</p>
-<p>This is the hands-on setup, step by step. If you'd like it done for you as part of a complete site, with timings, events, donations and receipts, see my <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. For the tax side in more depth, <a href="/blog/temple-ngo-website-online-donations/">80G receipts, FCRA and payment setup</a> covers what your CA will ask about.</p>
+<p>To accept online donations for a temple, trust or NGO, open a bank account in the organisation's name, apply to a gateway such as Razorpay, Cashfree, PayU or Instamojo, add the policy pages it checks, and build a donation form with amounts and purposes. Add a UPI QR, send automatic receipts (with 80G details only if registered), and test before launch.</p>
+<p>This is the hands-on setup, step by step. If you'd like it done for you as part of a complete site, with timings, events, donations and receipts, see my <a href="/website-for-temples-and-ngos/">websites for temples, trusts and NGOs</a>. The 80G receipt and FCRA rules are covered further down this page; here they are in brief:</p>
+<table>
+<thead><tr><th>Situation</th><th>What the website should do</th></tr></thead>
+<tbody>
+<tr><td>You hold 80G</td><td>Add an optional "I want an 80G receipt" box that collects PAN and address, and print your 80G registration number on the acknowledgement. Form 10BE is issued later, after Form 10BD is filed.</td></tr>
+<tr><td>No 80G</td><td>Accept donations normally; don't mention tax deductions anywhere.</td></tr>
+<tr><td>You hold FCRA registration</td><td>Route foreign donations only to the designated FCRA account (SBI New Delhi Main Branch), usually via a separate gateway setup.</td></tr>
+<tr><td>No FCRA</td><td>Block international cards and ask donors to confirm Indian citizenship.</td></tr>
+</tbody>
+</table>
+<p>Confirm the current rules with your CA before launch.</p>
 
 <h2 id="upi-qr-payment-gateway-or-bank-details">UPI QR, payment gateway or bank details?</h2>
 <p>Most organisations end up offering all three, with one as the main route:</p>
