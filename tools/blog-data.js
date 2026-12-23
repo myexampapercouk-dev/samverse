@@ -53457,8 +53457,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-website-development'],
     body: `
-<p>For WordPress categories and tags SEO, the short answer is this: keep useful category pages indexed and improve them, and set most tag pages to noindex unless each tag has enough posts and a clear purpose. Category pages, especially on online stores, can be some of the best ranking pages on a site. Tag pages, on most small business blogs, end up as thin lists of one or two posts that add little and compete with your real articles.</p>
-<p>This guide explains how WordPress and WooCommerce archives work, how to decide what to index, and how to improve the archives worth keeping.</p>
+<p>For WordPress categories and tags SEO, keep useful category pages indexed and improve them, and set most tag pages to noindex unless each tag has enough posts and a clear purpose. Category pages, especially on stores, can rank well; tag pages on small blogs usually end up as thin lists that compete with your real articles.</p>
+<p><strong>Where the setting lives:</strong> in Yoast, go to <em>Yoast SEO &rarr; Settings &rarr; Categories &amp; tags &rarr; Tags</em> and turn off &ldquo;Show tags in search results&rdquo;. In Rank Math, go to <em>Rank Math &rarr; Titles &amp; Meta &rarr; Tags</em> and set Tag Archives Robots Meta to No Index.</p>
 <blockquote><strong>Short answer:</strong> Keep WordPress category pages indexed and improve them with an intro and good internal links, because they can rank, especially on stores. Set most tag pages to noindex unless a tag has several posts and a clear purpose, so thin one-post tags do not compete with your real articles. Noindexed archives should also leave the sitemap.</blockquote>
 
 <h2>How category and tag archives work in WordPress</h2>
@@ -53718,7 +53718,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     related: ['wordpress-seo-services', 'wordpress-website-development'],
     body: `
 <p><strong>Short answer:</strong> The hreflang code for Hindi in India is hi-IN and for English in India en-IN, and you add x-default for the fallback page. Every language version must list itself and all its alternates, using full URLs.</p>
-<p>This guide works as a simple hreflang generator for Indian languages: pick each language's code from the table below, then copy the ready-made tags for <code>hi-IN</code>, <code>en-IN</code>, <code>ta-IN</code> and <code>x-default</code> and swap in your own URLs. Hreflang is a tag that tells Google which language, and optionally which country, each version of a page is for, so a Hindi-speaking searcher sees your Hindi page and an English-speaking searcher sees your English page. On an Indian site with English and Hindi versions, each page lists itself and its translation using codes such as <code>en-IN</code> and <code>hi-IN</code>, plus an <code>x-default</code> fallback, and every version must link back to the others. Get that right, pair it with translations people trust, and Google can show the right version to the right person.</p>
+<p>Pick each language's code from the table below, then copy the ready-made tags for <code>hi-IN</code>, <code>en-IN</code>, <code>ta-IN</code> and <code>x-default</code> and swap in your own URLs. Hreflang is a tag that tells Google which language, and optionally which country, each version of a page is for, so a Hindi-speaking searcher sees your Hindi page and an English-speaking searcher sees your English page. On an Indian site with English and Hindi versions, each page lists itself and its translation using codes such as <code>en-IN</code> and <code>hi-IN</code>, plus an <code>x-default</code> fallback, and every version must link back to the others. Check the result in Search Console with the URL Inspection tool on each language version.</p>
 <p>This guide covers the SEO side. For whether you need a multilingual site at all, start with <a href="/blog/multilingual-wordpress-website-hindi-english/">multilingual WordPress websites</a>.</p>
 
 <h2>What hreflang does, and what it doesn't</h2>
@@ -53871,7 +53871,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 
 <h2>When to get help</h2>
 <p>Get help when an audit tool reports missing return tags or invalid language codes, when your Hindi page ranks for English searches or the other way round, or before you choose between subfolders, subdomains and a translation plugin for a large site. Changing the URL structure later means redirects, so it's worth deciding once.</p>
-<p>Planning Hindi or regional versions of your site, or seeing hreflang errors in an audit? See <a href="/wordpress-seo-services/">WordPress SEO services</a>, <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for the setup, or <a href="/wordpress-website-development/">WordPress website development</a> if you're building a multilingual site from scratch. Get in touch with the languages you need and I'll suggest the simplest setup that works. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+<p>Planning Hindi or regional versions of your site, or seeing hreflang errors in an audit? See <a href="/wordpress-seo-services/">WordPress SEO services</a>, <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for the setup, or <a href="/wordpress-website-development/">WordPress website development</a> if you're building a multilingual site from scratch. Get in touch with the languages you need and Samverse will suggest the simplest setup that works. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Is there a hreflang generator for Indian languages?</h3>
@@ -54517,7 +54517,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-seo-services'],
     body: `
-<p>"How much should I spend on Google Ads?" is one of the first questions business owners ask. The honest answer is that it depends on what a customer is worth to you and what clicks cost in your market. Rather than picking a round number, you can work it out. This guide shows how, without assuming any particular rupee figure, because costs vary widely by industry, city and competition.</p>
+<p>A small business Google Ads budget should be worked out, not guessed: decide what one enquiry is worth to you, multiply your affordable cost per click by enough daily clicks to get data, and start with one narrow campaign. Costs vary widely by industry, city and competition, so no single rupee figure fits everyone.</p>
+<p><strong>Quick formula:</strong> daily budget = affordable cost per enquiry &times; conversion rate &divide; 100 &times; clicks you want per day. Set it in <em>Google Ads &rarr; Campaigns &rarr; Settings &rarr; Budget</em>, and add a conversion action under <em>Goals &rarr; Conversions</em> first.</p>
 
 <h2>Start with what an enquiry is worth</h2>
 <p>Before thinking about clicks, work out how much you can afford to pay for one enquiry. You need three numbers from your own business:</p>
@@ -54661,7 +54662,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     related: ['wordpress-maintenance', 'wordpress-malware-removal'],
     body: `
 <p><strong>Short answer:</strong> A WordPress activity log is a record of every login, page edit, plugin install and settings change on your site, with the user, time and IP address. WordPress has none built in, so you add one with an activity log plugin and read it from the dashboard.</p>
-<p>WordPress doesn't keep a log of who changed what by default. To see who edited a page, changed a price or logged in, add an activity log plugin, which records logins, content edits, plugin, theme and setting changes with the user, time and IP address. For a single post or page, the Revisions panel in the editor already shows who saved each version.</p>
+<p>For a single post or page, the Revisions panel in the editor already shows who saved each version. Quick check from the server with WP-CLI: <code>wp post list --post_type=revision --fields=ID,post_author,post_date,post_parent --orderby=date --order=DESC --posts_per_page=20</code>.</p>
 <p>An activity log (also called an audit log or change log) answers questions like "who changed the price on this product?" or "did anyone log in last night?", and it helps with security, teamwork and troubleshooting.</p>
 <p><strong>In short:</strong> a WordPress activity log is a plugin that records events inside WordPress, such as logins, content edits, plugin updates and settings changes, with the user, time and IP address. It isn't the same as an error log or a server log, which record different things in different places; the table below shows which one answers which question.</p>
 
@@ -54784,7 +54785,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 
 <h2>When to get help</h2>
 <p>Get help when the log shows logins you don't recognise, admin users nobody created, or plugin and file changes at odd hours. Treat those as a possible break-in: change passwords, remove unknown users and check the site before anything else. Also get help if the log table has grown large enough to slow the admin; a retention setting fixes that.</p>
-<p>Want your site's security watched every month? Security scans, monitoring and updates are part of my WordPress maintenance plans, and if the log reveals a break-in, see <a href="/wordpress-malware-removal/">WordPress malware removal</a>. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+<p>Want your site's security watched every month? Security scans, monitoring and updates are part of Samverse WordPress maintenance plans, and if the log reveals a break-in, see <a href="/wordpress-malware-removal/">WordPress malware removal</a>. You can also <a href="/#contact">send the details through the contact form</a>.</p>
 
 <h2>FAQs</h2>
 <h3>What is the best WordPress activity log plugin?</h3>
@@ -54925,8 +54926,15 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'E-commerce',
     related: ['woocommerce-developer', 'website-for-manufacturers'],
     body: `
-<p>WooCommerce wholesale pricing lets one store show retail prices to the public and different prices to approved dealers, distributors or bulk buyers. The usual setup uses customer roles (such as dealer or distributor), an approval step at registration, price tiers by role or quantity, minimum order rules, and GST-ready invoices. It can be done with a wholesale plugin or custom code, depending on how complex your rules are.</p>
-<p>This guide covers how I set it up for Indian manufacturers, distributors and brands that sell to both consumers and trade.</p>
+<p>WooCommerce wholesale pricing lets one store show retail prices to the public and different prices to approved dealers. The usual setup uses a dealer customer role, approval at registration, price tiers by role or quantity, minimum order rules and GST-ready invoices, built with a wholesale plugin or custom code.</p>
+<p>Below is how Samverse sets it up for Indian manufacturers and distributors. A minimal custom-code version of a role-based price looks like this:</p>
+<pre><code>add_filter( 'woocommerce_product_get_price', function ( $price, $product ) {
+  if ( current_user_can( 'dealer' ) ) {
+    $dealer = get_post_meta( $product-&gt;get_id(), '_dealer_price', true );
+    if ( $dealer !== '' ) return $dealer;
+  }
+  return $price;
+}, 10, 2 );</code></pre>
 
 <h2>Write down your pricing rules first</h2>
 <p>Most wholesale projects go wrong because the rules live in someone's head or in old price lists. Before touching the store, answer these in writing:</p>
@@ -55223,8 +55231,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Guides',
     related: ['wordpress-website-development', 'woocommerce-developer'],
     body: `
-<p>To create a membership website in WordPress, you choose a membership plugin, set up levels that unlock different content, connect a payment gateway that works in India, design a simple member area and secure the site. The technology is the easy part; the harder part is deciding what members get that is worth paying for again and again.</p>
-<p>This guide covers whether a membership model fits your business, how to choose a plugin, how to plan levels, how recurring payments work in India, and how to launch without over-building.</p>
+<p>To create a membership website in WordPress, you choose a membership plugin, set up levels that unlock different content, connect a payment gateway that works in India, design a simple member area and secure the site. The harder part is deciding what members get that is worth paying for every month.</p>
+<p><strong>Checklist before launch:</strong> one or two levels only; a test payment and a test cancellation completed; restricted pages checked while logged out; welcome and renewal emails sent through SMTP (<em>Settings &rarr; WP Mail SMTP</em> or your plugin&rsquo;s email settings); <em>Settings &rarr; General &rarr; Anyone can register</em> left unticked if the plugin handles signup.</p>
 
 <h2>Is a membership site right for you?</h2>
 <p>Membership sites work when members get ongoing value: new content, access to a community, regular live sessions, tools or resources they use repeatedly, or discounts that pay for themselves. Common examples in India include:</p>
@@ -55758,8 +55766,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['website-for-manufacturers', 'wordpress-seo-services'],
     body: `
-<p>Businesses looking for cold storage or warehouse space want four answers before they pick up the phone: can you hold my product at the right temperature, do you have room, how far are you from where my goods move, and will your paperwork satisfy my auditors? A storage website should answer all four with specific figures, describe any 3PL services beyond storage, list only the licences you hold and end in a space enquiry form that captures what your team needs to quote.</p>
-<p>The structure is the same as for any serious B2B supplier, which is why I build these on the pattern described under <a href="/website-for-manufacturers/">websites for manufacturers and B2B suppliers</a>: capability shown up front, a page for each offering, downloadable documents and enquiry forms that reach the right person. Storage is also searched very locally, by city, industrial area or highway, so <a href="/wordpress-seo-services/">WordPress SEO</a> matters from the first day.</p>
+<p>A cold storage or warehousing website should answer four questions with specific figures: which temperature ranges you hold, how much space is free, where you are relative to buyers' routes, and which licences and audits you can show. Add any 3PL services, list only licences you actually hold, and end every page with a space enquiry form.</p>
+<p>The structure is the same as for any serious B2B supplier, which is why Samverse builds these on the pattern described under <a href="/website-for-manufacturers/">websites for manufacturers and B2B suppliers</a>: capability shown up front, a page for each offering, downloadable documents and enquiry forms that reach the right person. Storage is also searched very locally, by city, industrial area or highway, so <a href="/wordpress-seo-services/">WordPress SEO</a> matters from the first day.</p>
 <p>This guide is for companies whose product is storage space. If trucking and freight are your core business, see <a href="/blog/website-for-logistics-transport-companies/">websites for logistics and transport companies</a>.</p>
 
 <h2>Write a facility fact sheet first</h2>
@@ -55854,7 +55862,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
   <li>Services needed beyond storage, ticked from a list</li>
   <li>Company, contact person, phone and email</li>
 </ol>
-<p>On the <a href="/work/vansh-group/">Vansh Group</a> site I built, visitors choose which service they are asking about before they write, which means each message lands pre-qualified; a storage form can do the same with facility and storage type, so each enquiry reaches the right manager. Rather than a rate card, explain what decides charges: storage per pallet, tonne or bag per month, handling fees, minimum periods and peak-season demand. <a href="/blog/rfq-forms-b2b-websites/">RFQ forms for B2B websites</a> has more on form design.</p>
+<p>On the <a href="/work/vansh-group/">Vansh Group</a> site Samverse built, visitors choose which service they are asking about before they write, which means each message lands pre-qualified; a storage form can do the same with facility and storage type, so each enquiry reaches the right manager. Rather than a rate card, explain what decides charges: storage per pallet, tonne or bag per month, handling fees, minimum periods and peak-season demand. <a href="/blog/rfq-forms-b2b-websites/">RFQ forms for B2B websites</a> has more on form design.</p>
 
 <h2>Proof that buyers believe</h2>
 <ul>
@@ -56050,8 +56058,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['website-for-manufacturers', 'wordpress-seo-services'],
     body: `
-<p>A website for a fire safety company should help three kinds of buyer quickly: someone who needs extinguishers or equipment, a facility or project manager who needs a system installed, and a building owner who needs an annual maintenance contract (AMC) or refilling. If each of them can find the right page, see the areas you serve and send a site survey or quote request in under a minute, the website is doing its job.</p>
-<p>This guide covers the pages to build, how to present products and services, what to say about compliance without overclaiming, and how to get found by businesses searching for fire safety services in their city.</p>
+<p>A fire safety company website should quickly serve three buyers: someone needing extinguishers or equipment, a manager needing a system installed, and a building owner who needs an annual maintenance contract (AMC) or refilling. Each should reach the right page, see your service areas and request a survey or quote in under a minute.</p>
+<p><strong>Launch checklist:</strong> separate pages for equipment, installation and AMC/refilling; a city list on the contact page; a survey form asking building type, floors and area; tap-to-call and WhatsApp buttons; and <a href="/website-for-manufacturers/">B2B-style product pages</a> with downloadable datasheets.</p>
 
 <h2>Who searches for fire safety companies</h2>
 <p>Fire safety buyers range from a small shop owner to a large project team. Typical visitors include:</p>
@@ -56319,8 +56327,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal'],
     body: `
-<p>The best WordPress backup plugin depends on your site. For most small business sites in India, a free plugin such as UpdraftPlus sending scheduled backups to Google Drive, Dropbox or S3, alongside your host's own backups, is enough. Busy WooCommerce stores benefit from real-time or very frequent backups from a service such as BlogVault or Jetpack VaultPress Backup, because orders arrive between daily snapshots. Whatever you choose, keep a copy off your hosting server and test a restore regularly.</p>
-<p>This comparison is written for business owners and site managers who want to understand the options without reading every plugin's marketing page. Features and plans change, so check each vendor's current details before deciding.</p>
+<p>For most small business WordPress sites, the free UpdraftPlus plugin sending scheduled backups to Google Drive, Dropbox or S3, plus your host's backups, is enough. Busy WooCommerce stores need real-time backups from a service such as BlogVault or Jetpack VaultPress Backup. Always keep a copy off the server and test restores.</p>
+<p><strong>UpdraftPlus setup:</strong> <em>Settings &rarr; UpdraftPlus Backups &rarr; Settings</em>: files weekly, database daily (retain 14), choose Google Drive as remote storage, save, then click Backup Now once. Manual fallback with WP-CLI: <code>wp db export backup-$(date +%F).sql</code>. Features and plans change, so check vendors' current details.</p>
 
 <h2>Why host backups alone are not enough</h2>
 <p>Hostinger, SiteGround, Bluehost, Cloudways and most Indian hosts include some backups. They are useful, but:</p>
@@ -56459,7 +56467,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     related: ['wordpress-website-for-doctors', 'landing-page-design'],
     body: `
 <p>A website for an ambulance service in India needs a large 24/7 tap-to-call button on every page, a clear list of the services and vehicles you actually run, the areas and hospitals you cover, and honest trust details. Everything else supports that one call.</p>
-<p>When someone searches for a private ambulance, they are usually frightened, in a hurry and on a phone. A family member has collapsed, a parent needs moving between hospitals, or a discharge has been arranged for this evening. This guide covers what to include, how to structure the pages, and how to be found on Google without overpromising.</p>
+<p>When someone searches for a private ambulance, they are usually frightened, in a hurry and on a phone. </p>
+<p><strong>Tap-to-call code:</strong> place <code>&lt;a href="tel:+91XXXXXXXXXX" class="call-btn"&gt;Call ambulance 24/7&lt;/a&gt;</code> in the header and as a sticky bar on mobile, and add <code>https://wa.me/91XXXXXXXXXX</code> as a second button for non-emergency bookings.</p>
 
 <h2>Put the call button first</h2>
 <p>On every page, the first thing a visitor sees should be your 24/7 number as a large tap-to-call button. On mobile, keep it fixed at the top or bottom of the screen so it never scrolls out of view.</p>
@@ -57201,8 +57210,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['website-for-manufacturers', 'wordpress-website-development'],
     body: `
-<p>Civil and structural engineering consultants need a website that does three jobs: show clearly which services you offer and where, prove you have done similar work through detailed project pages, and make it easy for a developer, architect, contractor or public body to request a meeting or download your company profile. Design matters less than clarity, credentials and evidence, and the same applies to any civil engineering construction website.</p>
-<p>Most consultancy sites stop at a logo, a list of services and a contact form. That leaves buyers guessing. This guide covers what to include, how to structure it and how to make it findable.</p>
+<p>Civil and structural engineering consultants need a website that does three jobs: show clearly which services you offer and where, prove you have done similar work through detailed project pages, and make it easy for a developer, architect, contractor or public body to request a meeting or download your company profile. Clarity, credentials and evidence matter more than design.</p>
+<p><strong>Project page checklist:</strong> project type and location; your scope (design, proof-check, audit, PMC); structural system and key quantities; codes used (for example IS 456, IS 1893); duration; photos or drawings you have permission to show; and a link to the matching service page.</p>
 
 <h2>Who visits a civil engineering consultant's website?</h2>
 <p>Knowing your visitors shapes every page:</p>
@@ -57480,8 +57489,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'SEO',
     related: ['wordpress-seo-services', 'landing-page-design'],
     body: `
-<p>To find content ideas in Google Search Console, open the Performance report, switch on impressions, clicks, CTR and position, and look for queries where your site already appears but gets few clicks. Those queries tell you which pages to improve, which questions to answer, and which new topics your audience is searching for. Filter by country if you sell mainly in India.</p>
-<p>This guide walks through the exact steps, the filters that matter, and how to turn the data into a simple monthly content plan for a business website.</p>
+<p>To find content ideas in Google Search Console, open the Performance report, switch on impressions, clicks, CTR and position, and look for queries where your site already appears but gets few clicks. Those queries tell you which pages to improve, which questions to answer, and which new topics your audience is searching for. </p>
+<p><strong>Settings path:</strong> <em>Search Console &rarr; Performance &rarr; Search results &rarr; + Add filter &rarr; Country: India</em>, then set Date to the last 3 months, sort by Impressions and add a Position filter greater than 8.</p>
 
 <h2>Why Search Console beats guessing</h2>
 <p>Keyword tools estimate what people might search. Search Console shows what Google actually showed your site for, how often, and at what position. For a small business site, that is the most reliable source of content ideas you have, and it is free. If you have not set it up yet, see <a href="/blog/setup-google-analytics-search-console/">setting up Analytics and Search Console</a>.</p>
@@ -57598,8 +57607,15 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-website-development'],
     body: `
-<p>If your website is not showing when you search your business name, first check that Google has indexed it: search site:yourdomain.in, open Google Search Console and look for a noindex tag or blocked robots.txt. Then make the name unmistakable: put it in the homepage title, main heading, About page and Organization structured data, keep the same name, address and phone everywhere, verify your Google Business Profile, and get genuine mentions on other sites that link to you.</p>
-<p>This matters more than it seems. People who hear about you from a friend, an ad, a hoarding or a WhatsApp forward will search your name. If they find a directory listing, a competitor or a similarly named company instead, you lose the easiest enquiry there is.</p>
+<p>If your website is not showing for your business name, first check indexing: search site:yourdomain.in and use Search Console to find a noindex tag or robots.txt block. Then put the exact name in the homepage title, main heading, About page and Organization schema, keep name, address and phone consistent, and verify your Google Business Profile.</p>
+<p><strong>Organization schema to paste in the homepage head:</strong></p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{"@context":"https://schema.org","@type":"Organization",
+ "name":"Your Business Name","url":"https://yourdomain.in/",
+ "logo":"https://yourdomain.in/logo.png",
+ "sameAs":["https://www.facebook.com/yourpage"]}
+&lt;/script&gt;</code></pre>
+<p>People who hear about you from a friend, an ad or a WhatsApp forward will search your name; if a competitor shows instead, you lose the easiest enquiry there is.</p>
 
 <h2>Why is my website not showing when I search my business name?</h2>
 <table>
@@ -57739,8 +57755,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-website-development'],
     body: `
-<p>Short answer: for most Indian small business and WooCommerce sites, Yoast SEO, Rank Math and All in One SEO (AIOSEO) will all do the job. Rank Math gives the most features in its free version, Yoast is the most familiar and conservative, and AIOSEO has a friendly setup wizard. The choice matters far less than configuring one plugin properly and never running two at once.</p>
-<p>This guide compares the three in plain terms, explains which settings actually matter, and shows how to switch from one to another without losing your titles and descriptions.</p>
+<p>For most Indian small business and WooCommerce sites, Yoast SEO, Rank Math and AIOSEO all do the job. Rank Math gives the most features in its free version, Yoast is the most familiar and conservative, and AIOSEO has a friendly setup wizard. The choice matters far less than configuring one plugin properly and never running two at once.</p>
+<p><strong>Switching without losing data:</strong> Rank Math imports from <em>Rank Math &rarr; Status &amp; Tools &rarr; Import &amp; Export &rarr; Other Plugins</em>; AIOSEO from <em>All in One SEO &rarr; Tools &rarr; Import/Export</em>. Deactivate the old plugin only after spot-checking a few titles.</p>
 
 <h2>What a WordPress SEO plugin actually does</h2>
 <p>WordPress on its own does not give you a clean way to set an SEO title and meta description for each page, generate a proper XML sitemap, or control which pages Google should index. An SEO plugin fills those gaps. The core jobs are:</p>
@@ -57802,7 +57818,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 <p>The <a href="/blog/woocommerce-seo-guide/">WooCommerce SEO guide</a> covers product pages in detail. If you are on Shopify instead, the platform handles sitemaps and canonicals itself, and the <a href="/blog/shopify-seo-checklist/">Shopify SEO checklist</a> is the better starting point.</p>
 
 <h2>Settings that matter more than the plugin choice</h2>
-<p>Most SEO plugin problems I see on Indian business sites come from setup, not from the plugin itself:</p>
+<p>Most SEO plugin problems Samverse sees on Indian business sites come from setup, not from the plugin itself:</p>
 <ol>
 <li><strong>Empty or duplicate meta titles:</strong> every important page needs a unique title with the service and city, for example a service name plus Pune or Ahmedabad.</li>
 <li><strong>Thin archive pages indexed:</strong> tag, author and date archives often add nothing and should usually be set to noindex.</li>
@@ -57983,8 +57999,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['wordpress-website-development', 'wordpress-seo-services'],
     body: `
-<p>A website for borewell drilling services in India should make three things obvious within seconds: what drilling and related services you offer, which areas you cover, and how to call or WhatsApp you. Most borewell enquiries are urgent and local, often from farmers, plot owners, builders and housing societies facing a water shortage, so a clear, fast, mobile-friendly site wins over a fancy one.</p>
-<p>This guide covers the pages, enquiry setup, trust signals and local SEO that help a borewell drilling business get more genuine enquiries.</p>
+<p>A website for borewell drilling services in India should make three things obvious within seconds: what drilling and related services you offer, which areas you cover, and how to call or WhatsApp you. Enquiries are urgent and local, so a fast, mobile-friendly site beats a fancy one.</p>
+<p><strong>Enquiry form fields that work:</strong> village or area, plot size, purpose (home, farm, society, industry), required depth if known, preferred date and phone number, with a prefilled WhatsApp link such as <code>https://wa.me/91XXXXXXXXXX?text=Borewell%20enquiry</code>.</p>
 
 <h2>Who searches for borewell drilling services</h2>
 <ul>
@@ -58938,8 +58954,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Growth',
     related: ['website-for-manufacturers', 'landing-page-design'],
     body: `
-<p>An RFQ form on a B2B website should collect enough to price the job, or at least to have a focused first call, without putting the buyer off. In practice that means product or service, quantity, specification or drawings, delivery location, timeline and contact details, with an upload for files, an instant acknowledgement and routing to the right salesperson. Everything else can wait for the conversation.</p>
-<p>For a manufacturer, distributor or engineering firm, the request-for-quote form is often the most valuable part of the website, because a buyer who fills it in usually has a real requirement. Yet many B2B sites use a generic contact form that asks too little, or a long one that drives buyers away. For the wider picture, see <a href="/blog/b2b-manufacturer-website-guide/">how manufacturers get more B2B enquiries</a>.</p>
+<p>An RFQ form on a B2B website should collect enough to price the job, or at least to have a focused first call, without putting the buyer off. In practice that means product or service, quantity, specification or drawings, delivery location, timeline and contact details, with an upload for files, an instant acknowledgement and routing to the right salesperson. </p>
+<p><strong>WordPress setup:</strong> in WPForms or Gravity Forms add a File Upload field (allow pdf, dwg, dxf, step, xlsx; max 20 MB), use conditional logic to show fields per product, and set <em>Settings &rarr; Notifications</em> to route by product to the right salesperson. A <a href="/wordpress-website-development/">custom WordPress build</a> can add CRM sync. For the wider picture, see <a href="/blog/b2b-manufacturer-website-guide/">how manufacturers get more B2B enquiries</a>.</p>
 
 <h2>An RFQ form is not a contact form</h2>
 <p>A contact form says "talk to us". An RFQ form says "price this for me". The buyer is further along and often comparing several suppliers, filling in forms on each of their websites. Every field must earn its place, and the form must feel like it belongs to a company that will respond professionally.</p>
