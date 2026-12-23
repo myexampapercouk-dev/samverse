@@ -1011,7 +1011,7 @@ module.exports = [
     "url": "https://studioagama.com/",
     "industry": "Luxury Interior Architecture",
     "seoTitle": "Luxury Interior Architecture Website on WordPress",
-    "metaDescription": "Luxury interior architecture website on WordPress and Elementor: service pages, project categories, a design concierge line and private consultation booking.",
+    "metaDescription": "Luxury interior architecture website on WordPress and Elementor: service pages, project categories, a concierge line and consultation booking.",
     "summary": "A premium website for a Hyderabad interior architecture firm that designs luxury villas, penthouses and residences, built to turn visitors into private consultations.",
     "client": "Studio Agama is a Hyderabad interior architecture and turnkey design firm working on luxury villas, duplexes, penthouses and residences in areas such as Jubilee Hills and Kokapet.",
     "goals": [

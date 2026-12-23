@@ -51,7 +51,6 @@ ${tu.need.map(n => `    <li>${esc(n)}</li>`).join('\n')}
 
     const imgs = [...new Set(html.match(/\/assets\/tutorials\/[\w-]+\.svg/g) || [])];
     const faqs = postFaqs(html);
-    const steps = toc.filter(([, t]) => /^Step \d+:/.test(t)).map(([id, t], i) => ({ '@type': 'HowToStep', position: i + 1, name: plainText(t).replace(/^Step \d+:\s*/, ''), url: `${url}#${id}` }));
     const schema = {
       '@context': 'https://schema.org',
       '@graph': [
@@ -62,7 +61,6 @@ ${tu.need.map(n => `    <li>${esc(n)}</li>`).join('\n')}
           author: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/` },
           publisher: { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: 'Samverse', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-512.png` } },
         },
-        { '@type': 'HowTo', '@id': `${url}#howto`, name: tu.title, description: tu.description, totalTime: undefined, step: steps },
         {
           '@type': 'BreadcrumbList', itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
@@ -208,6 +206,7 @@ ${JSON.stringify(schema, null, 2)}
 
     <section class="section">
       <div class="container">
+        <div class="topic-head"><h2>All ${TUTORIALS.length} tutorials</h2></div>
         <div class="post-grid">
 ${TUTORIALS.map(x => '          ' + card(x)).join('\n')}
         </div>

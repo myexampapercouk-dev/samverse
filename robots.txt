@@ -44,4 +44,25 @@ User-agent: Google-Extended
 Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://samverse.space/sitemap.xml

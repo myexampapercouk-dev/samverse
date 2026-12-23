@@ -400,6 +400,15 @@
     gsap.to('.hero-visual', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   }
 
-  function idle() { ('requestIdleCallback' in window) ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 1200); }
-  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+  // Only desktop-class devices on a fast, non-data-saver connection get the motion layer, and only after the first interaction.
+  var nc = navigator.connection || {};
+  if (nc.saveData || /^(slow-2g|2g|3g)$/.test(nc.effectiveType || '')) return;
+  if (!(window.matchMedia && matchMedia('(min-width: 1024px) and (hover: hover) and (pointer: fine)').matches)) return;
+  var started = false;
+  function go() {
+    if (started) return; started = true;
+    ['pointerdown', 'pointermove', 'keydown', 'wheel', 'touchstart', 'scroll'].forEach(function (e) { removeEventListener(e, go); });
+    ('requestIdleCallback' in window) ? requestIdleCallback(start, { timeout: 1500 }) : setTimeout(start, 200);
+  }
+  ['pointerdown', 'pointermove', 'keydown', 'wheel', 'touchstart', 'scroll'].forEach(function (e) { addEventListener(e, go, { passive: true }); });
 })();

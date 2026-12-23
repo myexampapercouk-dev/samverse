@@ -19,6 +19,10 @@ const files = [];
 // Built from reversed letters so the name itself isn't written in the source.
 const NAME = new RegExp('reemas'.split('').reverse().join(''), 'i');
 const problems = [];
+const noindexSet = new Set();
+// 301 sources from .htaccess: internal links must point at the final URL (no redirect chains)
+const redirects = new Set();
+for (const m of fs.readFileSync(path.join(ROOT, '.htaccess'), 'utf8').matchAll(/RewriteRule \^([^$]+?)\/\?\$ \S+ \[R=301/g)) redirects.add('/' + m[1]);
 const titles = {}, descs = {}, ogChecked = {};
 for (const f of files) {
   const rel = path.relative(ROOT, f);
@@ -34,7 +38,7 @@ for (const f of files) {
   }
   // The owner's personal name must never appear on the site; the brand is Samverse.
   if (NAME.test(h)) problems.push(`personal name in ${rel}`);
-  if (rel === '404.html') continue;
+  if (rel === '404.html' || /^google[0-9a-f]+\.html$/.test(rel)) continue;
   const t = (h.match(/<title>(.*?)<\/title>/) || [])[1];
   const d = (h.match(/<meta name="description" content="(.*?)"/) || [])[1];
   (titles[t] = titles[t] || []).push(rel);
@@ -56,6 +60,19 @@ for (const f of files) {
     }
     if (fs.existsSync(p) && !ogChecked[og]) problems.push(`og:image not a 1200x630 PNG ${og}: ${rel}`);
   }
+  const body = h.replace(/<pre>[\s\S]*?<\/pre>/g, '').replace(/<script[\s\S]*?<\/script>/g, '');
+  const noindex = /<meta name="robots" content="[^"]*noindex/i.test(h);
+  const canon = (h.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
+  const expect = 'https://samverse.space/' + rel.replace(/\\/g, '/').replace(/index\.html$/, '');
+  if (!canon) problems.push(`missing canonical: ${rel}`);
+  else if (canon !== expect) problems.push(`canonical ${canon} != ${expect}: ${rel}`);
+  if (noindex) noindexSet.add(expect);
+  if (!/<html[^>]*\slang=/.test(h)) problems.push(`missing html lang: ${rel}`);
+  if (!/<meta name="viewport"/.test(h)) problems.push(`missing viewport: ${rel}`);
+  if (/(?:src|href|action)="http:\/\/(?!www\.w3\.org)/.test(body)) problems.push(`mixed content / http link: ${rel}`);
+  for (const m of body.matchAll(/href="(\/[^"#?]*[^\/"#?])"/g)) if (!/\.[a-z0-9]+$/i.test(m[1])) problems.push(`internal link missing trailing slash ${m[1]}: ${rel}`);
+  for (const m of body.matchAll(/href="(\/[^"#?]*)/g)) if (redirects.has(m[1].replace(/\/$/, ''))) problems.push(`link to redirected URL ${m[1]}: ${rel}`);
+  if (/<link[^>]*hreflang=/.test(h) && !/<link[^>]*hreflang="x-default"/.test(h)) problems.push(`hreflang without x-default: ${rel}`);
   const h1 = (h.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) problems.push(`${h1} h1 tags: ${rel}`);
 }
@@ -66,6 +83,17 @@ for (const f of ['llms.txt', 'blog/feed.xml', 'sitemap.xml', 'site.webmanifest',
 for (const [t, list] of Object.entries(titles)) if (list.length > 1) problems.push(`duplicate title "${t}": ${list.join(', ')}`);
 for (const [d, list] of Object.entries(descs)) if (list.length > 1) problems.push(`duplicate description: ${list.join(', ')}`);
 
+// sitemap.xml: every URL must exist, be indexable, unique and not redirected; robots.txt must reference it
+const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+const locs = [...sm.matchAll(/<loc>(https:\/\/samverse\.space\/[^<]*)<\/loc>/g)].map(m => m[1]);
+if (new Set(locs).size !== locs.length) problems.push('sitemap has duplicate URLs');
+for (const u of locs) {
+  const p = u.replace('https://samverse.space', '');
+  if (noindexSet.has(u)) problems.push(`sitemap lists noindex page ${u}`);
+  if (redirects.has(p.replace(/\/$/, ''))) problems.push(`sitemap lists redirected URL ${u}`);
+  if (!fs.existsSync(path.join(ROOT, p, p.endsWith('/') ? 'index.html' : ''))) problems.push(`sitemap URL has no file ${u}`);
+}
+if (!/Sitemap: https:\/\/samverse\.space\/sitemap\.xml/.test(fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8'))) problems.push('robots.txt missing Sitemap line');
 console.log(`${files.length} pages checked, ${problems.length} problems`);
 problems.slice(0, 200).forEach(p => console.log(' - ' + p));
 process.exit(problems.length ? 1 : 0);

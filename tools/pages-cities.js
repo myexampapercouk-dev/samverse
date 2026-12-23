@@ -20,6 +20,12 @@ const startSteps = city => [
   ['Launch and handover', 'After your approval it goes live, and the logins, domain, hosting and store stay in your business name, with a short walkthrough for your team.'],
 ];
 
+// Clarifies there is no local office and links to the Pune page (skipped when the page already answers it)
+const locationFaq = c => {
+  const answered = (c.faqs || []).some(f => /based in|based\b|office|located/i.test(f[0]));
+  return answered ? [] : [[`Does Samverse have an office in ${c.city}?`, `No. Samverse is a freelance studio based in Pune, Maharashtra, and ${c.city} projects run remotely over WhatsApp, calls and video. The business is listed on Google as a Pune service-area business; see the <a href="/wordpress-developer-pune/">website developer in Pune</a> page for the home base.`]];
+};
+
 const cityPage = c => ({
   type: 'location',
   slug: c.slug,
@@ -39,7 +45,7 @@ const cityPage = c => ({
   readingFrom: c.readingFrom || 'hire-wordpress-developer',
   stepsTitle: `How to start your ${c.city} website`,
   steps: c.steps || startSteps(c.city),
-  faqs: c.skipCommon ? c.faqs : c.faqs.concat(commonFaqs(c.city)),
+  faqs: (c.skipCommon ? c.faqs : c.faqs.concat(commonFaqs(c.city))).concat(locationFaq(c)),
   call: c.call,
   extra: c.extra,
 });

@@ -326,7 +326,7 @@ function page(p) {
   const fq = [hf, bf].map(f => 'family=' + f.replace(/ /g, '+') + ':wght@400;500;600;700').join('&amp;');
   const svcCards = t.services.map(([h, d], i) => `<article class="svc rv"><div class="svc-img"><img src="${US(s.svc[i % s.svc.length])}" alt="${esc(h)}" loading="lazy" width="800" height="533"><span class="svc-ico">${ico(SVC_ICONS[i % 6])}</span></div><div class="svc-b"><h3>${esc(h)}</h3><p>${esc(d)}</p></div></article>`).join('');
   const why = t.why.map(([h, d], i) => `<li><span class="wi">${ico(WHY_ICONS[i % 4], 20)}</span><div><h3>${esc(h)}</h3><p>${esc(d)}</p></div></li>`).join('');
-  const gallery = s.gallery ? `<section id="gallery" class="sec"><div class="wrap"><p class="eyebrow">Gallery</p><h2>${isFood ? 'A taste of what we serve' : 'Our work &amp; collection'}</h2><p class="note">Sample photos &mdash; to be replaced with your own.</p><div class="gal">${s.gal.map((g, i) => `<figure class="rv${i === 0 ? ' big' : ''}"><img src="${US(g)}" alt="Gallery photo ${i + 1}" loading="lazy"></figure>`).join('')}</div></div></section>` : '';
+  const gallery = s.gallery ? `<section id="gallery" class="sec"><div class="wrap"><p class="eyebrow">Gallery</p><h2>${isFood ? 'A taste of what we serve' : 'Our work &amp; collection'}</h2><p class="note">Sample photos &mdash; to be replaced with your own.</p><div class="gal">${s.gal.map((g, i) => `<figure class="rv${i === 0 ? ' big' : ''}"><img src="${US(g)}" alt="${n} ${isFood ? 'food and dining' : 'work'} photo ${i + 1}" loading="lazy" width="800" height="600"></figure>`).join('')}</div></div></section>` : '';
   const stats = rated ? `<div class="stats"><div class="wrap sg"><div class="st"><b>${r}<span>&#9733;</span></b><small>Google rating</small></div><div class="st"><b>${rv}</b><small>Google reviews</small></div><div class="st"><b>${city}</b><small>Our city</small></div></div></div>` : '';
   const review = rated ? `<section class="sec"><div class="wrap"><div class="revbox rv"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rbig">${r} out of 5</p><p>Rated by <strong>${rv}</strong> customers on Google</p><a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent(p.name + ' ' + p.city + ' reviews')}" rel="nofollow noopener" target="_blank">Read reviews on Google</a></div></div></section>` : '';
   const faq = faqs(p, t, isFood).map(([q, a]) => `<details><summary>${esc(q)}<span class="pl">+</span></summary><p>${esc(a)}</p></details>`).join('');
@@ -433,7 +433,7 @@ ${stats}
 <div class="svcs">${svcCards}</div>
 </div></section>
 <section id="about" class="sec alt"><div class="wrap about">
-<div class="aimg rv"><img src="${US(s.about)}" alt="Inside ${n}" loading="lazy">${rated ? `<div class="abadge"><b>${r}&#9733;</b>${rv} Google reviews</div>` : ''}</div>
+<div class="aimg rv"><img src="${US(s.about)}" alt="Inside ${n}" loading="lazy" width="800" height="600">${rated ? `<div class="abadge"><b>${r}&#9733;</b>${rv} Google reviews</div>` : ''}</div>
 <div class="rv"><p class="eyebrow">About us</p><h2>Why people in ${city} choose ${n}</h2>
 <p class="intro" style="margin-bottom:0">${esc(t.tagline)}</p>
 <ul class="why">${why}</ul>

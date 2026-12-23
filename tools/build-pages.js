@@ -6,6 +6,14 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://samverse.space';
+// Answer-first summaries (40-60 words) shown under the lead on core service pages, for answer engines and skimmers
+const ANSWER_FIRST = {
+  'hire-wordpress-developer': 'Samverse is a freelance WordPress developer based in Pune, India, working remotely with businesses and agencies in India and abroad since 2020. You work directly with the developer, get a written scope and fixed quote after a free review, and own your domain, hosting and admin login.',
+  'wordpress-developer-pune': 'Samverse is a freelance WordPress developer in Pune, India, building business websites, WooCommerce stores and redesigns since 2020. You deal directly with the developer, get a free sample homepage or site review first, then a fixed quote. Work is done remotely, and you own the finished site.',
+  'shopify-developer': 'Samverse is a freelance Shopify developer based in Pune, India, building and customising Shopify stores for brands in India and abroad. Work covers store setup, theme customisation, apps, payments and migrations. You get a free review and a fixed quote first, and the store stays in your account.',
+  'wordpress-outsourcing-services': 'Samverse offers white-label WordPress outsourcing for agencies and businesses, delivered remotely from Pune, India. You send the brief, and one developer builds, fixes or maintains the sites under your brand. Work starts with a written scope and fixed quote, with direct WhatsApp or email communication.',
+  'woocommerce-developer': 'Samverse is a freelance WooCommerce developer in Pune, India, building online stores with Indian payment gateways like Razorpay, GST invoices, COD and shipping rules. One developer plans, builds and supports your store. You get a free review and a fixed quote, and you own the store.'
+};
 // On-page cover images (WebP from tools/og-images.js); empty string if not generated yet
 const coverImg = key => fs.existsSync(path.join(__dirname, '..', 'assets', 'og', key + '.webp')) ? `/assets/og/${key}.webp` : '';
 // Card thumbnail: decorative (alt=""), since the card repeats the title as text
@@ -280,7 +288,7 @@ ${JSON.stringify(schema, null, 2)}
           <span class="pill"><span class="dot"></span> ${esc(p.eyebrow)}</span>
           <h1>${p.h1}</h1>
           <p class="lead">${esc(p.lead)}</p>
-${p.glance ? `          <ul class="lp-glance">
+${ANSWER_FIRST[p.slug] ? `          <p class="answer-first" data-answer-first><strong>Short answer:</strong> ${esc(ANSWER_FIRST[p.slug])}</p>\n` : ''}${p.glance ? `          <ul class="lp-glance">
             <li><strong>What you get:</strong> ${esc(p.glance.get)}</li>
             <li><strong>Best for:</strong> ${esc(p.glance.who)}</li>
             <li><strong>How to start:</strong> send the short quote form or a WhatsApp message with your website address. You get a reply with a plan and a fixed quote, usually within 24 hours.</li>
@@ -589,6 +597,25 @@ const postFaqs = body => {
     return [plainText(q), plainText(rest)];
   }).filter(([q, a]) => q && a);
 };
+// One relevant case study per post, matched on slug/title keywords (none when nothing fits)
+const CASE_STUDIES = [
+  [/dentist|dental/, 'dr-sunaina-dental-care', 'Dr. Sunaina Dental Care, a dental clinic website'],
+  [/doctor|clinic|medical|hospital|physician|pulmon/, 'dr-nitish-gupta-pulmonologist', 'a pulmonologist clinic website in Agra'],
+  [/counsel|psycholog|therap|wellness|nutrition|dietitian/, 'dr-sudhir-arora', 'a counselling and wellness website'],
+  [/restaurant|cafe|food|menu/, 'southern-flavours', 'Southern Flavours, a restaurant website'],
+  [/interior|architect/, 'studio-agama', 'Studio Agama, an interior architecture website'],
+  [/temple|ngo|trust|charit/, 'our-temples', 'Our Temples, a temple directory website'],
+  [/generator|rental|rent-|equipment/, 'sahni-power-solutions', 'Sahni Power Solutions, a generator rental website'],
+  [/electronic|manufactur|b2b|export|industrial/, 'vansh-group', 'Vansh Group, an electronics manufacturer website'],
+  [/aircraft|aviation|parts-supplier|spare/, 'glintaero', 'GlintAero, an aircraft parts supplier website'],
+  [/agency|agencies|white-label|freelancer-vs/, 'streak-creative', 'Streak Creative, a marketing agency website'],
+  [/\bai\b|ai-/, 'third-eye-social', 'Third Eye Social, an AI agency website'],
+];
+const caseStudyFor = post => {
+  const hay = (post.slug + ' ' + post.title).toLowerCase();
+  const hit = CASE_STUDIES.find(([re]) => re.test(hay));
+  return hit && !post.body.includes(`/work/${hit[1]}/`) ? hit : null;
+};
 const renderPost = (post, i) => {
   const url = `${SITE}/blog/${post.slug}/`;
   // Table of contents from the article's h2 headings (with anchors added)
@@ -694,8 +721,8 @@ ${JSON.stringify(schema, null, 2)}
           <div class="post-byline">
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
-              <a href="/about/">Samverse</a>
-              <span><time datetime="${post.date}">${fmtDate(post.date)}</time>${post.updated ? ` · Updated <time datetime="${post.updated}">${fmtDate(post.updated)}</time>` : ''} · ${readMins(post.body)} min read</span>
+              <span>By <a href="/about/">Samverse</a> · Updated <time datetime="${post.updated || post.date}">${fmtDate(post.updated || post.date)}</time></span>
+              <span>${post.updated && post.updated !== post.date ? `Published <time datetime="${post.date}">${fmtDate(post.date)}</time> · ` : ''}${readMins(post.body)} min read</span>
             </div>
             ${shareLinks('share-top')}
           </div>
@@ -718,15 +745,9 @@ ${SUMMARIES[post.slug].map(t => `              <li>${esc(t)}</li>`).join('\n')}
           </div>
 ` : ''}${withInlineCta(body.trim())}
 
-          <aside class="inline-cta">
-            <strong>Free website review</strong>
-            <p>Send your website address and get a short, honest review of speed, SEO and enquiry flow, free and with no obligation.</p>
-            <div><a href="/contact/?topic=${encodeURIComponent('Free website review: ' + post.title)}" class="link-inline">Request a free review →</a><a href="${waLink}" class="inline-cta-wa" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-          </aside>
-
-          <div class="post-cta">
+${caseStudyFor(post) ? `          <aside class="inline-cta"><strong>See it in practice</strong><p>A real project on this theme: <a href="/work/${caseStudyFor(post)[1]}/" class="link-inline">${esc(caseStudyFor(post)[2])}</a>. More in the <a href="/work/" class="link-inline">full portfolio</a>.</p></aside>\n\n` : ''}          <div class="post-cta">
             <h2>Need help with your website?</h2>
-            <p>I'm a freelance WordPress developer building fast, SEO-friendly websites since 2020. Tell me what you need and I'll reply with a plan and a fixed quote, usually within 24 hours.</p>
+            <p>${post.category === 'Security' ? 'If your site is hacked or you are unsure it is safe, send the address and I will check it and tell you what needs fixing.' : post.category === 'Speed' ? 'Send your website address and I will run a speed check and tell you what is slowing it down.' : post.category === 'Pricing' ? 'Tell me what you need and I will explain what affects the cost, then give a fixed quote after a free review.' : 'Send your website address or a short brief and I will reply with a free review and a plan.'}</p>
             <div class="hero-cta">
               <a href="#contact" class="btn">Get a Free Quote</a>
               <a href="${waLink}" class="btn btn-ghost" target="_blank" rel="noopener">WhatsApp Me</a>
@@ -740,7 +761,7 @@ ${SUMMARIES[post.slug].map(t => `              <li>${esc(t)}</li>`).join('\n')}
 
           <div class="post-author">
             <img src="/assets/logo-mark.svg" alt="" width="56" height="56">
-            <div><strong><a href="/about/">Samverse</a></strong><p>Freelance WordPress development, building websites for clinics, manufacturers, agencies and online stores since 2020.</p><a href="/about/" class="link-inline">More about me</a></div>
+            <div><strong><a href="/about/">Samverse</a></strong><p>Freelance WordPress and Shopify development from Pune, building websites for clinics, manufacturers, agencies and online stores since 2020. Articles are written from hands-on project work.</p><p><a href="/about/" class="link-inline">About Samverse</a> · <a href="/work/" class="link-inline">Case studies</a> · <a href="https://share.google/S4YlbiX330ACamoyu" class="link-inline" target="_blank" rel="noopener">Google reviews</a></p></div>
           </div>
 ${prev && next ? `
           <nav class="post-nav" aria-label="More in ${esc(topic.name)}">
@@ -966,7 +987,8 @@ ${sectors.map(g => `          <a href="#${g.id}">${esc(g.name)} <span>${g.items.
 ${sectors.map(g => `        <section class="topic-group" id="${g.id}">
           <div class="topic-head"><h2>${esc(g.name)}</h2></div>
 ${grid(g.items)}
-        </section>`).join('\n')}` : grid(list)}
+        </section>`).join('\n')}` : `        <div class="topic-head"><h2>All ${list.length} ${esc(t.name)} articles</h2></div>
+` + grid(list)}
       </div>
     </section>
 
@@ -1159,6 +1181,7 @@ ${JSON.stringify(schema, null, 2)}
     </section>
     <section class="section" style="padding-top:20px">
       <div class="container">
+        <div class="topic-head"><h2>Recent websites and case studies</h2></div>
         <div class="work-grid" id="workGrid">
 ${projectCards()}
         </div>
