@@ -174,7 +174,7 @@ module.exports = [
 <h2>When to get help</h2>
 <p>Get help when the site has to bring in enquiries or sales, when you need payments, bookings or a store, or when you want a fixed price instead of an open-ended hourly bill. Through <a href="/wordpress-website-development/">WordPress website development</a> you send your page list, a few sites you like and the features you need, and get a written scope and a fixed quote with the domain, hosting and licences in your own name. For a store, see <a href="/woocommerce-developer/">WooCommerce development</a>.</p>
 
-<p>I work with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
+<p>Samverse works with businesses across India and abroad, remotely from Pune, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
 
 <h2>FAQs</h2>
 <h3>What is the WordPress website development cost in India?</h3>
@@ -210,7 +210,7 @@ module.exports = [
     related: ['website-redesign', 'woocommerce-developer', 'wordpress-migration'],
     body: `
 <p>WordPress vs Wix vs Shopify, in short: choose WordPress for a service business, clinic, manufacturer or any site with lots of content, and for online stores that want low running costs and Indian gateways such as Razorpay through WooCommerce. Choose Shopify if you sell products and want a hosted store where hosting and security are handled, and you accept a monthly plan plus app costs. Choose Wix only for a small, simple site you want to build yourself and don't expect to grow much.</p>
-<p>I build on WordPress, so read this with that in mind, but Shopify in particular is a good platform and the right choice for some Indian brands. Here's how the three compare on the things that matter to a business in India: cost, UPI payments, GST, SEO, ownership and help. If WordPress fits, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
+<p>Samverse builds on WordPress, so read this with that in mind, but Shopify in particular is a good platform and the right choice for some Indian brands. Here's how the three compare on the things that matter to a business in India: cost, UPI payments, GST, SEO, ownership and help. If WordPress fits, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 <p>This is the three-way overview. For a deeper look at stores only, see <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify for Indian stores</a>, and if you're also considering other builders, <a href="/blog/wordpress-vs-squarespace/">WordPress vs Squarespace</a> and <a href="/blog/wordpress-vs-webflow/">WordPress vs Webflow</a>.</p>
 
 <p>Want to see what similar businesses chose? You can <a href="/blog/check-if-website-is-shopify-or-wordpress/">check if a website is Shopify or WordPress</a> in under a minute.</p>
@@ -704,9 +704,9 @@ module.exports = [
     category: 'Industries',
     related: ['wordpress-website-for-doctors', 'wordpress-seo-services', 'website-redesign'],
     body: `
-<p>Samverse builds clinic websites for doctors around five essentials: verifiable doctor credentials, a page per treatment, accurate timings with a map, easy calling or booking, and fast loading on phones.</p>
+<p>Samverse builds clinic websites for doctors around five essentials: verifiable doctor credentials, a page per treatment, accurate timings with a map, easy calling or booking, and fast loading on phones. Add Physician or MedicalClinic schema, a Google Business Profile link and a clear privacy note on forms, and patients can check, trust and contact the clinic in under a minute.</p>
 <p>A private clinic website needs five things above all: a doctor profile with credentials patients can verify, a clear page for each treatment or condition, accurate timings with an address and map, an easy way to book from a phone (tap-to-call, WhatsApp and a short form), and a fast, secure site set up for local search. Everything else builds on those.</p>
-<p>Use the 20-point checklist below to audit your current site or brief a new one. It's the same list I work through when I build <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a>.</p>
+<p>Use the 20-point checklist below to audit your current site or brief a new one. It's the same list Samverse works through when building <a href="/wordpress-website-for-doctors/">websites for doctors and clinics</a>.</p>
 
 <h2>The checklist at a glance</h2>
 <table>
@@ -804,7 +804,7 @@ module.exports = [
 
 <p>Related guides: websites for <a href="/blog/website-for-nutritionists-dietitians/">nutritionists and dietitians</a> and <a href="/blog/website-for-psychologists-counsellors/">psychologists and counsellors</a>.</p>
 
-<p>See clinic websites I have built in <a href="/wordpress-shopify-developer-agra/">Agra</a>, and notes for practices in <a href="/wordpress-shopify-developer-delhi/">Delhi NCR</a> and <a href="/wordpress-shopify-developer-nagpur/">Nagpur</a>.</p>
+<p>See clinic websites Samverse has built in <a href="/wordpress-shopify-developer-agra/">Agra</a>, and notes for practices in <a href="/wordpress-shopify-developer-delhi/">Delhi NCR</a> and <a href="/wordpress-shopify-developer-nagpur/">Nagpur</a>.</p>
 
 <h2>Quick check: what patients see when they search for you</h2>
 <ol>
@@ -826,7 +826,7 @@ module.exports = [
 <h3>How many pages does a clinic website need?</h3>
 <p>A small clinic typically needs a home page, doctor profile, a page for each main treatment or condition, a contact and booking page, and a privacy policy. The treatment pages do most of the work in search, so a clinic offering eight distinct treatments benefits from eight focused pages rather than one long list.</p>
 <h3>Should I put my registration number on my clinic website?</h3>
-<p>Yes, I recommend it. Your registration number with your degrees, universities and years lets patients check who they're booking with, and it builds trust. Check the current NMC guidance for anything else your profile should state.</p>
+<p>Yes, Samverse recommends it. Your registration number with your degrees, universities and years lets patients check who they're booking with, and it builds trust. Check the current NMC guidance for anything else your profile should state.</p>
 <h3>Can patients book appointments through the website?</h3>
 <p>Yes. The simplest options are a short form that emails the clinic, a WhatsApp button with a pre-filled message, and tap-to-call. If you already use an appointment system, it can usually be linked or embedded so bookings land in the same place.</p>
 <h3>Is a Practo or directory profile enough, or do I need a website?</h3>
@@ -846,7 +846,7 @@ module.exports = [
     related: ['hire-wordpress-developer', 'wordpress-developer-for-agencies', 'wordpress-website-development'],
     body: `
 <p>For most small and medium business websites, such as a 5 to 30 page business site, a WooCommerce store or a redesign, an experienced freelance web developer is usually the better choice: you talk directly to the person doing the work and you don't pay for agency overheads. An agency is the better choice when you need branding, copywriting, ads and development managed together, a large team working in parallel, or a formal process with several people covering your account. Whichever you choose, live work, a written scope and clear terms for after launch matter more than the label.</p>
-<p>I'm a freelance WordPress developer, so I have an obvious bias. I work on my own, which means the person who replies to your messages is the person building your site; if a project needs a large team working in parallel, I'll say an agency is the better fit. See <a href="/hire-wordpress-developer/">hire a WordPress developer</a> for how I work.</p>
+<p>Samverse is an independent WordPress developer, so this comparison has an obvious bias. Samverse is a small independent studio, which means the person who replies to your messages is the person building your site; if a project needs a large team working in parallel, Samverse will say an agency is the better fit. See <a href="/hire-wordpress-developer/">hire a WordPress developer</a> for how Samverse works.</p>
 <p>Here's an honest comparison, how to hire a freelance WordPress developer in India, the questions to ask either type, and the red flags to walk away from.</p>
 
 <h2>Freelancer vs agency at a glance</h2>
@@ -889,7 +889,7 @@ module.exports = [
 </ul>
 
 <h3>The middle ground</h3>
-<p>The line is blurrier than it looks. Small studios of two or three people sit between the two. Many freelancers work with a trusted designer or copywriter when a project needs one. And it's common for agencies to outsource development to freelancers, often white-label, which I do for agencies myself; see <a href="/blog/white-label-wordpress-development-agencies/">how white-label WordPress development works</a>. Hiring the freelancer directly can get you the same developer with fewer layers in between, but you take on the project management yourself.</p>
+<p>The line is blurrier than it looks. Small studios of two or three people sit between the two. Many freelancers work with a trusted designer or copywriter when a project needs one. And it's common for agencies to outsource development to freelancers, often white-label, which Samverse does for agencies; see <a href="/blog/white-label-wordpress-development-agencies/">how white-label WordPress development works</a>. Hiring the freelancer directly can get you the same developer with fewer layers in between, but you take on the project management yourself.</p>
 
 <h2>The real risks, and how to protect yourself</h2>
 <p>Most website projects that go wrong don't fail because the client chose a freelancer or an agency. They fail on basics you can control either way.</p>
@@ -942,7 +942,7 @@ module.exports = [
 
 <p>Already stuck with a developer who won't hand over access? See <a href="/blog/regain-website-access-old-developer/">how to regain control of your website</a>.</p>
 
-<p>If you decide on a freelancer, see how I work with businesses across the country on the <a href="/wordpress-shopify-developer-india/">freelance WordPress &amp; Shopify developer in India</a> page.</p>
+<p>If you decide on a freelancer, see how Samverse works with businesses across the country on the <a href="/wordpress-shopify-developer-india/">freelance WordPress &amp; Shopify developer in India</a> page.</p>
 
 <h2>Quick check: vet a developer before you pay</h2>
 <ol>
@@ -982,7 +982,7 @@ module.exports = [
     related: ['woocommerce-developer', 'shopify-developer', 'wordpress-speed-optimization'],
     body: `
 <p>WooCommerce vs Shopify, in short: for most small and growing Indian online stores, WooCommerce is the better fit: there is no platform fee, you pay only your payment gateway's charges, cash on delivery, GST and shipping rules can be set exactly how you work, and the store, data and content are fully yours. Shopify is the better fit if you want a hosted store where hosting, security and updates are handled for you, and you accept a monthly plan, monthly app costs and any Shopify transaction fee that applies to third-party gateways.</p>
-<p>I build WooCommerce stores, so read this with that in mind; if Shopify genuinely suits a store better, I say so. If you want a <a href="/woocommerce-developer/">WooCommerce developer in India</a> to set up payments, COD, GST and shipping properly, that page explains how I work. This comparison is store-specific; for business websites in general, including Wix, see <a href="/blog/wordpress-vs-wix-vs-shopify/">WordPress vs Wix vs Shopify</a>.</p>
+<p>Samverse builds WooCommerce stores, so read this with that in mind; if Shopify genuinely suits a store better, Samverse says so. If you want a <a href="/woocommerce-developer/">WooCommerce developer in India</a> to set up payments, COD, GST and shipping properly, that page explains how Samverse works. This comparison is store-specific; for business websites in general, including Wix, see <a href="/blog/wordpress-vs-wix-vs-shopify/">WordPress vs Wix vs Shopify</a>.</p>
 
 <h2>Verdict by store type</h2>
 <table>
@@ -1069,7 +1069,7 @@ module.exports = [
 <p>Shopify apps run on the app maker's side and are usually billed monthly. WooCommerce plugins run on your own hosting and are often free or billed yearly, but every plugin adds code to maintain, so a store with forty plugins becomes slow and fragile. Choose a few well-maintained ones.</p>
 
 <h2>Design, checkout and customisation</h2>
-<p>Shopify themes look good out of the box, and its checkout is fast and familiar, but deeper checkout changes are limited to its higher plans. WooCommerce lets a developer change almost anything: checkout fields, product configurators, B2B pricing, booking-style products or a shop that sits alongside other features. For <a href="/work/southern-flavours/">Southern Flavours</a>, a restaurant in the UK, I built a WooCommerce shop with more than 100 dishes in 13 categories alongside a table reservation form, all on one WordPress site.</p>
+<p>Shopify themes look good out of the box, and its checkout is fast and familiar, but deeper checkout changes are limited to its higher plans. WooCommerce lets a developer change almost anything: checkout fields, product configurators, B2B pricing, booking-style products or a shop that sits alongside other features. For <a href="/work/southern-flavours/">Southern Flavours</a>, a restaurant in the UK, Samverse built a WooCommerce shop with more than 100 dishes in 13 categories alongside a table reservation form, all on one WordPress site.</p>
 
 <p>If you choose Shopify and want more than the theme settings offer, see how <a href="/blog/shopify-theme-customisation/">Shopify theme customisation</a> works, from sections and metafields to safe code changes on a duplicate theme.</p>
 
@@ -1097,7 +1097,7 @@ module.exports = [
 
 <p>Platform fees are only one part of the budget. For build costs by type of store, see <a href="/blog/ecommerce-website-cost-india/">how much an e-commerce website costs in India</a>.</p>
 
-<p>I build on both platforms for businesses across India, for example in <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-jaipur/">Jaipur</a> and <a href="/wordpress-shopify-developer-mumbai/">Mumbai</a>.</p>
+<p>Samverse builds on both platforms for businesses across India, for example in <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-jaipur/">Jaipur</a> and <a href="/wordpress-shopify-developer-mumbai/">Mumbai</a>.</p>
 
 <h2>Quick check: estimate your real running costs</h2>
 <ol>
@@ -1138,7 +1138,7 @@ module.exports = [
     related: ['wordpress-maintenance', 'wordpress-malware-removal', 'wordpress-speed-optimization'],
     body: `
 <p>A practical WordPress maintenance schedule looks like this: every week, take a backup, apply updates and test your contact form; every month, run a security scan, review admin users, check Site Health, Search Console and page speed, and tidy the database; every quarter, test a backup restore and audit your plugins and PHP version; and every year, renew your domain, hosting and licences and review the site as a whole. The table below puts every task on one page.</p>
-<p>This post is the hands-on task list. If you'd rather know what a paid plan should cover, see <a href="/blog/monthly-website-maintenance-plan/">what a monthly maintenance plan includes</a>, and if you'd rather not do any of this yourself, it's what I do every month on my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>.</p>
+<p>This post is the hands-on task list. If you'd rather know what a paid plan should cover, see <a href="/blog/monthly-website-maintenance-plan/">what a monthly maintenance plan includes</a>, and if you'd rather not do any of this yourself, it's what Samverse does every month on its <a href="/wordpress-maintenance/">WordPress maintenance plans</a>.</p>
 
 <h2>The WordPress maintenance schedule at a glance</h2>
 <table>
@@ -1182,7 +1182,7 @@ module.exports = [
 <p>Some updates can safely run on their own; <a href="/blog/wordpress-auto-updates/">WordPress auto-updates</a> explains which. Even then, someone should check the site afterwards.</p>
 
 <h2>Monthly WordPress maintenance checklist</h2>
-<p>This is the heart of maintenance, and the list I'd hand to anyone looking after a business site once a month:</p>
+<p>This is the heart of maintenance, and the list Samverse would hand to anyone looking after a business site once a month:</p>
 <ol>
   <li><strong>Take a full backup</strong> before you change anything.</li>
   <li><strong>Run a security scan</strong> with your security plugin, such as Wordfence or Solid Security, or your host's scanner, and act on anything it flags.</li>
@@ -1289,7 +1289,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
     related: ['website-redesign', 'landing-page-design', 'wordpress-speed-optimization'],
     body: `
 <p>If your website gets visitors but few enquiries, the problem is rarely the amount of traffic alone. Usually the site doesn't make it instantly clear what you offer, doesn't give visitors an easy way to get in touch, or doesn't give them enough reason to trust you. Fix those three first: a clear headline, an obvious call to action with WhatsApp and phone beside the form, and real proof of your work.</p>
-<p>Below is how to work out why your website isn't getting enquiries, then twelve practical fixes, most of which you can make in a day, with examples from sites I've built. If you're running ads to a page that isn't converting, landing page design covers pages built around one offer; if the whole site needs rebuilding around enquiries, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
+<p>Below is how to work out why your website isn't getting enquiries, then twelve practical fixes, most of which you can make in a day, with examples from sites Samverse has built. If you're running ads to a page that isn't converting, landing page design covers pages built around one offer; if the whole site needs rebuilding around enquiries, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 
 <h2>Why is my website not getting enquiries?</h2>
 <p>Start by working out which of four problems you have, because the fixes are different:</p>
@@ -1332,9 +1332,9 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 <h3>3. Add WhatsApp with a pre-filled message</h3>
 <p>Many people in India would rather send a WhatsApp message than fill in a form or call. A button that opens a chat with a message such as "Hi, I'd like a quote for..." already typed makes the first step almost effortless, and can tell your team which page the enquiry came from. See <a href="/blog/whatsapp-on-business-website/">WhatsApp on your business website</a>.</p>
 <h3>4. Make calling easy</h3>
-<p>Phone numbers should be tappable on mobile. For buyers who want to talk at a time that suits them, a call-back request works well: <a href="/work/sahni-power-solutions/">Sahni Power Solutions</a>, a generator rental site I built, keeps "Request a Call Back" in the header and an "Enquire Now" button at the end of each section.</p>
+<p>Phone numbers should be tappable on mobile. For buyers who want to talk at a time that suits them, a call-back request works well: <a href="/work/sahni-power-solutions/">Sahni Power Solutions</a>, a generator rental site Samverse built, keeps "Request a Call Back" in the header and an "Enquire Now" button at the end of each section.</p>
 <h3>5. Shorten your forms</h3>
-<p>Every extra field is another reason to give up. Ask only what you need to reply, usually a name, phone number and a short message, and use a dropdown for the service instead of making people type it. On the Vansh Group site I built, a service-type dropdown means enquiries arrive already sorted by service.</p>
+<p>Every extra field is another reason to give up. Ask only what you need to reply, usually a name, phone number and a short message, and use a dropdown for the service instead of making people type it. On the Vansh Group site Samverse built, a service-type dropdown means enquiries arrive already sorted by service.</p>
 <h3>6. Speed up the site on mobile</h3>
 <p>Slow pages lose visitors before they see your offer, and many of your visitors will be on phones, often on patchy mobile data. Compress images, use caching and decent hosting, and test your key pages in PageSpeed Insights on mobile.</p>
 
@@ -1350,14 +1350,14 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 <h3>10. Give each service its own page</h3>
 <p>One "Services" page with a list of bullet points can't speak to everyone. A dedicated page for each service lets you describe that customer's problem, show relevant proof and rank for that specific search. See <a href="/blog/write-service-pages-that-convert/">how to write service pages that rank and convert</a>.</p>
 <h3>11. Repeat your call to action</h3>
-<p>Visitors decide at different points, so add a call to action after each main section and at the end of every page and article, not just in the header. The Studio Agama Interiors site I built repeats its "Get A Free Quote" button all the way down the homepage.</p>
+<p>Visitors decide at different points, so add a call to action after each main section and at the end of every page and article, not just in the header. The Studio Agama Interiors site Samverse built repeats its "Get A Free Quote" button all the way down the homepage.</p>
 <h3>12. Track enquiries, and reply fast</h3>
 <p>Set up Google Analytics to count form submissions, WhatsApp clicks and phone taps as key events, so you know which pages and campaigns bring enquiries. A "How did you hear about us?" question on the form backs up the numbers. Then reply quickly, because the first business to respond often wins the job; see how to respond to website enquiries fast.</p>
 
 <h2>Other ways in for visitors who aren't ready</h2>
 <p>Not everyone is ready to enquire today. Something useful in return can start the conversation:</p>
 <ul>
-  <li><strong>A self-assessment,</strong> like the free anxiety self-assessment on the Dr. Sudhir Arora site I built, which leads naturally to a consultation.</li>
+  <li><strong>A self-assessment,</strong> like the free anxiety self-assessment on the Dr. Sudhir Arora site Samverse built, which leads naturally to a consultation.</li>
   <li><strong>A calculator or estimator.</strong> The website cost calculator on this site sends the visitor's selections to WhatsApp, so the conversation starts with a brief.</li>
   <li><strong>A brochure or company profile</strong> for B2B buyers who need something to share internally, as on the Vansh Group site.</li>
 </ul>
@@ -1806,7 +1806,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 
 <h2>When to get help</h2>
 <p>Get help when you're moving an existing site from one editor to the other, because pages don't convert automatically and each one is rebuilt; when an Elementor site has slowed down under several add-on packs; or when a handover is coming and the client needs to edit without breaking layouts.</p>
-<p>Not sure which suits your site, or need an existing build made faster? I build and fix both Elementor and block editor sites, including pixel-matched designs from Figma: see <a href="/elementor-developer/">Elementor development</a>, or <a href="/figma-to-wordpress/">Figma to WordPress</a> if you have a design ready.</p>
+<p>Not sure which suits your site, or need an existing build made faster? Samverse builds and fixes both Elementor and block editor sites, including pixel-matched designs from Figma: see <a href="/elementor-developer/">Elementor development</a>, or <a href="/figma-to-wordpress/">Figma to WordPress</a> if you have a design ready.</p>
 
 <h2>FAQs</h2>
 <h3>Gutenberg vs Elementor: which is better?</h3>
@@ -2095,7 +2095,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
     body: `
 <p><strong>Short answer:</strong> How long it takes to build a WordPress website depends mostly on size and how ready your content is: about 3-5 working days for a landing page, 1-2 weeks for a small business site and 2-4 weeks for a WooCommerce store.</p>
 <p>Counted from the day your content is ready, a single landing page usually takes 3–5 working days, a small business website of 5–8 pages 1–2 weeks, a larger business or B2B site 2–4 weeks, and a WooCommerce store 2–4 weeks. Complex custom features such as bookings, memberships or a second language push a project to 4 weeks or more.</p>
-<p>The build itself is rarely what takes longest: content and feedback are. If you already know what you need, <a href="/wordpress-website-development/">WordPress website development</a> explains how a project with me runs, and every quote comes with a timeline.</p>
+<p>The build itself is rarely what takes longest: content and feedback are. If you already know what you need, <a href="/wordpress-website-development/">WordPress website development</a> explains how a project with Samverse runs, and every quote comes with a timeline.</p>
 
 <h2>WordPress website timelines by type of site</h2>
 <table>
@@ -2116,7 +2116,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 <p>Related: <a href="/blog/compare-website-quotes/">how to compare website quotes fairly</a>.</p>
 
 <h2>Timelines for common types of business</h2>
-<p>These are the typical timelines I give on my industry pages, again counted from when content is ready:</p>
+<p>These are the typical timelines Samverse gives on its industry pages, again counted from when content is ready:</p>
 <table>
   <thead><tr><th>Business</th><th>Typical time</th><th>What usually stretches it</th></tr></thead>
   <tbody>
@@ -2133,7 +2133,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 <h2>The stages of a WordPress project</h2>
 <p>Every project, from a five-page site to a store, goes through the same five stages. These are rough durations for a typical business site; on small sites some stages overlap.</p>
 <h3>1. Discovery and planning (1–3 days)</h3>
-<p>Agreeing on goals, pages, features, reference websites and who the site is for. Before any design, I map out the pages and what each one has to answer. A clear brief saves days later; the <a href="/blog/website-brief-template/">website brief template</a> covers what to send.</p>
+<p>Agreeing on goals, pages, features, reference websites and who the site is for. Before any design, Samverse maps out the pages and what each one has to answer. A clear brief saves days later; the <a href="/blog/website-brief-template/">website brief template</a> covers what to send.</p>
 <h3>2. Design (2–5 days)</h3>
 <p>The homepage and other key pages are designed first and shared for your feedback, so the look is agreed before the full build.</p>
 <h3>3. Development (3–15 days)</h3>
@@ -2177,7 +2177,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 </ul>
 
 <h2>Can a WordPress website be built faster?</h2>
-<p>Yes, within reason. A landing page or a small site can go live in a few days if content is ready and decisions are quick. For urgent launches, the best approach is to launch the essential pages first, usually home, services, about and contact, and add the rest in a second phase. What I don't recommend is skipping testing: a form that silently fails or a broken mobile menu costs far more than the day it saved.</p>
+<p>Yes, within reason. A landing page or a small site can go live in a few days if content is ready and decisions are quick. For urgent launches, the best approach is to launch the essential pages first, usually home, services, about and contact, and add the rest in a second phase. What Samverse never recommends is skipping testing: a form that silently fails or a broken mobile menu costs far more than the day it saved.</p>
 <p>Ready-made themes and page builders like Elementor are a big part of why WordPress is quick to build with. If you're weighing WordPress against a fully custom build, <a href="/blog/wordpress-vs-custom-coded-website/">WordPress vs a custom-coded website</a> compares time to launch as well as cost and editing.</p>
 
 <h2>A sample week-by-week timeline for a small business website</h2>
@@ -2243,7 +2243,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
     related: ['website-redesign', 'wordpress-migration', 'wordpress-seo-services'],
     body: `
 <p>To redesign a website without losing rankings, protect what Google already ranks: keep URLs where you can, 301-redirect every URL that changes to its closest new equivalent, keep the content, titles and internal links of pages that bring traffic, keep the staging site out of Google, and remove that block at launch. Then watch Search Console closely for the first few weeks and fix anything that slips.</p>
-<p>Most ranking drops after a redesign come from skipped steps, not from the new design itself. This is the redesign-specific checklist I follow on website redesign projects. If the redesign also brings a new business name, see <a href="/blog/rebranding-your-website/">rebranding your website</a>; if the domain changes too, follow <a href="/blog/change-domain-name-without-losing-seo/">changing your domain without losing SEO</a> as well.</p>
+<p>Most ranking drops after a redesign come from skipped steps, not from the new design itself. This is the redesign-specific checklist Samverse follows on website redesign projects. If the redesign also brings a new business name, see <a href="/blog/rebranding-your-website/">rebranding your website</a>; if the domain changes too, follow <a href="/blog/change-domain-name-without-losing-seo/">changing your domain without losing SEO</a> as well.</p>
 
 <h2>Why redesigns lose rankings</h2>
 <table>
@@ -2391,9 +2391,9 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
     category: 'E-commerce',
     related: ['woocommerce-developer', 'website-for-schools-and-coaching', 'website-for-temples-and-ngos'],
     body: `
-<p>Samverse sets up WordPress payments in India by connecting an Indian gateway such as Razorpay, Cashfree, PayU or CCAvenue through its official plugin, after the gateway approves your business KYC.</p>
+<p>Samverse sets up WordPress payments in India by connecting an Indian gateway such as Razorpay, Cashfree, PayU or CCAvenue through its official plugin, after the gateway approves your business KYC. With WooCommerce, the gateway then appears under WooCommerce &gt; Settings &gt; Payments, where you add the API keys, enable UPI and cards, and run a test order before going live.</p>
 <p>To accept online payments on a WordPress website in India, open an account with an Indian payment gateway such as Razorpay, Cashfree, PayU, PhonePe Payment Gateway or CCAvenue in your business name, complete its KYC checks and make sure your site shows contact details and policy pages. Then install the gateway's official plugin for WooCommerce, or use a payment form or payment links if you don't need a full store, add your test keys, set up webhooks and test every outcome before switching to live keys. Customers can then pay by UPI, cards, net banking and wallets in one checkout.</p>
-<p>Payment setup touches the website, the gateway dashboard and your business paperwork, which is why it is part of every store I build as a <a href="/woocommerce-developer/">WooCommerce developer</a>: the gateway is set up in test mode first, with successful, failed and cancelled payments, order emails and webhooks tested before going live. This guide explains each step so you know what is involved.</p>
+<p>Payment setup touches the website, the gateway dashboard and your business paperwork, which is why it is part of every store Samverse builds as a <a href="/woocommerce-developer/">WooCommerce developer</a>: the gateway is set up in test mode first, with successful, failed and cancelled payments, order emails and webhooks tested before going live. This guide explains each step so you know what is involved.</p>
 <p>Still choosing a provider? <a href="/blog/payment-gateways-india-compared/">How to choose a payment gateway in India</a> covers what to compare, from fees to international cards. This guide is about getting one working on WordPress.</p>
 
 <h2>Ways to take payments on WordPress</h2>
@@ -2666,7 +2666,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-migration'],
     body: `
 <p>To secure a WordPress site, keep core, plugins and themes updated, protect every admin login with a strong password and two-factor authentication, remove users and plugins you don't need, turn off file editing in the dashboard, run one reputable security plugin, and keep daily off-site backups you've tested. Those basics stop most attacks, because most hacked sites are found by automated bots scanning for known weaknesses, not targeted by a person.</p>
-<p>This is the general hardening checklist I use for business sites, split into what to do today and what to do this month. Running it every month is the core of my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>. If your site already shows signs of a hack, clean it first, because hardening an infected site leaves the backdoors in place; see <a href="/wordpress-malware-removal/">hacked site repair</a>.</p>
+<p>This is the general hardening checklist Samverse uses for business sites, split into what to do today and what to do this month. Running it every month is the core of my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>. If your site already shows signs of a hack, clean it first, because hardening an infected site leaves the backdoors in place; see <a href="/wordpress-malware-removal/">hacked site repair</a>.</p>
 
 <h2>Which steps to do first</h2>
 <table>
@@ -2930,7 +2930,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
     related: ['wordpress-seo-services', 'landing-page-design', 'website-redesign'],
     body: `
 <p>You don't need the Google Cloud developer console to set up Google Analytics; that console is only for API projects, and GA4 is set up entirely in analytics.google.com. To set up Google Analytics 4 and Search Console: create a Domain property in Search Console and verify it with a DNS TXT record, create a GA4 property with a web data stream, add the Google tag to your site (on WordPress, Site Kit by Google is the simplest way), then link the two in GA4 under Admin &gt; Product links &gt; Search Console links. Finally, mark form submissions, calls and WhatsApp clicks as key events so you can see which pages bring enquiries.</p>
-<p>The whole job takes an afternoon if you have access to your domain's DNS and your WordPress admin. Below is each step with the menu names, the checks that confirm it's working, and the mistakes I most often find when I take over a site. Tracking is set up properly as part of my <a href="/wordpress-seo-services/">WordPress SEO services</a>, but everything here can be done yourself.</p>
+<p>The whole job takes an afternoon if you have access to your domain's DNS and your WordPress admin. Below is each step with the menu names, the checks that confirm it's working, and the mistakes Samverse most often finds when taking over a site. Tracking is set up properly as part of my <a href="/wordpress-seo-services/">WordPress SEO services</a>, but everything here can be done yourself.</p>
 
 <h2>Search Console vs Google Analytics: what each tells you</h2>
 <table>
@@ -2961,7 +2961,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email</code></pre>
   <li>Open <strong>Sitemaps</strong> and submit your sitemap. With Yoast or Rank Math it's usually sitemap_index.xml; without an SEO plugin, WordPress itself provides wp-sitemap.xml.</li>
   <li>In <strong>Settings &gt; Users and permissions</strong>, add your developer or SEO provider as a Full user instead of giving them your password.</li>
 </ol>
-<p>A Domain property covers http and https, www and non-www and every subdomain in one place, which is why I recommend it. A URL-prefix property covers one exact version of the site and can be verified with an HTML tag or file instead of DNS, which helps if you can't reach your DNS. If the sitemap shows an error, see <a href="/blog/search-console-sitemap-couldnt-fetch/">sitemap "couldn't fetch" explained</a>.</p>
+<p>A Domain property covers http and https, www and non-www and every subdomain in one place, which is why Samverse recommends it. A URL-prefix property covers one exact version of the site and can be verified with an HTML tag or file instead of DNS, which helps if you can't reach your DNS. If the sitemap shows an error, see <a href="/blog/search-console-sitemap-couldnt-fetch/">sitemap "couldn't fetch" explained</a>.</p>
 
 <h2>Step 2: Create a GA4 property and data stream</h2>
 <ol>
@@ -11531,7 +11531,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     related: ['wordpress-maintenance', 'website-redesign', 'wordpress-migration'],
     body: `
 <p>A staging site is a private copy of your website where you can test updates, redesigns and new features before anyone else sees them. On WordPress, the easiest way to get one is your host's one-click staging tool (Hostinger, SiteGround and many cPanel hosts through Softaculous offer it), or the WP Staging plugin. Keep the copy password-protected and out of Google, and be careful when pushing it back to a live WooCommerce store, because the staging database doesn't contain orders placed since you made the copy.</p>
-<p>Redesigns and bigger changes I work on are built on staging, so the live site stays untouched until the new version is approved. For routine updates, my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> take a backup first and then test key pages, forms and, on stores, a test order, so problems are caught and rolled back quickly.</p>
+<p>Redesigns and bigger changes Samverse works on are built on staging, so the live site stays untouched until the new version is approved. For routine updates, Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a> take a backup first and then test key pages, forms and, on stores, a test order, so problems are caught and rolled back quickly.</p>
 <p>Here's how staging works, how to set it up on popular Indian hosts, how to keep it private, and how to push changes live without overwriting anything.</p>
 
 <p>Built your site on your own computer instead? Here is <a href="/blog/migrate-wordpress-localhost-to-live/">how to move WordPress from localhost to a live server</a>.</p>
@@ -12368,7 +12368,7 @@ wp option update blog_public 0</code></pre>
     related: ['woocommerce-developer', 'website-for-restaurants', 'wordpress-seo-services'],
     body: `
 <p>A website for a D2C food brand has to do what a shop shelf and a free sample normally do: show exactly what is in the pack, how long it lasts, how it reaches the customer and why it is worth trying. The brands that sell well online have product pages that answer every label question, shipping rules that match what their products can survive, and a plan for the second and third order, through subscriptions, bundles, reviews and gifting.</p>
-<p>D2C brands in food, fashion, beauty and handicrafts are exactly who my <a href="/woocommerce-developer/">WooCommerce store development</a> is for: a store in your own name with Indian payment gateways, cash on delivery rules, GST settings and shipping zones set up and tested, and extras such as a pin code checker where you need them. This guide covers what is different about selling packaged food.</p>
+<p>D2C brands in food, fashion, beauty and handicrafts are exactly who Samverse <a href="/woocommerce-developer/">WooCommerce store development</a> is for: a store in your own name with Indian payment gateways, cash on delivery rules, GST settings and shipping zones set up and tested, and extras such as a pin code checker where you need them. This guide covers what is different about selling packaged food.</p>
 <p>If you are still deciding where to sell, <a href="/blog/own-website-vs-marketplaces/">own website vs marketplaces</a> compares the options. For fresh produce and farm-to-home delivery, see <a href="/blog/website-for-organic-food-stores/">websites for organic food stores</a>.</p>
 
 <h2>Your own website, a marketplace or both?</h2>
@@ -13124,9 +13124,8 @@ wp option update blog_public 0</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'figma-to-wordpress', 'wordpress-migration'],
     body: `
-<p>Samverse, a Pune-based WordPress developer, suggests Webflow for design-led marketing sites a team will edit in Webflow, and WordPress when you need plugins, WooCommerce, Indian payment gateways or freedom to change developers and hosts.</p>
 <p>WordPress vs Webflow, in short: choose Webflow if your site is a design-led marketing site, your team is happy working in Webflow, and you want hosting, updates and security handled for you in exchange for a subscription and some limits on content and features. Choose WordPress if you want to own the site and choose your hosting, need Indian payment gateways, bookings, memberships or a large catalogue, publish a lot of content, or want the widest choice of developers. Both can produce fast sites that rank well.</p>
-<p>I build on WordPress, so read this with that in mind, but Webflow is a genuinely good tool and the right answer for some teams. Here's how the two compare on the points that matter to a business, especially in India. If WordPress turns out to be the better fit, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
+<p>Samverse builds on WordPress, so read this with that in mind, but Webflow is a genuinely good tool and the right answer for some teams. Here's how the two compare on the points that matter to a business, especially in India. If WordPress turns out to be the better fit, see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 
 <h2>WordPress vs Webflow at a glance</h2>
 <table>
@@ -13633,7 +13632,7 @@ wp option update blog_public 0</code></pre>
     related: ['woocommerce-developer', 'wordpress-website-development', 'wordpress-maintenance'],
     body: `
 <p>WooCommerce shipping lives under <strong>WooCommerce &gt; Settings &gt; Shipping</strong>. Create shipping zones from the most specific to the least (your local pin codes, your state, any remote regions, then the rest of India), add methods to each zone (flat rate, free shipping or local pickup), and enter accurate packed weights and box dimensions for every product. Add a plugin if you need weight-based rates, decide which zones allow cash on delivery, connect a courier or shipping aggregator for labels and tracking, and test with real pin codes before launch.</p>
-<p>Shipping is where many Indian stores quietly lose money, either by undercharging on heavy parcels or by putting buyers off with high charges. In my <a href="/woocommerce-developer/">WooCommerce development</a> work, COD options and shipping rules are set up and tested to match how you actually dispatch orders.</p>
+<p>Shipping is where many Indian stores quietly lose money, either by undercharging on heavy parcels or by putting buyers off with high charges. In Samverse <a href="/woocommerce-developer/">WooCommerce development</a> work, COD options and shipping rules are set up and tested to match how you actually dispatch orders.</p>
 
 <h2>Choose how you'll charge</h2>
 <table>
@@ -13773,7 +13772,6 @@ function my_only_free_shipping( $rates ) {
     related: ['wordpress-seo-services', 'landing-page-design', 'website-for-solar-and-power-companies'],
     body: `
 <p>SEO doorway pages are near-identical pages built to rank for many city or keyword variations that all send visitors to the same place, and Google's spam policies treat them as spam. Local landing pages are safe, and useful, when each one is about a place you genuinely serve and contains things only true of that place: the branch or team that covers it, jobs you've done there, local reviews, coverage and response times.</p>
-<blockquote><strong>Short answer:</strong> Doorway pages are near-identical pages built to rank for many cities or keyword variations that all funnel visitors to one place, and Google treats them as spam. A city page is safe when it holds facts only true of that place: the team covering it, local jobs, reviews and response times. If swapping the city name changes nothing else, it is a doorway.</blockquote>
 <p>It covers the principles for any city, area or locality page. If you have several branches, also read <a href="/blog/multi-location-business-website/">how to structure a multi-location business website</a>. If you travel to customers and have no shopfront, <a href="/blog/service-area-business-seo/">SEO for service-area businesses</a> covers the Business Profile side.</p>
 
 <h2>What Google's doorway page policy says</h2>
@@ -13915,7 +13913,7 @@ function my_only_free_shipping( $rates ) {
     related: ['wordpress-website-development', 'wordpress-maintenance', 'woocommerce-developer'],
     body: `
 <p>If your website collects names, phone numbers or emails through a form, takes orders, or runs Google Analytics or the Meta Pixel, it needs a privacy policy that explains what you collect, why, who you share it with, how long you keep it and how people can contact you about it. India's Digital Personal Data Protection Act points the same way. India has no cookie-specific law, but if you get visitors from the EU or UK, or advertise to them, you'll generally need a consent banner and Google's Consent Mode v2 for those visitors.</p>
-<p>This is a practical overview from a web developer, not legal advice; check your situation with a lawyer or CA. The technical side, from the privacy page and consent lines on forms to a cookie banner and Consent Mode, is something I can build into a new site as part of <a href="/wordpress-website-development/">WordPress website development</a>.</p>
+<p>This is a practical overview from a web developer, not legal advice; check your situation with a lawyer or CA. The technical side, from the privacy page and consent lines on forms to a cookie banner and Consent Mode, is something Samverse can build into a new site as part of <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 
 <h2>Does an Indian business website need a privacy policy?</h2>
 <p>In practice, yes, if it collects any personal data. Several things point the same way:</p>
@@ -14632,7 +14630,7 @@ lighthouse https://www.example.com --throttling.cpuSlowdownMultiplier=6 --view</
     related: ['wordpress-migration', 'wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
 <p>To get your website back from an old developer, start with the domain, because whoever controls the domain controls the site and email. Then recover DNS, hosting, the WordPress admin account, email and Google accounts. Anything in your name can be recovered from the provider with proof of ownership; anything in the developer's name needs their cooperation.</p>
-<p>It happens often: a freelancer moves on or an agency closes, and every login sits with someone else. My <a href="/wordpress-maintenance/">WordPress maintenance plans</a> take on sites I didn't build, and the first step is a health check that includes who has administrator access and whose name the licences are in. Below is the order I'd work in, what providers typically ask for, and how to stop it happening again.</p>
+<p>It happens often: a freelancer moves on or an agency closes, and every login sits with someone else. Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a> take on sites Samverse didn't build, and the first step is a health check that includes who has administrator access and whose name the licences are in. Below is the order Samverse works in, what providers typically ask for, and how to stop it happening again.</p>
 
 <blockquote><strong>Short answer:</strong> To get your website back from an old developer, list who controls the domain, DNS, hosting, WordPress admin, email and Google accounts. Recover anything in your name from the provider with proof of ownership. For anything in the developer's name, send a polite written request, and secure the domain first, because it controls everything else.</blockquote>
 
@@ -14683,7 +14681,7 @@ lighthouse https://www.example.com --throttling.cpuSlowdownMultiplier=6 --view</
   <li><strong>No reply, but you have a WordPress Administrator login:</strong> a backup or migration plugin such as UpdraftPlus, Duplicator or All-in-One WP Migration can export the whole site for restoring on new hosting. Free versions have size or feature limits at the time of writing, and some hosts block large exports.</li>
 </ul>
 <figure class="step-shot"><img src="/assets/blog/regain-website-access-old-developer-step-2.svg" alt="Regain website access from old developer: hosting account access list with Remove access" width="960" height="560" loading="lazy" decoding="async"><figcaption>Step 2: Once you control the account, remove the old developer's access.</figcaption></figure>
-<p>If the hosting is due to renew and nobody is paying for it, a full copy is the most urgent job of all. Moving a site onto hosting you own, without downtime, is what my <a href="/wordpress-migration/">WordPress migration</a> service covers.</p>
+<p>If the hosting is due to renew and nobody is paying for it, a full copy is the most urgent job of all. Moving a site onto hosting you own, without downtime, is what the Samverse <a href="/wordpress-migration/">WordPress migration</a> service covers.</p>
 
 <h2>Step 4: Get back into WordPress</h2>
 <ol>
@@ -14753,7 +14751,7 @@ wp user create newowner owner@example.com --role=administrator --send-email</cod
     related: ['wordpress-maintenance', 'wordpress-website-development', 'wordpress-malware-removal'],
     body: `
 <p>To stop contact form spam on WordPress, layer a few light defences instead of relying on one: a honeypot field and a time check to catch simple bots, Cloudflare Turnstile or reCAPTCHA for persistent ones, and Akismet or keyword rules for spam that people type by hand. Make sure every check runs on the server, keep a spam folder you can review, and test the form yourself after each change so real enquiries still get through.</p>
-<p>Which layer you need depends on the kind of spam you're getting, so start there. Form checks are part of my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> for a reason: a spam fix that quietly blocks genuine customers costs far more than the spam ever did.</p>
+<p>Which layer you need depends on the kind of spam you're getting, so start there. Form checks are part of Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a> for a reason: a spam fix that quietly blocks genuine customers costs far more than the spam ever did.</p>
 
 <h2>First, work out what kind of spam you're getting</h2>
 <table>
@@ -15012,8 +15010,6 @@ nslookup -type=txt _dmarc.yourdomain.com</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'landing-page-design', 'wordpress-website-development'],
     body: `
-<p>Samverse, a web design studio in Pune, adds FAQs to client pages by answering the real questions buyers ask, in their own words, right where the doubt comes up.</p>
-
 <p>FAQ SEO means writing FAQs that answer the real questions customers ask, in the words they search, on the page where the doubt comes up. To write an FAQ page, collect the questions people ask you on calls, WhatsApp and email, answer each one directly in the first sentence, and group them under clear topics. A good FAQ removes a doubt that stops someone enquiring or buying; a bad one repeats the sales pitch as a question nobody asked.</p>
 
 <blockquote><p><strong>Are FAQs good for SEO?</strong> Yes, but indirectly. FAQs are not a ranking factor on their own; they help when each one answers a question people really search, in plain words, on the page where that doubt comes up. That makes the page match more searches, gives Google and AI assistants a clean answer to quote, and turns more visitors into enquiries. Filler FAQs written only for keywords do nothing.</p></blockquote>
@@ -15558,7 +15554,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
 <p>If the site shows "too many redirects" right after you enabled HTTPS and it uses Cloudflare, check the SSL/TLS mode. Flexible mode talks to your server over http while WordPress redirects to https, so they bounce visitors back and forth. With a valid certificate on the server, Full (strict) fixes it. See <a href="/blog/too-many-redirects-error-fix/">ERR_TOO_MANY_REDIRECTS</a> and the <a href="/blog/cloudflare-wordpress-setup-guide/">Cloudflare setup guide</a>.</p>
 
 <h3>Warnings after moving hosts</h3>
-<p>Most hosts can only issue a free certificate once the domain points to them, so for a short window after the DNS switch visitors can reach the new server before its certificate exists. Plan for it: lower the DNS TTL beforehand, switch, and issue the certificate straight away, or use Cloudflare or DNS validation to have it ready. This step belongs in every migration plan; see <a href="/blog/migrate-website-to-hostinger/">migrating WordPress to Hostinger</a> or my <a href="/wordpress-migration/">WordPress migration service</a>.</p>
+<p>Most hosts can only issue a free certificate once the domain points to them, so for a short window after the DNS switch visitors can reach the new server before its certificate exists. Plan for it: lower the DNS TTL beforehand, switch, and issue the certificate straight away, or use Cloudflare or DNS validation to have it ready. This step belongs in every migration plan; see <a href="/blog/migrate-website-to-hostinger/">migrating WordPress to Hostinger</a> or the Samverse <a href="/wordpress-migration/">WordPress migration service</a>.</p>
 
 <h2>Do SSL errors hurt SEO?</h2>
 <p>HTTPS is a light ranking signal, but that isn't the real risk. A full-page warning stops almost every visitor, enquiry and sale until it's fixed, and Google's crawler has trouble with an invalid certificate too. After fixing it or moving to HTTPS:</p>
@@ -15584,7 +15580,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
 <p>Check three things: <code>notAfter</code> is in the future, the <code>subjectAltName</code> list includes both <code>example.com</code> and <code>www.example.com</code>, and the issuer is a public authority such as Let's Encrypt rather than a self-signed or hosting placeholder certificate. Run it for the www and non-www names; if Cloudflare is in front, you are seeing Cloudflare's certificate, not your host's.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the warning stays after reissuing the certificate, when the site loops between http and https, or when the problem started after a host or domain change. I can find the cause, fix the certificate and redirects, and clean up mixed content without breaking the site. See <a href="/wordpress-maintenance/">WordPress maintenance</a> for ongoing care, or <a href="/wordpress-migration/">WordPress migration</a> if the problem started after a move.</p>
+<p>Get help when the warning stays after reissuing the certificate, when the site loops between http and https, or when the problem started after a host or domain change. Samverse can find the cause, fix the certificate and redirects, and clean up mixed content without breaking the site. See <a href="/wordpress-maintenance/">WordPress maintenance</a> for ongoing care, or <a href="/wordpress-migration/">WordPress migration</a> if the problem started after a move.</p>
 
 <h2>FAQs</h2>
 <h3>What causes SSL certificate errors?</h3>
@@ -15612,8 +15608,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
     related: ['wordpress-speed-optimization', 'wordpress-migration', 'woocommerce-developer'],
     body: `
 <p>What is a website CDN? A CDN, or content delivery network, is a network of servers in many cities that keeps copies of your website's files, such as images, CSS and JavaScript, and delivers them from the location nearest each visitor. Your hosting server, called the origin, still holds the real website; the CDN sits in front of it and handles repeat requests, so pages load faster and your server does less work.</p>
-<blockquote><strong>Short answer:</strong> A CDN (content delivery network) is a network of servers in many cities that stores copies of your website's files and serves each visitor from the nearest one. Your hosting still holds the site; the CDN sits in front, so pages load faster and the server does less work. It helps most when visitors are spread across regions.</blockquote>
-<p>For most business websites a CDN is free or cheap, and it's worth having when visitors come from different regions or countries or your hosting is far from your customers. It won't fix a slow server, a heavy theme or huge images, though. Choosing and configuring a CDN, and checking it doesn't break forms or checkout, is one part of my <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> work.</p>
+<p>For most business websites a CDN is free or cheap, and it's worth having when visitors come from different regions or countries or your hosting is far from your customers. It won't fix a slow server, a heavy theme or huge images, though. Choosing and configuring a CDN, and checking it doesn't break forms or checkout, is one part of Samverse <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> work.</p>
 
 <h2>What is a website CDN, and how does it work?</h2>
 <ol>
@@ -15723,7 +15718,7 @@ cf-cache-status: HIT</code></pre>
   </tbody>
 </table>
 <p>Other CDNs use different names, but the same ideas apply. See the <a href="/blog/cloudflare-wordpress-setup-guide/">Cloudflare WordPress setup guide</a> for step-by-step settings, <a href="/blog/too-many-redirects-error-fix/">fixing too many redirects</a> if pages loop after setup, and <a href="/blog/wordpress-caching-explained/">WordPress caching explained</a> for how CDN and plugin caching fit together.</p>
-<p><strong>What I check on client sites:</strong> that static files return a cache hit header, that cart, checkout and wp-admin bypass the cache, that the SSL mode is Full (strict), and that forms and logins still work through the CDN.</p>
+<p><strong>What Samverse checks on client sites:</strong> that static files return a cache hit header, that cart, checkout and wp-admin bypass the cache, that the SSL mode is Full (strict), and that forms and logins still work through the CDN.</p>
 
 <h2>When to get help</h2>
 <p>Get help when you are unsure whether a CDN will help, when email or checkout broke after a switch, or when cached pages show stale content. <a href="/wordpress-speed-optimization/">WordPress speed optimisation</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
@@ -15756,7 +15751,6 @@ cf-cache-status: HIT</code></pre>
     related: ['wordpress-website-development', 'wordpress-speed-optimization', 'wordpress-seo-services'],
     body: `
 <p>To add Google Maps to your website, open your business in Google Maps, click Share, choose Embed a map, copy the iframe code and paste it into a Custom HTML block (or your page builder's HTML widget) on the contact page. That free embed works for most businesses; the catch is that it loads a lot of extra code, so the best setup shows a lightweight preview first and loads the live map only when someone taps it.</p>
-<blockquote><strong>Short answer:</strong> To add Google Maps to your website for free, open your business in Google Maps, click Share, choose Embed a map, copy the iframe and paste it into a Custom HTML block on your contact page. To keep the page fast, add loading="lazy" or show a static preview that loads the live map only when tapped.</blockquote>
 <p>This guide covers the embed method, when the Maps JavaScript API is worth the setup, how to keep the map from hurting your page speed on Indian mobile networks, and the local details that matter more than the map itself.</p>
 
 <h2>Your three options</h2>
@@ -15835,7 +15829,7 @@ cf-cache-status: HIT</code></pre>
   &lt;/button&gt;
 &lt;/div&gt;</code></pre>
 <p>Style the button with a screenshot of your map as its background so it looks like a map before it loads. Keep a plain "Get directions" link next to it, pointing to your Google Maps listing, because many phone visitors just want the directions app. Fixing the box size with aspect-ratio also stops the layout jumping when the map appears.</p>
-<p><strong>What I check on client sites:</strong> whether the map loads on page load or on tap, the request count with and without it in the Network tab, whether the directions link opens the right listing on a phone, and that the address text matches the Google Business Profile.</p>
+<p><strong>What Samverse checks on client sites:</strong> whether the map loads on page load or on tap, the request count with and without it in the Network tab, whether the directions link opens the right listing on a phone, and that the address text matches the Google Business Profile.</p>
 
 <h2>When to get help</h2>
 <p>Get help when the map slows the page down, when your pin is in the wrong place, or when you have several branches that each need their own page. <a href="/wordpress-website-development/">WordPress website development</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
@@ -17441,7 +17435,7 @@ cf-cache-status: HIT</code></pre>
   <li><strong>Member area or not:</strong> many spaces already use dedicated coworking software for members. The website can link to it rather than rebuild it, and focus on bringing in new members.</li>
   <li><strong>Enquiry routing:</strong> tour, virtual office and enterprise enquiries go to the right person, with a WhatsApp option for quick questions.</li>
 </ul>
-<p>I build these sites on WordPress for spaces in Pune and across India. If you run a centre locally, see <a href="/wordpress-developer-pune/">WordPress developer in Pune</a>; for multiple cities, the <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer in India</a> page explains how I work remotely.</p>
+<p>Samverse builds these sites on WordPress for spaces in Pune and across India. If you run a centre locally, see <a href="/wordpress-developer-pune/">WordPress developer in Pune</a>; for multiple cities, the <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer in India</a> page explains how Samverse works remotely from Pune.</p>
 
 <h2>Quick check: can someone book a visit from their phone?</h2>
 <ol>
@@ -18439,7 +18433,7 @@ cf-cache-status: HIT</code></pre>
     related: ['website-for-manufacturers', 'wordpress-seo-services', 'woocommerce-developer'],
     body: `
 <p>Most people who open a hardware or building material supplier's website are in the middle of a job: a homeowner with a dripping tap, a plumber short of fittings, or a site engineer who needs steel delivered before the next slab. Within a minute they want to know whether you stock it, in which brands, and whether you can deliver it to their site. Fancy design matters far less than a catalogue organised the way people ask for things at the counter, honest pricing rules, and a quick way to send a material list.</p>
-<p>The catalogue side is the same work I do on <a href="/website-for-manufacturers/">websites for manufacturers and B2B suppliers</a>: product categories and specifications you can update from the dashboard, brochure downloads, and a quote request on every product, with your existing product list imported from a spreadsheet rather than typed in by hand. If some of your range suits online orders, a <a href="/woocommerce-developer/">WooCommerce store</a> can sit alongside the catalogue with Indian payment gateways, cash on delivery rules and GST invoices.</p>
+<p>The catalogue side is the same work Samverse does on <a href="/website-for-manufacturers/">websites for manufacturers and B2B suppliers</a>: product categories and specifications you can update from the dashboard, brochure downloads, and a quote request on every product, with your existing product list imported from a spreadsheet rather than typed in by hand. If some of your range suits online orders, a <a href="/woocommerce-developer/">WooCommerce store</a> can sit alongside the catalogue with Indian payment gateways, cash on delivery rules and GST invoices.</p>
 
 <h2>Three kinds of buyer, three ways of asking</h2>
 <p>Hardware and building material shops serve buyers who ask differently, and the website should recognise all three:</p>
@@ -18573,7 +18567,7 @@ cf-cache-status: HIT</code></pre>
     related: ['wordpress-seo-services', 'website-redesign', 'wordpress-speed-optimization'],
     body: `
 <p>Google Search Console has around a dozen reports, but for a small business four do most of the work: Performance shows the searches you appear for, Pages shows what is and isn't indexed, URL Inspection checks any single page, and Sitemaps confirms Google can read your list of pages. Core Web Vitals, HTTPS, Enhancements and Links point to specific fixes, while Manual actions and Security issues should simply stay empty. The table below lists every report, and the sections after it explain what to do with each one.</p>
-<p>Setting up Search Console as a domain property, submitting the sitemap and linking Google Analytics 4 is part of my <a href="/wordpress-seo-services/">WordPress SEO services</a>, and after fixes I watch the Pages report as Google recrawls, request indexing for key pages and check for manual actions and security issues. This tour shows what each report means so you can follow along in your own account.</p>
+<p>Setting up Search Console as a domain property, submitting the sitemap and linking Google Analytics 4 is part of Samverse <a href="/wordpress-seo-services/">WordPress SEO services</a>, and after fixes Samverse watches the Pages report as Google recrawls, request indexing for key pages and check for manual actions and security issues. This tour shows what each report means so you can follow along in your own account.</p>
 <p>If Search Console isn't set up yet, start with <a href="/blog/setup-google-analytics-search-console/">setting up GA4 and Search Console</a>. Google moves and renames reports from time to time, so menu names here are correct at the time of writing.</p>
 
 <h2>Every report at a glance</h2>
