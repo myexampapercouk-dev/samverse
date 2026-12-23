@@ -26,7 +26,8 @@ const locationFaq = c => {
   return answered ? [] : [[`Does Samverse have an office in ${c.city}?`, `No. Samverse is a freelance studio based in Pune, Maharashtra, and ${c.city} projects run remotely over WhatsApp, calls and video. The business is listed on Google as a Pune service-area business; see the <a href="/wordpress-developer-pune/">website developer in Pune</a> page for the home base.`]];
 };
 
-const cityPage = c => ({
+const COPY = require('./city-copy');
+const cityPage = c0 => { const k = COPY[c0.slug]; const c = k ? { ...c0, title: k.title, lead: k.lead, steps: k.steps, skipCommon: true, faqs: c0.faqs.concat(k.faqs) } : c0; return ({
   type: 'location',
   slug: c.slug,
   nav: c.nav,
@@ -48,7 +49,7 @@ const cityPage = c => ({
   faqs: (c.skipCommon ? c.faqs : c.faqs.concat(commonFaqs(c.city))).concat(locationFaq(c)),
   call: c.call,
   extra: c.extra,
-});
+}); };
 
 const CITIES = [
   {
@@ -1043,6 +1044,8 @@ const applySupplements = list => list.map(p => {
   if (s.description) out.description = s.description;
   if (s.glance && !p.glance) out.glance = s.glance;
   if (s.extra && !(p.extra && p.extra.length)) out.extra = s.extra;
+  const k = COPY[p.slug];
+  if (k) out.extra = [{ h: k.ctx[0], p: [k.ctx[1]] }].concat(out.extra || []);
   return out;
 });
 
