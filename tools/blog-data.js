@@ -74935,7 +74935,6 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
   },
   {
     slug: 'flash-sale-collection-meta-title-description',
-    noindex: true,
     seoTitle: 'Meta Title and Description for Flash Sale Collection Pages',
     title: 'Meta Title and Description for a Flash Sale Collection: Templates for Shopify and WooCommerce Stores',
     description: 'How to write the meta title and description for a flash sale collection on Shopify or WooCommerce: templates, examples, dates, offers and one reusable URL.',
