@@ -1305,7 +1305,7 @@ require('./lp-pages')({ ROOT, SITE, WA, esc, headCommon, contact, projectCards }
     .sort((a, b) => b.date.localeCompare(a.date) || order.get(b.slug) - order.get(a.slug))
     .slice(0, 3);
   const picks = [...PINNED.map(s => LIVE_POSTS.find(p => p.slug === s)).filter(Boolean), ...newest];
-  const cards = picks.map(p => `          <a class="post-card reveal" href="/blog/${p.slug}/">${cardImg(p)}<span class="work-tag">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><span class="post-card-meta">Read article →</span></a>`).join('\n');
+  const cards = picks.map(p => `          <a class="post-card reveal" href="/blog/${p.slug}/">${cardImg(p)}<span class="work-tag">${esc(p.category)}</span><strong class="h3">${esc(p.title)}</strong><p>${esc(p.description)}</p><span class="post-card-meta">Read article →</span></a>`).join('\n');
   const indexPath = path.join(ROOT, 'index.html');
   let home = fs.readFileSync(indexPath, 'utf8');
   const re = /(<!-- home-posts:start -->)[\s\S]*?(<!-- home-posts:end -->)/;
@@ -1321,7 +1321,7 @@ require('./lp-pages')({ ROOT, SITE, WA, esc, headCommon, contact, projectCards }
     .map(p => `            <li><a href="/blog/${p.slug}/">${esc(p.seoTitle || p.title)}</a></li>`).join('\n');
   const reG = /(<!-- home-guides:start -->)[\s\S]*?(<!-- home-guides:end -->)/;
   if (!reG.test(home)) throw new Error('index.html is missing the home-guides markers');
-  home = home.replace(reG, (m, start, end) => `${start}\n        <div class="home-guides reveal">\n          <h3>Popular guides</h3>\n          <ul>\n${guides}\n          </ul>\n        </div>\n        ${end}`);
+  home = home.replace(reG, (m, start, end) => `${start}\n        <div class="home-guides reveal">\n          <strong class="h3">Popular guides</strong>\n          <ul>\n${guides}\n          </ul>\n        </div>\n        ${end}`);
   fs.writeFileSync(indexPath, home);
   console.log('homepage posts:', picks.map(p => p.slug).join(', '));
 }
