@@ -77,7 +77,7 @@ const H1 = require("./h1-overrides"); // keyword-led H1s for posts and case stud
 // Self-hosted WebP screenshots in assets/work/<host>.webp (1200x750) and -800.webp; mShots only as a fallback
 const localShot = (url, w800) => { const f = `/assets/work/${new URL(url).hostname.replace(/^www\./, '').replace(/\./g, '-')}${w800 ? '-800' : ''}.webp`; return fs.existsSync(path.join(ROOT, f)) ? f : null; };
 // Static portfolio cards (crawlable links); script.js only manages the screenshots
-const projectCards = (names = []) => PROJECTS.filter(p => !names.length || names.includes(p.name)).map(p => {
+const projectCards = (names = [], tag = "h3") => PROJECTS.filter(p => !names.length || names.includes(p.name)).map(p => {
   const host = new URL(p.url).hostname.replace(/^www\./, '');
   const shot = `https://s.wordpress.com/mshots/v1/${encodeURIComponent(p.url)}?w=800&h=500`;
   const ext = p.study ? '' : ' target="_blank" rel="noopener"';
@@ -89,7 +89,7 @@ const projectCards = (names = []) => PROJECTS.filter(p => !names.length || names
             </div>
             <div class="work-body">
               <span class="work-tag">${esc(p.tag)}</span>
-              <h3>${esc(p.name)}</h3>
+              <${tag}${tag === "h3" ? "" : " class=\"h3\""}>${esc(p.name)}</${tag}>
               <div class="work-url"><span>${host}</span><span class="arrow">${p.study ? 'Case study →' : '↗'}</span></div>
             </div>
           </a>`;
@@ -101,7 +101,7 @@ const projectCards = (names = []) => PROJECTS.filter(p => !names.length || names
   let home = fs.readFileSync(indexPath, 'utf8');
   const re = /(<!-- work-cards:start -->)[\s\S]*?(<!-- work-cards:end -->)/;
   if (!re.test(home)) throw new Error('index.html is missing the work-cards markers');
-  home = home.replace(re, (m, start, end) => `${start}\n${projectCards(PROJECTS.filter(p => !p.hideOnHome).slice(0, 9).map(p => p.name))}\n          ${end}`);
+  home = home.replace(re, (m, start, end) => `${start}\n${projectCards(PROJECTS.filter(p => !p.hideOnHome).slice(0, 9).map(p => p.name), "strong")}\n          ${end}`);
   fs.writeFileSync(indexPath, home);
 }
 
