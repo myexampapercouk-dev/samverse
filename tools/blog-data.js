@@ -522,8 +522,6 @@ module.exports = [
     body: `
 <p>You can tell your WordPress site has been hacked if visitors are redirected to spam or scam sites, Google shows pages you never created (often Japanese or pharma keywords), there are admin users you did not add, or Chrome or Google shows "Deceptive site ahead" or "This site may be hacked". To check for sure, search <code>site:yourdomain.com</code> in Google, open Security Issues in Search Console, review your administrator accounts and scan the files.</p>
 
-<blockquote><strong>Short answer:</strong> To check if your WordPress site is hacked, search <code>site:yourdomain.com</code> for pages you never made, open your site logged out on a phone from a Google result to catch redirects, read Security Issues in Search Console, and look for admin users, plugins or PHP files you did not add. Two or more hits means it is almost certainly hacked.</blockquote>
-
 <p><strong>Quick checklist:</strong></p>
 <ol>
 <li>Search <code>site:yourdomain.com</code> in Google and look for pages you never created.</li>
@@ -26045,8 +26043,9 @@ HTTP/2 404</code></pre>
     category: 'Guides',
     related: ['wordpress-maintenance', 'wordpress-seo-services', 'wordpress-website-development'],
     body: `
-<p>Most business websites should disable WordPress comments, because they attract far more spam than genuine discussion and unanswered or spammy comments make the business look neglected. Keep comments enabled only when real readers discuss your posts and someone checks them every day; otherwise switch them off in Settings, Discussion and close comments on existing posts with bulk edit.</p>
-<p>This guide gives a quick decision test, the exact settings, how to remove comments completely, how to control spam if you keep them, and better ways to collect questions and feedback.</p>
+<p>Most business websites should disable WordPress comments, because they attract far more spam than genuine discussion and unanswered or spammy comments make the business look neglected. Keep comments enabled only when real readers discuss your posts and someone checks them every day; otherwise switch them off.</p>
+<ol><li><strong>Settings &gt; Discussion:</strong> untick "Allow people to submit comments on new posts".</li><li><strong>Posts &gt; All Posts:</strong> select all, Bulk actions &gt; Edit, set Comments to "Do not allow".</li><li><strong>Comments:</strong> empty the Spam and Pending queues.</li></ol>
+<p>Spam left behind is a common clean-up item in <a href="/wordpress-maintenance/">WordPress maintenance</a>. This guide gives a quick decision test, the exact settings, how to remove comments completely, how to control spam if you keep them, and better ways to collect questions and feedback.</p>
 
 <h2>Should you enable comments? A quick decision</h2>
 <table>
@@ -33117,7 +33116,8 @@ wp user list --role=shop_manager --fields=user_login,user_email</code></pre>
     related: ['hire-wordpress-developer', 'wordpress-developer-for-agencies', 'wordpress-website-development'],
     body: `
 <p>For most website projects, fixed price is the better choice, because a new business website, a redesign or a landing page can be scoped upfront so you know the total cost before work starts. Hourly billing makes more sense when nobody can know the work in advance, such as finding out why a site is slow or broken, and ongoing work after launch usually fits a monthly plan.</p>
-<p>When you <a href="/hire-wordpress-developer/">hire me as your WordPress developer</a>, you get a fixed quote and timeline before any work starts, usually within 24 hours of sending your requirements. Small jobs are priced the same way: send the list and you get a fixed price for the batch. Below is how each model works, so you can judge any quote you receive.</p>
+<p>When you <a href="/hire-wordpress-developer/">hire Samverse as your WordPress developer</a> (working remotely from Pune), you get a fixed quote and timeline before any work starts, usually within 24 hours of sending your requirements. Small jobs are priced the same way: send the list and you get a fixed price for the batch. Below is how each model works, so you can judge any quote you receive.</p>
+<table><thead><tr><th>Work</th><th>Best model</th><th>Why</th></tr></thead><tbody><tr><td>New website or redesign</td><td>Fixed price</td><td>Scope can be written down</td></tr><tr><td>Landing page</td><td>Fixed price</td><td>Small, clear deliverable</td></tr><tr><td>Unknown bug or slowness</td><td>Hourly, capped</td><td>Cause is not known in advance</td></tr><tr><td>Ongoing updates and fixes</td><td>Monthly plan</td><td>Regular, predictable work</td></tr></tbody></table>
 <p>Whichever model you choose, the quality of the brief decides how accurate the price is. A clear <a href="/blog/website-brief-template/">website brief</a> gets you quotes you can actually compare.</p>
 
 <h2>Fixed price vs hourly vs monthly: at a glance</h2>
@@ -41260,6 +41260,7 @@ add_action( 'after_setup_theme', function () {
     related: ['wordpress-website-development', 'wordpress-seo-services'],
     body: `
 <p>Local SEO for security system installers means a complete Google Business Profile, service pages that name your city and localities, genuine reviews and a fast mobile site, because almost every CCTV and access control job is searched for nearby. The website then has to show in seconds what you install, which areas you cover and how to book a site survey.</p>
+<table><thead><tr><th>Page</th><th>Purpose</th></tr></thead><tbody><tr><td>CCTV installation</td><td>Home, shop, office, society and warehouse options</td></tr><tr><td>Access control and video door phones</td><td>Biometric, RFID, intercom</td></tr><tr><td>AMC and support</td><td>Visit frequency, response time, what is covered</td></tr><tr><td>Areas served</td><td>Localities you actually cover, no copy-paste city pages</td></tr><tr><td>Book a site survey</td><td>Short form plus call and WhatsApp</td></tr></tbody></table>
 <p>Show services by type of property (homes, shops, offices, housing societies, warehouses), explain AMC and support, show genuine installation photos, and put a call, WhatsApp and quote form on every page.</p>
 <p>Below is a practical plan for CCTV, access control, video door phone and alarm system installers across India, covering pages, enquiries, trust and search. It applies whether you are a one-person installer or a team handling society and factory projects across a city.</p>
 
@@ -42073,7 +42074,7 @@ add_action( 'after_setup_theme', function () {
   },
   {
     slug: 'woocommerce-speed-optimization',
-    seoTitle: 'WooCommerce Performance Optimization: Speed Up Your Store',
+    seoTitle: 'WooCommerce Speed Optimization: Speed Up Your Store',
     title: 'WooCommerce Performance Optimization: A Practical Guide to Speed Up Your WooCommerce Store',
     description: 'WooCommerce performance optimization step by step: hosting, caching rules, images, cart fragments, plugins, database clean-up and checkout speed.',
     date: '2026-09-28',
@@ -42084,8 +42085,6 @@ add_action( 'after_setup_theme', function () {
 <p>To speed up WooCommerce, put the store on hosting with enough PHP workers and an object cache, page-cache product and category pages while excluding cart, checkout and account pages, compress product images and remove plugins you do not need. Then fix the WooCommerce-specific slowdowns: cart fragments, unindexed product filters, a bloated Action Scheduler and third-party scripts on product and checkout pages.</p>
 
 <p>If the whole WordPress site is slow, not just the shop, the general guide is <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow</a>. This one covers WooCommerce performance optimization only.</p>
-
-<blockquote><strong>Short answer:</strong> WooCommerce performance optimization means fixing the server first (enough PHP workers, PHP 8.2 or newer, Redis object cache), page-caching catalogue pages but never cart or checkout, switching on HPOS, restricting cart fragments, clearing a bloated Action Scheduler and removing scripts and plugins product pages do not need. Then measure product, category and checkout pages again.</blockquote>
 
 <p><strong>Checklist to speed up WooCommerce, in order:</strong></p>
 <ol>
@@ -47815,6 +47814,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     related: ['woocommerce-developer', 'wordpress-seo-services'],
     body: `
 <p>To set up WooCommerce product reviews, go to <strong>WooCommerce &gt; Settings &gt; Products</strong>, enable product reviews and star ratings, and show the "verified owner" label. Then ask customers for a review after delivery with a one-tap link and moderate new reviews under <strong>Products &gt; Reviews</strong> by a consistent policy.</p>
+<table><thead><tr><th>Setting</th><th>Where</th><th>Recommended</th></tr></thead><tbody><tr><td>Enable product reviews</td><td>WooCommerce &gt; Settings &gt; Products &gt; Reviews</td><td>On</td></tr><tr><td>Show "verified owner" label</td><td>Same screen</td><td>On</td></tr><tr><td>Only verified owners can review</td><td>Same screen</td><td>On for most stores, to cut spam</td></tr><tr><td>Star ratings</td><td>Same screen</td><td>On, and required</td></tr><tr><td>Moderation queue</td><td>Products &gt; Reviews</td><td>Check daily</td></tr></tbody></table>
 <p>If you are planning or fixing a store through <a href="/woocommerce-developer/">WooCommerce development</a>, settle how reviews will be collected and shown before launch, because the review tab, rating display and request emails all need testing on a phone like the rest of the checkout.</p>
 <p>This guide covers reviews of your products, on your own store. Reviews of your business as a whole belong on your Google Business Profile; see <a href="/blog/get-more-google-reviews/">how to get more Google reviews</a>. For quotes you collect yourself and place on service or landing pages, see <a href="/blog/collect-display-customer-testimonials/">collecting and displaying customer testimonials</a>.</p>
 
@@ -48390,7 +48390,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
   },
   {
     slug: 'web-fonts-performance',
-    seoTitle: 'Reduce Font Load on WordPress: Faster Web Fonts Guide',
+    seoTitle: 'Reduce Web Font Load in WordPress: Faster Fonts Guide',
     title: 'Business Website Web Font Performance: How to Reduce Font Load in WordPress and Shopify',
     description: 'Reduce font load on WordPress and Shopify: cut font weights, self-host WOFF2, use font-display swap and preload one font to speed up LCP.',
     date: '2026-09-28',
@@ -48398,7 +48398,6 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'elementor-developer'],
     body: `
-<p>To reduce font load on your website, use one or two font families with only the weights you need, serve them as WOFF2 from your own domain and add font-display: swap so text appears straight away. Then preload the main font and remove any fonts your theme or plugins load but never use.</p>
 <blockquote><strong>Short answer:</strong> To reduce font load, keep to one or two families and two or three weights, serve WOFF2 files from your own domain, add font-display: swap, preload only the main above-the-fold font and remove fonts your theme or plugins load but never use. On many WordPress sites, self-hosting Google Fonts and cutting unused weights is the quickest win.</blockquote>
 <h2>Why web fonts affect business website performance</h2>
 <p>Every custom font is a file the browser must download before it can draw text in that font. Each weight (regular, medium, bold) and style (italic) is usually a separate file. A theme with two families in four weights each can mean eight font files before the page looks right.</p>
@@ -48429,6 +48428,9 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <p>Preloading tells the browser to fetch a font early, before it discovers it in the CSS. Preload only the one or two files used above the fold, such as your heading font, or you will slow down other resources.</p>
 <pre><code>&lt;link rel="preload" href="/fonts/heading.woff2" as="font" type="font/woff2" crossorigin&gt;</code></pre>
 <h3>6. Subset fonts</h3>
+<p>Subsetting strips characters you never use from a font file. A Latin-only subset is much smaller than a full file with Cyrillic, Greek and Vietnamese. If your site uses Hindi or Marathi, keep the Devanagari subset and load it only on those pages; see <a href="/blog/hindi-devanagari-fonts-website/">Hindi and Devanagari fonts</a>. Google Fonts subsets automatically; for self-hosted files, tools such as glyphhanger or pyftsubset do it.</p>
+<pre><code>pyftsubset Inter.ttf --unicodes="U+0000-00FF,U+20B9" --flavor=woff2 --output-file=inter-latin.woff2</code></pre>
+<p>Need this done on a live site? Font clean-up is part of <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</p>
 <h3>7. Consider variable fonts</h3>
 <p>A variable font holds many weights in one file. If you need three or more weights of one family, a single variable WOFF2 file can be smaller than separate files. If you only need two weights, separate files are often lighter.</p>
 <h3>8. Reduce layout shift with a matched fallback</h3>
@@ -54219,6 +54221,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
 <p>To turn Instagram followers into website enquiries, give every post and story one clear next step and send people to a page that matches what they just saw, where enquiring takes two taps through WhatsApp, a call or a short form. Then tag every link you share with UTM parameters, so Google Analytics shows which posts bring customers and not just likes.</p>
+<p>Example bio link: <code>https://yourdomain.com/offer/?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=bio</code>. Use <code>utm_campaign=story-diwali</code> or similar for each Story, then read the results in GA4 under Reports &gt; Acquisition &gt; Traffic acquisition.</p>
 <p>Plenty of Indian businesses have a busy Instagram account and a quiet website. Followers like the posts, a few send "price?" in the DMs, and most never visit the site or become customers. The problem usually isn't the content but the path from a post to an enquiry. That path usually ends on a focused page, which is what <a href="/landing-page-design/">landing page design</a> is for: one message, one action, WhatsApp and a form near the top, and tracking that shows which clicks became leads.</p>
 <p>This guide covers organic Instagram: your profile, posts, Stories and DMs. If you are deciding whether paid ads should open WhatsApp directly or a page on your site, see <a href="/blog/click-to-whatsapp-ads-vs-website/">click-to-WhatsApp ads vs a website landing page</a>.</p>
 
@@ -59956,8 +59959,9 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['website-for-manufacturers', 'wordpress-seo-services'],
     body: `
-<p>A tractor dealer website should do four things well: say precisely which brands you are authorised to sell and where, give each model or implement a clear page with an on-road price enquiry, handle finance and subsidy questions without overpromising, and show that your service workshop and spares counter will look after the farmer for years. Build it in Hindi or the regional language your customers use, make call and WhatsApp the main buttons, and keep pages light enough for slow rural networks.</p>
-<p>Farmers rarely buy a tractor on impulse. They compare horsepower, ask neighbours, check finance and often visit the showroom more than once. More of that research now starts on a phone, with a model name plus the nearest town. A dealership site is closer to a manufacturer's catalogue than a shop window, which is why I build them on the same foundations as <a href="/website-for-manufacturers/">websites for manufacturers and B2B businesses</a>: organised product pages, specifications and an enquiry on every page.</p>
+<p>A tractor dealer website should state which brands you are authorised to sell and where, give each model a page with an on-road price enquiry, answer finance and subsidy questions honestly, and show your service workshop and spares counter. Build it in the regional language your customers use, with call and WhatsApp as the main buttons.</p>
+<table><thead><tr><th>Page</th><th>What it must show</th></tr></thead><tbody><tr><td>Home</td><td>Authorised brands, branches, call and WhatsApp</td></tr><tr><td>Model pages</td><td>HP, key specs, photos, on-road price enquiry</td></tr><tr><td>Implements</td><td>Rotavators, harvesters, trolleys with enquiry</td></tr><tr><td>Finance and subsidy</td><td>Lenders you work with, documents needed, no promised amounts</td></tr><tr><td>Service and spares</td><td>Workshop hours, booking, genuine parts</td></tr><tr><td>Branches</td><td>Address, map, phone per location</td></tr></tbody></table>
+<p>Farmers rarely buy a tractor on impulse. They compare horsepower, ask neighbours, check finance and often visit the showroom more than once. More of that research now starts on a phone, with a model name plus the nearest town. A dealership site is closer to a manufacturer's catalogue than a shop window, which is why Samverse builds them on the same foundations as <a href="/website-for-manufacturers/">websites for manufacturers and B2B businesses</a>: organised product pages, specifications and an enquiry on every page.</p>
 <p>This guide is for tractor, harvester and implement dealers. If you sell seeds, fertilisers or other crop inputs, <a href="/blog/website-for-agriculture-businesses/">websites for agriculture and agri-input companies</a> fits better.</p>
 
 <h2>What "tractor dealer website services" should include</h2>
@@ -64284,6 +64288,7 @@ wp db check</code></pre>
     body: `
 <p>Local SEO for Pune businesses means getting found when someone in Pune or Pimpri-Chinchwad searches for what you sell, such as &quot;dentist in Baner&quot; or &quot;interior designer Wakad&quot;. Start with a complete Google Business Profile, a fast website with clear service pages, consistent contact details and genuine reviews, then add area pages and content once those basics are right.</p>
 <p>This guide walks through what works for local businesses across Pune and PCMC, what to avoid, and how to measure whether it is bringing enquiries.</p>
+<table><thead><tr><th>Step</th><th>Where</th><th>Done when</th></tr></thead><tbody><tr><td>Complete Google Business Profile</td><td>business.google.com</td><td>Category, hours, services, photos and Pune area filled</td></tr><tr><td>Same name, address, phone everywhere</td><td>Website footer, GBP, directories</td><td>No mismatches</td></tr><tr><td>One page per service</td><td>Your website</td><td>Each names the service and Pune areas you serve</td></tr><tr><td>Ask for reviews</td><td>GBP review link via WhatsApp</td><td>Steady, genuine reviews</td></tr><tr><td>Track calls and forms</td><td>Search Console and Analytics</td><td>Enquiries counted per month</td></tr></tbody></table>
 
 <h2>Local SEO for Pune businesses: where to start</h2>
 <p>Pune is not one market. Someone in Hadapsar rarely searches for a clinic in Aundh, and a buyer in Chakan thinks differently from one in Koregaon Park. Google knows this too, so local results depend heavily on the searcher&#39;s location. That makes three things matter most:</p>
@@ -65357,7 +65362,7 @@ any unused part of the advance refunded as agreed</code></pre>
   },
   {
     slug: 'wordpress-xmlrpc-explained',
-    seoTitle: 'What Is xmlrpc.php? Should You Disable It | Samverse',
+    seoTitle: 'What Is xmlrpc.php and Should You Disable It?',
     title: 'WordPress XML-RPC Explained: Should You Disable xmlrpc.php?',
     description: 'Check if xmlrpc.php is open on your WordPress site, see what still needs it, and block it safely at the server, firewall or with a security plugin.',
     date: '2026-10-01',
@@ -65365,11 +65370,13 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance'],
     body: `
-<p>Samverse disables or restricts xmlrpc.php on the WordPress sites it maintains, because XML-RPC is an old remote-publishing interface that attackers often abuse.</p>
-
 <p>On most business WordPress sites you should disable xmlrpc.php, or at least restrict it, because it is an old remote-publishing interface that few modern tools need and bots use it for password guessing and pingback abuse. Check first whether Jetpack, an older mobile app or a remote publishing tool relies on it, then block it at the server, firewall or with a security plugin.</p>
+<p>On Apache or LiteSpeed hosting (including Hostinger), this <code>.htaccess</code> rule blocks it at the server:</p>
+<pre><code>&lt;Files xmlrpc.php&gt;
+  Require all denied
+&lt;/Files&gt;</code></pre>
+<p>On Nginx, add <code>location = /xmlrpc.php { deny all; }</code> to the server block. Then confirm that opening <code>yourdomain.com/xmlrpc.php</code> returns 403. Samverse applies this as part of <a href="/wordpress-maintenance/">WordPress maintenance</a>.</p>
 <p>If you've seen xmlrpc.php hit again and again in your security reports or hosting logs, this guide explains what it is, how to tell whether anything still relies on it, and how to switch it off or restrict it safely.</p>
-<p><strong>The short answer:</strong> if nothing on your site uses XML-RPC, which is true for most business sites that don't use Jetpack or publish from an app, block it at the server or firewall, or at least turn it off with a security plugin. If you do rely on Jetpack or a publishing app, restrict it rather than blocking it outright.</p>
 
 <h2>What xmlrpc.php actually is</h2>
 <p>XML-RPC is an older way for other programs to talk to your WordPress site remotely: publishing posts, uploading images, reading comments and so on, by sending XML messages to a single file, xmlrpc.php, in your site's main folder. It dates from the days when people wrote blog posts in desktop apps and sent them to their site, and it has been enabled by default in WordPress for many years.</p>
@@ -68590,6 +68597,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     related: ['woocommerce-developer', 'wordpress-website-development'],
     body: `
 <p>To take orders for stock you do not have yet, WooCommerce offers backorders, switched on per product under <strong>Product data &gt; Inventory</strong>, and pre-orders, which need a plugin that lets you set a release date and charge upfront or on release. Either way, show an honest dispatch date on the product page and in the order email, so customers know what they are waiting for.</p>
+<table><thead><tr><th></th><th>Backorders</th><th>Pre-orders</th></tr></thead><tbody><tr><td>Built into WooCommerce</td><td>Yes (Product data &gt; Inventory &gt; Allow backorders)</td><td>No, needs a plugin</td></tr><tr><td>Best for</td><td>Restocking an existing product</td><td>A new product with a launch date</td></tr><tr><td>Payment</td><td>Charged at checkout</td><td>Upfront or on release, depending on plugin</td></tr><tr><td>Release date shown</td><td>Only if you add it</td><td>Yes</td></tr></tbody></table>
 <p>Done well, they keep sales coming in during a launch or restock. Done badly, they fill your inbox with customers asking where their order is. Here is how to set them up and run them honestly.</p>
 
 <h2>Backorders vs pre-orders</h2>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What Is xmlrpc.php? Should You Disable It | Samverse</title>
+  <title>What Is xmlrpc.php and Should You Disable It? | Samverse</title>
   <meta name="description" content="Check if xmlrpc.php is open on your WordPress site, see what still needs it, and block it safely at the server, firewall or with a security plugin.">
   <meta name="author" content="Samverse">
   <meta name="google-adsense-account" content="ca-pub-7430741863334470">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Samverse">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://samverse.space/blog/wordpress-xmlrpc-explained/">
-  <meta property="og:title" content="What Is xmlrpc.php? Should You Disable It | Samverse">
+  <meta property="og:title" content="What Is xmlrpc.php and Should You Disable It? | Samverse">
   <meta property="og:description" content="Check if xmlrpc.php is open on your WordPress site, see what still needs it, and block it safely at the server, firewall or with a security plugin.">
   <meta property="og:image" content="https://samverse.space/assets/og/blog-wordpress-xmlrpc-explained.png">
   <meta property="og:image:width" content="1200">
@@ -234,11 +234,13 @@
               <li>Block it at the server or firewall to save resources, or switch it off with a security plugin or code snippet, then test Jetpack, apps and connected services; restrict instead of blocking if something needs it.</li>
             </ul>
           </div>
-<p>Samverse disables or restricts xmlrpc.php on the WordPress sites it maintains, because XML-RPC is an old remote-publishing interface that attackers often abuse.</p>
-
 <p>On most business WordPress sites you should disable xmlrpc.php, or at least restrict it, because it is an old remote-publishing interface that few modern tools need and bots use it for password guessing and pingback abuse. Check first whether Jetpack, an older mobile app or a remote publishing tool relies on it, then block it at the server, firewall or with a security plugin.</p>
+<p>On Apache or LiteSpeed hosting (including Hostinger), this <code>.htaccess</code> rule blocks it at the server:</p>
+<pre><code>&lt;Files xmlrpc.php&gt;
+  Require all denied
+&lt;/Files&gt;</code></pre>
+<p>On Nginx, add <code>location = /xmlrpc.php { deny all; }</code> to the server block. Then confirm that opening <code>yourdomain.com/xmlrpc.php</code> returns 403. Samverse applies this as part of <a href="/wordpress-maintenance/">WordPress maintenance</a>.</p>
 <p>If you've seen xmlrpc.php hit again and again in your security reports or hosting logs, this guide explains what it is, how to tell whether anything still relies on it, and how to switch it off or restrict it safely.</p>
-<p><strong>The short answer:</strong> if nothing on your site uses XML-RPC, which is true for most business sites that don't use Jetpack or publish from an app, block it at the server or firewall, or at least turn it off with a security plugin. If you do rely on Jetpack or a publishing app, restrict it rather than blocking it outright.</p>
 
 <h2 id="what-xmlrpc-php-actually-is">What xmlrpc.php actually is</h2>
 <p>XML-RPC is an older way for other programs to talk to your WordPress site remotely: publishing posts, uploading images, reading comments and so on, by sending XML messages to a single file, xmlrpc.php, in your site's main folder. It dates from the days when people wrote blog posts in desktop apps and sent them to their site, and it has been enabled by default in WordPress for many years.</p>

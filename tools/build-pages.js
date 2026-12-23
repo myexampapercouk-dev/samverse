@@ -50,7 +50,7 @@ const TOOL_LINKS = require('./tool-links'); // contextual links from posts to th
 const TUT = require('./tutorials-build');
 TUT.injectLinks(POSTS); // contextual links from related posts to /tutorials/ pages
 // Extra contextual links (free tools, tutorials, country pages): one sentence per post, before the FAQ heading
-for (const [slug, sentence] of [...Object.entries({ ...require('./context-links') }).concat(Object.entries(require('./money-links'))])) {
+for (const [slug, sentence] of [...Object.entries(require('./context-links')), ...Object.entries(require('./money-links'))]) {
   const p = POSTS.find(x => x.slug === slug); const href = (sentence.match(/href="([^"]+)"/) || [])[1];
   if (!p || p.body.includes(`href="${href}"`)) continue;
   const para = `<p>${sentence}</p>\n\n`, m = p.body.match(/<h2[^>]*>\s*(?:FAQs?|Frequently asked questions)/i);
@@ -884,6 +884,7 @@ ${JSON.stringify(schema, null, 2)}
           <span class="eyebrow">Blog</span>
           <h1>WordPress &amp; website tips for <span class="grad">business owners</span></h1>
           <p class="lead">Plain-English guides on WordPress, website costs, speed, security, SEO and selling online, so you can make better decisions about your website.</p>
+          <p class="muted">Rather have it done for you? Samverse is a <a href="/wordpress-developer-pune/">WordPress developer in Pune</a> you can <a href="/hire-wordpress-developer/">hire for single projects or ongoing work</a>, covering <a href="/shopify-developer/">Shopify stores</a>, <a href="/woocommerce-developer/">WooCommerce builds</a>, <a href="/wordpress-speed-optimization/">speed fixes</a>, <a href="/wordpress-maintenance/">monthly maintenance</a> and <a href="/wordpress-outsourcing-services/">white-label outsourcing for agencies</a>.</p>
           ${updatedLine(LIVE_POSTS)}
         </div>
       </div>
