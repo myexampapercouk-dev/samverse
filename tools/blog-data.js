@@ -59094,7 +59094,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['website-for-schools-and-coaching', 'landing-page-design'],
     body: `
-<p>A website for cooking and baking classes should show your upcoming workshops with dates, menus, level and fee, let people book and pay for a seat online by UPI or card, and answer the common questions before they reach WhatsApp. Recipes, real student photos and pages for corporate and kids sessions do the rest.</p>
+<p>A website for cooking and baking classes should list upcoming workshops with dates, menus, level and fee, take seat bookings with UPI or card payment, and answer common questions before people reach WhatsApp. Recipes, real student photos and separate pages for corporate and kids sessions do the rest.</p>
 <p>Many studios answer the same questions one by one on Instagram and WhatsApp: what will I make, when is the next batch, is it suitable for a beginner, and how do I book? That works until those messages arrive dozens of times a week and seats still go unfilled. A good website answers them once and takes bookings while you teach.</p>
 
 <h2>What students look for before booking</h2>
@@ -59108,6 +59108,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
   <li><strong>Batch size, venue and parking</strong>, plus the fee and how to pay</li>
 </ul>
 <p>Answer these on every workshop page and you'll spend less time on repetitive messages and more time teaching.</p>
+
+<h3>Workshop page checklist</h3><ul><li>Date, start and end time, venue or online link</li><li>Dish list and level (beginner, intermediate, advanced)</li><li>Eggless, vegetarian or Jain options stated clearly</li><li>Seats left and the booking cut-off</li><li>What to bring, what is provided, and the refund or transfer rule</li><li>A "Book a seat" button that goes straight to payment</li></ul>
 
 <h2>A workshops calendar that stays current</h2>
 <p>The calendar is the heart of a class studio website. Give each workshop its own page with the date and time, menu, level, fee, seats left, what to bring and the venue, and list upcoming sessions by month with simple filters such as baking, Indian cuisine, world cuisine, kids and online.</p>
@@ -59219,7 +59221,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>Short answer: a recording studio website should let a client hear your work, see your rooms, check your equipment and request a slot without a long WhatsApp thread. That means a separate page for each service (recording, mixing, mastering, dubbing, podcasts), an accurate gear list, a room tour, audio samples you have the right to share, a slot request form with clear booking rules, and an explanation of what affects your rates.</p>
+<p>A recording studio website should let clients hear your work, see your rooms, check your gear and request a slot without a long WhatsApp thread. Give each service its own page, publish an accurate gear list and room tour, share samples you have rights to, and explain booking rules and what affects rates.</p>
 <p>Most studios in India run on word of mouth and Instagram. That works until someone searches "podcast studio near me" or "dubbing studio in Mumbai" and finds a competitor whose site answers their questions first. A focused site through <a href="/wordpress-website-development/">WordPress website development</a> gives every service a home and keeps booking simple.</p>
 
 <h2>What a website for recording studios must show three kinds of client</h2>
@@ -59232,6 +59234,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     <tr><td>Everyone</td><td>Location, parking, lift access, hours including late nights, how rates work</td><td>Contact and booking page</td></tr>
   </tbody>
 </table>
+
+<h3>Slot request form fields</h3><table><thead><tr><th>Field</th><th>Why it matters</th></tr></thead><tbody><tr><td>Service (recording, mixing, mastering, dubbing, podcast)</td><td>Routes the request to the right engineer</td></tr><tr><td>Preferred date and number of hours</td><td>Lets you check room availability</td></tr><tr><td>Number of performers or voices</td><td>Decides room and mic setup</td></tr><tr><td>Reference track or brief link</td><td>Sets expectations before the session</td></tr><tr><td>Deadline for final delivery</td><td>Flags rush work early</td></tr></tbody></table>
 
 <h2>One page per service</h2>
 <p>Someone searching "online mixing and mastering" wants a page about exactly that, not a list of ten services. Each service page should answer the same five things: what is included, what the client brings, typical turnaround, revisions covered and the formats you deliver.</p>
@@ -59368,7 +59372,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>Lead scoring for a small business means giving each enquiry a few points based on what it tells you, so you know who to call first and how much effort each one deserves. You do not need expensive software. A spreadsheet, a well-designed enquiry form and some honest thinking about your past customers are enough to start.</p>
+<p>Lead scoring for a small business means giving each enquiry a few points based on what it tells you, so you know who to call first and how much effort each deserves. A spreadsheet, a well-designed enquiry form and an honest look at past customers are enough to start.</p>
 <p>When a few enquiries arrive each week, you can call everyone straight away. When dozens arrive from your website, Google Ads, Instagram, WhatsApp and phone calls, a quick and consistent way to prioritise saves time and stops good leads going cold while you chase vague ones.</p>
 
 <h2>What lead scoring is, and what it isn't</h2>
@@ -59378,6 +59382,9 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 <li><strong>Intent:</strong> how ready are they? A clear timeline, a specific request, asking for a site visit or a call.</li>
 </ul>
 <p>Lead scoring is a way to prioritise, not a filter for ignoring people. It is also a rule of thumb, not a prediction. You will refine it as you learn which signals really matter for your business.</p>
+
+<h3>Spreadsheet formula to total a score</h3><p>With budget points in column C, timeline in D, location fit in E and source in F, put this in G2 and copy it down, then sort by column G:</p><pre><code>=SUM(C2:F2)
+=IF(G2&gt;=8,"Call today",IF(G2&gt;=5,"Call this week","Nurture"))</code></pre>
 
 <h2>Enquiry details that signal a serious buyer</h2>
 <p>Start by looking back at your last few months of enquiries, both the ones that became customers and the ones that did not. Common signals include:</p>
@@ -59761,6 +59768,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 </ul>
 <p>Answer these on your homepage and service pages, and you will get fewer vague &quot;rates?&quot; messages and more enquiries from families ready to book.</p>
 
+<h3>Enquiry form fields for sangeet bookings</h3><ul><li>Wedding and sangeet date, and city</li><li>Number of performers and age range</li><li>Number of songs or acts</li><li>Session type: home, studio or online</li><li>Rehearsal days available before the event</li><li>Preferred contact: call or WhatsApp</li></ul>
+
 <h2>Website for wedding choreographers: the pages you need</h2>
 <table>
 <thead><tr><th>Page</th><th>Purpose</th><th>Key content</th></tr></thead>
@@ -60011,8 +60020,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'E-commerce',
     related: ['woocommerce-developer', 'landing-page-design'],
     body: `
-<p>WooCommerce gift cards need a plugin: it creates a gift card product, generates a unique code after payment, emails it to the recipient and lets them redeem the balance at checkout. Shopify, by contrast, includes gift cards as a built-in feature. On either platform, the hard part is not the setup but the rules: validity, partial use, refunds, GST and fraud checks.</p>
-<p>This guide explains how to sell gift cards and offer store credit on an Indian online store, and how WooCommerce and Shopify compare.</p>
+<p>WooCommerce gift cards need a plugin that creates a gift card product, generates a unique code after payment, emails it to the recipient and lets them redeem the balance at checkout. Shopify includes gift cards built in. On either platform the hard part is the rules: validity, partial use, refunds, GST and fraud checks.</p>
+<p></p>
 
 <h2>Why sell gift cards and offer store credit</h2>
 <ul>
@@ -60022,6 +60031,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
 <li><strong>Goodwill:</strong> a small credit after a delayed order can be quicker and cheaper than a full complaint process.</li>
 <li><strong>New customers:</strong> recipients often discover your brand for the first time through a gift.</li>
 </ul>
+
+<h3>Where the settings live</h3><ul><li><strong>WooCommerce:</strong> enable coupons first at WooCommerce &gt; Settings &gt; General &gt; Enable the use of coupon codes, then configure your gift card plugin under its own WooCommerce settings tab and create the gift card under Products &gt; Add New.</li><li><strong>Shopify:</strong> Settings &gt; Gift cards sets the expiry rule; Products &gt; Gift cards &gt; Create gift card product adds denominations.</li></ul>
 
 <h2>How WooCommerce gift cards work</h2>
 <p>WooCommerce has no gift card feature in its core plugin. You add it with an extension, either the official gift cards extension or one of several third-party plugins. Most work in a similar way:</p>
@@ -60403,8 +60414,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-website-development'],
     body: `
-<p>To fix a WordPress plugin conflict, first protect the live site with a backup, then reproduce the problem on a staging copy or in Health Check troubleshooting mode. Switch to a default theme and deactivate plugins in halves until the problem disappears, re-enable them to find the exact pair that clashes, and confirm it in the PHP debug log or the browser console. Then update, replace or roll back one of the two plugins, and change how you update so it doesn't happen again.</p>
-<p>A conflict happens when two plugins, or a plugin and your theme, each work alone but break something together: a form stops sending, a layout falls apart, checkout hangs or the site shows a critical error. Finding and fixing these safely is a routine part of my <a href="/wordpress-maintenance/">WordPress maintenance</a> work, and this guide is the same method written out so you can follow it yourself.</p>
+<p>To fix a WordPress plugin conflict, back up the live site, reproduce the problem on staging or in Health Check troubleshooting mode, switch to a default theme and deactivate plugins in halves until it disappears. Confirm the clashing pair in the debug log or browser console, then update, replace or roll back one.</p>
+<p>A conflict happens when two plugins, or a plugin and your theme, each work alone but break something together: a form stops sending, a layout falls apart, checkout hangs or the site shows a critical error. Finding and fixing these safely is a routine part of my <a href="/wordpress-maintenance/">WordPress maintenance</a></p>
 <blockquote><strong>Short answer:</strong> For a WordPress plugin conflict fix, back up, then reproduce the problem on staging or in Health Check troubleshooting mode. Switch to a default theme, deactivate plugins in halves until the problem stops, re-enable them to find the clashing pair, confirm it in the debug log or console, then update, replace or roll back one plugin.</blockquote>
 
 <h2>Is it really a plugin conflict?</h2>
@@ -60683,9 +60694,9 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Industries',
     related: ['website-for-manufacturers', 'woocommerce-developer'],
     body: `
-<p>A laboratory equipment website is judged by technical people who already know what they need. It should let them find a model by its number, compare specifications in a consistent format, see exactly what your relationship with each principal is, download the datasheet and request a quote that suits their procurement process. Installation, AMC and calibration pages then show you will still be around after the sale.</p>
+<p>A laboratory equipment website should let technical buyers find a model by its number, compare specifications in a consistent format, see your exact relationship with each principal, download the datasheet and request a quote that suits their procurement process. Installation, AMC and calibration pages show you will support them after the sale.</p>
 <p>That is a B2B catalogue build with quote requests in place of a cart, the kind of site described under <a href="/website-for-manufacturers/">websites for manufacturers and B2B suppliers</a>. If you also sell glassware, plasticware, reagents or other consumables that labs reorder regularly, those can sit in an online shop alongside the quote-only instruments, which is where <a href="/woocommerce-developer/">WooCommerce development</a> comes in.</p>
-<p>This guide is for suppliers to research, teaching, testing and industrial labs. Suppliers to hospitals and clinics face different buyers and rules; see <a href="/blog/website-for-medical-equipment-suppliers/">websites for medical equipment suppliers</a>.</p>
+<p>Suppliers to hospitals and clinics face different buyers and rules; see <a href="/blog/website-for-medical-equipment-suppliers/">websites for medical equipment suppliers</a>.</p>
 
 <h2>Model numbers are the search queries</h2>
 <p>A purchase officer with an indent in hand, or a scientist replacing an instrument, often types the exact model number into Google or into your site search. Make sure both find it.</p>
@@ -60696,6 +60707,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
   <li>Keep discontinued models online with a note and a link to the current replacement, because people still search for them</li>
   <li>Group models that differ only by capacity or range on one family page, with a comparison table</li>
 </ul>
+
+<h3>Product page specification checklist</h3><ul><li>Model number in the title, URL and H1</li><li>Principal brand and your authorisation status</li><li>Range, accuracy, resolution and units in a fixed order</li><li>Power, dimensions and operating conditions</li><li>Datasheet, manual and calibration certificate as PDFs</li><li>"Request quote" button that carries the model number into the form</li></ul>
 
 <h2>Specifications that compare like with like</h2>
 <p>The single most useful thing on a lab equipment site is a specification table that uses the same fields, units and order for every product in a category. When one balance lists readability and another lists "accuracy", buyers cannot compare them and will move on.</p>
@@ -61450,7 +61463,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-for-manufacturers'],
     body: `
-<p>Yes, Google can find and rank PDFs, but only if the text inside is real, selectable text and the file is linked from a page Google can crawl. For most businesses the best approach is to put the important content on an HTML page and offer the brochure or catalogue as a download, then optimise the PDF itself so it also performs.</p>
+<p>Yes, Google can find and rank PDFs, but only if the text is real, selectable text and the file is linked from a crawlable page. The best approach for most businesses is to put the key content on an HTML page, offer the brochure as a download, and optimise the PDF itself too.</p>
 <p>This guide explains SEO for PDFs in practical terms for Indian manufacturers, schools, builders, <a href="/hotel-website-design/">hotels and service firms</a> that rely on brochures, price lists and product catalogues.</p>
 
 <h2>How Google treats PDFs</h2>
@@ -61803,9 +61816,9 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'wordpress-speed-optimization'],
     body: `
-<p><strong>Short answer:</strong> The best Hindi fonts for a website are free Unicode Devanagari web fonts such as Noto Sans Devanagari or Mukta from Google Fonts. Set Hindi slightly larger than your English text, give it more line height, and never put Hindi text in images.</p>
+<p>The best Hindi fonts for a website are free Unicode Devanagari web fonts such as Noto Sans Devanagari or Mukta from Google Fonts. Set Hindi slightly larger than your English text, give it more line height, load only the weights you use, and never put Hindi text inside images.</p>
 <p>The best Hindi fonts for a website are Unicode Devanagari fonts that stay readable at small sizes on phones, pair well with your English font and load quickly. Use real Unicode text, never images of Hindi or old non-Unicode fonts, give Hindi a slightly larger size and more line height than English, and load only the weights you need.</p>
-<p>This guide covers choosing, pairing, sizing and loading Devanagari fonts, setting them up in WordPress and testing them. It applies to Hindi, Marathi and other languages written in Devanagari, which many Indian business, education, government-facing and community websites need.</p>
+<p>It applies to Hindi, Marathi and other languages written in Devanagari, which many Indian business, education, government-facing and community websites need.</p>
 
 <p>The same rules apply to Marathi. If you are planning a site mainly for Maharashtra customers, see <a href="/blog/multilingual-wordpress-website-hindi-english/">Marathi website design</a> for language structure, URLs and Marathi SEO.</p>
 
@@ -61967,7 +61980,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-seo-services'],
     body: `
-<p>Once a category grows past a few dozen products, scrolling stops working. Shoppers want to narrow hundreds of kurtas down to "cotton, size L, in stock" in a few taps. Product filters, also called faceted search or layered navigation, do exactly that. Badly planned filters do the opposite: confusing options, slow pages and thousands of near-duplicate URLs for Google to crawl. Here's how to get them right in WooCommerce.</p>
+<p>WooCommerce product filters let shoppers narrow a large category to, say, "cotton, size L, in stock" in a few taps. Set up global attributes first, choose filters from how buyers decide, keep filtered pages fast, and stop filter URLs creating thousands of near-duplicate pages for Google to crawl.</p>
 
 <h2>Does your store need filters yet?</h2>
 <p>Filters earn their place when categories are large and products differ in ways buyers care about. A store with twenty products in clear categories is usually better served by good category pages and a working search box. Consider filters when shoppers regularly scroll through several pages of a category, or keep asking on WhatsApp "do you have this in blue?" or "is this available in XL?".</p>
@@ -62101,12 +62114,15 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Growth',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>A contact page that gets enquiries makes it easy for a ready visitor to reach you in the way they prefer. In India that usually means a short form, a tap-to-call number and a WhatsApp button, plus your address and map if customers visit, your working hours and an honest note on how quickly you reply. Remove anything that slows them down, and track every enquiry so none are missed.</p>
-<p>This guide covers contact page design that turns visitors into enquiries: what to include, how to design the form, where WhatsApp fits, and the mistakes that quietly lose leads.</p>
+<p>A contact page that gets enquiries lets a ready visitor reach you the way they prefer. In India that means a short form, tap-to-call number and WhatsApp button, plus address and map if customers visit, working hours and an honest reply time. Remove friction and track every enquiry.</p>
+<p></p>
 
 <h2>Why the contact page matters</h2>
 <p>Visitors who reach the contact page have already decided they might want to talk to you. That makes it one of the most valuable pages on the site, yet it is often an afterthought: a generic form, an email address and a map. Small changes here can make a real difference, because you are not persuading cold traffic, just removing friction for interested people.</p>
 <p>It also works as a trust page. Visitors check whether you are a real business with a real address, phone number and working hours before they get in touch.</p>
+
+<h3>Tap-to-call and WhatsApp links</h3><p>Use these link formats so mobile visitors can reach you in one tap (replace the number with yours, including the country code, no spaces or plus sign in the WhatsApp link):</p><pre><code>&lt;a href="tel:+919999999999"&gt;Call us&lt;/a&gt;
+&lt;a href="https://wa.me/919999999999?text=Hi%2C%20I%20have%20an%20enquiry"&gt;WhatsApp us&lt;/a&gt;</code></pre>
 
 <h2>What to include on a contact page</h2>
 <table>
@@ -62367,12 +62383,14 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Industries',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>A website for carpenters should prove the quality of your work, list the jobs you take on, and make it easy to request a quote. Homeowners, interior designers and builders all want to see finished projects before they call. If your site shows real wardrobes, kitchens and beds you have made, explains the materials you work with and has a simple quote form with WhatsApp, it will bring better enquiries than word of mouth alone.</p>
-<p>This guide is for independent carpenters, small workshops and custom furniture makers in Indian cities and towns. It covers the pages to build, how to present your portfolio, and how to get found locally.</p>
+<p>A website for carpenters should prove the quality of your work, list the jobs you take on and make requesting a quote easy. Show real wardrobes, kitchens and beds you have made, explain the materials you use, and add a simple quote form with WhatsApp to win better enquiries than word of mouth.</p>
+<p>It covers the pages to build, how to present your portfolio, and how to get found locally.</p>
 
 <h2>Why carpenters need a website now</h2>
 <p>Many carpenters get most of their work through referrals, contractors and interior designers. That still matters. But people increasingly check online before calling anyone, even when a friend has recommended you. A website gives them somewhere to see your work, and it gives you a way to reach clients beyond your current network, such as new housing societies in your area or designers looking for a reliable workshop.</p>
 <p>It also saves time. Instead of sending the same photos again and again on WhatsApp, you can share one link to a portfolio organised by type of work.</p>
+
+<h3>Quote form fields that save a site visit</h3><ul><li>Item type: wardrobe, modular kitchen, bed, TV unit, repair</li><li>Rough size or room dimensions</li><li>Material preference: plywood grade, MDF, solid wood, laminate or veneer</li><li>Photos of the space (file upload)</li><li>Locality and preferred visit date</li></ul>
 
 <h2>Pages a carpenter website needs</h2>
 <table>
@@ -62487,8 +62505,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Industries',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>A website for bike rentals in India should let a rider see which bikes and scooters you have, check the tariff and deposit, understand the documents needed and book a slot from their phone in a couple of minutes. If those steps are easy, the site turns searches like "bike rental near me" into bookings instead of phone calls that go unanswered while you are busy handing over keys.</p>
-<p>This guide is for bike and scooter rental businesses in cities and tourist destinations across India, from Goa and Manali to Pune, Bangalore and Jaipur. It covers the pages to build, how online booking works, the policy details riders look for and how to get found locally.</p>
+<p>A website for bike rentals in India should show which bikes and scooters you have, the tariff and deposit, the documents needed, and let a rider book from their phone in a couple of minutes. Make those steps easy and searches like "bike rental near me" become bookings, not missed calls.</p>
+<p>It covers the pages to build, how online booking works, the policy details riders look for and how to get found locally.</p>
 
 <h2>What riders look for before booking</h2>
 <p>Bike rental customers are often tourists, students or working professionals on short trips. Many are searching on mobile data, sometimes just after arriving at a railway station or airport. They want quick answers to:</p>
@@ -62501,6 +62519,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
 <li><strong>Pickup and drop:</strong> the location, opening hours and whether doorstep delivery is offered.</li>
 <li><strong>Extras:</strong> helmets, riding gear, luggage carriers and fuel policy.</li>
 </ul>
+
+<h3>Booking form checklist</h3><ul><li>Pickup and drop date and time</li><li>Bike or scooter model, with helmet count</li><li>Pickup point or doorstep delivery address</li><li>Driving licence upload and ID type</li><li>Deposit amount and refund timeline shown before payment</li><li>Agreement to fuel, damage and late-return rules</li></ul>
 
 <h2>Pages a website for bike rentals needs</h2>
 <table>
@@ -62897,9 +62917,9 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Industries',
     related: ['woocommerce-developer', 'wordpress-website-development'],
     body: `
-<p>Sell live plants online only as far as you can deliver them in good condition, and build the rest of the site around that limit. A nursery website that works sets delivery zones by plant size, shows real photos of current stock with honest sizes, explains care in plain words, keeps seasonal availability up to date and gives bulk buyers a separate route to a quote.</p>
+<p>Sell live plants online only as far as you can deliver them in good condition, and build the site around that limit. Set delivery zones by plant size, show real photos of current stock with honest sizes, explain care plainly, keep seasonal availability current and give bulk buyers a separate quote route.</p>
 <p>Most nurseries end up with a mix: a shop for small and medium plants, pots and potting mix, and enquiry-only listings for trees, large palms and bulk orders. That mix is what I set up under <a href="/woocommerce-developer/">WooCommerce development</a>, with shipping rules, stock and cash on delivery handled in one dashboard. If you only want a catalogue that sends enquiries to WhatsApp, a simpler <a href="/wordpress-website-development/">WordPress website</a> does the job without a checkout.</p>
-<p>This guide is for nurseries that grow or stock plants. If your main work is designing and maintaining gardens, the page you need is closer to <a href="/blog/website-for-landscaping-gardening-services/">websites for landscaping and gardening services</a>.</p>
+<p>If your main work is designing and maintaining gardens, the page you need is closer to <a href="/blog/website-for-landscaping-gardening-services/">websites for landscaping and gardening services</a>.</p>
 
 <h2>Start with delivery zones, not the homepage</h2>
 <p>The biggest mistake on nursery websites is a checkout that accepts any pin code for any plant. A two-foot areca palm and a packet of seeds cannot travel the same way. Before designing pages, sit with whoever does your deliveries and agree three or four zones.</p>
@@ -62923,6 +62943,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
   <li>How soon after delivery a problem must be reported, and that you need a photo of the plant and the box</li>
   <li>What you replace, what you refund, and what you do not cover, such as plants that later fail through overwatering</li>
 </ul>
+
+<h3>WooCommerce settings for delivery zones</h3><p>Go to WooCommerce &gt; Settings &gt; Shipping &gt; Add zone, name it (for example "Local delivery"), add the postcodes you serve (ranges like <code>411001...411062</code> work), then add a shipping method. Create a shipping class for large plants under Shipping &gt; Classes and leave it out of distant zones so those plants cannot be ordered there.</p>
 
 <h2>Photograph the plant they will receive</h2>
 <p>Plant buyers are often let down by catalogue photos taken in a greenhouse abroad. Your own photos of your own stock are the single biggest trust signal you can add, and they cost only a phone and some patience.</p>
@@ -63300,7 +63322,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Industries',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>Two-wheeler buyers compare models on their phones, then look for a nearby showroom that will give them a straight on-road quote and a test ride. A dealer website should work within the manufacturer's rules, keep new models and used bikes as separate catalogues, make test rides and service easy to book, word finance enquiries carefully, present electric models alongside petrol ones and give every showroom and service point its own page.</p>
+<p>A two-wheeler dealer website should follow the manufacturer's rules, keep new and used bikes as separate catalogues, make test rides and service easy to book, word finance enquiries carefully, show electric models alongside petrol ones, and give every showroom and service point its own page with a straight route to an on-road quote.</p>
 <p>The build is a business website with model pages, booking forms, WhatsApp and call tracking, of the sort I describe under <a href="/wordpress-website-development/">WordPress website development</a>. Launches, festive offers and exchange campaigns are better served by their own <a href="/landing-page-design/">landing pages</a>, so ad clicks land on the offer they were promised and you can see which campaign brought each enquiry.</p>
 <p>If you sell only electric scooters and motorcycles, <a href="/blog/website-for-ev-dealers/">websites for EV dealers</a> goes into range, charging and subsidy wording in more depth.</p>
 
@@ -63319,6 +63341,8 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
   </tbody>
 </table>
 <p>Multi-brand and used-vehicle dealers should never imply an authorisation they do not hold. Saying you stock or service a make is fine; using its logo as your own is not.</p>
+
+<h3>Test ride form fields</h3><table><thead><tr><th>Field</th><th>Use</th></tr></thead><tbody><tr><td>Model and variant</td><td>Have the right bike ready</td></tr><tr><td>Showroom</td><td>Route to the nearest branch</td></tr><tr><td>Preferred date and time slot</td><td>Plan staff and stock</td></tr><tr><td>Valid licence (yes/no)</td><td>Screen before the visit</td></tr><tr><td>Exchange vehicle (optional)</td><td>Prepare a valuation</td></tr></tbody></table>
 
 <h2>New and used: two different catalogues</h2>
 <p>A new model page sells a model that many people will buy in many colours. A used listing sells one specific vehicle. Mixing them in one template produces pages that do neither job well.</p>
@@ -63437,7 +63461,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-website-development'],
     body: `
-<p>WordPress can update itself in the background: core, plugins, themes and translations. It sounds like the perfect way to stay secure without effort, and for some parts of your site it is. For others, an update that arrives at 3am can break a layout, a form or your checkout before anyone notices.</p>
+<p>Turn WordPress auto-updates on for minor core releases, translations and simple, well-maintained plugins, and keep them off for WooCommerce, page builders, premium themes and anything that touches checkout or forms. Update those by hand after a backup, ideally on staging, so a 3am update cannot break your site unnoticed.</p>
 <p><strong>The short answer:</strong> for most business sites, leave minor core updates and translations on, turn on auto-updates for small, well-maintained plugins, and update major core releases, your theme, page builder and anything to do with WooCommerce or payments by hand, after a backup and ideally a test on staging. Here's what each setting does and how to decide.</p>
 <p>This article is about the auto-update settings themselves. For the hands-on process of updating by hand, see <a href="/blog/update-wordpress-safely/">how to update WordPress safely</a>.</p>
 
