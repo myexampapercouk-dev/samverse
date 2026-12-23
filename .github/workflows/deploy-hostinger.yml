@@ -30,6 +30,8 @@ jobs:
               set net:max-retries 10;
               set net:reconnect-interval-base 5;
               set net:timeout 30;
+              mirror -R --only-newer --parallel=4 --verbose=1 assets/ assets/;
+              put -O ./ style.min.css script.min.js;
               mirror -R --only-newer --parallel=4 --verbose=1 \
                 --exclude-glob .git/ --exclude-glob .git* --exclude-glob .github/ \
                 --exclude-glob .claude/ --exclude-glob tools/ --exclude-glob docs/ \
