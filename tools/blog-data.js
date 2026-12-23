@@ -63609,8 +63609,16 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Guides',
     related: ['wordpress-developer-pune', 'hire-wordpress-developer'],
     body: `
-<p>To choose a WordPress developer in Pune, shortlist three or four people or studios, open their live websites on your own phone over mobile data, ask what they personally built on each, and get a written scope and fixed quote from each that lists pages, features, revision rounds, exclusions and support after launch. Insist that the domain, hosting, WordPress admin login and Google accounts are in your business name. Being local helps if face-to-face meetings matter to you, but communication, process and the quality of live work matter more.</p>
-<p>One disclosure before the checklist: I am a WordPress developer based in Pune myself, and you can read how I work on the <a href="/wordpress-developer-pune/">WordPress developer in Pune</a> page. Use every check below on everyone you speak to, including me.</p>
+<p>To choose a WordPress developer in Pune, shortlist three or four, open their live sites on your phone over mobile data, ask what they personally built, and get a written scope and fixed quote listing pages, features, revisions, exclusions and post-launch support. Keep the domain, hosting and admin login in your business name.</p>
+<p><strong>Quick checklist to send every candidate:</strong></p>
+<ul>
+  <li>Three live site links you built yourself, with your role on each</li>
+  <li>Written scope: pages, features, revision rounds, exclusions</li>
+  <li>Fixed price, payment stages and launch date</li>
+  <li>Domain, hosting, Google accounts and admin login in my business name</li>
+  <li>Backup at launch and a support period in writing</li>
+</ul>
+<p>One disclosure before the checklist: Samverse is a WordPress studio based in Pune, and you can read how Samverse works on the <a href="/wordpress-developer-pune/">WordPress developer in Pune</a> page. Use every check below on everyone you speak to, including Samverse.</p>
 <p>Whether you run a clinic in Kothrud, a manufacturing unit in Chakan or a startup in Baner, you will find freelancers, small studios and larger agencies offering websites across Pune and Pimpri-Chinchwad. The steps below help you tell them apart.</p>
 
 <h2>Step 1: write down what you need</h2>
@@ -63724,9 +63732,9 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
 <h2>Plan for after launch</h2>
 <p>A website needs updates, backups and the occasional fix for years. Before signing, ask how long free fixes last, what counts as a fix rather than a new change, whether there is a monthly maintenance plan and what it covers, and what you receive at handover. For the questions worth asking, see <a href="/blog/choose-wordpress-maintenance-provider/">choosing a WordPress maintenance provider</a>. If a developer doesn't offer maintenance, that's fine, as long as you know who will.</p>
 
-<h2>How I work, so you can compare</h2>
-<p>There is no team behind me: whoever answers your WhatsApp is the one writing the code. Projects run over WhatsApp for everyday questions and approvals, phone calls for planning, and video calls with screen sharing to review the design and train your team. Nearly all of my projects are remote, including sites for a dental clinic in Agra, an interior studio in Hyderabad and a restaurant in Solihull, UK, and Pune clients work with me in exactly the same way.</p>
-<p>You get a written scope and fixed quote, usually within 24 hours of the brief. You pay an advance when work begins and the rest before the site goes live. While it is being built, a private staging address lets you check progress from your own phone whenever you like. At handover, the site sits on hosting in your business name, you hold an administrator login, your team gets a walkthrough over video, a full backup is taken at launch, and a monthly maintenance plan is there if you want it. I can't honestly guarantee rankings, and if your project needs a large in-house team of writers and photographers, an agency may suit you better.</p>
+<h2>How Samverse works, so you can compare</h2>
+<p>At Samverse, whoever answers your WhatsApp is the one writing the code. Projects run over WhatsApp for everyday questions and approvals, phone calls for planning, and video calls with screen sharing to review the design and train your team. Nearly all Samverse projects run remotely from Pune, including sites for a dental clinic in Agra, an interior studio in Hyderabad and a restaurant in Solihull, UK, and Pune clients work with Samverse in exactly the same way.</p>
+<p>You get a written scope and fixed quote, usually within 24 hours of the brief. You pay an advance when work begins and the rest before the site goes live. While it is being built, a private staging address lets you check progress from your own phone whenever you like. At handover, the site sits on hosting in your business name, you hold an administrator login, your team gets a walkthrough over video, a full backup is taken at launch, and a monthly maintenance plan is there if you want it. Samverse can't honestly guarantee rankings, and if your project needs a large in-house team of writers and photographers, an agency may suit you better.</p>
 <p>For local search after launch, <a href="/blog/local-seo-pune-businesses/">local SEO for Pune businesses</a> covers the basics.</p>
 
 <h2>Quick check: compare two Pune quotes properly</h2>
@@ -63739,7 +63747,7 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
 <h2>When to get help</h2>
 <p>Get help when you want a second opinion on a proposal or a fixed quote with a written scope. See <a href="/wordpress-developer-pune/">WordPress developer in Pune</a>, or <a href="/#contact">send the details through the contact form</a>.</p>
 
-<p>I work with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
+<p>Samverse works with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
 
 <h2>FAQs</h2>
 <h3>Should I hire a WordPress developer in Pune or anywhere in India?</h3>
@@ -63999,8 +64007,13 @@ define( 'WP_DEBUG_DISPLAY', false );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>"Error establishing a database connection" means WordPress tried to log in to its MySQL or MariaDB database and failed, so it has nothing to build the page from. Your posts, pages and orders are usually still there. The quickest route to a fix is to check causes in a fixed order: is the database server running, are the four connection details in wp-config.php correct, do those details work when tested outside WordPress, is the hosting account hitting a limit, and only then, are tables damaged or does the database need restoring.</p>
-<p>If you would rather hand it to someone, this is exactly the kind of outage my <a href="/wordpress-maintenance/">WordPress maintenance</a> plans are set up to catch.</p>
+<p>"Error establishing a database connection" means WordPress tried to log in to its MySQL or MariaDB database and failed, so it has nothing to build the page from. Your posts, pages and orders are usually still there. Fix it by checking, in order: the database server, the four details in wp-config.php, the hosting limits, then damaged tables.</p>
+<p>The four lines to compare against your hosting panel's database page:</p>
+<pre><code>define( 'DB_NAME', 'your_database_name' );
+define( 'DB_USER', 'your_database_user' );
+define( 'DB_PASSWORD', 'your_database_password' );
+define( 'DB_HOST', 'localhost' );</code></pre>
+<p>If you would rather hand it to someone, this is exactly the kind of outage Samverse <a href="/wordpress-maintenance/">WordPress maintenance</a> plans are set up to catch.</p>
 <p>A note before you touch anything: download a copy of wp-config.php and take a database export if phpMyAdmin will open. With those two, every step below can be undone.</p>
 
 <p>If the message mentions Redis rather than the database, it is an object cache problem; see <a href="/blog/wordpress-redis-connection-error-fix/">error establishing a Redis connection</a>.</p>
@@ -64639,7 +64652,8 @@ wp db check</code></pre>
     related: ['wordpress-seo-services', 'landing-page-design'],
     body: `
 <p>If your business is not showing on Google Maps, it is usually for one of five reasons: the profile is not verified, it has been suspended, it is set up with the wrong category or address, it is a service-area business with a hidden address, or it exists but ranks too low for the searches you are trying. Start by searching your exact business name; if it appears, the problem is ranking, not visibility.</p>
-<p>This guide walks through each cause, how to check it, and how to fix it for Indian businesses, from shops and clinics to home service providers.</p>
+<p>Samverse handles this as part of <a href="/wordpress-seo-services/">local SEO services</a>, remotely from Pune.</p>
+<p><strong>Where to check:</strong> Google Maps app &gt; your profile picture &gt; Your Business Profiles, or search your business name in Google while signed in to open the owner panel. Look for "Get verified", "Suspended" or "Edits under review".</p>
 
 <h2>Step one: work out which problem you have</h2>
 <p>&quot;Not showing&quot; can mean very different things. Check these in order:</p>
@@ -64900,9 +64914,15 @@ wp db check</code></pre>
     category: 'Pricing',
     related: ['wordpress-seo-services', 'hire-wordpress-developer'],
     body: `
-<p>Samverse notes that SEO price in India depends on the pricing model, a monthly retainer, one-time audit, fixed project or hourly consulting, and on the scope of work each package actually includes.</p>
-<p>SEO pricing in India usually follows one of five models: a monthly retainer, a one-time audit, a fixed-scope project, hourly consulting or a performance-based deal. Quotes vary widely because the work behind them varies: a retainer that writes content and fixes technical issues is a different product from one that sends a monthly report. Compare scope and deliverables, not just the headline number.</p>
-<p>This guide explains each model, what drives the price, how to compare quotes and the warning signs to watch for.</p>
+<p>SEO price in India depends on the model: a monthly retainer, one-time audit, fixed-scope project, hourly consulting or a performance deal. Quotes vary because the work varies: a retainer that writes content and fixes technical issues differs from one that only sends a report. Compare deliverables, not the headline number.</p>
+<p><strong>Quote comparison checklist:</strong></p>
+<ul>
+  <li>List of pages to be changed in month one</li>
+  <li>Number of new or rewritten content pieces per month</li>
+  <li>Technical fixes included, and who implements them</li>
+  <li>How links are earned, with examples</li>
+  <li>Notice period and what you keep if you stop</li>
+</ul>
 
 <h2>SEO pricing in India: the main models</h2>
 <table>
@@ -65036,8 +65056,8 @@ wp db check</code></pre>
     category: 'Pricing',
     related: ['wordpress-website-development', 'hire-wordpress-developer'],
     body: `
-<p>Fair payment terms for a website project start with a modest advance to reserve the developer's time, then tie every later payment to something you can see and check, such as an approved design, a working site on a staging link or the launch itself. They also say how changes are priced, what happens when either side is late, how GST and invoices are handled, and what is refunded if the project stops early. Agree all of this in writing before any money changes hands.</p>
-<p>For <a href="/wordpress-website-development/">WordPress website development</a> with me, the terms are part of the written scope: a fixed price, the pages and features, the revision rounds and what's excluded, agreed before work starts. Projects begin with an advance, with the balance due before launch. See the <a href="/hire-wordpress-developer/">hire a WordPress developer</a> page.</p>
+<p>Fair payment terms for a website project start with a modest advance to reserve the developer's time, then tie every later payment to something you can see and check, such as an approved design, a working site on a staging link or the launch itself. Agree change pricing, GST and refunds in writing first.</p>
+<p>For <a href="/wordpress-website-development/">WordPress website development</a> with Samverse, the terms are part of the written scope: a fixed price, the pages and features, the revision rounds and what's excluded, agreed before work starts. Projects begin with an advance, with the balance due before launch. See the <a href="/hire-wordpress-developer/">hire a WordPress developer</a> page.</p>
 
 <h2>Common payment structures for website projects</h2>
 <p>How you pay matters as much as how much. These are the structures you're most likely to be offered in India:</p>
@@ -65701,8 +65721,9 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'woocommerce-developer'],
     body: `
-<p><strong>Short answer:</strong> To stop spam user registrations in WordPress, untick "Anyone can register" in Settings, General if visitors do not need accounts. If they do, add a CAPTCHA such as Cloudflare Turnstile and a honeypot to the registration form, then delete the fake users.</p>
-<p>To stop spam user registrations in WordPress, first decide whether visitors need to register at all. If not, turn off "Anyone can register" in Settings, General. If you run a WooCommerce store or membership site that needs accounts, add a CAPTCHA such as Cloudflare Turnstile to the registration form, a hidden honeypot field, email confirmation and rate limiting at the firewall. Then remove the fake accounts already created, after taking a backup.</p>
+<p>To stop spam user registrations in WordPress, untick "Anyone can register" in Settings &gt; General if visitors do not need accounts. If your WooCommerce store or membership site needs them, add Cloudflare Turnstile, a honeypot field, email confirmation and firewall rate limiting, then delete the fake accounts after a backup.</p>
+<p>To list recent registrations with WP-CLI before deleting:</p>
+<pre><code>wp user list --role=subscriber --orderby=registered --order=DESC --fields=ID,user_email,user_registered</code></pre>
 <p>Spam sign-ups are common on Indian business sites and stores. They fill the database, trigger welcome emails to fake addresses that damage your email reputation, and sometimes hide a more serious problem.</p>
 
 <h2>How to stop spam user registrations in WordPress: why bots sign up</h2>
@@ -65712,7 +65733,6 @@ any unused part of the advance refunded as agreed</code></pre>
   <li><strong>Exploiting old plugins:</strong> known flaws in membership, form or LMS plugins can let a registered user do more than intended.</li>
   <li><strong>Plain automation:</strong> many bots simply hit every /wp-login.php?action=register and my-account page they find.</li>
 </ul>
-<p>Even if fake accounts look harmless, they cost you: a bigger database, wasted emails, confusing customer reports and a larger attack surface.</p>
 
 <h2>Step 1: check your WordPress settings</h2>
 <p>Go to Settings, General in wp-admin and look at two settings.</p>
@@ -65844,7 +65864,15 @@ any unused part of the advance refunded as agreed</code></pre>
     related: ['wordpress-developer-for-agencies', 'wordpress-maintenance'],
     body: `
 <p>A white label WordPress care plan is a monthly maintenance service that an agency sells to its clients under its own brand, while a partner developer does the technical work in the background. It usually covers updates, backups, security checks, uptime monitoring and a small amount of content or fix time each month.</p>
-<p>For agencies, care plans turn one-off website projects into recurring income and keep clients from drifting to whoever offers the cheapest fix later. This guide covers what to include, how to structure tiers, and how to outsource the work to a developer in India without losing control of quality.</p>
+<p>Samverse does this white label work for agencies remotely from Pune; see <a href="/wordpress-developer-for-agencies/">WordPress developer for agencies</a>.</p>
+<p><strong>Monthly care task checklist:</strong></p>
+<ul>
+  <li>Backup before updates, stored off the server</li>
+  <li>Core, theme and plugin updates tested on staging</li>
+  <li>Uptime and SSL expiry monitoring</li>
+  <li>Malware scan and admin user review</li>
+  <li>Form test submission and short report to the client</li>
+</ul>
 
 <h2>Why agencies sell WordPress care plans</h2>
 <p>Most agencies build a site, hand it over and move on. Six months later the client emails because a plugin update broke the contact form, or the site was flagged for malware. Without a plan, that work is quoted ad hoc, often under pressure, and the relationship suffers.</p>
@@ -65855,7 +65883,7 @@ any unused part of the advance refunded as agreed</code></pre>
 <li><strong>A reason to stay in touch</strong> with the client, which often leads to redesigns, landing pages and new campaigns.</li>
 <li><strong>Clear boundaries</strong>, since the plan states what is included and what is billed separately.</li>
 </ul>
-<p>The catch is that maintenance is repetitive technical work that many design and marketing agencies do not want to staff in-house. That is where white label WordPress maintenance comes in.</p>
+<p>Many design and marketing agencies do not want to staff this repetitive technical work in-house.</p>
 
 <h2>What to include in a white label WordPress care plan</h2>
 <p>The core of every plan is the same, whatever you call the tiers. A sensible baseline looks like this:</p>
@@ -65980,12 +66008,13 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Agencies',
     related: ['wordpress-developer-for-agencies', 'figma-to-wordpress'],
     body: `
-<p>An agency handoff checklist is the package you give your WordPress developer once a project is sold and the design is signed off: final design files, content, access, integrations, SEO requirements and the rules for review. Get it complete on day one and an outsourced build runs smoothly; leave gaps and the timeline slips while everyone waits for a font licence or a login.</p>
+<p>An agency handoff checklist is the package you give your WordPress developer once a project is sold and the design is signed off: final design files, content, access, integrations, SEO requirements and the rules for review. Gaps make the timeline slip.</p>
+<p><strong>Day-one minimum:</strong> approved Figma link, final copy document, logo and font files, hosting or staging access, form recipient email, analytics IDs and the review contact.</p>
 <p>This is different from the <a href="/blog/website-brief-template/">website brief template</a>, which helps a business get an accurate quote. The handoff comes later, when the job is confirmed and the work is ready to start. If you are an agency outsourcing WordPress builds to a partner in India, this is the list to work through before you send the kickoff email.</p>
 
 <h2>Why handoffs go wrong</h2>
 <p>Developers rarely lose days on the hard parts of a build. Days disappear on small, unanswered questions: what the form should do after submission, which email address receives enquiries, whether the blog needs categories, what the mobile menu looks like. Each question means a message, a wait and often a call with the end client. Multiply that by twenty and a three-week build becomes six.</p>
-<p>A good handoff answers those questions in advance. It also protects your margin, because the hours your partner spends waiting or redoing work are hours someone eventually pays for.</p>
+<p>A good handoff answers those questions in advance and protects your margin. Samverse works to this list on <a href="/wordpress-developer-for-agencies/">agency builds</a>.</p>
 
 <h2>1. Design files, with every state</h2>
 <ul>
@@ -66432,12 +66461,13 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'elementor-developer'],
     body: `
-<p>To eliminate render-blocking resources in WordPress, you need to stop CSS and JavaScript files in the page head from holding up the first paint. In practice that means deferring JavaScript that is not needed immediately, inlining the small amount of CSS needed for the first screen and loading the rest later, removing scripts and styles that plugins add to pages that do not use them, and handling web fonts carefully. A good caching or optimisation plugin does much of this, but it needs testing page by page.</p>
-<p>This guide explains what the warning means, the fixes in order of impact, how to apply them on WordPress, WooCommerce and Shopify, and how to avoid breaking your site.</p>
+<p>To eliminate render-blocking resources in WordPress, you need to stop CSS and JavaScript files in the page head from holding up the first paint. Defer non-essential JavaScript, inline critical CSS, unload unused plugin files and handle fonts carefully, testing each page.</p>
+<p>Without a plugin, WordPress 6.3+ can defer a script you enqueue yourself:</p>
+<pre><code>wp_enqueue_script( 'my-slider', get_stylesheet_directory_uri() . '/js/slider.js', array(), '1.0', array( 'strategy' =&gt; 'defer', 'in_footer' =&gt; true ) );</code></pre>
 
 <h2>What does "eliminate render-blocking resources" mean?</h2>
 <p>When a browser loads a page, it reads the HTML from the top. When it meets a normal stylesheet or script in the head, it pauses rendering until that file downloads and runs. Each such file is render-blocking. On a fast desktop connection this may be barely noticeable; on a mid-range Android phone on mobile data in India it can add a visible delay before anything appears.</p>
-<p>PageSpeed Insights and Lighthouse list these files with estimated savings. The estimate is a guide, not a promise, and it often overstates gains. Website speed test tools explained helps you read the report.</p>
+<p>PageSpeed Insights and Lighthouse list these files with estimated savings. The estimate often overstates gains.</p>
 
 <h2>Common render-blocking resources on WordPress sites</h2>
 <table>
@@ -66547,12 +66577,18 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'elementor-developer'],
     body: `
-<p>To reduce unused CSS and JavaScript in WordPress, first find out which plugins, theme files and third-party scripts are loading on each page, then stop loading the ones a page does not use. In practice that means removing unnecessary plugins, unloading plugin files on pages where they are not needed, delaying non-essential scripts such as chat widgets and trackers, and using critical CSS so the page can display before the full stylesheet loads. Test every change, because removing the wrong file can break forms, sliders or checkout.</p>
-<p>This guide explains where the warnings come from, the safe order to fix them in and how to check that the changes actually make the site faster for visitors in India.</p>
+<p>To reduce unused CSS and JavaScript in WordPress, first find out which plugins, theme files and third-party scripts are loading on each page, then stop loading the ones a page does not use. Remove extra plugins, unload files per page, delay chat and tracking scripts, and test forms and checkout after each change.</p>
+<p>Example: stop Contact Form 7 loading everywhere except the contact page (child theme functions.php):</p>
+<pre><code>add_action( 'wp_enqueue_scripts', function () {
+    if ( ! is_page( 'contact' ) ) {
+        wp_dequeue_style( 'contact-form-7' );
+        wp_dequeue_script( 'contact-form-7' );
+    }
+}, 20 );</code></pre>
 
 <h2>What the warnings mean</h2>
 <p>PageSpeed Insights and Lighthouse show "Reduce unused CSS" and "Reduce unused JavaScript" when a page downloads code that it does not use while loading. Every extra file takes time to download, parse and run, which matters most on mid-range Android phones and patchy mobile data. Unused JavaScript also keeps the phone's processor busy, which can make the page feel slow to respond to taps.</p>
-<p>The figures in these reports are estimates. Some "unused" code is needed later, for example when a menu opens or a form is submitted. The goal is not to reach zero, but to stop loading code where it clearly does not belong.</p>
+<p>Some "unused" code is needed later, for example when a menu opens or a form is submitted. The goal is not to reach zero, but to stop loading code where it clearly does not belong.</p>
 
 <h2>Where unused CSS and JavaScript come from</h2>
 <table>
@@ -67898,9 +67934,11 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'hire-wordpress-developer'],
     body: `
-<p>What is the WordPress REST API? It is a built-in way for other software to read and change your site's content over the web. It works through URLs under /wp-json/ on your domain and sends data back as JSON instead of web pages. The block editor, many plugins, mobile apps and integrations with CRMs or other systems all use it. Most site owners never touch it directly, but it is worth knowing what it exposes and how to keep it secure.</p>
-<blockquote><strong>Short answer:</strong> The WordPress REST API is a built-in way for other software to read and change your site's content through URLs under /wp-json/, returning data as JSON. The block editor, many plugins, apps and CRM integrations depend on it. Leave it switched on, and restrict sensitive endpoints instead of disabling it, so nothing breaks.</blockquote>
-<p>This guide explains the WordPress REST API in plain language: what already uses it on your site, what is public by default, how authentication works, when a business actually needs it and how to restrict it safely without breaking anything.</p>
+<p>What is the WordPress REST API? It is a built-in way for other software to read and change your site's content over the web. It works through URLs under /wp-json/ on your domain and sends data back as JSON instead of web pages. The block editor and CRM integrations depend on it, so restrict sensitive endpoints rather than disabling it.</p>
+<p>Test it from any terminal:</p>
+<pre><code>curl -s https://example.com/wp-json/wp/v2/posts?per_page=1
+curl -s https://example.com/wp-json/wp/v2/users</code></pre>
+<p>If the second command lists usernames, restrict the users endpoint.</p>
 <h2>The WordPress REST API explained in plain language</h2>
 <p>Think of your website as having two doors. The front door serves web pages to visitors' browsers. The REST API is a side door that serves the same content as structured data to programs. A program can ask for the latest ten posts, a product's price or a page's content, and get back clean data without any design around it.</p>
 <p>Each type of content has its own address, called an endpoint. For example, <code>/wp-json/wp/v2/posts</code> lists published posts, <code>/wp-json/wp/v2/pages</code> lists pages, and plugins such as WooCommerce add their own endpoints under their own namespace. A program reads data with a GET request and, if it has permission, creates or updates content with POST, PUT or DELETE requests.</p>
@@ -68002,7 +68040,7 @@ any unused part of the advance refunded as agreed</code></pre>
   </tbody>
 </table>
 <p>For most business integrations, a form or WooCommerce webhook is the simplest route; the REST API suits two-way syncs. <a href="/blog/wordpress-xmlrpc-explained/">XML-RPC</a> is the older method and can usually be switched off. If you need an integration built, you can <a href="/hire-wordpress-developer/">hire a WordPress developer</a> for it.</p>
-<p><strong>What I check on client sites:</strong> whether /wp-json/ loads, whether user lists are exposed, which application passwords exist under Users &gt; Profile, and whether a security plugin is blocking the editor's requests.</p>
+<p><strong>What Samverse checks on client sites:</strong> whether /wp-json/ loads, whether user lists are exposed, which application passwords exist under Users &gt; Profile, and whether a security plugin is blocking the editor's requests.</p>
 
 <h2>When to get help</h2>
 <p>Get help when the block editor shows "Updating failed", when you need WordPress connected to a CRM, app or inventory system, or when an integration needs secure authentication. <a href="/hire-wordpress-developer/">Hire a WordPress developer</a> to plan and build it, or see <a href="/wordpress-website-development/">WordPress website development</a>. <a href="/#contact">Get in touch</a> with what you want to connect.</p>
@@ -68040,8 +68078,8 @@ any unused part of the advance refunded as agreed</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'hire-wordpress-developer'],
     body: `
-<p>WordPress hooks are the points where WordPress, themes and plugins let you add or change behaviour without editing their files. There are two kinds: <strong>actions</strong>, which let you run your own code at a specific moment (for example when a post is published or the footer loads), and <strong>filters</strong>, which let you change a piece of data before WordPress uses it (for example a title, an email subject or the price shown in a shop). Almost every customisation a developer makes uses one of the two.</p>
-<p>This guide explains WordPress hooks, actions and filters in plain English, with short examples and the mistakes that cause most problems.</p>
+<p>WordPress hooks are the points where WordPress, themes and plugins let you add or change behaviour without editing their files. There are two kinds: <strong>actions</strong>, which let you run your own code at a specific moment (such as when the footer loads), and <strong>filters</strong>, which change data before WordPress uses it (such as a title or price).</p>
+<p><strong>Where to add hook code safely:</strong> a child theme's functions.php, a small custom plugin in wp-content/plugins/, or a snippets plugin. Never edit the parent theme or another plugin's files. Samverse writes this kind of code as a <a href="/hire-wordpress-developer/">hired WordPress developer</a>.</p>
 
 <h2>WordPress hooks, actions and filters: the difference</h2>
 <table>
@@ -68193,8 +68231,10 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     category: 'Guides',
     related: ['wordpress-website-development', 'elementor-developer'],
     body: `
-<p>In WordPress, shortcodes vs blocks comes down to this: a shortcode is a text tag in square brackets that a plugin replaces with output when the page loads, while a block is a visual component in the block editor that you can see and edit in place. Page-builder widgets, such as Elementor's, are similar to blocks but only work inside that builder. For most new content, blocks are the best default; shortcodes still have a place for small dynamic features, and widgets make sense when the page is already built with a page builder.</p>
-<p>Below is how each works, when to use which, and how to tidy up a site full of old shortcodes. If you need help restructuring a site, it is part of my <a href="/wordpress-website-development/">WordPress website development</a> work.</p>
+<p>In WordPress, shortcodes vs blocks comes down to this: a shortcode is a text tag in square brackets that a plugin replaces with output when the page loads, while a block is a visual component in the block editor that you can see and edit in place. Page-builder widgets, such as Elementor's, are similar to blocks but only work inside that builder. Use blocks for new content.</p>
+<p>To find every post still using a shortcode, run this WP-CLI command (replace the tag):</p>
+<pre><code>wp post list --post_type=post,page --s="[contact-form" --fields=ID,post_title,post_type</code></pre>
+<p>Restructuring old shortcode content is part of Samverse <a href="/wordpress-website-development/">WordPress website development</a> work.</p>
 
 <h2>Shortcodes vs blocks vs widgets at a glance</h2>
 <table>
@@ -68544,8 +68584,9 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-speed-optimization'],
     body: `
-<p>WooCommerce checkout optimization comes down to removing friction: ask only for the details you need, allow guest checkout, show delivery charges and dates early, offer the payment methods Indian shoppers use, and make the whole flow easy on a phone. Small changes here often matter more than anything else on the store, because these are people who have already decided to buy.</p>
-<p>This guide covers each area in order, with notes for stores selling in India. If you want it done for you, <a href="/woocommerce-developer/">WooCommerce development</a> includes checkout setup and testing.</p>
+<p>WooCommerce checkout optimization comes down to removing friction: ask only for the details you need, allow guest checkout, show delivery charges and dates early, offer the payment methods Indian shoppers use, and make the whole flow easy on a phone.</p>
+<p><strong>Settings to check first:</strong> WooCommerce &gt; Settings &gt; Accounts &amp; Privacy &gt; tick "Allow customers to place orders without an account"; WooCommerce &gt; Settings &gt; Payments for UPI and COD; Appearance &gt; Customize &gt; WooCommerce &gt; Checkout to hide optional Company and Address line 2 fields.</p>
+<p>If you want it done for you, <a href="/woocommerce-developer/">WooCommerce development</a> includes checkout setup and testing.</p>
 
 <h2>Where shoppers drop off at checkout</h2>
 <p>Before changing anything, look at where people leave. In GA4 with ecommerce events set up, compare begin_checkout, add_shipping_info, add_payment_info and purchase. A big drop at one step points to the problem.</p>
@@ -68944,7 +68985,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     related: ['wordpress-migration', 'wordpress-speed-optimization'],
     body: `
 <p>For most small business websites in India, good shared hosting or an entry cloud plan is enough. Move to a VPS when you need control and have someone to manage the server, and choose managed WordPress hosting when you want speed, backups and updates handled for you. The right answer depends on your traffic, your store size and who will look after the server.</p>
-<p>This guide compares the four types in plain language, shows what usually drives the price, and lists the signs that you have genuinely outgrown your current plan.</p>
+<p><strong>Check before upgrading:</strong> in wp-admin go to Tools &gt; Site Health &gt; Info &gt; Server for PHP version and memory limit, and in your hosting panel check CPU and entry-process usage for limit hits. Samverse handles moves through <a href="/wordpress-migration/">WordPress migration</a>.</p>
 
 <h2>Shared vs VPS vs managed WordPress hosting: the short answer</h2>
 <table>
@@ -69065,9 +69106,15 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     category: 'Pricing',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>A good cost per landing page is one your campaign can recover in leads: a price that covers focused copy, mobile speed, a tested form and conversion tracking, because those are what lower your cost per lead from ads. How much is a landing page? According to my <a href="/blog/wordpress-website-cost-india/">WordPress website cost guide</a>, one landing page typically comes to about ₹5,000 to ₹15,000, compared with ₹15,000 to ₹40,000 for a typical small business site. Where your page falls depends on who writes the copy, whether the design is adapted or custom, what the form connects to, how much tracking is set up and how many changes are included. That is the cost to build. The cost per lead is a different number, driven mostly by your ads and offer, and I cover it separately below.</p>
-<blockquote><strong>Short answer:</strong> Landing page cost has two parts: the price to build the page and the cost per lead it produces. In India, one landing page typically costs about ₹5,000 to ₹15,000 to build, depending on copywriting, custom design, form integrations, tracking and revisions. Cost per lead depends mostly on your ads, offer and how well the page converts.</blockquote>
-<p>If you want a quote for your own campaign, <a href="/landing-page-design/">landing page design</a> lists what I include. The rest of this article explains each cost driver so you can compare quotes fairly.</p>
+<p>A good cost per landing page is one your campaign recovers in leads. Per the Samverse <a href="/blog/wordpress-website-cost-india/">WordPress website cost guide</a>, one landing page typically costs about ₹5,000 to ₹15,000 to build in India, depending on copy, custom design, form integrations, tracking and revisions. Cost per lead is separate and depends mostly on your ads and offer.</p>
+<p><strong>Pre-launch checklist:</strong></p>
+<ul>
+  <li>Test form submission reaches the inbox and CRM</li>
+  <li>One conversion fires per submission in GA4 and the ad platform</li>
+  <li>Mobile PageSpeed checked on the live URL</li>
+  <li>Thank-you page set to noindex</li>
+</ul>
+<p>If you want a quote for your own campaign, <a href="/landing-page-design/">landing page design</a> lists what Samverse includes.</p>
 
 <h2>Two different costs: to build, and per lead</h2>
 <table>
@@ -69115,7 +69162,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
 <p>Agree up front how many revision rounds are included before launch, and how later edits are charged: included for a period, per change, or under a monthly arrangement. Same-day changes during a live campaign usually cost more than changes that can wait.</p>
 
 <h2>What is a good cost per landing page lead?</h2>
-<p>There is no single good figure, and I would be wary of anyone quoting one without knowing your business. Cost per lead depends on:</p>
+<p>There is no single good figure, and be wary of anyone quoting one without knowing your business. Cost per lead depends on:</p>
 <ul>
   <li><strong>Your market:</strong> click costs vary by industry, city and season</li>
   <li><strong>Your offer:</strong> a free site visit attracts more leads than a paid consultation</li>
@@ -69195,7 +69242,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
   </tbody>
 </table>
 <p>A cheaper option can cost more per lead if it skips tracking or loads slowly on mobile data. Ask every supplier to confirm, in writing, whether copy, tracking, speed checks and revisions are included.</p>
-<p><strong>What I check on client sites:</strong> that the form sends to the right inbox and CRM, that each submission fires one conversion in GA4 and the ad platform, and the page's mobile PageSpeed result before ads go live.</p>
+<p><strong>What Samverse checks on client sites:</strong> that the form sends to the right inbox and CRM, that each submission fires one conversion in GA4 and the ad platform, and the page's mobile PageSpeed result before ads go live.</p>
 
 <h2>When to get help</h2>
 <p>Get help when the page has to work with paid ads and tracking, when you need it built quickly on your existing site, or when you want a fixed quote. See <a href="/landing-page-design/">landing page design</a>, or <a href="/#contact">send the details through the contact form</a>.</p>
@@ -69374,8 +69421,8 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>WordPress doesn't set its own upload limit. It reads two PHP settings controlled by your hosting, upload_max_filesize and post_max_size, and uses whichever is smaller. To increase it, raise both in your hosting control panel (PHP Configuration in Hostinger's hPanel, or the MultiPHP INI Editor in cPanel), then check the new figure under Media &gt; Add New. If your panel has no such option, a .user.ini, php.ini or .htaccess file works on some servers, while code in wp-config.php won't help at all.</p>
-<p>This guide covers where the limit comes from, each method and when it works, the other limits that cause "413" errors, and how to upload large files without raising anything. If you'd rather not touch server settings, sorting out errors like this is the kind of fix my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> handle.</p>
+<p>To increase the WordPress upload size limit, raise two PHP settings, upload_max_filesize and post_max_size, in your hosting panel (PHP Configuration in hPanel, or MultiPHP INI Editor in cPanel). WordPress uses whichever is smaller. Then confirm the new figure under Media &gt; Add New. Without a panel option, try .user.ini, php.ini or .htaccess.</p>
+<p>Code added to wp-config.php won't change this limit. If you'd rather not touch server settings, Samverse's <a href="/wordpress-maintenance/">WordPress maintenance plans</a> handle fixes like this.</p>
 
 <h2>Where the upload limit comes from</h2>
 <table>
@@ -69387,7 +69434,7 @@ $subject = apply_filters( 'samverse_enquiry_subject', 'New enquiry', $enquiry_id
     <tr><td><code>max_execution_time</code> and <code>max_input_time</code></td><td>How long PHP waits, which matters for big files on slow connections</td><td>300 (seconds)</td></tr>
   </tbody>
 </table>
-<p>The example values are a reasonable ceiling for a business site, not a target. Choose a limit a little above the largest file you genuinely need. PHP's own defaults are only 2 MB for a single file and 8 MB for a request, which is why a fresh server set-up often rejects ordinary brochures and theme files.</p>
+<p>Choose a limit a little above the largest file you genuinely need. PHP's own defaults are only 2 MB for a single file and 8 MB for a request, which is why a fresh server set-up often rejects ordinary brochures and theme files.</p>
 
 <h2>Check your current limit first</h2>
 <ul>
@@ -69506,8 +69553,7 @@ php_value max_input_time 300</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>If your WordPress pages show 404 but the homepage works, the problem is almost always the rewrite rules that turn pretty permalinks (like /services/) into something WordPress can load. The quickest fix is to go to Settings, Permalinks in wp-admin and click Save Changes without changing anything. That regenerates the rules. If the 404s come back or the save doesn't help, the .htaccess file (on Apache or LiteSpeed hosting) or the Nginx configuration needs repairing.</p>
-<p>Below are the steps in order, from the one-click fix to the server checks, plus the migration and plugin issues that cause this most often.</p>
+<p>If WordPress pages show 404 but the homepage works, the permalink rewrite rules are broken. Go to Settings &gt; Permalinks in wp-admin and click Save Changes without changing anything; that regenerates the rules. If the 404s return, repair the .htaccess file (Apache or LiteSpeed) or the Nginx configuration.</p>
 
 <h2>WordPress pages 404 but homepage works: why it happens</h2>
 <p>Your homepage is served directly by index.php, so it loads even when rewrite rules are broken. Every other page depends on the server passing the "pretty" URL to WordPress, which then looks up the right post or page. When that handover fails, the server or WordPress returns a 404 for everything except the homepage.</p>
@@ -70035,11 +70081,10 @@ RewriteRule . /index.php [L]
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>Click-to-WhatsApp ads vs a website landing page comes down to how much a buyer needs to know before they contact you. If a short chat is enough to sell, WhatsApp ads are quick and effective. If buyers need to compare options, see proof or understand pricing first, a landing page usually brings better leads and much clearer tracking. Many businesses in India end up using both.</p>
-<p>Here is how each option works, where each one wins, and how to decide for your business.</p>
+<p>Click-to-WhatsApp ads vs a landing page depends on how much a buyer needs to know before contacting you. If a short chat can close the sale, WhatsApp ads are quick and effective. If buyers compare options, check proof or pricing first, a landing page brings better leads and clearer tracking. Many Indian businesses use both.</p>
 
 <h2>How click-to-WhatsApp ads work</h2>
-<p>Click-to-WhatsApp ads run on Facebook and Instagram. When someone taps the ad, WhatsApp opens with a chat to your business number and often a pre-filled message. There is no website visit in between. The person is talking to you within seconds.</p>
+<p>Click-to-WhatsApp ads run on Facebook and Instagram. When someone taps the ad, WhatsApp opens with a chat to your business number and often a pre-filled message. There is no website visit in between.</p>
 <p>That speed is the main attraction. It also means your team has to reply fast, answer the same questions repeatedly and qualify every lead by hand in the chat.</p>
 
 <h2>How a website landing page works</h2>
@@ -70664,11 +70709,11 @@ RewriteRule . /index.php [L]
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal'],
     body: `
-<p>If your WordPress login is not working, the cause is almost always one of four things: browser cookies or cache, a wrong WordPress or site address, a security plugin that has locked you out, or a password reset email that never arrives. Start with a private browser window, then check the site address, then disable plugins by renaming their folder in your hosting file manager. Those three steps fix most cases in a few minutes without touching the database.</p>
-<p>This guide walks through each symptom in order, from the simplest check to the deeper fixes, so you can get back into wp-admin safely. If you would rather not touch files at all, ongoing <a href="/wordpress-maintenance/">WordPress maintenance and support</a> covers exactly this kind of problem.</p>
+<p>If your WordPress login is not working, the cause is usually browser cookies or cache, a wrong site address, a security plugin lockout, or a reset email that never arrives. Try a private browser window, check the site address, then disable plugins by renaming the wp-content/plugins folder in your hosting file manager.</p>
+<p>If you would rather not touch files at all, ongoing <a href="/wordpress-maintenance/">WordPress maintenance and support</a> covers exactly this kind of problem.</p>
 
 <h2>WordPress login not working: match the symptom to the cause</h2>
-<p>Before changing anything, note exactly what happens when you try to log in. The symptom points to the cause much faster than guessing.</p>
+<p>Before changing anything, note exactly what happens when you try to log in.</p>
 <table>
 <thead><tr><th>What you see</th><th>Most likely cause</th><th>First thing to try</th></tr></thead>
 <tbody>
@@ -70772,8 +70817,8 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-speed-optimization'],
     body: `
-<p>The WordPress <strong>"HTTP error" when uploading images</strong> means the upload request failed on the server, either while receiving the file or while WordPress was resizing it into thumbnails. The message is generic, so you fix it by elimination: retry, try a smaller image, then check memory and time limits, the image library (Imagick or GD), folder permissions, security rules and plugins. In most cases one of the first four checks below solves it.</p>
-<p>Below is the order I use, from the quick checks anyone can do to the server-side ones you may need your host for.</p>
+<p>The WordPress <strong>"HTTP error" when uploading images</strong> means the server failed while receiving the file or resizing it into thumbnails. Fix it by elimination: retry, try a smaller image, then check PHP memory and time limits, the image library (Imagick or GD), folder permissions, security rules and plugins.</p>
+<p>Samverse works through these checks in this order, from quick ones anyone can do to server-side ones your host may need to handle.</p>
 
 <h2>What the "HTTP error" actually means</h2>
 <p>When you drop an image into the Media Library, two things happen. First the browser uploads the file to wp-admin/async-upload.php. Then WordPress generates several smaller copies (thumbnail, medium, large and any sizes your theme or plugins add) and, on recent versions, may create a scaled version of very large images. If the server returns anything other than a clean success during either step, the media uploader shows "HTTP error" without detail.</p>
@@ -70894,8 +70939,8 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'Agencies',
     related: ['wordpress-developer-for-agencies', 'hire-wordpress-developer'],
     body: `
-<p>An agency development retainer is a monthly arrangement in which your agency reserves a WordPress partner's time or an agreed scope of work, so requests can start without a fresh quote each time. The three common models are an hours bank (a set number of hours a month, logged against tasks), reserved capacity (a share of the partner's working week held for you) and an outcome-based scope (a defined list of deliverables, such as maintenance across named sites). Whichever you choose, put the scope, priorities, the response times you need, reporting, and rollover and overage rules in writing.</p>
-<p>This guide covers how such arrangements usually work between an agency and its development partner, the questions to settle before you start, and the etiquette that keeps a white-label relationship smooth. If you are still choosing a partner, <a href="/wordpress-developer-for-agencies/">white-label WordPress development for agencies</a> explains how I run projects for agencies.</p>
+<p>An agency development retainer is a monthly arrangement that reserves a WordPress partner's time or scope, so requests start without a fresh quote. The three models are an hours bank, reserved capacity (a share of the partner's week) and outcome-based scope (defined deliverables). Whichever you choose, put scope, priorities, response times, reporting, rollover and overage rules in writing.</p>
+<p>If you are still choosing a partner, <a href="/wordpress-developer-for-agencies/">white-label WordPress development for agencies</a> explains how Samverse runs agency projects.</p>
 <p>A development retainer is different from a client-facing <a href="/blog/agency-wordpress-care-plans/">white-label care plan</a>, which is a product you sell, and from <a href="/blog/white-label-wordpress-development-agencies/">occasional overflow work</a>, which is quoted project by project.</p>
 
 <h2>Is a retainer the right fit yet?</h2>
@@ -70997,7 +71042,7 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
 <p>Every few months, ask: is the retainer the right size, are the right kinds of requests going through it, are response times being met on both sides, is quality consistent, and does the work map cleanly onto what you bill? Agree a notice period, and how an ending works: open tasks finished or handed back, documentation shared and access to client sites removed. A <a href="/blog/website-design-contract-checklist/">contract checklist</a> helps make sure nothing important is left out.</p>
 
 <h2>How I work with agencies</h2>
-<p>I work under NDA, never contact your clients unless you ask, and add no credits to the sites. New projects get a fixed quote, and regular partners get priority scheduling. For ongoing work, I can handle maintenance on your client sites each month, or work through a queue of changes and fixes as ongoing support hours; we can talk through which suits your volume. I work in your tools, on India Standard Time, with a written update and staging links at the end of each working session. Most agencies start with a small test project first.</p>
+<p>Samverse works under NDA, never contacts your clients unless you ask, and adds no credits to the sites. New projects get a fixed quote, and regular partners get priority scheduling. For ongoing work, Samverse can handle monthly maintenance on your client sites or work through a queue of changes as support hours. Work happens remotely from Pune in your tools, on India Standard Time, with a written update and staging links after each session.</p>
 
 <h2>Quick check: before you sign a retainer</h2>
 <ol>
@@ -71032,8 +71077,8 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-maintenance'],
     body: `
-<p>When Search Console says your sitemap &quot;couldn't fetch&quot;, either Google genuinely could not download it, or the status has simply not updated yet. First open the sitemap URL in a private browser window. If it loads as clean XML, check robots.txt, firewall and CDN rules, and redirects. If everything checks out, especially on a new site or newly submitted sitemap, wait a few days before changing anything.</p>
-<p>This guide explains the usual causes, the checks to run in order, fixes for WordPress and Shopify, and how to tell a real problem from a reporting delay.</p>
+<p>When Search Console says a sitemap &quot;couldn't fetch&quot;, Google either could not download it or the status has not updated yet. Open the sitemap URL in a private window. If it loads as clean XML, check robots.txt, firewall and CDN rules, and redirects. If all pass, especially on a new site, wait a few days.</p>
+<p>Quick terminal check: <code>curl -I https://example.com/sitemap_index.xml</code> should return <code>HTTP/2 200</code> and <code>content-type: application/xml</code> or <code>text/xml</code>, with no redirect.</p>
 
 <h2>What &quot;Couldn't fetch&quot; actually means</h2>
 <p>In the Sitemaps report, each submitted sitemap shows a status: Success, Has errors, or Couldn't fetch. &quot;Couldn't fetch&quot; means Google has not successfully retrieved the file. That can be because the URL returned an error, was blocked, redirected badly, or timed out. It can also appear when Google has not yet tried, which is common for newly submitted sitemaps on new or small sites.</p>
@@ -71125,8 +71170,8 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-website-development'],
     body: `
-<p>If Google Analytics is not tracking your WordPress site, check three things first: that the GA4 tag is actually in the page source, that the measurement ID (it starts with G-) matches the data stream in your GA4 property, and that you are looking at the Realtime report rather than standard reports, which can take 24 to 48 hours to fill. Most "GA4 shows no data" problems are a missing or wrong tag, a consent banner blocking it, or a caching plugin serving an old version of the page.</p>
-<p>Below is a step-by-step way to find the cause, with the WordPress-specific traps that catch most site owners. If you are setting up from scratch, start with <a href="/blog/setup-google-analytics-search-console/">how to set up Google Analytics 4 and Search Console</a> and come back here if numbers don't appear.</p>
+<p>If Google Analytics is not tracking your WordPress site, check three things: the GA4 tag is in the page source, the measurement ID (starting G-) matches your GA4 data stream, and you are viewing the Realtime report, since standard reports take 24 to 48 hours. Most failures are a missing tag, a consent banner blocking it, or stale cache.</p>
+<p>If you are setting up from scratch, start with <a href="/blog/setup-google-analytics-search-console/">how to set up Google Analytics 4 and Search Console</a> and come back here if numbers don't appear.</p>
 
 <h2>Google Analytics not tracking WordPress: quick diagnosis</h2>
 <table>
@@ -71614,9 +71659,8 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal'],
     body: `
-<p>Short answer from Samverse: a 403 forbidden error on WordPress is almost always a security rule, .htaccess file, permission setting or IP block, so check those in that order before changing anything else.</p>
-<p>A WordPress 403 forbidden error means the server received the request but refuses to serve it. On WordPress it is usually caused by a security plugin or firewall rule, a broken .htaccess file, wrong file permissions, or a block applied by your host or CDN to your IP address. The safe fix order is: note exactly where the 403 appears, check security plugins and firewalls, regenerate .htaccess, correct file permissions, and then ask the host to check their logs.</p>
-<p>Below is how to narrow down the cause quickly without making the site less secure. If you would rather hand it over, a fix like this can be handled through my <a href="/wordpress-maintenance/">WordPress maintenance and support</a> plans.</p>
+<p>A WordPress 403 forbidden error means the server received the request but refuses to serve it. The cause is usually a security plugin or firewall rule, a broken .htaccess file, wrong file permissions, or an IP block by your host or CDN. Fix it in that order: check security rules, regenerate .htaccess, correct permissions, then ask the host for logs.</p>
+<p>If you would rather hand it over, a fix like this can be handled through Samverse's <a href="/wordpress-maintenance/">WordPress maintenance and support</a> plans.</p>
 
 <h2>Where the 403 appears tells you a lot</h2>
 <table>
@@ -71731,9 +71775,7 @@ define( 'WP_SITEURL', 'https://www.example.com' );</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>Short answer from Samverse: a 500 internal server error in WordPress usually comes from a faulty plugin or theme, a corrupt .htaccess file, low PHP memory or a PHP version change, and the error log tells you which.</p>
-<p>A <strong>500 internal server error in WordPress</strong> means the server hit a problem it could not describe, usually a PHP fatal error from a plugin or theme, a broken .htaccess file, a memory limit or a PHP version mismatch. The fastest fix is to read the error log: your hosting panel's error log or WordPress's debug.log names the file and line that failed. From there, you rename the faulty plugin, reset .htaccess or raise the limit, one change at a time.</p>
-<p>Below is the order to work in, with the safe way to turn on logging and what to tell your host if the cause is on their side.</p>
+<p>A <strong>500 internal server error in WordPress</strong> usually means a PHP fatal error from a plugin or theme, a broken .htaccess file, a memory limit or a PHP version mismatch. Read the error log (hosting panel or wp-content/debug.log) to find the failing file, then fix one thing at a time.</p>
 
 <p>The exact cause of a 500 is almost always in a log file; here is <a href="/blog/wordpress-error-log-location/">where the WordPress error log is and how to read it</a>.</p>
 <h2>A 500 error or a critical error?</h2>
@@ -71857,8 +71899,7 @@ wp plugin deactivate plugin-folder-name --skip-plugins --skip-themes</code></pre
     category: 'Maintenance',
     related: ['wordpress-speed-optimization', 'wordpress-migration'],
     body: `
-<p>Short answer from Samverse: a 502 bad gateway or 504 timeout on WordPress means the web server did not get a timely, valid reply from PHP, usually because of a slow plugin, overloaded PHP workers or a proxy such as Nginx or Cloudflare.</p>
-<p>A <strong>WordPress 502 Bad Gateway</strong> means the server that answered your browser, such as Nginx, LiteSpeed or Cloudflare, got an invalid reply from the server behind it, usually PHP. A <strong>504 Gateway Timeout</strong> on WordPress means it waited for that reply and gave up. Both are server-side problems: PHP is overloaded, a plugin or database query is too slow, an outside service is hanging, or the host or CDN is having trouble. Visitors can't fix them by refreshing; you or your host need to find the slow or failing part.</p>
+<p>A <strong>WordPress 502 Bad Gateway</strong> means the front server (Nginx, LiteSpeed or Cloudflare) got an invalid reply from PHP behind it; a <strong>504 Gateway Timeout</strong> means it waited and gave up. Both are server-side: overloaded PHP workers, a slow plugin or database query, a hanging outside service, or host or CDN trouble. Refreshing won't fix them.</p>
 
 <p>If the status is 503 Service Unavailable instead, the server is overloaded or in maintenance mode; see <a href="/blog/wordpress-503-service-unavailable-fix/">how to fix a WordPress 503 error</a>.</p>
 <h2>Proxy, PHP and upstream in plain words</h2>
@@ -71998,8 +72039,8 @@ curl -sI https://yourdomain.com/ | grep -iE "^(server|cf-ray|cf-cache-status|x-l
     category: 'Speed',
     related: ['wordpress-speed-optimization', 'wordpress-maintenance'],
     body: `
-<p>To set up Cloudflare's free plan on a WordPress site, add your domain to Cloudflare, check that every DNS record was imported (especially email), change the nameservers at your registrar, set SSL/TLS to Full (strict), and keep logged-in users, wp-admin, cart, checkout and account pages out of any cache. Then restore real visitor IP addresses, add a few firewall rules and test logins, forms and checkout. Done in that order, Cloudflare adds a CDN and basic protection without breaking anything.</p>
-<p>When it makes sense for a site, Cloudflare is set up and tested as part of my <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> work, because wrong settings can break logins, checkout or forms. This guide walks through the same steps for a site owner doing it themselves.</p>
+<p>To set up Cloudflare's free plan on WordPress, add your domain, confirm every DNS record imported (especially email), change nameservers at your registrar, set SSL/TLS to Full (strict), and keep wp-admin, logged-in users, cart, checkout and account pages out of cache. Then restore real visitor IPs, add firewall rules and test logins, forms and checkout.</p>
+<p>Cloudflare is set up and tested as part of Samverse's <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> work, because wrong settings can break logins, checkout or forms.</p>
 <p>If you are still deciding whether you need a CDN at all, read <a href="/blog/what-is-a-cdn/">what is a CDN</a> first. Cloudflare renames menus and changes plan features from time to time, so treat the menu names here as correct at the time of writing and check its current documentation as you go.</p>
 
 <h2>Before you start</h2>
@@ -72162,8 +72203,8 @@ or a cookie name starts with:
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-maintenance'],
     body: `
-<p>To find and fix broken links on WordPress, check Search Console's Pages report for 404s, run a crawler such as Screaming Frog or a free online checker from outside the site, then fix each broken link at the source, add a 301 redirect for pages that moved, and remove or replace dead external links. Avoid leaving a broken-link plugin running permanently; most slow the site by checking links in the background.</p>
-<p>Broken links frustrate visitors, waste crawl attention and can leave important pages without internal links. They pile up after redesigns, migrations and URL changes. Below is a practical routine. If your site needs a wider clean-up, it is part of my <a href="/wordpress-seo-services/">WordPress SEO services</a>.</p>
+<p>To find and fix broken links on WordPress, check Search Console's Pages report for 404s, run a crawler such as Screaming Frog from outside the site, then fix each link at the source, 301-redirect moved pages, and replace dead external links. Don't leave a broken-link plugin running permanently; most slow the site.</p>
+<p>Broken links pile up after redesigns, migrations and URL changes. If your site needs a wider clean-up, it is part of Samverse's <a href="/wordpress-seo-services/">WordPress SEO services</a>.</p>
 
 <h2>Types of broken links</h2>
 <table>
@@ -72279,8 +72320,7 @@ or a cookie name starts with:
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'woocommerce-developer'],
     body: `
-<p>If WordPress search is not working, the cause is usually one of five things: the theme's search form is broken, default search does not look where your content is stored (product fields, page builder data, custom fields), caching or security rules block the search URL, a plugin conflict, or a slow database on large sites. Test the search URL directly, then work through the checks below.</p>
-<p>This guide explains how WordPress search works, how to diagnose each kind of problem, and when a search plugin is the right fix for a business site or WooCommerce store in India.</p>
+<p>If WordPress search is not working, the usual causes are a broken theme search form, default search ignoring where content lives (product fields, page builder data, custom fields), caching or security rules blocking the search URL, a plugin conflict, or a slow database. Test <code>/?s=test</code> directly, then work through the checks below.</p>
 
 <h2>How default WordPress search works</h2>
 <p>When someone searches, WordPress loads a URL like <code>/?s=red+saree</code> and looks for the words in post and page titles, content and excerpts. It sorts results with a simple relevance rule, favouring title matches, and shows them on the theme's search results template.</p>
@@ -72400,7 +72440,7 @@ or a cookie name starts with:
     related: ['woocommerce-developer', 'wordpress-maintenance'],
     body: `
 <p>WooCommerce checkout is not working usually because of a cached checkout page, a plugin or theme JavaScript conflict, a payment plugin fault, an SSL or mixed content issue, or broken sessions. Read the browser console and <strong>WooCommerce &gt; Status &gt; Logs</strong> first; the newest fatal-errors log usually names the plugin.</p>
-<p>This guide covers the common symptoms, an endless spinner, a Place Order button that does nothing, a generic error or a payment that goes through without an order, with checks in a safe order. Every hour checkout is down costs sales, so if you need it fixed quickly, <a href="/woocommerce-developer/">WooCommerce development and support</a> can help.</p>
+<p>If you need it fixed quickly, <a href="/woocommerce-developer/">WooCommerce development and support</a> can help.</p>
 <blockquote><strong>Short answer:</strong> WooCommerce checkout not working is usually one of five things: cached cart or checkout pages, a plugin or theme JavaScript conflict, a payment plugin fault, an SSL or mixed content issue, or broken sessions. A slow checkout usually means heavy plugins, slow shipping or payment calls, or weak hosting. Read the browser console and WooCommerce logs first.</blockquote>
 
 <h2>WooCommerce checkout not working: match the symptom</h2>
@@ -72528,8 +72568,7 @@ or a cookie name starts with:
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-maintenance'],
     body: `
-<p>If your WooCommerce payment gateway is not working in India, start with three checks: is the gateway plugin active and in live mode with the right keys, is the gateway able to send webhooks back to your site, and is anything (cache, security plugin, firewall) blocking checkout or the callback. Most failed payments and orders stuck on "Pending payment" trace back to one of these, not to Razorpay, Cashfree, PayU or PhonePe being down.</p>
-<p>This guide walks through the common symptoms, what causes them and how to fix each one safely.</p>
+<p>If your WooCommerce payment gateway is not working in India, check three things: the gateway plugin is active in live mode with live keys, webhooks can reach your site, and no cache, security plugin or firewall blocks checkout or the callback. Most failed payments and "Pending payment" orders trace back to these, not to Razorpay, Cashfree or PayU outages.</p>
 
 <h2>Common symptoms and what they usually mean</h2>
 <table>
@@ -72678,8 +72717,8 @@ or a cookie name starts with:
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>If a WordPress update failed, the fix is usually quick: read the exact error, take a backup, clear any update lock, check disk space and file permissions, then retry the update or replace the affected plugin with a clean copy. Most failures leave your content untouched; the risk comes from rushing into deletes and reinstalls before you know the cause.</p>
-<p>This guide covers the common messages, including "Download failed", "Another update is currently in progress", "Could not create directory" and a plugin left half updated, with a safe order of checks. If you would rather hand it over, my <a href="/wordpress-maintenance/">WordPress maintenance and support</a> plans can include tested updates.</p>
+<p>If a WordPress update failed, the fix is usually quick: read the exact error, take a backup, clear any update lock, check disk space and file permissions, then retry the update or replace the affected plugin with a clean copy.</p>
+<p>If you would rather hand it over, Samverse <a href="/wordpress-maintenance/">WordPress maintenance and support</a> plans can include tested updates.</p>
 
 <p>If the message says "PCLZIP_ERR_BAD_FORMAT (-10)", the downloaded ZIP is the problem; see <a href="/blog/pclzip-err-bad-format-wordpress-fix/">how to fix PCLZIP_ERR_BAD_FORMAT</a>.</p>
 <h2>WordPress update failed: what the error is telling you</h2>
@@ -72827,7 +72866,7 @@ or a cookie name starts with:
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>Short answer from Samverse: when the WordPress media library is not loading, the usual cause is a plugin or theme JavaScript conflict or a failing admin-ajax request, so check the browser console and test with plugins disabled.</p>
+<p>When the WordPress media library is not loading, the usual cause is a plugin or theme JavaScript conflict or a failing admin-ajax request. Open the browser console (F12), reload <strong>Media &gt; Library</strong>, and test with plugins disabled. If images vanished after a migration, check the uploads path and folder permissions too.</p>
 <p>You open Media → Library and get a spinner that never stops. Or the grid is empty, every thumbnail is a grey box, or your pages show broken images after a move to new hosting. These are different faults, so first work out which one you have. If the problem is uploading new files and seeing "HTTP error", see <a href="/blog/wordpress-http-error-image-upload-fix/">how to fix the HTTP error when uploading images</a>.</p>
 
 <h2>Match the symptom to the likely cause</h2>
@@ -73089,8 +73128,8 @@ or a cookie name starts with:
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-website-development'],
     body: `
-<p>If reCAPTCHA is not working on your WordPress site, the cause is usually the keys: your domain isn't listed in the reCAPTCHA admin console, the site key and secret key are swapped, or you have created v2 keys but your form plugin expects v3 (or the other way round). Fix those first, then check whether a caching or speed plugin is delaying the reCAPTCHA script, and whether two plugins are loading reCAPTCHA at the same time.</p>
-<p>This guide goes through each error message and symptom, then explains how to test a form properly so you don't lose enquiries. A form that silently fails is worse than one that shows an error, because you won't know people tried to contact you.</p>
+<p>If reCAPTCHA is not working on your WordPress site, the cause is usually the keys: your domain isn't listed in the reCAPTCHA admin console, the site and secret keys are swapped, or v2 keys don't match a form plugin expecting v3. Fix those first, then check for a caching plugin delaying the script or two plugins loading reCAPTCHA.</p>
+<p>A form that silently fails is worse than one that shows an error, because you won't know people tried to contact you.</p>
 
 <h2>reCAPTCHA not working on WordPress: errors and what they mean</h2>
 <table>
@@ -73343,7 +73382,7 @@ or a cookie name starts with:
 </table>
 <h2>WooCommerce orders not showing in admin: quick checks</h2>
 <ol>
-<li><strong>Check "All" orders,</strong> not just Processing. Orders on Pending payment, On hold, Failed or Cancelled are easy to miss.</li>
+<li><strong>Check "All" orders,</strong> not just Processing.</li>
 <li><strong>Clear filters and search,</strong> including date and customer filters left from earlier.</li>
 <li><strong>Check the Drafts or checkout-draft view.</strong> The block-based checkout creates draft orders before payment; these are not real orders until completed.</li>
 <li><strong>Search by order number, email and phone.</strong></li>
@@ -73472,8 +73511,8 @@ or a cookie name starts with:
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'hire-wordpress-developer'],
     body: `
-<p>If your <strong>WordPress admin bar or dashboard menus are missing</strong>, start with the simplest cause: on the front end, check "Show Toolbar when viewing site" in your profile and whether the page is served from cache. In wp-admin, missing menus or the message "Sorry, you are not allowed to access this page" mean your user account has lost a capability, usually because its role changed, a plugin restricts menus, or the database table prefix no longer matches after a migration.</p>
-<p>This guide sorts the symptoms, then works through each cause with safe checks. Most fixes take minutes once you know which one you are dealing with.</p>
+<p>If your <strong>WordPress admin bar or dashboard menus are missing</strong>, check "Show Toolbar when viewing site" under <strong>Users &gt; Profile</strong> and clear the page cache first. In wp-admin, missing menus or "Sorry, you are not allowed to access this page" mean your account lost a capability: a changed role, a menu-restricting plugin, or a mismatched table prefix after migration.</p>
+<p>Most fixes take minutes once you know which one you are dealing with.</p>
 
 <h2>Which symptom do you have?</h2>
 <table>
@@ -73598,12 +73637,12 @@ or a cookie name starts with:
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p>To set up a Shopify store in India, choose a plan, connect your domain, add an Indian payment provider such as Razorpay or PayU plus cash on delivery, configure GST and invoices, set shipping by pin code, publish your policies and test real orders before launch. The account takes minutes; the local decisions on payments, COD, GST and couriers are what take the time.</p>
+<p>To set up a Shopify store in India, choose a plan, connect your domain, add an Indian payment provider such as Razorpay or PayU plus cash on delivery, configure GST and invoices, set shipping by pin code, publish your policies and test real orders before launch.</p>
 
 
 
 <h2>Step 1: Choose a plan by what drives the cost</h2>
-<p>Shopify's plans and prices change, and the pricing page you see depends on your country, so I won't quote figures here. What helps more is knowing what each part of the monthly bill depends on, so you can compare plans honestly:</p>
+<p>Shopify's plans and prices change, and the pricing page you see depends on your country, so Samverse doesn't quote figures here. What helps more is knowing what each part of the monthly bill depends on, so you can compare plans honestly:</p>
 <ul>
 <li><strong>The plan itself.</strong> Higher plans add staff accounts, reporting and sometimes lower fees. A new store rarely needs the top tier on day one.</li>
 <li><strong>Transaction fees.</strong> At the time of writing, Shopify may charge its own fee on orders paid through a third-party payment provider, depending on your country and plan. That sits on top of what the gateway charges. Check Shopify's current pricing for India before choosing, because at higher order volumes this fee can matter more than the plan price.</li>
@@ -73705,7 +73744,7 @@ or a cookie name starts with:
 
 <p>Related Shopify guides: <a href="/blog/shopify-checkout-not-working/">Shopify checkout not working</a>, <a href="/blog/shopify-error-adding-card/">the Shopify "error adding card" fix</a>, <a href="/blog/shopify-payment-gateways-india/">Shopify payment gateways in India</a>, <a href="/blog/shopify-seo-checklist/">the Shopify SEO checklist</a> and <a href="/blog/shopify-theme-change-without-losing-seo/">changing your Shopify theme without losing SEO</a>.</p>
 
-<p>I work with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
+<p>Samverse works remotely from Pune with businesses across India and abroad, including <a href="/wordpress-shopify-developer-bangalore/">Bengaluru</a>, <a href="/wordpress-shopify-developer-surat/">Surat</a>, <a href="/wordpress-shopify-developer-agra/">Agra</a> and <a href="/wordpress-shopify-developer-nashik/">Nashik</a>, plus remote projects for clients in <a href="/wordpress-shopify-developer-australia/">Australia</a>.</p>
 
 <h2>FAQs</h2>
 <h3>How long does it take to set up a Shopify store in India?</h3>
@@ -73732,9 +73771,9 @@ or a cookie name starts with:
     category: 'E-commerce',
     related: ['shopify-developer', 'website-redesign'],
     body: `
-<p>Most Shopify stores start on a theme that looks close to what the brand wants, then need it changed: a different product page layout, a size chart, care notes on every product, a banner that only appears on one collection. Some of those take two minutes in the theme editor. Others need code, and code changed carelessly on a live theme is how a store ends up with a broken cart on a sale weekend.</p>
+<p>Shopify theme customisation happens at three levels: the theme editor (<strong>Online Store &gt; Themes &gt; Customize</strong>) for sections and blocks, metafields for per-product content such as size charts and care notes, and Liquid code for layouts the editor cannot build. Edit a duplicate theme, never the live one, so a mistake never breaks the cart.</p>
 
-<p>This guide explains how modern Shopify themes are put together, which changes you can safely make yourself and which need Liquid, and how to make code changes without touching what shoppers see. It is the same process I follow for <a href="/shopify-developer/">Shopify theme customisation</a> work. If the store isn't live yet, start with <a href="/blog/shopify-store-setup-india/">setting up a Shopify store in India</a> and come back once the basics are in place.</p>
+<p>It is the same process Samverse follows for <a href="/shopify-developer/">Shopify theme customisation</a> work. If the store isn't live yet, start with <a href="/blog/shopify-store-setup-india/">setting up a Shopify store in India</a> and come back once the basics are in place.</p>
 
 <h2>How Online Store 2.0 themes are built</h2>
 <p>At the time of writing, current Shopify themes use the Online Store 2.0 structure. Four ideas cover most of it:</p>
@@ -73863,7 +73902,7 @@ or a cookie name starts with:
     body: `
 <p>A slow Shopify store is almost always caused by what has been added on top of Shopify, mainly apps, theme features, large images, fonts and widgets, not by Shopify's servers. Measure first, find what each app and section loads, and fix the heaviest items first; most of the fixes are removals rather than rebuilds.</p>
 
-<p>This guide covers where the slowness comes from, how to diagnose it with free tools and what to fix first. It is the same audit I run as part of my <a href="/shopify-developer/">Shopify speed and clean-up work</a>. For the general picture of how outside code slows pages, <a href="/blog/third-party-scripts-slow-website/">how third-party scripts slow your website</a> is a useful companion read.</p>
+<p>It is the same audit Samverse runs as part of its <a href="/shopify-developer/">Shopify speed and clean-up work</a>. For the general picture of how outside code slows pages, <a href="/blog/third-party-scripts-slow-website/">how third-party scripts slow your website</a> is a useful companion read.</p>
 
 <h2>Why Shopify stores get slow</h2>
 <ul>
@@ -73909,7 +73948,7 @@ or a cookie name starts with:
 <tr><td>9</td><td>Move to a lighter theme</td><td>Only when measurements show the theme itself is the main cost</td><td>High; a project rather than a fix</td></tr>
 </tbody>
 </table>
-<p>The first four rows are usually where the clearest gains are, because they remove the most work from the pages people visit most. Rows seven to nine are worth tackling only once the simpler fixes have been measured.</p>
+<p>The first four rows are usually where the clearest gains are, because they remove the most work from the pages people visit most.</p>
 
 <h2>Images and fonts, done properly</h2>
 <p>Images are where a theme's build quality shows. Upload images large enough for the biggest slot they will fill, not straight from a camera, then make sure the theme asks Shopify's CDN for a suitable width on each screen. Well-built themes request several widths and let the browser pick, so a phone receives a much smaller file than a large monitor. Custom sections written in a hurry often skip this and send one large image to every device.</p>
@@ -73934,7 +73973,7 @@ or a cookie name starts with:
 <p>Before deleting anything, check in a private window with the browser's Network tab whether that script still loads, remove it on the duplicate theme, preview the store, and publish only once the cart, product pages and checkout all work.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the store is slow on phones, the theme has been edited by several people, or you are not sure which code is safe to remove. Through my <a href="/shopify-developer/">Shopify developer service</a>, I list what each app loads, remove what is not earning its place on a duplicate theme, and measure before and after, starting with a free review and a fixed quote.</p>
+<p>Get help when the store is slow on phones, the theme has been edited by several people, or you are not sure which code is safe to remove. Through the Samverse <a href="/shopify-developer/">Shopify developer service</a>, Samverse lists what each app loads, remove what is not earning its place on a duplicate theme, and measure before and after, starting with a free review and a fixed quote.</p>
 
 <p>Related Shopify guides: <a href="/blog/shopify-checkout-not-working/">Shopify checkout not working</a>, <a href="/blog/shopify-google-merchant-center-disapproved/">Shopify products disapproved in Merchant Center</a>, <a href="/blog/shopify-payment-gateways-india/">Shopify payment gateways in India</a>, <a href="/blog/shopify-shipping-india/">Shopify shipping in India</a> and <a href="/blog/shopify-theme-change-without-losing-seo/">changing your Shopify theme without losing SEO</a>.</p>
 
@@ -73961,10 +74000,10 @@ or a cookie name starts with:
     category: 'E-commerce',
     related: ['shopify-developer', 'wordpress-migration'],
     body: `
-<p>To migrate WooCommerce to Shopify, export and clean your products, customers and orders, import them into Shopify, map every old WooCommerce URL to its new Shopify address with 301 redirects, and switch the domain only after test orders work. The move is manageable as long as you protect three things: your data, your URLs and your customers' ability to sign in.</p>
+<p>To migrate WooCommerce to Shopify, export and clean your products, customers and orders, import them into Shopify, map every old WooCommerce URL to its new Shopify address with 301 redirects, and switch the domain only after test orders work.</p>
 <p>Stores usually move because nobody wants to manage hosting, plugin updates and security any more, or the store has outgrown a setup patched together over several years. Shopify takes that upkeep off your hands in return for monthly plan and app costs.</p>
 
-<p>This guide is the reverse of my <a href="/blog/migrate-shopify-to-woocommerce/">Shopify to WooCommerce migration guide</a>, and follows the order I work in when moving a store as part of my <a href="/shopify-developer/">Shopify development service</a>. If you are not yet sure the move is right for you, <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify in India</a> weighs the two platforms on cost, payments and control.</p>
+<p>This guide is the reverse of the Samverse <a href="/blog/migrate-shopify-to-woocommerce/">Shopify to WooCommerce migration guide</a>, and follows the order Samverse works in when moving a store as part of its <a href="/shopify-developer/">Shopify development service</a>. If you are not yet sure the move is right for you, <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify in India</a> weighs the two platforms on cost, payments and control.</p>
 
 <p>Before moving, check whether the problem can be solved without a migration. Speed, checkout or plugin issues can often be fixed by a <a href="/woocommerce-developer/">WooCommerce developer</a> on your current store.</p>
 
@@ -74056,7 +74095,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <p>You want <code>301</code> and a <code>location</code> on <code>/products/</code> or <code>/collections/</code>. A 404 means the path in the CSV did not match exactly, often because of a missing or extra trailing slash.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the store has many variable products, subscriptions or customer accounts, or when organic traffic to product pages matters to sales. Through my <a href="/shopify-developer/">Shopify development service</a>, I review the WooCommerce store, list what moves and what needs replacing, and carry out the move with every product, customer and URL accounted for, after a free review and a fixed quote.</p>
+<p>Get help when the store has many variable products, subscriptions or customer accounts, or when organic traffic to product pages matters to sales. Through the Samverse <a href="/shopify-developer/">Shopify development service</a>, Samverse reviews the WooCommerce store, list what moves and what needs replacing, and carry out the move with every product, customer and URL accounted for, after a free review and a fixed quote.</p>
 
 <p>Related Shopify guides: <a href="/blog/shopify-checkout-not-working/">Shopify checkout not working</a>, <a href="/blog/shopify-google-merchant-center-disapproved/">Shopify products disapproved in Merchant Center</a>, <a href="/blog/shopify-payment-gateways-india/">Shopify payment gateways in India</a>, <a href="/blog/shopify-shipping-india/">Shopify shipping in India</a> and <a href="/blog/shopify-whatsapp-ordering-india/">WhatsApp ordering on Shopify</a>.</p>
 
@@ -74083,10 +74122,10 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p><strong>Samverse, a Pune-based web studio, explains Shopify website cost in India simply:</strong> you pay a monthly plan, any paid apps, payment fees per order, and one-off theme and setup work.</p>
+<p>Shopify website cost in India has four parts: a monthly plan, any paid apps, payment fees on each order, and one-off theme and setup work. Plan and app fees recur monthly, payment fees grow with orders, and setup is paid once, so budget for all four before launch.</p>
 <p>A Shopify store in India costs a monthly plan fee, whatever paid apps you add, a payment provider charge on every online order, possibly a Shopify fee on top when you use an outside gateway, and one-off spending on a theme, setup work and content. There is no single price, because your plan, your apps and your order volume move the total much more than the design does.</p>
 
-<p>I don't quote Shopify's prices because they change and vary by country, so keep Shopify's current pricing page for India open alongside this. If you would like someone to look at your plans and put a fixed figure on the setup work, my <a href="/shopify-developer/">Shopify store setup and customisation service</a> opens every job with a free review, then a fixed quote.</p>
+<p>Samverse doesn't quote Shopify's prices because they change and vary by country, so keep Shopify's current pricing page for India open alongside this. If you would like someone to look at your plans and put a fixed figure on the setup work, the Samverse <a href="/shopify-developer/">Shopify store setup and customisation service</a> opens every job with a free review, then a fixed quote.</p>
 
 <p>Still choosing a platform? <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify in India</a> compares the two on payments, GST and shipping.</p>
 
@@ -74138,7 +74177,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <h3>The theme</h3>
 <p>Shopify's own free themes are maintained, quick and perfectly good for a small catalogue. A paid theme from the Theme Store is a one-off purchase, and theme licences are normally for a single store, so check the seller's terms. The hidden cost of a feature-heavy paid theme is not the price; it is the code for features you never switch on.</p>
 <h3>Setup and development work</h3>
-<p>Developer time depends on the job rather than on Shopify. The smallest setup is a free theme, a clean product spreadsheet and standard payments and shipping. Work grows with:</p>
+<p>The smallest setup is a free theme, a clean product spreadsheet and standard payments and shipping. Work grows with:</p>
 <ul>
 <li>a large catalogue, many variants, or product data that needs cleaning before import;</li>
 <li>custom sections or a design that the theme editor cannot produce, covered in <a href="/blog/shopify-theme-customisation/">Shopify theme customisation</a>;</li>
@@ -74197,7 +74236,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <p>For payment costs, open your gateway or Shopify Payments payouts page and divide last month's fees by the number of orders. That per-order figure, added to shipping and packaging, tells you what each sale really costs.</p>
 
 <h2>When to get help</h2>
-<p>Get help when you are choosing between plans and apps before launch, when the app bill keeps growing, or when you need Indian payments, COD controls and GST invoices set up properly. Through my <a href="/shopify-developer/">Shopify development service</a> you get a free review of your plans and a fixed quote for the setup, with the store, domain and every subscription in your own name.</p>
+<p>Get help when you are choosing between plans and apps before launch, when the app bill keeps growing, or when you need Indian payments, COD controls and GST invoices set up properly. Through the Samverse <a href="/shopify-developer/">Shopify development service</a> you get a free review of your plans and a fixed quote for the setup, with the store, domain and every subscription in your own name.</p>
 
 <p>If Shopify will not accept your card for the monthly bill, see <a href="/blog/shopify-error-adding-card/">fixing Shopify card errors in billing</a>.</p>
 
@@ -74213,7 +74252,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <h3>Do I need paid apps to launch?</h3>
 <p>Usually only a few. A GST invoice app is common for registered sellers, and a courier app saves manual work. Reviews, upsells and loyalty apps can wait until you have orders to judge them by.</p>
 <h3>What does it cost to have a developer set up the store?</h3>
-<p>It depends on the catalogue, the theme work and the integrations, so I don't publish a figure. Send your requirements; you get a free review back, then a fixed quote with the scope in writing.</p>
+<p>It depends on the catalogue, the theme work and the integrations, so Samverse doesn't publish a figure. Send your requirements; you get a free review back, then a fixed quote with the scope in writing.</p>
 <h3>How much does a Shopify website cost in India per month?</h3>
 <p>The monthly cost is your Shopify plan plus any paid apps, and payment fees on each order on top. Plan prices change and vary by country, so check Shopify's current India pricing page before budgeting.</p>
 <h3>Is a Shopify website cheaper than WooCommerce in India?</h3>
@@ -74230,7 +74269,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'wordpress-seo-services'],
     body: `
-<p>Shopify handles a lot of technical SEO for you: it creates a sitemap, adds canonical tags and serves pages over HTTPS. What it cannot do is write your titles, fix the way your theme links to products, stop thin tag and filter pages from piling up, or check that the structured data matches what is on the page. This checklist covers those jobs in the order I work through them on a store.</p>
+<p>Shopify handles a lot of technical SEO for you: sitemap, canonical tags and HTTPS. It cannot write your titles, fix how your theme links to products, stop thin tag and filter pages piling up, or check that structured data matches the page. This checklist covers those jobs in the order Samverse works through them on a store.</p>
 
 
 <h2>Titles, meta descriptions and handles</h2>
@@ -74273,7 +74312,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <h3>Image alt text</h3>
 <p>Alt text is set on each image in the product's media area. Describe what the photo shows, including the detail that differs between variants, such as the colour or the angle. It helps shoppers using screen readers and gives image search something to read. The <a href="/blog/image-seo-guide/">image SEO guide</a> covers file names and sizes too.</p>
 <h3>Structured data from the theme</h3>
-<p>Most current themes output product structured data: name, image, price, currency, availability and sometimes brand and SKU. Problems I see regularly are a missing brand, availability that does not change when a variant sells out, and two sets of product data on one page because a reviews or SEO app added its own on top of the theme's. Run a product page through Google's Rich Results Test and the Schema Markup Validator, and fix gaps in the theme or switch off the duplicate in the app. <a href="/blog/test-structured-data-rich-results/">How to test structured data</a> walks through both tools.</p>
+<p>Most current themes output product structured data: name, image, price, currency, availability and sometimes brand and SKU. Problems Samverse sees regularly are a missing brand, availability that does not change when a variant sells out, and two sets of product data on one page because a reviews or SEO app added its own on top of the theme's. Run a product page through Google's Rich Results Test and the Schema Markup Validator, and fix gaps in the theme or switch off the duplicate in the app. <a href="/blog/test-structured-data-rich-results/">How to test structured data</a> walks through both tools.</p>
 <h3>The blog</h3>
 <p>Every store gets a blog, usually at /blogs/news/. Shopify's blog is basic but sound: posts have their own search listing fields, and you can create a second blog with a better handle if news does not describe it. Write posts that answer the questions shoppers ask before buying, such as how to measure for a size, how to care for a fabric or how to choose between two ranges, and link each one to the collection it relates to.</p>
 
@@ -74291,7 +74330,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 </ol>
 
 <h2>Shopify SEO for Indian stores</h2>
-<p>Most of this checklist applies anywhere, but a store selling mainly in India has a few extra jobs that are easy to miss.</p>
+<p></p>
 <h3>Use the words Indian shoppers type</h3>
 <p>Shoppers in India often search with a mix of English and local product names: kurti, saree, dupatta, namkeen, agarbatti, ghee. Put the term your customers actually use in the collection title and the first line of its introduction, and mention the alternative spelling once in the copy rather than creating a second collection for it. Search Console's queries report shows which spellings bring impressions once the store has been live for a few weeks.</p>
 <h3>Answer delivery and payment questions on the page</h3>
@@ -74360,7 +74399,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 
 <p>You switch on cash on delivery in Shopify by adding it as a manual payment method in the payments settings; each COD order then arrives unpaid and is marked as paid once the courier passes the cash on to you. Charging a COD fee, limiting COD by order value or pin code, or confirming orders over WhatsApp needs an app, because Shopify does not do those things by itself. The bigger job is keeping refused parcels, known as RTO, low enough that COD stays profitable.</p>
 
-<p>Many Indian shoppers still prefer to pay on delivery, especially for a first order from an unfamiliar brand, so most stores offer it in some form. This guide covers the setup and the controls around it. If you want it configured and tested for you, it is part of my <a href="/shopify-developer/">Shopify store setup service</a>, along with payments, shipping and invoices. For the wider launch steps, see <a href="/blog/shopify-store-setup-india/">setting up a Shopify store in India</a>.</p>
+<p>Many Indian shoppers still prefer to pay on delivery, especially for a first order from an unfamiliar brand, so most stores offer it in some form. If you want it configured and tested for you, it is part of the Samverse <a href="/shopify-developer/">Shopify store setup service</a>, along with payments, shipping and invoices. For the wider launch steps, see <a href="/blog/shopify-store-setup-india/">setting up a Shopify store in India</a>.</p>
 
 <h2>How Shopify cash on delivery works in India</h2>
 <p>Shopify treats cash on delivery as a manual payment method, in the same family as bank transfer. That has a few practical effects worth understanding before you switch it on:</p>
@@ -74432,7 +74471,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <li><strong>An OTP at checkout.</strong> Some checkout apps verify the phone number with a one-time code before a COD order is accepted, which stops most fake numbers.</li>
 <li><strong>An order tag.</strong> Whichever method you use, tag confirmed orders so staff only pack those.</li>
 </ul>
-<p>Keep the message plain: the items, the total payable in cash, the delivery address and two buttons. A message that looks like marketing is easy to ignore. For more on order messages, see <a href="/blog/woocommerce-order-notifications-sms-whatsapp/">order notifications on SMS and WhatsApp</a>; it is written for WooCommerce, but the message design is the same.</p>
+<p>Keep the message plain: the items, the total payable in cash, the delivery address and two buttons. For more on order messages, see <a href="/blog/woocommerce-order-notifications-sms-whatsapp/">order notifications on SMS and WhatsApp</a>; it is written for WooCommerce, but the message design is the same.</p>
 
 <h2>Partial prepaid and nudging shoppers to prepay</h2>
 <p>Partial prepaid means the customer pays a small part of the order online at checkout and the rest in cash on delivery. Someone who has already paid something is far less likely to refuse the parcel. On Shopify this needs an app or a third-party checkout that can split the payment; check how the split shows in the order, in your gateway reports and on the invoice before you rely on it.</p>
@@ -74459,7 +74498,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <li>Your RTO rate reviewed monthly by pin code and product, and the rules adjusted.</li>
 </ol>
 
-<p>COD touches the rest of the store too. <a href="/blog/shopify-store-cost-india/">What a Shopify store costs in India</a> explains where COD and RTO costs sit among your running costs. If you want COD rules, confirmation and couriers set up properly, see my <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
+<p>COD touches the rest of the store too. <a href="/blog/shopify-store-cost-india/">What a Shopify store costs in India</a> explains where COD and RTO costs sit among your running costs. If you want COD rules, confirmation and couriers set up properly, see the Samverse <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
 
 <h2>Quick check: test COD as a customer would</h2>
 <ol>
@@ -74502,7 +74541,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 
 <p>To handle GST on Shopify, you set India's tax options in the taxes and duties settings, decide whether prices include tax, add overrides where products carry different rates, store an HSN code on each product and install a GST invoice app, because Shopify does not issue a GST-compliant invoice by itself at the time of writing. Business buyers need a way to give their GSTIN at checkout. Your CA should confirm the rates and invoice format before you take real orders.</p>
 
-<p>This guide covers the Shopify side of that work: where the settings are, what to check in an invoice app and where the common mistakes happen. It is not tax advice, and the rules change, so treat every tax point here as something to confirm. If you want the settings and invoice app configured and tested, that is part of my <a href="/shopify-developer/">Shopify store setup service</a>. The same ideas on WooCommerce are explained in the <a href="/blog/woocommerce-gst-invoices-india/">WooCommerce GST setup guide</a>, which goes further into CGST, SGST and IGST.</p>
+<p>It is not tax advice, and the rules change, so treat every tax point here as something to confirm. If you want the settings and invoice app configured and tested, that is part of the Samverse <a href="/shopify-developer/">Shopify store setup service</a>. The same ideas on WooCommerce are explained in the <a href="/blog/woocommerce-gst-invoices-india/">WooCommerce GST setup guide</a>, which goes further into CGST, SGST and IGST.</p>
 
 <h2>What to settle with your CA first</h2>
 <p>Shopify can only apply the rules you give it. Before touching the settings, get these answers in writing:</p>
@@ -74534,7 +74573,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <p>A metafield is usually the tidiest choice: you create a field called HSN code once, it appears on every product's edit screen, and it can be filled in bulk through a product spreadsheet import. Whichever place you choose, use only one, and make sure the invoice app reads from it. The <a href="/blog/shopify-theme-customisation/">guide to Shopify theme customisation</a> explains metafields in more detail.</p>
 
 <h2>Choosing a Shopify GST invoice app in India</h2>
-<p>Several apps generate GST invoices for Shopify stores, and their features differ. I won't recommend one here because listings and features change; test two or three with real orders before committing. Check each against this table.</p>
+<p>Several apps generate GST invoices for Shopify stores, and their features differ. Samverse won't recommend one here because listings and features change; test two or three with real orders before committing. Check each against this table.</p>
 <table>
 <thead><tr><th>What to check</th><th>Why it matters</th></tr></thead>
 <tbody>
@@ -74563,7 +74602,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 
 <h2>In-state and inter-state sales</h2>
 <p>In broad terms, a sale within your own state usually carries CGST and SGST, and a sale to another state usually carries IGST. In practice the split depends on the place of supply, which for goods sent to a customer is generally where they are delivered, with exceptions. Shopify's checkout shows the tax amount, but the split printed on the invoice normally comes from the invoice app comparing the delivery state with your registered state.</p>
-<p>That makes three things worth testing: an order to your own state, one to another state, and one where the billing and shipping states differ. Show the results to your CA. If you sell to customers abroad, ask separately how exports should be invoiced; that is outside this guide.</p>
+<p>That makes three things worth testing: an order to your own state, one to another state, and one where the billing and shipping states differ. Show the results to your CA.</p>
 
 <h2>Common GST mistakes on Shopify stores</h2>
 <p>Most invoice problems come from the setup rather than the app. Watch for these:</p>
@@ -74591,7 +74630,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <li>Monthly export checked by your accountant for the first filing.</li>
 </ol>
 
-<p>GST works alongside payments and pricing. <a href="/blog/shopify-payment-gateways-india/">Payment gateways on Shopify in India</a> covers how money reaches you, and <a href="/blog/shopify-store-cost-india/">what a Shopify store costs in India</a> covers invoice apps among your running costs. If you need help with tax settings, HSN data or an invoice app, see my <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
+<p>GST works alongside payments and pricing. <a href="/blog/shopify-payment-gateways-india/">Payment gateways on Shopify in India</a> covers how money reaches you, and <a href="/blog/shopify-store-cost-india/">what a Shopify store costs in India</a> covers invoice apps among your running costs. If you need help with tax settings, HSN data or an invoice app, see the Samverse <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
 
 <p>Sellers in central India can read about <a href="/wordpress-shopify-developer-indore/">Shopify development in Indore</a>, where GST setup is part of the store launch.</p>
 
@@ -74632,9 +74671,9 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p>Indian Shopify stores take online payments through a third-party provider, because Shopify's own payment service is not offered in India at the time of writing. You open an account with a provider, pass its KYC checks, install or activate it in Shopify's payments settings and test it; UPI, cards, net banking and wallets then appear at checkout through that provider. Two sets of fees can apply, the provider's own and possibly a Shopify transaction fee, so compare both.</p>
+<p>Indian Shopify stores take online payments through a third-party provider, because Shopify Payments is not offered in India at the time of writing. Open a provider account, pass KYC, activate it under <strong>Settings &gt; Payments</strong> and test it; UPI, cards, net banking and wallets then appear at checkout. Compare the provider's fees with any Shopify transaction fee.</p>
 
-<p>This guide explains how the connection works and what to watch once orders start: failed payments, refunds and settlements. Choosing between providers is covered in <a href="/blog/payment-gateways-india-compared/">the guide to comparing Indian payment gateways</a>. If you want the provider connected and checkout tested on a phone before launch, that is part of my <a href="/shopify-developer/">Shopify store setup service</a>.</p>
+<p>Choosing between providers is covered in <a href="/blog/payment-gateways-india-compared/">the guide to comparing Indian payment gateways</a>. If you want the provider connected and checkout tested on a phone before launch, that is part of the Samverse <a href="/shopify-developer/">Shopify store setup service</a>.</p>
 
 <h2>Shopify payment gateway in India: why a third-party provider</h2>
 <p>In countries where Shopify Payments is available, it is the default way to accept cards, and Shopify has not charged its own transaction fee to stores using it. In India, at the time of writing, that option does not exist, so every store that wants online payments connects an outside provider. Razorpay, PayU, Cashfree and PhonePe are examples of providers Indian stores use with Shopify; which ones are listed for your store, and on what terms, can change, so check the payments settings in your own admin.</p>
@@ -74711,7 +74750,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <li>COD set up separately as a manual method, if you offer it.</li>
 </ol>
 
-<p>Payments are one part of the launch. <a href="/blog/shopify-store-setup-india/">Setting up a Shopify store in India</a> puts them in order with domain, GST and shipping, <a href="/blog/shopify-gst-invoices-india/">GST invoices on Shopify</a> covers the tax side, and <a href="/blog/shopify-shipping-india/">Shopify shipping in India</a> covers delivery. If you are still choosing a platform, see <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify in India</a>. For help connecting and testing a gateway, see my <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
+<p>Payments are one part of the launch. <a href="/blog/shopify-store-setup-india/">Setting up a Shopify store in India</a> puts them in order with domain, GST and shipping, <a href="/blog/shopify-gst-invoices-india/">GST invoices on Shopify</a> covers the tax side, and <a href="/blog/shopify-shipping-india/">Shopify shipping in India</a> covers delivery. If you are still choosing a platform, see <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify in India</a>. For help connecting and testing a gateway, see the Samverse <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
 
 <h2>Quick check: test payments on a real phone</h2>
 <ol>
@@ -74752,9 +74791,9 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'woocommerce-developer'],
     body: `
-<p>Shipping on a Shopify store in India is set up in the shipping and delivery settings: you create a zone for India, add rates based on weight, order value or a flat charge, and set a free-shipping threshold that your margin can carry. Shopify does not know which pin codes your courier reaches, so serviceability checks and label booking usually come from a courier or shipping aggregator app. After launch, the work moves to handling non-delivery reports quickly and keeping parcels that come back to a minimum.</p>
+<p>Shipping on a Shopify store in India is set up under <strong>Settings &gt; Shipping and delivery</strong>: create a zone for India, add rates by weight, order value or a flat charge, and set a free-shipping threshold your margin can carry. Shopify doesn't know which pin codes your courier reaches, so serviceability and labels come from a courier or aggregator app.</p>
 
-<p>This guide walks through each part, from the settings to what happens when a delivery fails. If you would like shipping, courier integration and pin code checks set up and tested for you, they are part of my <a href="/shopify-developer/">Shopify store setup service</a>. The <a href="/blog/shopify-store-setup-india/">Shopify setup guide for India</a> shows where shipping fits among the other launch tasks.</p>
+<p>If you would like shipping, courier integration and pin code checks set up and tested for you, they are part of the Samverse <a href="/shopify-developer/">Shopify store setup service</a>. The <a href="/blog/shopify-store-setup-india/">Shopify setup guide for India</a> shows where shipping fits among the other launch tasks.</p>
 
 <h2>How Shopify organises shipping</h2>
 <p>Three ideas cover almost every setup:</p>
@@ -74836,7 +74875,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <li>A shipping policy stating delivery areas, times, charges and what happens to refused parcels.</li>
 </ol>
 
-<p>Shipping decisions affect the rest of the store. <a href="/blog/shopify-gst-invoices-india/">GST on Shopify</a> covers tax on shipping charges with your CA, <a href="/blog/shopify-payment-gateways-india/">payment gateways on Shopify in India</a> covers prepaid orders, and <a href="/blog/shopify-store-cost-india/">what a Shopify store costs in India</a> covers courier and app costs. For help setting up zones, rates and a courier app, see my <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
+<p>Shipping decisions affect the rest of the store. <a href="/blog/shopify-gst-invoices-india/">GST on Shopify</a> covers tax on shipping charges with your CA, <a href="/blog/shopify-payment-gateways-india/">payment gateways on Shopify in India</a> covers prepaid orders, and <a href="/blog/shopify-store-cost-india/">what a Shopify store costs in India</a> covers courier and app costs. For help setting up zones, rates and a courier app, see the Samverse <a href="/wordpress-shopify-developer-india/">WordPress and Shopify developer services across India</a>.</p>
 
 <p>Selling from eastern India? The page on <a href="/wordpress-shopify-developer-kolkata/">Shopify development in Kolkata</a> covers how a remote store setup works, including shipping apps.</p>
 
@@ -74877,10 +74916,10 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
     category: 'E-commerce',
     related: ['shopify-developer', 'hire-wordpress-developer'],
     body: `
-<p>Samverse recommends hiring a Shopify developer in India only after you have a written scope, have seen live stores they built, and can give them staff access instead of your owner password.</p>
+<p>Samverse recommends hiring a Shopify developer in India only after you have a written scope, have seen live stores they built, and can give them staff access instead of your owner password. Compare quotes only against the same written scope, and keep every store, domain and app account in your own name from day one.</p>
 <p>A Shopify developer sets up and changes the parts of a store that the admin and theme editor cannot: custom sections and templates in Liquid, theme fixes, app clean-ups, speed and SEO work, migrations and integrations. You need one when the job goes beyond settings and content, or when getting it wrong would cost sales. Hire on how they work on your live store, who owns the accounts and what is written in the quote, not on a portfolio alone.</p>
 
-<p>I am a freelance developer in Pune working on Shopify, WordPress and WooCommerce, and you can see how I run Shopify projects on the <a href="/shopify-developer/">Shopify developer service page</a>, or send your store link for a free review and a fixed quote.</p>
+<p>Samverse works remotely from Pune on Shopify, WordPress and WooCommerce, and you can see how Samverse runs Shopify projects on the <a href="/shopify-developer/">Shopify developer service page</a>, or send your store link for a free review and a fixed quote.</p>
 
 <h2>What a Shopify developer actually does</h2>
 <p>Shopify looks after hosting, security and the core platform, so a Shopify developer's work sits on top of that. Typical jobs include:</p>
@@ -74905,7 +74944,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <tr><td>Cost drivers</td><td>Scope and hours</td><td>Scope, hours and the agency&#39;s overheads</td><td>Scope, hours and the platform's own fees</td></tr>
 </tbody>
 </table>
-<p>Marketplaces make it easy to compare profiles and reviews, but ratings come from many kinds of job, so read the reviews for work like yours. Whichever route you take, <strong>check live stores, not mockups</strong>: ask for two or three stores the developer worked on that are taking orders now, open them on your phone, add a product to the cart and go as far as checkout. A polished design file says little about how a real store loads, pays and ships.</p>
+<p>Whichever route you take, <strong>check live stores, not mockups</strong>: ask for two or three stores the developer worked on that are taking orders now, open them on your phone, add a product to the cart and go as far as checkout. A polished design file says little about how a real store loads, pays and ships.</p>
 <p>None of the three is right for every store. The <a href="/blog/freelancer-vs-agency-web-developer/">freelancer vs agency guide</a> goes through the trade-offs in more depth; the reasoning is the same for Shopify.</p>
 
 <h2>When you need a developer, and when you don't</h2>
@@ -74982,10 +75021,10 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 </ul>
 
 <h2>How a Shopify project runs with Samverse</h2>
-<p>The process is the same whether the store is new or already selling, and it is the one I followed on a recent Shopify build for a fashion brand.</p>
+<p>The process is the same whether the store is new or already selling, and it is the one Samverse follows on every Shopify build.</p>
 <ol>
-<li><strong>Free review and fixed quote.</strong> You send the store address or a note on what you sell, how many products and how you want to be paid. I reply with a fixed price, a timeline and the scope in writing.</li>
-<li><strong>Access.</strong> You approve a collaborator request or add a staff account, choosing what I can open.</li>
+<li><strong>Free review and fixed quote.</strong> You send the store address or a note on what you sell, how many products and how you want to be paid. Samverse replies with a fixed price, a timeline and the scope in writing.</li>
+<li><strong>Access.</strong> You approve a collaborator request or add a staff account, choosing what Samverse can open.</li>
 <li><strong>Duplicate theme.</strong> Layout and code changes happen on an unpublished copy, shared through a preview link.</li>
 <li><strong>Build.</strong> Products, collections and metafields, then sections and templates, then payments, shipping, tax and only the apps the store needs.</li>
 <li><strong>Checkout testing.</strong> Prepaid, failed and cash on delivery orders on a phone; order emails, invoices and stock checked; then one real low-value order placed and refunded.</li>
@@ -75000,7 +75039,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <p>Never share your owner login. Shopify has a built-in way to give a developer access: go to <strong>Settings &gt; Users and permissions</strong>, scroll to <strong>Collaborators</strong> and choose who can send collaborator requests. You can require a collaborator request code; share that code with the developer, approve their request, and tick only the permissions the job needs, such as themes and products. When the work is finished, remove the collaborator from the same screen.</p>
 
 <h2>When to get help</h2>
-<p>Get help when the job goes beyond the theme editor, such as custom sections, app clean-ups, speed fixes, migrations or Indian payment and COD setup, or when a mistake on the live store would cost sales. Through my <a href="/shopify-developer/">Shopify development service</a> you get a free review, a written scope and a fixed quote, with collaborator access only and every account in your name from the start.</p>
+<p>Get help when the job goes beyond the theme editor, such as custom sections, app clean-ups, speed fixes, migrations or Indian payment and COD setup, or when a mistake on the live store would cost sales. Through the Samverse <a href="/shopify-developer/">Shopify development service</a> you get a free review, a written scope and a fixed quote, with collaborator access only and every account in your name from the start.</p>
 
 <p>Related Shopify guides: <a href="/blog/shopify-checkout-not-working/">Shopify checkout not working</a>, <a href="/blog/shopify-error-adding-card/">the Shopify "error adding card" fix</a>, <a href="/blog/shopify-seo-checklist/">the Shopify SEO checklist</a>, <a href="/blog/shopify-theme-change-without-losing-seo/">changing your Shopify theme without losing SEO</a> and <a href="/blog/check-if-website-is-shopify-or-wordpress/">how to check if a site is Shopify or WordPress</a>.</p>
 
@@ -75010,13 +75049,13 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <h3>Can a Shopify developer set up Indian payments and COD?</h3>
 <p>Yes. A Shopify developer can connect an Indian payment gateway, set up cash on delivery rules, shipping rates and GST settings, and test checkout before launch.</p>
 <h3>Where can I hire a Shopify developer in India?</h3>
-<p>You can hire a Shopify developer in India through Shopify's partner directory, freelance platforms, referrals from other store owners or directly from a developer's own website. Whichever route you take, ask the questions above and check how they handle access and ownership. If you want to talk about your store, see my <a href="/shopify-developer/">Shopify developer services</a>.</p>
+<p>You can hire a Shopify developer in India through Shopify's partner directory, freelance platforms, referrals from other store owners or directly from a developer's own website. Whichever route you take, ask the questions above and check how they handle access and ownership. If you want to talk about your store, see the Samverse <a href="/shopify-developer/">Shopify developer services</a>.</p>
 <h3>Do I need a Shopify developer to start a store?</h3>
 <p>Not always. A small store on a free theme can be set up by the owner. A developer helps when you need custom design, a migration, integrations or a tested launch by a fixed date.</p>
 <h3>Should I give a developer my Shopify password?</h3>
 <p>No. Approve a collaborator request or create a staff account with limited permissions, and remove it when the work is finished.</p>
 <h3>How much does it cost to hire a Shopify developer in India?</h3>
-<p>It depends on the scope: catalogue size, theme work, migrations and integrations. I don't publish prices for Shopify work; send your requirements for a free review and a fixed quote.</p>
+<p>It depends on the scope: catalogue size, theme work, migrations and integrations. Samverse doesn't publish prices for Shopify work; send your requirements for a free review and a fixed quote.</p>
 <h3>Is a freelancer or an agency better for Shopify?</h3>
 <p>A freelancer suits setup, theme work, fixes and migrations where you want one point of contact. An agency suits larger projects that bundle design, development, content and marketing.</p>
 <h3>Who owns the theme code a developer writes?</h3>
