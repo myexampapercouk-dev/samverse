@@ -50,7 +50,7 @@ const TOOL_LINKS = require('./tool-links'); // contextual links from posts to th
 const TUT = require('./tutorials-build');
 TUT.injectLinks(POSTS); // contextual links from related posts to /tutorials/ pages
 // Extra contextual links (free tools, tutorials, country pages): one sentence per post, before the FAQ heading
-for (const [slug, sentence] of Object.entries(require('./context-links'))) {
+for (const [slug, sentence] of [...Object.entries({ ...require('./context-links') }).concat(Object.entries(require('./money-links'))])) {
   const p = POSTS.find(x => x.slug === slug); const href = (sentence.match(/href="([^"]+)"/) || [])[1];
   if (!p || p.body.includes(`href="${href}"`)) continue;
   const para = `<p>${sentence}</p>\n\n`, m = p.body.match(/<h2[^>]*>\s*(?:FAQs?|Frequently asked questions)/i);

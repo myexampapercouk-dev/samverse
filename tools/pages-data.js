@@ -1399,4 +1399,5 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
 
 require('./pages-upgrades')(PAGES);
 require('./pages-expand')(PAGES);
+require('./pages-serp-gaps')(PAGES);
 module.exports = PAGES.concat(require("./pages-cities").pages);
