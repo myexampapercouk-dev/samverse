@@ -37025,8 +37025,8 @@ stat -c "%a %U %n" wp-config.php</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-speed-optimization'],
     body: `
-<p>A web application firewall (WAF) sits between visitors and your WordPress site and blocks requests that look like attacks: exploits for known plugin flaws, password guessing, malicious bots and floods of requests. It can run in three places. A plugin firewall such as Wordfence runs on your server and understands WordPress users; a server firewall such as ModSecurity or Imunify360 is run by your host; and a DNS-level firewall such as Cloudflare or Sucuri filters traffic before it reaches your hosting at all. For most business sites, a cloud or host firewall plus one security plugin for logins is a sensible combination.</p>
-<p>A firewall helps keep attackers out, but it won't remove malware that is already inside. Firewall setup is part of the hardening in my <a href="/wordpress-malware-removal/">WordPress malware removal service</a>, after the site has been cleaned.</p>
+<p>A WordPress firewall (WAF) blocks attack traffic before it reaches your site: exploits for known plugin flaws, password guessing, bad bots and request floods. It runs as a plugin (Wordfence), on the server (ModSecurity, Imunify360) or at DNS level (Cloudflare, Sucuri). For most business sites, Samverse recommends a cloud or host firewall plus one security plugin for logins.</p>
+<p>A firewall helps keep attackers out, but it won't remove malware that is already inside. Firewall setup is part of the hardening in the Samverse <a href="/wordpress-malware-removal/">WordPress malware removal service</a>, after the site has been cleaned.</p>
 
 <h2>What a firewall does, and what it can't</h2>
 <table>
@@ -37159,8 +37159,8 @@ stat -c "%a %U %n" wp-config.php</code></pre>
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-website-development'],
     body: `
-<p>To harden wp-config.php, make sure it has fresh, unique security keys and salts, add <code>DISALLOW_FILE_EDIT</code> to remove the dashboard code editors, keep debugging switched off on the live site, force HTTPS for logins with <code>FORCE_SSL_ADMIN</code>, use a database user that can only reach this site's database, and protect the file itself with tight permissions and no leftover backup copies. <code>DISALLOW_FILE_MODS</code> goes further but stops dashboard updates, and changing the table prefix or moving the file up a folder add less protection than people think.</p>
-<p>wp-config.php is also a favourite hiding place for injected code. If your site may already be hacked, clean it before you harden it; checking wp-config.php and the other core files is part of my <a href="/wordpress-malware-removal/">WordPress malware removal service</a>.</p>
+<p>To harden wp-config.php, use fresh security keys and salts, add <code>DISALLOW_FILE_EDIT</code>, keep debugging off on the live site, force HTTPS logins with <code>FORCE_SSL_ADMIN</code>, give the database user access to one database only, and set the file's permissions to 440 or 400. Changing the table prefix or moving the file adds less protection than people think.</p>
+<p>wp-config.php is also a favourite hiding place for injected code. If your site may already be hacked, clean it before you harden it; checking wp-config.php and the other core files is part of the Samverse <a href="/wordpress-malware-removal/">WordPress malware removal service</a>.</p>
 
 <h2>Before you edit wp-config.php</h2>
 <ul>
@@ -37299,9 +37299,9 @@ define( 'WP_ACCESSIBLE_HOSTS', 'api.wordpress.org,*.wordpress.org' );</code></pr
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-seo-services', 'website-redesign'],
     body: `
-<p>Rankings usually come back after a hack once four things are true: the site is genuinely clean, Google's warnings and any manual action have been lifted, the spam URLs have dropped out of the index, and your real pages, titles and settings are back to how they were. How long that takes depends on how long the hack was live, how many spam URLs were indexed and whether a manual action was involved, so nobody can honestly promise a date. What you can control is doing each step properly, in the right order.</p>
+<p>To recover Google rankings after a hack, clean the site completely, get any security warning or manual action lifted in Search Console, make the spam URLs return 404 or 410, and restore your real pages, titles and settings. Recovery time depends on how long the hack ran and how many spam URLs were indexed, so no honest date exists.</p>
 <p>If the site hasn't been cleaned yet, do that first: recovery can't start while spam or redirects are still live. My <a href="/wordpress-malware-removal/">WordPress malware removal service</a> covers the cleanup and the review requests to Google, and the report at the end lists what was found and changed, which makes the checks below quicker.</p>
-<p>For the review process itself, see <a href="/blog/this-site-may-be-hacked-google/">removing "This site may be hacked" from Google</a>. This guide is about the rankings: what damaged them and how to get them back.</p>
+<p>For the review process itself, see <a href="/blog/this-site-may-be-hacked-google/">removing "This site may be hacked" from Google</a>. </p>
 
 <h2>How a hack damages rankings</h2>
 <table>
@@ -37750,8 +37750,8 @@ define( 'WP_ACCESSIBLE_HOSTS', 'api.wordpress.org,*.wordpress.org' );</code></pr
     category: 'Guides',
     related: ['wordpress-migration', 'wordpress-maintenance', 'website-redesign'],
     body: `
-<p>A Hostinger site migration without downtime works like this: copy the site to your Hostinger account first, using hPanel's website migration tool, a plugin such as All-in-One WP Migration, or a manual files-and-database move, and test it on Hostinger before your domain points there. Then recreate your email DNS records and switch the nameservers or A record. Once the domain resolves to Hostinger, let the free SSL certificate issue, run final checks and keep the old hosting for a week or two as a fallback.</p>
-<p>If you'd rather hand it over, see my <a href="/wordpress-migration/">WordPress migration service</a>.</p>
+<p>To migrate a website to Hostinger without downtime, copy the site first with hPanel's migration tool, a plugin such as All-in-One WP Migration or a manual files-and-database move, and test it before the domain points there. Then recreate your email DNS records, switch the nameservers or A record, let the free SSL issue and keep the old host briefly.</p>
+<p>If you'd rather hand it over, see the Samverse <a href="/wordpress-migration/">WordPress migration service</a>.</p>
 
 <h2>Before you start: pre-migration checklist</h2>
 <ul>
@@ -37909,9 +37909,8 @@ define( 'DB_HOST', 'localhost' );</code></pre>
     category: 'Pricing',
     related: ['wordpress-maintenance', 'wordpress-migration', 'hire-wordpress-developer'],
     body: `
-<p>Hosting renewal shock happens because the price you first paid was an introductory discount, usually for paying two to four years upfront, and the renewal is charged at the regular price, which can be several times higher. Add-ons that were free in the first year, the end of a "free" domain and 18% GST on top make the invoice look even worse.</p>
-<p>It is normal industry practice rather than a scam, but you don't have to accept the first invoice. Below is what drives the bill and a plan for the weeks before your renewal date.</p>
-<p>Before you click renew, check what you're paying for, ask for a better deal and compare the real cost of staying with the cost of moving. If moving is the answer, my <a href="/wordpress-migration/">WordPress migration</a> service moves the site, email and DNS without downtime. And if a renewal is the only time anyone looks at your site, it may be worth reading about <a href="/wordpress-maintenance/">WordPress maintenance</a> too.</p>
+<p>Hosting renewals cost more because your first price was an introductory discount for paying two to four years upfront, and the renewal is charged at the regular rate, often several times higher. Add-ons that were free in year one, a domain that is no longer free and 18% GST make it worse. You can usually negotiate, downgrade or move instead.</p>
+<p>Before you click renew, check what you're paying for, ask for a better deal and compare the real cost of staying with the cost of moving. If moving is the answer, the Samverse <a href="/wordpress-migration/">WordPress migration</a> service moves the site, email and DNS without downtime. And if a renewal is the only time anyone looks at your site, it may be worth reading about <a href="/wordpress-maintenance/">WordPress maintenance</a> too.</p>
 
 <h2>Where the renewal charges come from</h2>
 <p>Here's how a typical hosting bill changes between the first term and renewal:</p>
@@ -37963,7 +37962,7 @@ define( 'DB_HOST', 'localhost' );</code></pre>
   <li>18% GST on all of it</li>
   <li>For a move: the migration cost or your time, and the risk</li>
 </ol>
-<p>On this site, I put typical WordPress hosting at roughly ₹2,500 to ₹15,000 a year depending on the type of plan; <a href="/blog/choose-wordpress-hosting-india/">WordPress hosting price in India</a> explains what moves a plan up or down that range.</p>
+<p>On this site, Samverse puts typical WordPress hosting at roughly ₹2,500 to ₹15,000 a year depending on the type of plan; <a href="/blog/choose-wordpress-hosting-india/">WordPress hosting price in India</a> explains what moves a plan up or down that range.</p>
 
 <h2>Hosting renewal shock: a 30-day action plan</h2>
 <table>
@@ -38027,6 +38026,16 @@ define( 'DB_HOST', 'localhost' );</code></pre>
 
 <h2>When to get help</h2>
 <p>Get help when the renewal is close and you want to move, when email runs on the same hosting, or when you are unsure how to move DNS without downtime. <a href="/wordpress-migration/">WordPress migration</a> covers the move, email and DNS checks. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a>, or <a href="/#contact">send the details through the contact form</a>.</p>
+
+<h2>Renewal checklist: 30 days before the due date</h2>
+<ul>
+  <li>Open the renewal invoice from inside your hosting panel, not from an email link, and note the plan, term and total including GST.</li>
+  <li>List every add-on on the invoice (backups, SSL, email, domain privacy) and switch off the ones you don't use.</li>
+  <li>Check whether a shorter term or a smaller plan covers your real disk, traffic and email needs.</li>
+  <li>Ask the host's support or sales chat whether a renewal discount is available.</li>
+  <li>Price the same term at two other hosts, including their renewal rate, not just the first-term offer.</li>
+  <li>If you're moving, download a full backup and start the migration at least two weeks before the due date.</li>
+</ul>
 
 <h2>FAQs</h2>
 <h3>How do I deal with hosting renewal shock?</h3>
@@ -38196,9 +38205,8 @@ define( 'DB_HOST', 'localhost' );</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'wordpress-maintenance', 'website-for-startups'],
     body: `
-<p>To set up business email on Hostinger, create the mailbox in hPanel's Emails section, make sure your domain's MX, SPF, DKIM and DMARC records point at Hostinger, then sign in through webmail or add the account to your phone or Outlook using IMAP and SMTP. If your website runs on WordPress, send its form emails through that mailbox with an SMTP plugin, so enquiries reach your inbox rather than spam.</p>
-<blockquote><strong>Short answer:</strong> For Hostinger business email setup, create the mailbox in hPanel's Emails section, check that your domain's MX, SPF, DKIM and DMARC records point to Hostinger, then use webmail or add the account to your phone with IMAP (port 993) and SMTP (port 465). Send WordPress form emails through the mailbox with an SMTP plugin.</blockquote>
-<p>An address like info@yourbusiness.in looks more trustworthy than a Gmail address, but only if mail actually arrives. On my <a href="/wordpress-website-development/">WordPress website development</a> projects, forms are tested before launch to make sure their emails arrive, and a mailbox with missing DNS records is one of the common reasons they don't. Hostinger changes its plans, limits and menu names from time to time, so treat the labels below as a guide at the time of writing and check hPanel for what your plan includes.</p>
+<p>To set up Hostinger business email, create the mailbox in hPanel's Emails section, check that your domain's MX, SPF, DKIM and DMARC records point to Hostinger, then use webmail or add the account to your phone or Outlook with IMAP (port 993) and SMTP (port 465). Send WordPress form emails through it with an SMTP plugin.</p>
+<p>An address like info@yourbusiness.in looks more trustworthy than a Gmail address, but only if mail actually arrives. On the Samverse <a href="/wordpress-website-development/">WordPress website development</a> projects, forms are tested before launch to make sure their emails arrive, and a mailbox with missing DNS records is one of the common reasons they don't. Hostinger changes its plans, limits and menu names from time to time, so treat the labels below as a guide at the time of writing and check hPanel for what your plan includes.</p>
 
 <h2>Before you start</h2>
 <ul>
@@ -38218,7 +38226,7 @@ define( 'DB_HOST', 'localhost' );</code></pre>
     <tr><td>Zoho Mail</td><td>Zoho's admin console and apps</td><td>Businesses that want dedicated email, often alongside other Zoho tools</td><td>Plans and free tiers change, so compare current features</td></tr>
   </tbody>
 </table>
-<p><a href="/blog/business-email-options/">Business email options compared</a> goes deeper, including Microsoft 365. The rest of this guide assumes you have chosen Hostinger.</p>
+<p><a href="/blog/business-email-options/">Business email options compared</a> goes deeper, including Microsoft 365. </p>
 
 <h2>Step 1: Create your mailboxes in hPanel</h2>
 <ol>
@@ -38299,7 +38307,7 @@ TXT     _dmarc                v=DMARC1; p=none; rua=mailto:dmarc@example.com</co
   <li><strong>Moving your website to Hostinger:</strong> note every existing DNS record before changing nameservers, or email hosted elsewhere stops arriving; see <a href="/blog/migrate-website-to-hostinger/">migrating a WordPress site to Hostinger</a>.</li>
   <li><strong>Leaving Hostinger hosting but keeping the email:</strong> check whether your mailboxes are part of the hosting plan before cancelling it.</li>
 </ul>
-<p>Keeping email records intact during a move is part of my <a href="/wordpress-migration/">WordPress migration</a> service, and mailboxes are set up before the MX records change.</p>
+<p>Keeping email records intact during a move is part of the Samverse <a href="/wordpress-migration/">WordPress migration</a> service, and mailboxes are set up before the MX records change.</p>
 
 <h2>Good habits for business email</h2>
 <ul>
@@ -38509,9 +38517,8 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-speed-optimization', 'elementor-developer'],
     body: `
-<p><strong>Short answer:</strong> WordPress changes not showing on the live site is usually a cache: clear your browser cache, then your caching plugin, then the host's server cache and finally Cloudflare or any CDN. If the change still does not appear, check that it saved and that you edited the right template.</p>
-<p>When WordPress changes don't show on your website, the cause is almost always one of three things: the change didn't actually save, a cache is still serving the old version, or you edited something other than what visitors see, such as a template, a staging copy or the wrong language. Check the page in a private window first, clear your caches in order (plugin, server, CDN, then browser), and if it's still old, trace where that part of the page really comes from.</p>
-<p>If you'd rather someone handled updates, small changes and problems like this for you, that's part of my <a href="/wordpress-maintenance/">WordPress maintenance</a> plans.</p>
+<p>When WordPress changes don't show on the live site, a cache is usually serving the old copy. Check the page in a private window, then clear your caching plugin, the host's server cache, Cloudflare or any CDN, and finally the browser. If it's still old, confirm the change saved and that you edited the right template, language or site.</p>
+<p>If you'd rather someone handled updates, small changes and problems like this for you, that's part of the Samverse <a href="/wordpress-maintenance/">WordPress maintenance</a> plans.</p>
 
 <h2>Find your symptom first</h2>
 <p>Where the change is missing tells you which layer to look at:</p>
@@ -38904,7 +38911,7 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
   <li>Check one page of every type on desktop and mobile: home, a service page, a blog post, an archive, the header and footer, popups and forms, and shop, product and checkout pages on a store.</li>
   <li>Repeat on the live site.</li>
 </ol>
-<p>The core of that routine, a backup before updates, testing afterwards and a rollback if something breaks, is what my <a href="/wordpress-maintenance/">WordPress maintenance plans</a> do every month.</p>
+<p>The core of that routine, a backup before updates, testing afterwards and a rollback if something breaks, is what the Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a> do every month.</p>
 
 <h2>Quick check: Elementor version match and safe mode</h2>
 <ol>
@@ -38918,6 +38925,13 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
 <p>Get help when the layout is still broken after regenerating CSS and clearing caches, when there is no recent backup, or when a rollback would mean leaving a security fix uninstalled. <a href="/elementor-developer/">Elementor development</a> covers fixing broken layouts and conflicts, and <a href="/wordpress-maintenance/">WordPress maintenance</a> covers tested updates every month. <a href="/#contact">send your website address</a> and the versions you updated for a free review and a fixed quote.</p>
 
 <p>Related fixes: <a href="/blog/pclzip-err-bad-format-wordpress-fix/">the PCLZIP_ERR_BAD_FORMAT error</a> and <a href="/blog/wordpress-menu-not-showing-fix/">WordPress menu not showing</a>.</p>
+
+<h2>Regenerate Elementor CSS with WP-CLI</h2>
+<p>If the dashboard is too broken to use, the same reset works over SSH with WP-CLI, which Elementor supports:</p>
+<pre><code>wp elementor flush-css
+wp elementor update db
+wp cache flush</code></pre>
+<p>Then purge your caching plugin, server cache and CDN, and check the page logged out.</p>
 
 <h2>FAQs</h2>
 <h3>Why did my Elementor layout break after updating?</h3>
@@ -39238,8 +39252,8 @@ wp plugin deactivate old-slider --skip-plugins --skip-themes</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal', 'website-redesign'],
     body: `
-<p>To update a premium WordPress theme safely, take a full backup, check that nobody has edited the theme's own files, then update it through the vendor's licence (activate your licence or purchase code and the update appears in Dashboard &gt; Updates) or by downloading the latest ZIP from your account and uploading it under Appearance &gt; Themes &gt; Add New Theme &gt; Upload Theme. For a big version jump, test it on a staging copy first, and update the theme's bundled plugins straight afterwards.</p>
-<p>Theme and plugin updates are part of my <a href="/wordpress-maintenance/">WordPress maintenance plans</a>, and I can include premium themes and their bundled plugins, with a backup taken first and the site tested afterwards. If you'd rather do it yourself, the steps are below.</p>
+<p>To update a premium WordPress theme safely, take a full backup, check nobody edited the theme's own files, then update through the vendor licence (it appears in Dashboard &gt; Updates) or upload the latest ZIP under Appearance &gt; Themes &gt; Add New Theme &gt; Upload Theme. Test big version jumps on staging and update bundled plugins straight afterwards.</p>
+<p>Theme and plugin updates are part of the Samverse <a href="/wordpress-maintenance/">WordPress maintenance plans</a>, and Samverse can include premium themes and their bundled plugins, with a backup taken first and the site tested afterwards. </p>
 <p>This guide is specific to premium themes. For updating WordPress core and ordinary plugins, see <a href="/blog/update-wordpress-safely/">how to update WordPress safely</a>.</p>
 
 <h2>Why premium themes don't update like free ones</h2>
@@ -39527,9 +39541,8 @@ diff -rq wp-content/themes/yourtheme ~/fresh-copy/yourtheme</code></pre>
     category: 'Guides',
     related: ['wordpress-website-development', 'woocommerce-developer', 'wordpress-developer-for-agencies'],
     body: `
-<p>A custom WordPress plugin is code written for your site to do one job your business needs: a quote calculator, dealer pricing in WooCommerce, or syncing enquiries with your CRM. It's worth building when no reputable plugin does the job properly, when you're stacking several plugins to get one feature, or when WordPress has to talk to your other systems. For common needs such as SEO, forms and backups, an established plugin is almost always the better choice.</p>
-<blockquote><strong>Short answer:</strong> Custom WordPress plugin development means writing code for your site to do one job your business needs, such as a quote calculator, dealer pricing or a CRM sync. It is worth it when no reputable plugin does the job, when you are stacking several plugins for one feature, or when WordPress must connect to your other systems.</blockquote>
-<p>This guide covers when a bespoke plugin makes sense, real examples, how I build them, what a good one looks like under the hood, and what affects the cost. If you already know what you need, you can <a href="/hire-wordpress-developer/">hire me as your WordPress developer</a> and get a written scope and fixed quote before any work starts.</p>
+<p>A custom WordPress plugin is code written for your site to do one job your business needs, such as a quote calculator, WooCommerce dealer pricing or a CRM sync. Build it when no reputable plugin does the job, when you're stacking several plugins for one feature, or when WordPress must talk to other systems; for SEO, forms and backups, use an existing plugin.</p>
+<p>This guide covers when a bespoke plugin makes sense, real examples, how Samverse builds them, what a good one looks like under the hood, and what affects the cost. If you already know what you need, you can <a href="/hire-wordpress-developer/">hire Samverse as your WordPress developer</a> and get a written scope and fixed quote before any work starts.</p>
 
 <h2>Custom plugin, existing plugin or code snippet?</h2>
 <p>There are four ways to add functionality to WordPress, and the right one depends on how unique and how important the feature is:</p>
@@ -39542,7 +39555,7 @@ diff -rq wp-content/themes/yourtheme ~/fresh-copy/yourtheme</code></pre>
     <tr><td>Custom theme code</td><td>Design and layout only</td><td>Features built into a theme disappear when the theme changes</td></tr>
   </tbody>
 </table>
-<p>That last row is a mistake I often find when taking over sites: booking logic or custom fields built into the theme's functions.php, so a redesign means rebuilding the feature. Functionality belongs in a plugin; design belongs in the theme. There's more on this decision in plugin or custom code.</p>
+<p>That last row is a mistake Samverse often finds when taking over sites: booking logic or custom fields built into the theme's functions.php, so a redesign means rebuilding the feature. Functionality belongs in a plugin; design belongs in the theme. There's more on this decision in plugin or custom code.</p>
 
 <h2>When a custom plugin makes sense</h2>
 <ul>
@@ -39593,7 +39606,7 @@ function acme_dealer_price( $price, $product ) {
 <h2>How custom plugin development works</h2>
 <ol>
   <li><strong>Requirements.</strong> Exactly what the feature should do, who uses it, and the edge cases: what happens with a refund, a guest user, a product with no dealer price, or an API that's down.</li>
-  <li><strong>Check what already exists.</strong> If a reputable plugin or an add-on for one you already use covers most of it, I'll say so before writing anything.</li>
+  <li><strong>Check what already exists.</strong> If a reputable plugin or an add-on for one you already use covers most of it, Samverse will say so before writing anything.</li>
   <li><strong>Written scope and quote.</strong> The features, admin screens, integrations, what's excluded and the price, agreed before work starts.</li>
   <li><strong>Technical design.</strong> Where data is stored (post meta, custom tables or options), which hooks and APIs to use, and what the admin screens look like.</li>
   <li><strong>Build on staging, in version control.</strong> Code goes into a Git repository and is tested on a copy of your site, never on the live one; see <a href="/blog/staging-sites-explained/">staging sites explained</a>.</li>
@@ -39657,7 +39670,7 @@ function acme_dealer_price( $price, $product ) {
 <h3>Can you build a custom pricing plugin for WooCommerce?</h3>
 <p>Yes. Dealer and wholesale pricing by user role, quantity discounts, customer-specific price lists and minimum order quantities are common requests. First check whether an established pricing plugin covers your rules; if it gets close, a small add-on can be cheaper than building from scratch.</p>
 <h3>Do you build bespoke plugins for clients outside India?</h3>
-<p>Yes. I work with clients and agencies in other countries over WhatsApp, email and video calls, and the process is the same: a written scope, a fixed quote, staging, then launch.</p>
+<p>Yes. Samverse works remotely from Pune with clients and agencies in other countries over WhatsApp, email and video calls, and the process is the same: a written scope, a fixed quote, staging, then launch.</p>
 <h3>How long does it take to build a custom WordPress plugin?</h3>
 <p>It depends on scope: a small feature can take days, while a plugin with integrations, admin screens and testing takes weeks. A written scope gives you a firmer timeline before work starts.</p>
 <h3>Is a custom plugin better than putting code in functions.php?</h3>
@@ -39674,8 +39687,7 @@ function acme_dealer_price( $price, $product ) {
     category: 'Guides',
     related: ['wordpress-website-development', 'wordpress-maintenance', 'elementor-developer'],
     body: `
-<p>A WordPress child theme is a small theme that inherits all the design and features of a parent theme while holding only your own changes, so you can update the parent without losing your custom code. You need one when you edit theme template files or functions.php; to create it, you add a folder with a style.css header naming the parent and a functions.php that loads the parent's stylesheet, then activate it.</p>
-<p>Below is when a child theme is worth it, the exact files to create, how to switch a live site safely, and how the idea works with block themes and page builders.</p>
+<p>A WordPress child theme is a small theme that inherits a parent theme's design and features while holding only your changes, so parent updates don't erase your code. You need one when you edit template files or functions.php. To create it, add a folder with a style.css naming the parent and a functions.php that loads its stylesheet, then activate it.</p>
 
 <h2>How a child theme works</h2>
 <p>WordPress looks for each template file in the active child theme first. If it is not there, it uses the parent's version. The child's functions.php loads in addition to the parent's (before it, in fact), so you can add features without copying the parent's code. Stylesheets can be layered so your CSS overrides the parent's.</p>
@@ -39817,8 +39829,8 @@ add_action( 'wp_enqueue_scripts', function () {
     category: 'Agencies',
     related: ['figma-to-wordpress', 'wordpress-website-development', 'wordpress-developer-for-agencies'],
     body: `
-<p>A block theme is a WordPress theme built entirely from blocks: headers, footers and page templates are block markup rather than PHP files, global design settings live in a theme.json file, and the whole site can be edited visually in the Site Editor, which WordPress calls full site editing. For agencies, block themes suit lean, structured sites with a stable design system and clients who mainly edit content; <a href="/elementor-developer/">a page builder such as Elementor</a> still suits clients who want to rearrange layouts themselves, and a classic theme suits builds that depend on custom PHP templates.</p>
-<p>When I build for agencies as a <a href="/wordpress-developer-for-agencies/">white-label WordPress developer</a>, sites are built with global styles and a clean structure in Elementor or the block editor, so clients can edit without breaking the layout. A block theme is also one of the three build approaches compared on my <a href="/figma-to-wordpress/">Figma to WordPress</a> page. This guide explains how block themes work and how to decide when to use one.</p>
+<p>A block theme is a WordPress theme built entirely from blocks: headers, footers and templates are block markup instead of PHP files, design settings live in theme.json, and the whole site is edited visually in the Site Editor (full site editing). Block themes suit lean sites with a stable design system; page builders suit clients who rearrange layouts themselves.</p>
+<p>When Samverse builds for agencies as a <a href="/wordpress-developer-for-agencies/">white-label WordPress developer</a>, sites are built with global styles and a clean structure in Elementor or the block editor, so clients can edit without breaking the layout. A block theme is also one of the three build approaches compared on the Samverse <a href="/figma-to-wordpress/">Figma to WordPress</a> page. </p>
 <p>Full site editing arrived in WordPress 5.9 in early 2022 and has changed with almost every release since, so check the details below against the version you run.</p>
 
 <h2>What full site editing changes</h2>
@@ -39959,8 +39971,7 @@ add_action( 'wp_enqueue_scripts', function () {
     category: 'Agencies',
     related: ['figma-to-wordpress', 'wordpress-developer-for-agencies', 'wordpress-website-development'],
     body: `
-<p>Custom Gutenberg blocks are reusable content components you build for the WordPress block editor so clients can add a pricing table, team grid or enquiry banner without touching code. For an agency, the right choice is usually the lightest one that works: a block pattern for fixed layouts, a synced pattern for content that must stay identical everywhere, an ACF block for structured fields rendered in PHP, and a native block registered with block.json when you need live previews and rich interaction.</p>
-<p>This guide walks through each option, how to decide between them on a real project, and how to stop editors breaking a design you spent weeks perfecting. It is written for agencies who hand WordPress builds to clients and want them to stay tidy for years.</p>
+<p>Custom Gutenberg blocks are reusable components for the WordPress block editor, so clients can add a pricing table, team grid or enquiry banner without code. Pick the lightest option that works: a block pattern for fixed layouts, a synced pattern for identical content everywhere, an ACF block for structured fields, or a native block.json block for live previews.</p>
 
 <h2>The four options at a glance</h2>
 <table>
@@ -40030,7 +40041,7 @@ add_action( 'wp_enqueue_scripts', function () {
 <h2>Performance, maintenance and handover</h2>
 <p>Custom blocks can be faster than page builders, but only if you build them carefully. Register scripts only for blocks that need them, avoid loading slider libraries on every page, and use server rendering for anything that queries posts. Our guide to <a href="/blog/elementor-vs-gutenberg/">Elementor vs Gutenberg</a> explains why block-based builds tend to produce lighter pages.</p>
 <p>At handover, document each block: what it is for, which fields it has, and any limits. Include it in your <a href="/blog/agency-developer-handoff-checklist/">developer handoff checklist</a>, and agree who updates the block plugin when WordPress changes. Treat the block library as code with version control, a changelog and a staging test before each release.</p>
-<p>If you need a block library built for an agency project, I build ACF and native blocks as part of <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a>, and you can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for one-off block work.</p>
+<p>If you need a block library built for an agency project, Samverse builds ACF and native blocks as part of <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a>, and you can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for one-off block work.</p>
 
 <h2>Quick check: before you build a custom block</h2>
 <ol>
@@ -40043,6 +40054,23 @@ add_action( 'wp_enqueue_scripts', function () {
 
 <h2>When to get help</h2>
 <p>Get help when patterns and core blocks are not enough, when clients break layouts, or when you need blocks built to a design. <a href="/wordpress-developer-for-agencies/">WordPress development for agencies</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
+
+<h2>Minimal block.json for a native block</h2>
+<p>A native block starts with a <code>block.json</code> file in its own folder, registered from your plugin with <code>register_block_type( __DIR__ . '/build/pricing-card' );</code>:</p>
+<pre><code>{
+  "apiVersion": 3,
+  "name": "agency/pricing-card",
+  "title": "Pricing card",
+  "category": "design",
+  "attributes": {
+    "plan": { "type": "string" },
+    "price": { "type": "string" }
+  },
+  "supports": { "html": false, "color": { "background": true } },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css"
+}</code></pre>
+<p>Scaffold the folder with <code>npx @wordpress/create-block pricing-card</code>, then run <code>npm run build</code> before deploying.</p>
 
 <h2>FAQs</h2>
 <h3>What are custom Gutenberg blocks?</h3>
@@ -40069,8 +40097,7 @@ add_action( 'wp_enqueue_scripts', function () {
     category: 'Guides',
     related: ['wordpress-website-development', 'real-estate-website-design', 'website-for-schools-and-coaching'],
     body: `
-<p>Custom post types in WordPress are extra content types you add alongside posts and pages, such as Doctors, Projects, Properties or Courses, and custom fields are the structured details stored with each item, such as qualification, location, price or duration. Together they let editors fill in a simple form while the website displays every item in a consistent layout, with archive pages, filters and search built in.</p>
-<p>This guide explains the building blocks, gives examples for different businesses, compares ACF and similar tools with registering in code, and covers templates and SEO so the new content actually ranks.</p>
+<p>Custom post types are extra WordPress content types alongside posts and pages, such as Doctors, Projects, Properties or Courses, and custom fields are the structured details stored with each item, such as qualification, location or price. Editors fill in a simple form and the site shows every item in a consistent layout, with archives, filters and search.</p>
 
 <h2>The three building blocks</h2>
 <ul>
@@ -40165,7 +40192,7 @@ add_action( 'init', function () {
 <li>Forgetting to flush permalinks, causing 404 errors on new items.</li>
 <li>Changing the post type slug after launch without redirects, losing rankings.</li>
 </ul>
-<p>If you want a content model planned and built properly, it is part of my <a href="/wordpress-website-development/">WordPress website development</a> work, or you can <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> to add it to an existing site.</p>
+<p>If you want a content model planned and built properly, it is part of the Samverse <a href="/wordpress-website-development/">WordPress website development</a> work, or you can <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> to add it to an existing site.</p>
 
 <h2>Letting visitors filter and search items</h2>
 <p>Once items are structured, filtering is where visitors feel the benefit. Taxonomies power simple filters such as "show projects in Pune" or "show courses for NEET". For filters on field values, such as price range, possession date or experience, use a filtering plugin built for custom fields or a small custom query. Keep filter URLs out of the index (they create endless combinations) while keeping the main archive and key taxonomy pages indexable. Test filters on a phone: a filter panel that covers the whole screen with no clear Apply button loses visitors fast.</p>
@@ -40635,7 +40662,8 @@ add_action( 'after_setup_theme', function () {
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
 <p>A modular kitchen website should help a buyer do three things: see designs that match their home, understand materials and what drives cost, and book a design consultation without friction. Everything else, from the gallery to local SEO, supports those three jobs.</p>
-<p>People buying a modular kitchen or wardrobes are usually fitting out a new flat or renovating a home they plan to live in for years. They compare several companies, browse a lot of photos and want to understand materials before they visit a showroom. This guide covers what to include, page by page, for Indian kitchen and wardrobe companies.</p>
+<p>Buyers compare several companies and want to understand materials before they visit a showroom. This guide covers what to include, page by page, for Indian kitchen and wardrobe companies.</p>
+<p><strong>Practical setup in WordPress:</strong> create a "Projects" category under Posts &gt; Categories, tag each project with layout (L-shape, U-shape, parallel, island) and finish (laminate, acrylic, PU), then add a Query Loop block filtered by that category on the gallery page. Buyers can then browse "L-shape acrylic kitchens" instead of one long photo wall.</p>
 
 <h2>What a modular kitchen website should include</h2>
 <p>Before deciding on design or colours, list the questions buyers ask on the phone and in the showroom. Your website should answer most of them before the first call. In practice that means:</p>
@@ -41118,7 +41146,15 @@ add_action( 'after_setup_theme', function () {
     related: ['wordpress-website-development', 'wordpress-seo-services'],
     body: `
 <p>A website for a waterproofing company in India should do one job well: turn a worried owner with a leaking terrace or damp wall into a booked site inspection. That means service pages named after the problems people search for, real before-and-after photos, clear warranty wording and a one-tap way to call or WhatsApp you.</p>
-<p>This guide explains what to include, how to structure the pages, how to prepare for the monsoon rush and what to avoid. It applies whether you work on homes, housing societies or commercial buildings, and whether you are a two-person team or a larger contractor with several crews.</p>
+<p>This guide explains what to include, how to structure the pages and how to prepare for the monsoon rush.</p>
+<p><strong>Inspection form checklist</strong> (build it in WPForms or Contact Form 7):</p>
+<ul>
+<li>Problem type dropdown: terrace leakage, bathroom seepage, damp wall, basement, water tank</li>
+<li>Property type: flat, bungalow, society, commercial</li>
+<li>Area or locality, and phone/WhatsApp number</li>
+<li>Photo upload field (limit to 3 images, 5 MB each)</li>
+<li>Preferred inspection day</li>
+</ul>
 
 <h2>Why waterproofing buyers search differently</h2>
 <p>Most people do not search for &quot;waterproofing&quot; first. They search for the symptom they can see: &quot;terrace leakage solution&quot;, &quot;bathroom seepage repair&quot;, &quot;damp wall treatment&quot;, &quot;water tank leakage&quot; or &quot;basement seepage&quot;, often with their city or area added. Many searches happen in the weeks just before and during the monsoon, when a ceiling patch suddenly spreads.</p>
@@ -41634,8 +41670,8 @@ add_action( 'after_setup_theme', function () {
     category: 'Industries',
     related: ['website-for-manufacturers', 'landing-page-design'],
     body: `
-<p>A signage company website needs to show finished work clearly, explain each type of sign you make, and make it easy to request a quote with the right details. The most effective sites combine a strong photo portfolio, one page per sign type, a detailed quote form with photo upload, and pages for business clients who need signs across many locations.</p>
-<p>This guide covers what to include, how to structure the site, and how to bring in better enquiries from shop owners, builders, brands and retail chains.</p>
+<p>A signage company website needs to show finished work clearly, explain each type of sign you make, and make it easy to request a quote with the right details. The best sites combine a photo portfolio, one page per sign type, a quote form with photo upload, and pages for multi-location business clients.</p>
+<p><strong>Quote form fields that save a site visit:</strong> sign type, width × height (in feet), lit or non-lit, indoor or outdoor, mounting surface (wall, shutter, pole, glass), a photo of the location, quantity and deadline. In WPForms, use Conditional Logic so the "illumination" field only appears for outdoor signs.</p>
 
 <h2>Who buys signage, and what they look for</h2>
 <p>Signage buyers are not all the same, and the website needs to speak to each group:</p>
@@ -41796,7 +41832,8 @@ add_action( 'after_setup_theme', function () {
     related: ['website-for-temples-and-ngos', 'wordpress-website-development'],
     body: `
 <p>A website for a housing society or RWA should do four jobs: publish official notices, collect or explain maintenance dues, take complaints and requests, and keep documents such as AGM minutes in a member-only area. Built on WordPress, it can be run by committee volunteers without technical skills, and it outlasts any single committee or WhatsApp admin.</p>
-<p>A cooperative housing society or resident welfare association is a small organisation with a managing committee, a budget, bye-laws, vendors and hundreds of households. Most of that currently runs through WhatsApp groups, where an important circular about water supply sits between festival greetings and lost-key messages. Here is how to plan a site that residents actually use.</p>
+<p>A cooperative housing society or resident welfare association is a small organisation with a managing committee, a budget, bye-laws, vendors and hundreds of households. Most of that runs through WhatsApp groups, where important circulars get buried.</p>
+<p><strong>Member-only area in WordPress:</strong> create a page for AGM minutes and accounts, then under the page's Status &amp; visibility panel set Visibility to Private, or use a membership plugin to restrict it to the Subscriber role. Add residents under Users &gt; Add New with the Subscriber role, so they can log in and read but not edit.</p>
 
 <h2>Who the website serves</h2>
 <ul>
@@ -42036,10 +42073,11 @@ add_action( 'after_setup_theme', function () {
     category: 'Industries',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>A yoga website has a different job from a gym website. Someone choosing a gym compares equipment and prices; someone choosing a yoga class wants to know which style suits them, whether a beginner will cope, whether it is safe with their back problem, and whether the online batch fits their time zone. On top of that, many studios also run workshops, retreats and teacher training courses, and each of those is a different purchase with different questions. Our guide to <a href="/blog/website-for-gyms-fitness-studios/">websites for gyms and fitness studios</a> covers general fitness businesses; this one is only about yoga studios, independent yoga teachers and yoga schools.</p>
+<p>A yoga studio website should show which style suits a visitor, reassure beginners and people with health concerns, list class times (including online batches across time zones), and let them book. Workshops, retreats and teacher training each need their own page, because each is a different purchase with different questions. Our guide to <a href="/blog/website-for-gyms-fitness-studios/">websites for gyms and fitness studios</a> covers general fitness businesses; this one is only about yoga studios, independent yoga teachers and yoga schools.</p>
 
 <h2>Studio, independent teacher or training school?</h2>
-<p>Start by being clear about what you mainly sell, because it decides what the homepage leads with:</p>
+<p><strong>Booking setup checklist:</strong> install a booking plugin such as Amelia or Simply Schedule Appointments, create each class as a service with capacity (e.g. a mat count), set the time zone under Settings &gt; General so online students see correct times, and connect Razorpay for drop-in or package payments.</p>
+<p>Start by being clear about what you mainly sell:</p>
 <table>
   <thead>
     <tr><th>Aspect</th><th>Yoga studio</th><th>Independent teacher</th><th>Teacher training school</th></tr>
@@ -42362,8 +42400,8 @@ add_action( 'after_setup_theme', function () {
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-malware-removal'],
     body: `
-<p>To secure a WooCommerce store, first apply the general WordPress hardening every site needs, then add the store-specific layer: let your payment gateway handle card details so they never touch your server, give staff their own Shop Manager accounts with two-factor login, keep WooCommerce and every payment-related plugin updated, protect the checkout from card-testing bots, and check payments in the gateway dashboard before you ship. A store holds customers' names, phone numbers, addresses and order histories, and sits in the path of their payments, so it is a bigger target than an ordinary business site.</p>
-<p>I build and look after stores as a <a href="/woocommerce-developer/">WooCommerce developer</a>, including payment gateways such as Razorpay, PayU and Cashfree. If you think your store is already compromised, see <a href="/wordpress-malware-removal/">hacked site repair</a>: stores get extra checks on the checkout page, payment settings, admin users and order emails, followed by a test order.</p>
+<p>To secure a WooCommerce store, first apply the general WordPress hardening every site needs, then add the store-specific layer: let your payment gateway handle card details so they never touch your server, give staff their own Shop Manager accounts with two-factor login, keep WooCommerce and every payment-related plugin updated, protect the checkout from card-testing bots, and check payments in the gateway dashboard before you ship.</p>
+<p>Samverse builds and looks after stores as a <a href="/woocommerce-developer/">WooCommerce developer</a>, including payment gateways such as Razorpay, PayU and Cashfree. If you think your store is already compromised, see <a href="/wordpress-malware-removal/">hacked site repair</a>: stores get extra checks on the checkout page, payment settings, admin users and order emails, followed by a test order.</p>
 <p>The <a href="/blog/wordpress-security-checklist/">WordPress security checklist</a> covers updates, logins, file permissions, backups and firewalls for any site. This checklist only covers what's different about a store.</p>
 
 <h2>Which steps to do first</h2>
@@ -43060,7 +43098,9 @@ add_action( 'after_setup_theme', function () {
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
 <p>A website for makeup artists should do three things well: show your best work by look and occasion, explain your packages and what is included, and let a bride or her family check your availability for a date in under a minute. Instagram brings attention; a simple, fast website turns that attention into confirmed bridal and party bookings.</p>
-<p>Below is a practical plan for the pages, portfolio, enquiry form and local search. It applies whether you work alone, run a studio or travel for weddings across India. Samverse builds this kind of site on WordPress; see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
+<p>Below is a practical plan for the pages, portfolio, enquiry form and local search. Samverse builds this kind of site on WordPress; see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
+
+<p><strong>Enquiry form fields:</strong> event date, event type (bridal, engagement, reception, party), city/venue, number of people needing makeup, and trial needed (yes/no). Add a WhatsApp link like <code>https://wa.me/91XXXXXXXXXX?text=Availability%20check%20for%20bridal%20makeup</code> beside the form.</p>
 
 <h2>Why a makeup artist needs a website, not just Instagram</h2>
 <p>Instagram is great for discovery, but it has limits for bookings:</p>
@@ -43201,8 +43241,8 @@ add_action( 'after_setup_theme', function () {
     category: 'Industries',
     related: ['wordpress-website-development', 'wordpress-seo-services'],
     body: `
-<p>A website for a tattoo studio has two jobs: prove the quality of your artists&#39; work, and reassure people that the studio is clean and safe. If visitors can browse real tattoos by artist and style, read how you sterilise and handle equipment, and book a consultation with their idea and reference images, the site is doing what matters. Everything else supports those two jobs.</p>
-<p>This guide covers the pages to build, how to present portfolios without slowing the site, how to handle bookings and deposits in India, and how to show up when someone searches for a tattoo studio near them.</p>
+<p>A website for a tattoo studio has two jobs: prove the quality of your artists&#39; work, and reassure people that the studio is clean and safe. Let visitors browse healed tattoos by artist and style, read your sterilisation process, and book a consultation with reference images.</p>
+<p><strong>Portfolio without slowing the site:</strong> export photos at 1600px on the long edge, convert to WebP (in WordPress 6.5+ uploads can be served as WebP via a plugin such as Converter for Media), and keep lazy loading on for every image below the first row. Tag each image by artist and style so one gallery page can filter both.</p>
 
 <h2>What people check before booking a tattoo</h2>
 <p>A tattoo is permanent, so people research carefully, often for weeks. Many arrive from Instagram, then look for the website to confirm the studio is real and professional. They usually check:</p>
@@ -43583,9 +43623,11 @@ add_action( 'after_setup_theme', function () {
     category: 'Industries',
     related: ['woocommerce-developer', 'wordpress-website-development'],
     body: `
-<p>For an artist or art gallery, Instagram is a great shop window but a poor catalogue. Older works disappear down the feed, there's no proper place for prices, sizes or availability, and the algorithm decides who sees your latest series. A website gives collectors, interior designers and curators a permanent, organised place to view your work, check what's available and buy or enquire with confidence.</p>
+<p>An artist or gallery website gives collectors, interior designers and curators a permanent catalogue: each work with size, medium, price or "price on request", and availability, plus a way to buy or enquire. Instagram is a good shop window, but older works disappear down the feed and there is no proper place for those details.</p>
 
 <p>Here's what an artist or gallery website needs, whether you sell originals, prints or commissions, or run exhibitions. (If you make crafts or homeware in quantity rather than original artworks, see <a href="/blog/website-for-handicraft-artisan-brands/">websites for handicraft and artisan brands</a>.)</p>
+
+<p><strong>Artwork listing in WooCommerce:</strong> add each original as a Simple product, set Inventory &gt; Stock quantity to 1 with "Sold individually" ticked, and add Products &gt; Attributes for Medium, Size and Year. When it sells, WooCommerce marks it out of stock, so the page stays in your archive as "Sold".</p>
 
 <h2>Who visits and what they want</h2>
 <ul>
@@ -43839,8 +43881,8 @@ add_action( 'after_setup_theme', function () {
     category: 'Industries',
     related: ['woocommerce-developer', 'landing-page-design'],
     body: `
-<p>A website for a corporate gifting company in India should let an HR, admin or procurement person do three things quickly: browse gift ideas by budget and occasion, see how branding works, and request a bulk quote. If your site shows products, minimum order quantities, branding methods and lead times, and has a simple quote form with WhatsApp, it is already ahead of many gifting suppliers who only share PDFs on request.</p>
-<p>This guide covers the pages to build, whether to use a catalogue or a full store, how WooCommerce and Shopify each fit, and how to prepare for the festive rush.</p>
+<p>A website for a corporate gifting company in India should let an HR, admin or procurement person do three things quickly: browse gift ideas by budget and occasion, see how branding works, and request a bulk quote. Show products, minimum order quantities, branding methods and lead times, with a simple quote form and WhatsApp.</p>
+<p><strong>Catalogue mode in WooCommerce:</strong> to show products without checkout, leave the Regular price empty (the Add to cart button disappears) and add a "Request bulk quote" button linking to your form, or use a request-a-quote plugin. Show MOQ in each product's short description and add a "Budget per head" product attribute for filtering.</p>
 
 <h2>Who buys corporate gifts and what they look for</h2>
 <p>The buyer is usually not the person receiving the gift. It is someone in HR, admin, marketing or a founder&#39;s office, often working to a deadline and a budget per head. They are comparing a few suppliers and want answers they can forward to their manager. Typical questions are:</p>
@@ -44615,8 +44657,8 @@ add_action( 'after_setup_theme', function () {
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-for-startups'],
     body: `
-<p>Long-tail keywords are longer, more specific search phrases, such as &quot;dentist for root canal in Kothrud&quot; instead of just &quot;dentist&quot;. Each one gets fewer searches than a broad term, but the people typing them know what they want, and there is usually far less competition. For small and local businesses in India, long-tail keywords are the most realistic way to start getting traffic and enquiries from Google.</p>
-<p>This guide explains what long-tail keywords are, shows Indian examples by type of business, and walks through how to find and use them without any paid tools.</p>
+<p>Long-tail keywords are longer, more specific search phrases, such as &quot;dentist for root canal in Kothrud&quot; instead of just &quot;dentist&quot;. Each one gets fewer searches than a broad term, but the people typing them know what they want, and there is usually far less competition.</p>
+<p>For small and local businesses in India, they are the most realistic way to start getting enquiries from Google.</p>
 
 <h2>What are long-tail keywords?</h2>
 <p>Think of searches in three rough groups:</p>
@@ -44861,7 +44903,7 @@ add_action( 'after_setup_theme', function () {
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-speed-optimization'],
     body: `
-<p>Image SEO means helping search engines find, understand and show your images, so they appear in Google Images, Google Lens and image-rich results and bring visitors to your site. It overlaps with speed, because heavy images slow pages down, and that side is covered in our guide to <a href="/blog/image-optimization-wordpress/">image optimisation for WordPress</a>. This guide covers both halves briefly and focuses on what makes images findable.</p>
+<p>Image SEO means helping search engines find, understand and show your images, so they appear in Google Images, Google Lens and image-rich results and bring visitors to your site. The speed side is covered in <a href="/blog/image-optimization-wordpress/">image optimisation for WordPress</a>.</p>
 
 <h2>Image SEO at a glance</h2>
 <table>
@@ -44880,7 +44922,8 @@ add_action( 'after_setup_theme', function () {
 </table>
 
 <h2>Why image search matters for businesses</h2>
-<p>People search with pictures more than many business owners realise. A shopper photographs a lamp in a cafe with Google Lens and looks for where to buy it. Someone planning a home browses Google Images for "modular kitchen design" and clicks through to the interior designer whose photos they liked. A patient checks what a clinic looks like before visiting. Image search matters most for visual businesses such as interiors, furniture, fashion, jewellery, food, products, real estate, events and travel, but any business with real photos of its work can benefit.</p>
+<p>A shopper photographs a lamp in a cafe with Google Lens and looks for where to buy it. Someone planning a home browses Google Images for "modular kitchen design" and clicks through to the interior designer whose photos they liked. A patient checks what a clinic looks like before visiting. Image search matters most for visual businesses such as interiors, fashion, jewellery, food and real estate.</p>
+<p><strong>Where to set alt text in WordPress:</strong> Media &gt; Library &gt; click the image &gt; Alternative Text field, or in the block editor select the Image block and use the Alt text box in the sidebar. To find images missing alt text, open Media &gt; Library in list view and sort through, or run a crawler such as Screaming Frog (Images &gt; Missing Alt Text).</p>
 
 <h2>Use original photos wherever you can</h2>
 <p>Stock photos appear on thousands of websites, so Google has little reason to show yours, and a Lens search on a stock image usually leads to someone else's page. Original photos of your products, projects, team and premises are unique to you and more convincing to customers. See <a href="/blog/stock-photos-vs-real-photos/">stock photos vs real photos</a> and our guide to <a href="/blog/prepare-photos-for-website/">preparing photos for your website</a>.</p>
@@ -45118,8 +45161,16 @@ add_action( 'after_setup_theme', function () {
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-redesign'],
     body: `
-<p>E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness. It is the language Google uses in its quality rater guidelines to describe what makes content helpful and reliable. It is not a single ranking score or a plugin setting. For a small business website, it simply means showing clearly that real, experienced people run the business, that the information is accurate, and that customers can trust you.</p>
-<p>This guide explains each part in plain terms and lists practical changes Indian small businesses can make to their website, without inventing credentials or chasing gimmicks.</p>
+<p>E-E-A-T stands for Experience, Expertise, Authoritativeness and Trustworthiness. It is the language Google uses in its quality rater guidelines to describe what makes content helpful and reliable. It is not a ranking score or plugin setting; for a small business it means showing that real, experienced people run it and customers can trust it.</p>
+<p><strong>Quick E-E-A-T checklist for your site:</strong></p>
+<ul>
+<li>About page with the real team, years in business and registered address</li>
+<li>Author box on blog posts (in WordPress: Users &gt; Profile &gt; Biographical Info, shown by most themes)</li>
+<li>Contact page with phone, email and a map matching your Google Business Profile</li>
+<li>Photos of real work, staff and premises instead of stock images</li>
+<li>Privacy policy, terms and a "last updated" date on key pages</li>
+<li>Organization schema with <code>sameAs</code> links to your real profiles</li>
+</ul>
 
 <h2>What is E-E-A-T in SEO?</h2>
 <p>Google employs human quality raters to evaluate search results against written guidelines. Their ratings do not directly change any single site&#39;s ranking, but they help Google check whether its systems are surfacing helpful, reliable content. E-E-A-T is the framework in those guidelines for judging quality.</p>
@@ -45393,9 +45444,7 @@ add_action( 'after_setup_theme', function () {
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-redesign'],
     body: `
-<p>A toxic backlink audit is a review of the sites linking to yours, to find links that could genuinely harm you and spot opportunities. For most small business sites, Google already ignores the random spam links that SEO tools label &quot;toxic&quot;, so you rarely need the disavow tool. Disavow is mainly for sites with a manual action for unnatural links, or with a history of paid or scheme links built on purpose.</p>
-<p>This guide explains how to run a simple backlink audit, how to decide whether to disavow, and what to do instead when the problem is not bad links at all.</p>
-
+<p>A toxic backlink audit is a review of the sites linking to yours, to find links that could genuinely harm you and spot opportunities. For most small business sites, Google already ignores the random spam links that SEO tools label &quot;toxic&quot;, so you rarely need the disavow tool.</p>
 <blockquote><strong>Short answer:</strong> A toxic backlink audit starts in Search Console: export links under Links &gt; Top linking sites, check Manual actions, and sort links into normal, ignorable spam and genuinely risky. Google already ignores most spam links, so disavow only when you have a manual action for unnatural links or a history of paid links built on purpose.</blockquote>
 
 <h2>When to use the disavow tool</h2>
@@ -45471,7 +45520,7 @@ https://another-site.example/page-with-paid-link/</code></pre>
 <p>For local service businesses, the commercial pages matter most. A clear service page, a page for each city you genuinely serve, and steady reviews on your Google Business Profile are the foundation. Links help that foundation rank, but they cannot replace it.</p>
 
 <h2>How to find toxic backlinks, step by step</h2>
-<p>If you want to find toxic backlinks yourself, you can do most of the work with free data. This is the order I follow:</p>
+<p>If you want to find toxic backlinks yourself, you can do most of the work with free data. This is the order Samverse follows:</p>
 <ol>
 <li><strong>Export your links from Search Console.</strong> Open Links, then Top linking sites, and export the full list. This is Google's own view of who links to you.</li>
 <li><strong>Check Manual actions.</strong> If there is an unnatural links action, the audit becomes urgent and the notice tells you what Google objects to.</li>
@@ -45536,8 +45585,8 @@ https://another-site.example/page-with-paid-link/</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-redesign'],
     body: `
-<p>A competitor SEO analysis shows you why other businesses rank above you and which of those gaps you can realistically close. For a small business in India, it comes down to six checks: who really ranks for your searches, how their Google Business Profiles compare, how their sites are structured, what the ranking pages contain, which topics they cover that you do not, and who links to them.</p>
-<p>Every search you want to win is already being won by someone. Studying those businesses is one of the quickest ways to work out what your own website is missing. You do not need to copy anyone. You need to see the gaps clearly and decide which ones are worth your time.</p>
+<p>A competitor SEO analysis shows you why other businesses rank above you and which of those gaps you can realistically close. It comes down to six checks: who ranks, their Google Business Profiles, site structure, page content, topic gaps and backlinks.</p>
+<p><strong>Free gap check in 10 minutes:</strong> search <code>site:competitor.com</code> in Google to count their indexed pages, then <code>site:competitor.com "your service"</code> to see which service pages they have. Compare against your own <code>site:</code> results in a simple sheet with columns: topic, their URL, your URL, action.</p>
 
 <h2>Step 1: Find your real search competitors</h2>
 <p>Your search competitors are not always the businesses you compete with offline. The shop down the road may have no website at all, while a company from the next city takes the top spots.</p>
@@ -45794,7 +45843,8 @@ https://another-site.example/page-with-paid-link/</code></pre>
     related: ['wordpress-seo-services', 'wordpress-website-development'],
     body: `
 <p>A multi-location business website works best as one site with a dedicated page for each branch: its own address, phone number, hours, map, photos and local details, linked to that branch's Google Business Profile. Separate websites per branch are rarely worth the extra cost, and copy-paste branch pages with only the city name changed tend not to rank.</p>
-<p>This guide covers how to structure the site, what each branch page should contain, how Google Business Profiles and schema fit in, and how to build it in WordPress so it stays accurate. It suits clinics, coaching institutes, showrooms, salons, restaurants and service companies with two or more locations across Indian cities.</p>
+<p>This guide covers how to structure the site, what each branch page should contain, how Google Business Profiles and schema fit in, and how to build it in WordPress so it stays accurate.</p>
+<p><strong>Branch page checklist:</strong> unique H1 ("{Brand} {Area}, {City}"), full address and phone matching that branch's Google Business Profile exactly, opening hours, embedded map, at least three photos of that branch, staff or services specific to it, directions from nearby landmarks, and LocalBusiness schema with that branch's details.</p>
 
 <h2>Multi-location business website: one site, separate sites or Multisite?</h2>
 <p>The first decision is how many websites you need. For nearly all small and mid-sized businesses the answer is one.</p>
@@ -45916,11 +45966,11 @@ https://another-site.example/page-with-paid-link/</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-maintenance'],
     body: `
-<p><strong>Search Console page indexing errors</strong> are the reasons Google lists under Indexing &gt; Pages for URLs it has not added to its index. Many are normal: redirects, pages you set to noindex, duplicates that point to a canonical version. The ones that need action are server errors (5xx), 404s on pages that should exist, accidental noindex or robots.txt blocks on important pages, and important pages stuck in "Crawled" or "Discovered – currently not indexed". Sort each reason by "should this page be indexed?" before fixing anything.</p>
-<p>Below, each status in plain words, with what to do about it on a typical WordPress or Shopify business site.</p>
+<p><strong>Search Console page indexing errors</strong> are the reasons Google lists under Indexing &gt; Pages for URLs it has not added to its index. Many are normal: redirects, pages you set to noindex, duplicates that point to a canonical version. The ones that need action are server errors (5xx), 404s on pages that should exist, accidental noindex or robots.txt blocks on important pages, and important pages stuck in "Crawled" or "Discovered – currently not indexed".</p>
+<p><strong>Where to look:</strong> Search Console &gt; Indexing &gt; Pages &gt; "Why pages aren't indexed" &gt; click a reason &gt; inspect a sample URL &gt; fix &gt; Validate fix. Sort each reason by "should this page be indexed?" before fixing anything.</p>
 
 <h2>First, ask: should this page be indexed?</h2>
-<p>The Pages report shows every URL Google knows about, including ones you never meant to be found: tag archives, attachment pages, cart and account pages, filtered shop URLs, old URLs from a previous site. A high "not indexed" count is not a problem in itself.</p>
+<p>The Pages report shows every URL Google knows about, including ones you never meant to be found: tag archives, attachment pages, cart and account pages, filtered shop URLs, old URLs from a previous site. A high "not indexed" count is normal.</p>
 <p>Change the filter at the top from "All known pages" to "All submitted pages". That shows only URLs from your sitemap, the ones you said matter. Problems in that view deserve attention first. If the sitemap itself lists junk, tidy it using <a href="/blog/xml-sitemaps-explained/">XML sitemaps explained</a>.</p>
 
 <p>Related: <a href="/blog/technical-seo-audit-wordpress/">WordPress SEO audit checklist</a>.</p>
@@ -46050,7 +46100,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     related: ['wordpress-seo-services', 'website-redesign'],
     body: `
 <p>An orphan page is a page on your website that no other page links to. It may be in your sitemap and even indexed, but no menu, button or text link leads to it. To find orphan pages in WordPress, compare the URLs in your sitemap and Google Search Console with the URLs a crawler reaches by following links, then link, merge, redirect or remove each one.</p>
-<p>Most business sites have a few, usually created by accident during a redesign, a campaign or a migration. This guide explains why they matter, how to find them and how to decide what to do with each. For the basics, start with <a href="/blog/internal-linking-explained/">internal linking explained</a>.</p>
+<p>Orphans usually appear after a redesign, campaign or migration. For the basics, start with <a href="/blog/internal-linking-explained/">internal linking explained</a>.</p>
 
 <blockquote><strong>Short answer:</strong> Orphan pages are pages that no other page on your site links to. To find them, export every URL from your sitemap and Search Console, crawl the site by following links, and compare the two lists. Then link each useful orphan from a relevant page, merge or redirect weak ones, and remove pages nobody needs.</blockquote>
 
@@ -46128,7 +46178,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <p>If your site has fewer than a hundred pages, you do not need complex tools every month. Open the Pages list in WordPress, sort by date, and for each recent page ask one question: which other page links here? If the answer is none, add a link from a related service page or post before moving on. For blogs, check that each new post links to at least one older post and that at least one older post links back to it. This takes a few minutes and stops orphans from building up between proper audits.</p>
 
 <h2>How to fix orphan pages in WordPress, step by step</h2>
-<p>Once you have your list, fixing orphan pages in WordPress is mostly editing work. This is the order I use on client sites:</p>
+<p>Once you have your list, fixing orphan pages in WordPress is mostly editing work. This is the order Samverse uses on client sites:</p>
 <ol>
 <li><strong>Sort the list by value.</strong> Put pages with traffic, enquiries, backlinks or sales at the top. These get links first.</li>
 <li><strong>Find two or three natural parent pages for each one.</strong> Search your own site in wp-admin for the topic, then add a contextual link from the most relevant pages, using descriptive anchor text.</li>
@@ -46138,6 +46188,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <li><strong>Clean up the sitemap.</strong> Make sure pages you deliberately keep unlinked, such as ad landing pages or thank-you pages, are set to noindex and dropped from the sitemap if that suits them.</li>
 <li><strong>Re-crawl and confirm.</strong> Run the crawler again and check each fixed page now shows at least one internal link.</li>
 </ol>
+<p><strong>Quick crawl with Screaming Frog:</strong> Configuration &gt; Spider &gt; Crawl &gt; tick "Crawl Linked XML Sitemaps", add your sitemap URL, connect Search Console under Configuration &gt; API Access, run the crawl, then open Reports &gt; Orphan Pages and export the list.</p>
 
 <h2>Find orphan pages with Screaming Frog, step by step</h2>
 <ol>
@@ -46169,7 +46220,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <h3>Are Google Ads landing pages orphan pages?</h3>
 <p>Often, and that can be intentional. If a landing page is only for ads, it can stay out of the menu and be set to noindex.</p>
 
-<p>If you want orphan pages and internal links sorted on your site, I handle this as part of <a href="/wordpress-seo-services/">WordPress SEO services</a>. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for a one-off audit, and businesses in Maharashtra can see <a href="/wordpress-developer-pune/">WordPress developer in Pune</a>.</p>
+<p>If you want orphan pages and internal links sorted on your site, Samverse handles this as part of <a href="/wordpress-seo-services/">WordPress SEO services</a>. You can also <a href="/hire-wordpress-developer/">hire a WordPress developer in India</a> for a one-off audit, and businesses in Maharashtra can see <a href="/wordpress-developer-pune/">WordPress developer in Pune</a>.</p>
 
 <h3>What are orphan pages in SEO?</h3>
 <p>Pages with no internal links pointing to them from anywhere else on the same website. Search engines and visitors can only reach them through the sitemap, an old bookmark or an outside link, so they are crawled less and rarely rank well.</p>
@@ -46189,7 +46240,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     related: ['wordpress-seo-services', 'landing-page-design'],
     body: `
 <p>An SEO report should tell you what to track in one sentence: is Google search bringing more of the right customers to your business? So the numbers that matter most are enquiries and sales from organic search, followed by Search Console clicks, the queries behind them and the pages they land on. Everything else is supporting detail.</p>
-<p>Many reports miss this. They are long PDFs full of charts, keyword lists and scores that look impressive but say little about enquiries. This guide covers what a small business in India should track each month, where to find each number, and how to read a report without being misled. For analytics beyond SEO, see the <a href="/blog/website-analytics-metrics-that-matter/">website metrics that actually matter</a>.</p>
+<p>Many reports are long PDFs of charts and scores that say little about enquiries. <strong>Where to pull the core numbers:</strong> Search Console &gt; Performance &gt; Search results (set Date to "Compare last 28 days", then filter Pages and Queries); GA4 &gt; Reports &gt; Acquisition &gt; Traffic acquisition (filter Session default channel group = Organic Search) and Engagement &gt; Events for key events. For analytics beyond SEO, see the <a href="/blog/website-analytics-metrics-that-matter/">website metrics that actually matter</a>.</p>
 
 <h2>SEO reporting: what to track first</h2>
 <p>Traffic only matters if some of it turns into business. The first lines of any SEO report should be:</p>
@@ -46305,8 +46356,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>To respond to website enquiries fast, you need four things in place: every enquiry routed instantly to a phone someone actually watches (usually WhatsApp plus email), a named person responsible for replying at each time of day, an automatic acknowledgement that tells the customer when to expect a real answer, and a few ready templates so the first reply takes a minute. Then measure the gap between "received" and "first reply" so you can see where leads wait.</p>
-<p>People who fill in a form or tap WhatsApp are usually ready to talk right then, and many contact more than one business. I will not quote statistics about how many minutes matter; you know from your own enquiries that interest fades. When I build <a href="/landing-page-design/">landing pages</a> and lead forms, the alert and reply setup is part of the job, because a lead you never see is money spent for nothing.</p>
+<p>To respond to website enquiries fast, you need four things in place: every enquiry routed instantly to a phone someone actually watches (usually WhatsApp plus email), a named person responsible for replying at each time of day, an automatic acknowledgement that tells the customer when to expect a real answer, and a few ready templates so the first reply takes a minute. Then measure the gap between "received" and "first reply".</p>
+<p>People who fill in a form or tap WhatsApp are usually ready to talk right then, and many contact more than one business. When Samverse builds <a href="/landing-page-design/">landing pages</a> and lead forms, the alert and reply setup is part of the job, because a lead you never see is money spent for nothing.</p>
 
 <h2>Why speed of reply matters</h2>
 <ul>
@@ -46315,7 +46366,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
   <li><strong>It signals reliability:</strong> a prompt reply before payment suggests prompt service after.</li>
   <li><strong>Some needs are urgent:</strong> AC repair, pest control, diagnostics or movers rarely wait.</li>
 </ul>
-<p>You do not need to reply within seconds. You need a routine dependable enough that no enquiry sits for hours unnoticed.</p>
+<p>You need a routine dependable enough that no enquiry sits for hours unnoticed. <strong>Setup path:</strong> WhatsApp Business app &gt; Settings &gt; Business tools &gt; Away message (outside hours) and Quick replies (type "/" in a chat to insert one); in Contact Form 7 or WPForms, add a second email notification to the person on duty.</p>
 
 <h2>Step 1: Route every enquiry to WhatsApp and email</h2>
 <table>
@@ -46425,7 +46476,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     <tr><td>Quotes need the owner</td><td>Every reply waits for one person's approval</td><td>Price guidance or ranges the team can share</td></tr>
   </tbody>
 </table>
-<p>Most of these take an hour to fix and cost nothing. The website side, such as shorter forms, routing fields and page-specific WhatsApp messages, is the part I usually set up when building a site.</p>
+<p>Most of these take an hour to fix and cost nothing. The website side, such as shorter forms, routing fields and page-specific WhatsApp messages, is the part Samverse usually sets up when building a site.</p>
 
 <h2>Quick check: how fast are you now?</h2>
 <ol>
@@ -46460,8 +46511,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['wordpress-website-development', 'landing-page-design'],
     body: `
-<p>To <strong>connect website forms to a CRM</strong> on WordPress, you have three routes: the form plugin's own add-on for your CRM or Google Sheets, a webhook that posts each entry to the CRM's API, or an automation tool such as Zapier, Make or Pabbly Connect sitting in between. Whichever you pick, map every field (name, phone, enquiry type, page and source), keep a copy of entries in WordPress as a backup, and test after every plugin update.</p>
-<p>This guide covers why it is worth doing, how each option works, and the setup details that decide whether leads arrive cleanly or quietly go missing.</p>
+<p>To <strong>connect website forms to a CRM</strong> on WordPress, you have three routes: the form plugin's own add-on for your CRM or Google Sheets, a webhook that posts each entry to the CRM's API, or an automation tool such as Zapier, Make or Pabbly Connect sitting in between. Whichever you pick, map every field (name, phone, enquiry type, page and source), keep a backup copy in WordPress, and retest after plugin updates.</p>
+<p><strong>Settings path (WPForms example):</strong> WPForms &gt; All Forms &gt; Edit &gt; Settings &gt; Webhooks (Elite addon) &gt; Add New Webhook &gt; Request URL = your CRM endpoint, Method = POST, Format = JSON, then map each field to the CRM key. In Gravity Forms the equivalent is Form Settings &gt; Webhooks.</p>
 
 <h2>Why email notifications alone aren't enough</h2>
 <p>Most small business sites send form entries to an inbox. That works until:</p>
@@ -46600,7 +46651,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
 <p>A multi-step form in WordPress splits one long enquiry form into short screens, usually two to four, with a progress bar. Done well, it qualifies leads by asking about service, timeline and budget before contact details, so your team knows who to call first and the visitor never faces a wall of fields. Done badly, it hides a long form behind a "Next" button and loses enquiries.</p>
-<p>This guide explains when multi-step forms help Indian service businesses, how to structure them, and how I build them in WordPress.</p>
+<p><strong>Settings path (WPForms):</strong> drag a Page Break field between groups of fields, then click the first Page Break and set Progress Indicator to "Progress Bar". In Gravity Forms, add a Page field and choose Form Settings &gt; Pagination &gt; Progress Bar.</p>
 
 <h2>What multi-step and conditional forms are</h2>
 <p>A <strong>multi-step form</strong> shows a few fields at a time. A <strong>conditional form</strong> changes the next question based on earlier answers, for example asking about the number of rooms only when someone chooses "home interiors". The two are often combined: each answer decides which short step comes next.</p>
@@ -46683,7 +46734,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <p>Track how many people start the form, reach each step and submit. If most visitors leave on one step, that step is the problem: too many fields, a confusing question, or a mandatory budget field. Change one thing at a time and give it enough traffic to judge, because a low-traffic page can take weeks to show a real difference. Compare mobile and desktop separately too, since a step that is easy on a laptop can be tiring on a small phone screen. Also look at lead quality, not only the count: fewer, better-qualified enquiries can be a good result for a busy team.</p>
 
 <h2>How to build a multi-step form in WordPress</h2>
-<p>Most popular form plugins support multi-step layouts and conditional logic in their paid versions. I compare them in <a href="/blog/wordpress-form-plugins-compared/">WordPress form plugins compared</a>. A typical build looks like this:</p>
+<p>Most popular form plugins support multi-step layouts and conditional logic in their paid versions. Samverse compares them in <a href="/blog/wordpress-form-plugins-compared/">WordPress form plugins compared</a>. A typical build looks like this:</p>
 <ol>
   <li>Map the questions and branches on paper first, including every "if this, then that" rule.</li>
   <li>Build the steps with page breaks and conditional rules in the form plugin.</li>
@@ -46726,8 +46777,9 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'woocommerce-developer'],
     body: `
-<p><strong>Short answer:</strong> WhatsApp marketing for small business in India starts with the free WhatsApp Business app: a complete profile, quick replies, labels for leads, and broadcasts sent only to customers who agreed to receive them.</p>
-<p>WhatsApp marketing for small business means using WhatsApp Business to answer enquiries quickly, keep a list of customers who have agreed to hear from you, and send them occasional useful messages such as new stock, offers, reminders and order updates. Done well, it brings repeat customers at very low cost. Done badly, with mass forwards to people who never opted in, it gets your number reported and restricted.</p>
+<p>WhatsApp marketing for small business in India starts with the free WhatsApp Business app: a complete profile, quick replies, labels for leads, and broadcasts sent only to customers who agreed to receive them. Done well, it brings repeat customers at very low cost; mass forwards to people who never opted in get your number restricted.</p>
+<p>WhatsApp marketing for small business means using WhatsApp Business to answer enquiries quickly, keep a list of customers who have agreed to hear from you, and send them occasional useful messages such as new stock, offers, reminders and order updates.</p>
+<p><strong>Setup path:</strong> WhatsApp Business app &gt; Settings &gt; Business tools &gt; Business profile (hours, address, website), then Labels (create "New lead", "Paid", "Follow up") and Quick replies.</p>
 <p>This guide covers the free app versus the paid platform, building an opt-in list, what to send, how often, and how your website fits in. Samverse builds websites with WhatsApp built into the enquiry flow; see <a href="/wordpress-website-development/">WordPress website development</a>.</p>
 
 <h2>WhatsApp Business app vs WhatsApp Business Platform</h2>
@@ -47005,8 +47057,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['wordpress-website-development', 'wordpress-seo-services'],
     body: `
-<p>To show Google reviews on your website, you have three practical options: a WordPress plugin or Shopify app that pulls reviews from your Google Business Profile automatically, a third-party widget you embed with a short code snippet, or a few hand-picked reviews quoted on the page with a link to your profile. For most Indian small businesses, a lightweight plugin or a short manual selection works best, placed near your contact or buy buttons.</p>
-<p>This guide compares the options, explains where to place reviews for the most effect, and covers the speed, schema and honesty points that are easy to get wrong.</p>
+<p>To show Google reviews on your website, you have three practical options: a WordPress plugin or Shopify app that pulls reviews from your Google Business Profile automatically, a third-party widget you embed with a short code snippet, or a few hand-picked reviews quoted on the page with a link to your profile. Place them near your contact or buy buttons.</p>
+<p><strong>Get your review link:</strong> Google Business Profile (search your business name while signed in) &gt; Read reviews &gt; Ask for reviews &gt; copy the short link, and use it as the "See all reviews" button on your site.</p>
 
 <h2>Why show Google reviews on your website?</h2>
 <p>Many customers in India check Google reviews before calling a business, booking an appointment or placing an order. If they find the same reviews on your website, near the button they are about to press, they do not need to leave the site to check. Reviews also answer questions your own copy cannot, such as whether staff are polite, whether deliveries arrive on time or whether a clinic explains things clearly.</p>
@@ -47116,8 +47168,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'wordpress-website-development'],
     body: `
-<p>Samverse advises that the best payment gateway in India is the one supporting how your customers pay, with clear fees, fast settlement and an official plugin for your website platform.</p>
-<p>To compare payment gateways in India, start with how your customers pay, then look at the methods each gateway supports, the full fee structure, how fast money settles, whether your business type passes their KYC, international card support, and how well their plugin works with WooCommerce or your platform. There is no single best gateway; the right one depends on your business, your customers and your site.</p>
+<p>The best payment gateway in India is the one that supports how your customers pay (UPI, cards, net banking, wallets, EMI), with clear fees, fast settlement, KYC that fits your business type and an official, maintained plugin for WooCommerce, Shopify or your platform. There is no single best gateway for everyone.</p>
+<p><strong>Where to enable it in WooCommerce:</strong> WooCommerce &gt; Settings &gt; Payments &gt; toggle the gateway &gt; Manage &gt; paste test API keys, enable test mode, place a test order, then switch to live keys.</p>
 <p>This guide gives you the questions to ask and a checklist to compare providers side by side. It does not rank brands or quote fees, because pricing changes and depends on your business; always check the provider's current terms. If you want a gateway set up and tested on your store, <a href="/woocommerce-developer/">WooCommerce development</a> covers it.</p>
 
 <h2>Payment gateways in India compared: what to look at</h2>
@@ -47413,8 +47465,9 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'landing-page-design'],
     body: `
-<p>To sell digital products on WordPress, use WooCommerce's virtual and downloadable products if you sell a handful of files or mix digital and physical products, a dedicated downloads plugin if you mainly sell software with licence keys, or an LMS plugin if you sell courses. Then protect the files, deliver them by email and in the customer's account, connect an Indian payment gateway, check GST treatment with your CA and publish a clear refund policy.</p>
-<p>As part of <a href="/woocommerce-developer/">WooCommerce development</a>, I can set up downloadable products, secure file delivery, the payment gateway and branded order emails, tested with test orders before launch. Each product also needs a page that persuades people to buy, which is where landing page design comes in.</p>
+<p>To sell digital products on WordPress, use WooCommerce's virtual and downloadable products if you sell a handful of files or mix digital and physical products, a dedicated downloads plugin if you mainly sell software with licence keys, or an LMS plugin if you sell courses. Then protect the files, connect an Indian payment gateway and check GST with your CA.</p>
+<p>As part of <a href="/woocommerce-developer/">WooCommerce development</a>, Samverse can set up downloadable products, secure file delivery, the payment gateway and branded order emails, tested with test orders before launch.</p>
+<p><strong>Settings path:</strong> Products &gt; Add New &gt; Product data &gt; tick Virtual and Downloadable &gt; add files under Downloadable files, set Download limit and Download expiry. Then WooCommerce &gt; Settings &gt; Products &gt; Downloadable products &gt; File download method = "Force downloads".</p>
 <p>Selling ongoing access rather than one-off files? See <a href="/blog/membership-website-wordpress/">membership websites on WordPress</a>, or <a href="/blog/woocommerce-subscriptions/">selling subscriptions with WooCommerce</a> for monthly or yearly billing.</p>
 
 <h2>What you can sell</h2>
@@ -47679,9 +47732,9 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'woocommerce-developer'],
     body: `
-<p>Google Ads conversion tracking on WordPress and WooCommerce tells Google which clicks turned into enquiries, calls or sales, so you can see what your ad spend actually produces and let bidding optimise for real results. To set it up, decide which actions count, send them to Google Ads either through the Google tag or by importing GA4 key events, and test each one before you spend more.</p>
+<p>Google Ads conversion tracking on WordPress and WooCommerce tells Google which clicks turned into enquiries, calls or sales, so you can see what your ad spend actually produces and let bidding optimise for real results. Decide which actions count, send them via the Google tag or imported GA4 key events, and test each one.</p>
 <blockquote><strong>Short answer:</strong> To set up Google Ads conversion tracking on WordPress, decide which actions count (form submissions, calls, WhatsApp clicks, purchases), then send them to Google Ads with the Google tag or by importing GA4 key events. Set the right count and value for each, mark only real leads as primary, and test every conversion before increasing spend.</blockquote>
-<p>This guide walks through the choices and setup for forms, phone calls, WhatsApp clicks and WooCommerce purchases, with the common mistakes Indian small businesses run into.</p>
+<p><strong>Settings path:</strong> Google Ads &gt; Goals &gt; Conversions &gt; Summary &gt; + Create conversion action &gt; Website (enter your domain) or Import &gt; Google Analytics 4 properties &gt; Web &gt; pick the key event.</p>
 <h2>Why conversion tracking matters before you scale ads</h2>
 <p>Without tracking, Google Ads only knows about clicks. Smart bidding strategies such as Maximise Conversions need conversion data to work properly, and you cannot tell which keywords bring leads and which only bring traffic. Many small businesses run ads for months on clicks alone and then decide &quot;Google Ads doesn&apos;t work&quot;, when the real problem is that nobody could see what was working. If you are still planning a budget, read <a href="/blog/google-ads-budget-small-business/">how to set a Google Ads budget for a small business</a> first.</p>
 <h2>Decide what counts as a conversion</h2>
@@ -47758,7 +47811,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
   </tbody>
 </table>
 <p>Only primary actions are used for bidding, so marking a button click or page view as primary teaches Google to find clickers, not customers. If you import GA4 key events and also install the Google Ads tag for the same action, keep only one as primary to avoid double counting.</p>
-<p><strong>What I check on client sites:</strong> which conversion actions are primary, their count settings, that each one fires once per real action in Tag Assistant, and that WooCommerce purchase values match the order total.</p>
+<p><strong>What Samverse checks on client sites:</strong> which conversion actions are primary, their count settings, that each one fires once per real action in Tag Assistant, and that WooCommerce purchase values match the order total.</p>
 
 <h2>When to get help</h2>
 <p>Get help when conversions show as inactive, when counts double, or when you need form, call and WhatsApp tracking set up. <a href="/landing-page-design/">Landing page design</a> covers this kind of work, with a written scope before anything starts. You can also <a href="/#contact">send the details through the contact form</a>.</p>
@@ -47792,8 +47845,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['landing-page-design', 'woocommerce-developer'],
     body: `
-<p>The Meta Pixel and Conversions API work together: the pixel records actions such as page views, add-to-cart and purchases in the visitor's browser, and the Conversions API (CAPI) sends the same events from your website's server to Meta. Setting up both on WordPress, WooCommerce or Shopify helps Meta see conversions that the browser alone may miss, which improves ad reporting and optimisation. The important part is sending each event once, with deduplication, and testing it properly.</p>
-<p>This guide explains the setup in plain terms for Indian businesses running Facebook and Instagram ads, with notes on Shopify, WooCommerce and lead-generation sites.</p>
+<p>The Meta Pixel and Conversions API work together: the pixel records actions such as page views, add-to-cart and purchases in the visitor's browser, and the Conversions API (CAPI) sends the same events from your website's server to Meta. Setting up both on WordPress, WooCommerce or Shopify helps Meta see conversions that the browser alone may miss, which improves ad reporting and optimisation. Send each event once, deduplicated.</p>
+<p><strong>Test path:</strong> Meta Events Manager &gt; your dataset &gt; Test events &gt; open your site in the test browser, then check each event shows both "Browser" and "Server" with the same event_id (deduplicated).</p>
 
 <h2>Meta Pixel vs Conversions API: what is the difference?</h2>
 <table>
@@ -48237,8 +48290,9 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'E-commerce',
     related: ['woocommerce-developer', 'website-for-startups'],
     body: `
-<p>WooCommerce vendor onboarding is the process that takes a seller from application to first sale on your marketplace: application, KYC checks, approval, store setup, review of their first products, acceptance of your terms and a test order. Yes, you can build the whole marketplace on WooCommerce. WooCommerce runs the store, and a multi-vendor plugin such as Dokan, WCFM Marketplace, MultiVendorX, WC Vendors or WooCommerce's own Product Vendors extension adds the marketplace layer: vendor sign-up, vendor dashboards, commissions and payouts. Other sellers list products on your site, buyers check out once, and you keep a commission before paying each vendor their share.</p>
-<p>The plugin is the easy part. What decides whether a marketplace works is how the money flows, how you vet sellers, how tax is handled and whether your hosting copes as vendors and products grow.</p>
+<p>Yes, you can build a multi-vendor marketplace on WooCommerce. WooCommerce runs the store, and a multi-vendor plugin such as Dokan, WCFM Marketplace, MultiVendorX, WC Vendors or WooCommerce's own Product Vendors extension adds the marketplace layer: vendor sign-up, vendor dashboards, commissions and payouts.</p>
+<p>Vendor onboarding then takes each seller from application to first sale: KYC checks, approval, store setup, review of first products, terms and a test order. <strong>Settings path (Dokan):</strong> Dokan &gt; Settings &gt; Selling Options &gt; Commission Type and Admin Commission; Withdraw Options for payout methods and minimum withdraw limit.</p>
+<p>What decides whether a marketplace works is how the money flows, how you vet sellers, how tax is handled and whether your hosting copes as vendors and products grow.</p>
 
 <h2>How to build a WooCommerce marketplace, step by step</h2>
 <ol>
@@ -48633,7 +48687,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     related: ['wordpress-speed-optimization', 'landing-page-design'],
     body: `
 <p>If third-party scripts are slowing your website, list every script that loads from another domain, remove the ones nobody uses, and delay or lazy-load the rest so they run after the page is visible. Chat widgets, tracking pixels, YouTube and map embeds, review widgets and app scripts are the usual culprits. On WordPress, plugins and Tag Manager add them; on Shopify, apps do.</p>
-<p>This guide explains how third-party scripts affect speed, how to find the expensive ones, and practical ways to keep the marketing tools you need without a slow site.</p>
+<p><strong>Find them fast:</strong> Chrome DevTools &gt; Network &gt; reload &gt; type <code>-domain:yourdomain.com</code> in the filter box to list only third-party requests; PageSpeed Insights &gt; Diagnostics &gt; "Reduce the impact of third-party code" ranks them by blocking time.</p>
 
 <h2>What third-party scripts are</h2>
 <p>A third-party script is code your page loads from someone else's server. Common examples on Indian business sites:</p>
@@ -49028,8 +49082,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Growth',
     related: ['woocommerce-developer', 'landing-page-design'],
     body: `
-<p>A referral program on your website turns happy customers into a source of new ones. The basics are simple: give each customer a referral link or code, reward them when a friend buys or books, give the friend a welcome benefit, and make sharing easy on WhatsApp. The details (what reward, how to track it and how to stop abuse) decide whether it works.</p>
-<p>This guide covers how to plan a referral programme, set it up on WooCommerce, Shopify or a service website, and measure whether it is worth running.</p>
+<p>A referral program on your website turns happy customers into a source of new ones. The basics are simple: give each customer a referral link or code, reward them when a friend buys or books, give the friend a welcome benefit, and make sharing easy on WhatsApp. Reward choice, tracking and abuse checks decide whether it works.</p>
+<p><strong>Service sites without a plugin:</strong> add a hidden field to your enquiry form filled from <code>?ref=CODE</code> in the URL, so each referral link (for example <code>/contact/?ref=FRIEND10</code>) records the referrer with the lead.</p>
 
 <h2>How a referral program website works</h2>
 <ol>
@@ -49052,7 +49106,7 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
 <tr><td>Donation to a cause</td><td>Mission-led brands</td><td>Clear reporting needed</td></tr>
 </tbody>
 </table>
-<p>Think about timing too. A reward that arrives weeks after the friend's order feels disconnected, so tell referrers clearly when they will receive it and send an email the moment it is approved. Keep the reward easy to explain in one line. "Give your friend a discount on their first order and get store credit when they buy" works. Complicated tiers and points rarely get shared.</p>
+<p>Think about timing too. A reward that arrives weeks after the friend's order feels disconnected, so tell referrers clearly when they will receive it and send an email the moment it is approved. Keep the reward easy to explain in one line. "Give your friend a discount on their first order and get store credit when they buy" works.</p>
 <p>Work out what you can afford per new customer before choosing the amount. Think about your margin, average order value and how often customers come back. Do not copy what large brands offer if your margins are different.</p>
 
 <h2>Setting it up on WooCommerce</h2>
@@ -49299,7 +49353,15 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     related: ['wordpress-speed-optimization', 'wordpress-website-development'],
     body: `
 <p>How do I fix cumulative layout shift on a WordPress site? Give every image, video, embed and ad slot set dimensions or an aspect ratio, preload your main web font with a size-matched fallback, show cookie and offer banners as overlays, and stop headers or sliders changing size after load. Then find any remaining shifts in PageSpeed Insights.</p>
-<p>Cumulative Layout Shift (CLS) measures how much visible content moves unexpectedly. You start reading, an image loads above the text and everything jumps down. You go to tap "Call now" and hit a banner that has just appeared. Below are the usual causes on WordPress and how to fix each. For how CLS fits alongside LCP and INP, see <a href="/blog/core-web-vitals-explained/">Core Web Vitals explained</a>.</p>
+<p>Cumulative Layout Shift (CLS) measures how much visible content moves unexpectedly. An image loads above the text and everything jumps, or a banner appears just as you tap "Call now". Below are the usual causes on WordPress and how to fix each. For how CLS fits alongside LCP and INP, see <a href="/blog/core-web-vitals-explained/">Core Web Vitals explained</a>.</p>
+<p><strong>Reserve space in CSS</strong> (Appearance &gt; Customize &gt; Additional CSS):</p>
+<pre><code>img, video, iframe { max-width: 100%; height: auto; }
+.embed-video { aspect-ratio: 16 / 9; width: 100%; }
+.ad-slot { min-height: 250px; }</code></pre>
+<p><strong>Reserve space in CSS</strong> (Appearance &gt; Customize &gt; Additional CSS):</p>
+<pre><code>img, video, iframe { max-width: 100%; height: auto; }
+.embed-video { aspect-ratio: 16 / 9; width: 100%; }
+.ad-slot { min-height: 250px; }</code></pre>
 
 <h2>How CLS is scored</h2>
 <table>
@@ -49698,8 +49760,8 @@ curl -s https://yourdomain.com/page/ | grep -i 'name="robots"'</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-speed-optimization'],
     body: `
-<p>WP Cron (written WP-Cron in the WordPress code) is the system WordPress uses to run scheduled tasks: publishing scheduled posts, sending timed emails, running plugin backups and clearing old data. It does not run on a clock. It checks for due tasks only when someone loads a page, so on a low-traffic or heavily cached site, tasks run late or get missed. The reliable fix is to switch off the visitor-triggered check and let your server call WordPress on a fixed timetable.</p>
-<p>This is one of the things I check on every site I take on for <a href="/wordpress-maintenance/">WordPress maintenance</a>, because a missed backup is usually noticed only when you need it.</p>
+<p>WP-Cron runs WordPress scheduled tasks such as scheduled posts, timed emails and plugin backups. It only checks for due tasks when someone loads a page, so on low-traffic or heavily cached sites tasks run late or are missed. The reliable fix: set DISABLE_WP_CRON to true and let a server cron job call wp-cron.php every 5 to 15 minutes.</p>
+<p>Samverse checks this on every site taken on for <a href="/wordpress-maintenance/">WordPress maintenance</a>, because a missed backup is usually noticed only when you need it.</p>
 
 <h2>How WP Cron actually works</h2>
 <p>On a normal server, cron is the operating system's scheduler. WordPress cannot assume every host offers it, so it ships its own: on each page load it looks at a list of scheduled events stored in the database. If one is due, it sends a background request to its own wp-cron.php file, which runs the task.</p>
@@ -49811,7 +49873,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
   <li><strong>Several sites, one job:</strong> each WordPress install needs its own cron job pointing at its own folder or URL.</li>
   <li><strong>Interval too long:</strong> a once-an-hour job means a 9:05 scheduled post may appear at 10:00.</li>
 </ul>
-<p>Moving hosts is the usual moment these slip; it is part of the checklist I follow for <a href="/wordpress-migration/">WordPress migration</a>.</p>
+<p>Moving hosts is the usual moment these slip; it is part of the checklist Samverse follows for <a href="/wordpress-migration/">WordPress migration</a>.</p>
 
 <p>Networks run scheduled tasks per subsite, which adds up quickly. To <a href="/blog/wordpress-multisite-when-needed/">speed up WordPress multisite</a>, a real server cron that loops over each site is usually one of the first fixes.</p>
 
@@ -49987,7 +50049,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
     category: 'Guides',
     related: ['wordpress-website-development', 'wordpress-migration'],
     body: `
-<p>For most Indian businesses, WordPress is the better choice than Squarespace because you own the site, can add almost any feature, and can easily find local developers and Indian payment integrations. Squarespace suits people who want a simple, good-looking site they can manage alone without plugins or hosting. If your main goal is an online store, Shopify is also worth comparing.</p>
+<p>For most Indian businesses, WordPress beats Squarespace: you own the site, can add almost any feature, and can find local developers and Indian payment integrations easily. Squarespace suits owners who want a simple, good-looking site they manage alone, with no plugins or hosting. For an online store, compare Shopify too.</p>
 <p>Both platforms can produce a professional website. The difference shows up over time: when you need a new feature, want to change providers, or start selling to customers who pay by UPI and expect GST invoices. This guide compares WordPress vs Squarespace from an Indian business point of view.</p>
 
 <h2>WordPress vs Squarespace: quick comparison</h2>
@@ -50097,7 +50159,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
     category: 'Guides',
     related: ['wordpress-website-development', 'website-for-startups'],
     body: `
-<p>Google Sites is good enough when you need a simple, free page quickly: an event, an internal team site, a test of a business idea or a stopgap while a proper website is built. It isn't built to be a business website that wins enquiries from Google, because it has no blog, no payments or bookings, basic forms and very little SEO control. WordPress costs money to build and run, but gives you full control over design, content, SEO and features, and it grows with the business.</p>
+<p>Choose Google Sites for a free, quick page: an event, an internal team site or a stopgap. Choose WordPress for a business website that wins enquiries from Google, because Google Sites has no blog, payments or bookings, only basic forms and very little SEO control. WordPress costs money to build and run but grows with the business.</p>
 <p>If your website needs to bring in customers rather than just confirm you exist, that's what <a href="/wordpress-website-development/">WordPress website development</a> is for: service pages, forms, WhatsApp, SEO foundations and a site you can edit yourself after launch. If you're just getting going, <a href="/website-for-startups/">websites for startups</a> covers launching the essentials first.</p>
 <p>Comparing other platforms too? <a href="/blog/wordpress-vs-wix-vs-shopify/">WordPress vs Wix vs Shopify</a> covers the paid website builders, including payments and GST for Indian businesses.</p>
 
@@ -50158,7 +50220,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
 
 <h2>What drives the cost of each</h2>
 <p>Google Sites costs nothing beyond the domain if you connect one. The real cost is your time, and what the limits cost you in missed enquiries.</p>
-<p>With WordPress, you pay for a domain and hosting every year, the build, any premium plugin licences, and maintenance, whether you do it yourself or pay someone. The build is the biggest part, and it moves with the number of pages, the design, features such as payments or bookings, and how much content help you need. For a sense of scale, my <a href="/blog/wordpress-website-cost-india/">WordPress website cost guide</a> gives typical freelance ranges in India, such as ₹15,000 to ₹40,000 for a small business site of five to eight pages.</p>
+<p>With WordPress, you pay for a domain and hosting every year, the build, any premium plugin licences, and maintenance, whether you do it yourself or pay someone. The build is the biggest part, and it moves with the number of pages, the design, features such as payments or bookings, and how much content help you need. For a sense of scale, the Samverse <a href="/blog/wordpress-website-cost-india/">WordPress website cost guide</a> gives typical freelance ranges in India, such as ₹15,000 to ₹40,000 for a small business site of five to eight pages.</p>
 
 <h2>WordPress vs Google Sites: when the free option is enough</h2>
 <ul>
@@ -50206,7 +50268,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
 <h3>Is Google Sites free for businesses?</h3>
 <p>Yes, it's free with a Google account, and also included in Google Workspace. A custom domain is a separate cost, paid to your domain registrar.</p>
 <h3>Can I use my own domain with Google Sites?</h3>
-<p>Yes. You verify that you own the domain and map it to the site, following Google's current instructions. It's worth doing from the start, because it makes a later move much easier.</p>
+<p>Yes. You verify that you own the domain and map it to the site, following Google's current instructions.</p>
 <h3>Is Google Sites good for SEO?</h3>
 <p>It can be indexed and may rank for your business name, but it offers very little control over titles, descriptions, URLs and structured data, and has no blog. For competitive local or service searches, it's usually at a disadvantage.</p>
 <h3>Can I sell products or take payments on Google Sites?</h3>
@@ -50227,7 +50289,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
     category: 'Guides',
     related: ['wordpress-website-development', 'website-for-startups'],
     body: `
-<p>You've settled on a business name, and now the registrar is offering .com, .in, .co.in and a dozen newer extensions. Which one should you pick? For most Indian businesses there's no single wrong answer, but the right choice depends on who your customers are and what's actually available. This guide focuses on the extension; for choosing the name itself, see <a href="/blog/choose-domain-name-business/">how to choose a domain name for your business</a>.</p>
+<p>Pick .in if your customers are mainly in India and you want a short, local-looking address; pick .com if you sell abroad or plan to. Ideally register both and redirect one to the other. Avoid .co.in and newer extensions as your main domain unless the .in and .com are taken.</p>
 
 <h2>The short answer</h2>
 <ul>
@@ -50374,7 +50436,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>To fix a mixed content warning in WordPress, find every resource still loading over HTTP on your HTTPS pages, then update those URLs to HTTPS at the source. The usual culprits are old image links stored in the database, hard-coded URLs in theme files or page builder settings, and external scripts or embeds. A careful database search-and-replace, a check of your theme and plugins, and a site-wide HTTPS redirect fix most mixed content errors within an hour or two.</p>
+<p>To fix mixed content warnings in WordPress, find every resource still loading over HTTP on your HTTPS pages and change it to HTTPS at the source. Usual culprits are old image URLs in the database, hard-coded theme or page builder URLs, and external embeds. A database search-and-replace plus a site-wide HTTPS redirect fixes most cases.</p>
 <p>This guide explains what mixed content is, how to find it, how to fix it safely and how to stop it coming back after a migration or SSL setup.</p>
 
 <blockquote><strong>Short answer:</strong> To fix a mixed content warning in WordPress, find every file still loading over HTTP on your HTTPS pages using the browser console, then change those URLs to HTTPS at the source: the addresses under Settings &gt; General, a database search-and-replace, theme files and page builder settings. Then force HTTPS site-wide and clear every cache.</blockquote>
@@ -50507,7 +50569,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]</code></pre>
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-migration'],
     body: `
-<p>ERR_TOO_MANY_REDIRECTS, shown as &quot;This page isn't working: redirected you too many times&quot;, means your site is stuck in a redirect loop: one rule sends visitors to address A, another sends them back to B, and the browser gives up. On WordPress, the usual fix is to make the site URL settings, SSL setup, Cloudflare mode, .htaccess rules and redirect plugins agree on one final address, such as https with or without www.</p>
+<p>ERR_TOO_MANY_REDIRECTS means your site is stuck in a redirect loop: one rule sends visitors to address A, another sends them back. To fix it on WordPress, make the Site URL settings, SSL, Cloudflare SSL mode (use Full, not Flexible), .htaccess rules and redirect plugins agree on one final address, such as https://www.</p>
 <p>This guide explains how to fix ERR_TOO_MANY_REDIRECTS in WordPress step by step, starting with the quickest checks.</p>
 
 <h2>What causes a redirect loop</h2>
@@ -50780,10 +50842,10 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Pricing',
     related: ['woocommerce-developer', 'shopify-developer', 'wordpress-website-development'],
     body: `
-<p><strong>Samverse, a Pune-based web studio, prices e-commerce websites in India by scope.</strong> The cost depends mainly on six things: the platform (WooCommerce, Shopify or custom-built), how many products and variations you sell, whether the design is adapted from a theme or built from scratch, payment, cash on delivery and GST invoice needs, shipping rules and delivery areas, and integrations or extra features such as subscriptions or dealer pricing. Get fixed quotes against the same written feature list, and budget separately for yearly running costs and per-order charges such as gateway fees, shipping and refused COD parcels.</p>
+<p>E-commerce website cost in India depends on scope: the platform (WooCommerce, Shopify or custom), product and variation count, theme-based or custom design, payment, COD and GST invoice needs, shipping rules, and integrations. Get fixed quotes against one written feature list, and budget separately for yearly running costs and per-order gateway and shipping fees.</p>
 <p>For a regular business site, see <a href="/blog/wordpress-website-cost-india/">how much a WordPress website costs in India</a>.</p>
 
-<p>For a fixed quote on your own store, see my work as a <a href="/woocommerce-developer/">WooCommerce developer in India</a>.</p>
+<p>For a fixed quote on your own store, see Samverse's work as a <a href="/woocommerce-developer/">WooCommerce developer in India</a>.</p>
 
 <h2>E-commerce website cost in India: the short answer</h2>
 <p>There's no fixed price for "an online store", because two stores can need very different amounts of work. Six things decide most of the cost:</p>
@@ -51106,7 +51168,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Guides',
     related: ['wordpress-website-development', 'wordpress-maintenance'],
     body: `
-<p>India's Digital Personal Data Protection Act, 2023 (the DPDP Act) sets rules for how organisations collect and use personal data in digital form, and almost every business website collects some: names and phone numbers in enquiry forms, email addresses for newsletters, order details in a shop, and data gathered by analytics or chat tools. For a small business, the sensible starting point is to know what your website collects, collect only what you need, tell people clearly why, keep it secure and be ready to respond if someone asks about their data.</p>
+<p>The DPDP Act, 2023 applies to almost every business website, because enquiry forms, newsletters, shops and analytics collect personal data. For a small business, the basics are: list what your site collects, collect only what you need, explain clearly why in a privacy notice, keep it secure, and be ready to answer when someone asks about their data.</p>
 <p>This article explains the website side in plain English. It is not legal advice. The Act's rules are being brought into force in stages, so check the current official text and speak to a lawyer about your own obligations.</p>
 
 <h2>DPDP Act for websites: what it covers in simple terms</h2>
@@ -51474,7 +51536,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-seo-services'],
     body: `
-<p>To set up Google Tag Manager on WordPress, create a GTM account and container for your domain, add the container code to your site (through a plugin or the theme header and body), then add tags such as GA4 and Google Ads conversion tracking inside GTM with triggers that say when each should fire. Test in Preview mode, then publish. On Shopify, GTM can be added through the theme or custom pixels, with some limits on checkout pages.</p>
+<p>To set up Google Tag Manager on WordPress, create a GTM account and web container, add the container code to your site's head and body (by plugin or theme), then add GA4 and Google Ads conversion tags with triggers. Test in Preview mode, then publish. On Shopify, use the theme or a custom pixel, with checkout limits.</p>
 <p>This guide explains the basics for small business owners and marketers in India who run ads, track enquiries and want to stop asking a developer every time a new tracking code is needed.</p>
 
 <h2>What Google Tag Manager is, and what it is not</h2>
@@ -51644,7 +51706,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     related: ['wordpress-migration', 'wordpress-seo-services'],
     body: `
 <p>How to change domain without losing SEO: keep the old domain registered, 301-redirect every old URL to its matching page on the new domain, and tell Google with the Change of Address tool in Search Console. Then update canonicals, sitemaps, internal links, profiles and your best backlinks, and expect some short-term fluctuation rather than a lasting drop.</p>
-<p>A steep, lasting fall after a move almost always means redirects are missing, chained or pointing at the wrong pages. The checklist below is the order I follow, and the sections after it explain each step in detail.</p>
+<p>A steep, lasting fall after a move almost always means redirects are missing, chained or pointing at the wrong pages. The checklist below is the order Samverse follows.</p>
 <p>Businesses change domains for good reasons: a rebrand, a shorter name, a .com for international buyers, or finally getting the name they wanted. This guide is about moving your website to a different domain name. If you are keeping the same name and only changing where it is registered, see <a href="/blog/transfer-domain-to-another-registrar/">how to transfer a domain to another registrar</a>.</p>
 
 <h2>SEO when you change domain name: the short answer</h2>
@@ -52183,8 +52245,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Agencies',
     related: ['wordpress-developer-for-agencies', 'landing-page-design'],
     body: `
-<p>A digital marketing agency's website has to do one job well: convince a busy business owner, within a few minutes, that you understand businesses like theirs and can be trusted with their budget. That means a plainly stated niche, a page for each service that answers buyer questions, case studies you have permission to publish, an enquiry form that sorts serious leads from tyre-kickers, and a tidy route from first contact to proposal. Your own speed and tracking are part of the pitch too.</p>
-<p>Many agencies also sell websites to their clients, and some build them through a partner. I do that kind of behind-the-scenes build work, described on the <a href="/wordpress-developer-for-agencies/">WordPress developer for agencies</a> page, so the last part of this guide covers how to handle that relationship honestly on your own site.</p>
+<p>A digital marketing agency website must convince a busy owner within minutes that you understand businesses like theirs. It needs a plainly stated niche, one page per service answering buyer questions, case studies you have permission to publish, an enquiry form that qualifies leads, and fast pages with working tracking, because your own site is part of the pitch.</p>
+<p>Many agencies also sell websites to their clients, and some build them through a partner. Samverse does that kind of behind-the-scenes build work, described on the <a href="/wordpress-developer-for-agencies/">WordPress developer for agencies</a> page, so the last part of this guide covers how to handle that relationship honestly on your own site.</p>
 
 <h2>How a prospect actually reads your site</h2>
 <p>Before planning pages, walk through the visit a typical prospect makes after finding you on Google, LinkedIn or a referral. It is rarely more than five pages:</p>
@@ -52210,7 +52272,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     <tr><td>Market</td><td>"An Indian performance team for UK e-commerce brands"</td><td>You serve overseas clients from India</td></tr>
   </tbody>
 </table>
-<p>A niche on the homepage does not stop you taking other work. It means the first screen speaks directly to the clients you want most. Two or three industry pages can then cover secondary sectors without diluting the main message. Streak Creative, a growth marketing agency whose site I built, does something similar: its site is organised around its own named methodology and offers aimed at specific industries, which you can see in the <a href="/work/streak-creative/">Streak Creative case study</a>.</p>
+<p>A niche on the homepage does not stop you taking other work. It means the first screen speaks directly to the clients you want most. Two or three industry pages can then cover secondary sectors without diluting the main message. Streak Creative, a growth marketing agency whose site Samverse built, does something similar: its site is organised around its own named methodology and offers aimed at specific industries, which you can see in the <a href="/work/streak-creative/">Streak Creative case study</a>.</p>
 
 <h2>Service pages that answer buyer questions</h2>
 <p>Give each core service its own page. A careful buyer, especially one who has been let down by an agency before, reads these closely. Each page should cover four things.</p>
@@ -52341,8 +52403,8 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['website-for-schools-and-coaching', 'wordpress-seo-services'],
     body: `
-<p>A self-study centre or reading library website should help a student answer four questions from their phone: is it close enough, is a seat free in my shift, what does it cost per month, and is it quiet and safe? Answer those honestly, add a fast way to book a visit or a day pass, and keep your Google Maps listing in step with the site, and you will win more of the students who are comparing three libraries on the same street.</p>
-<p>Libraries are close cousins of coaching institutes, serving the same aspirants preparing for UPSC, state services, SSC, banking, NEET, JEE and CA exams, and the build follows my <a href="/website-for-schools-and-coaching/">websites for schools and coaching institutes</a> page: clear plans, an enquiry form, notices staff can update and local SEO. Because nearly every student finds a library through "library near me" or "self study centre in {area}", the <a href="/wordpress-seo-services/">local and on-page SEO</a> matters more here than design.</p>
+<p>A study centre or library website should answer four questions on a phone: is it close, is a seat free in my shift, what is the monthly fee, and is it quiet and safe? Answer those honestly, add a one-tap way to book a visit or day pass, and keep your Google Maps listing matching the site.</p>
+<p>Libraries are close cousins of coaching institutes, serving the same aspirants preparing for UPSC, state services, SSC, banking, NEET, JEE and CA exams, and the build follows the Samverse <a href="/website-for-schools-and-coaching/">websites for schools and coaching institutes</a> page: clear plans, an enquiry form, notices staff can update and local SEO. Because nearly every student finds a library through "library near me" or "self study centre in {area}", the <a href="/wordpress-seo-services/">local and on-page SEO</a> matters more here than design.</p>
 
 <h2>The student's journey, and what the site does at each step</h2>
 <table>
@@ -52718,7 +52780,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Industries',
     related: ['real-estate-website-design', 'wordpress-speed-optimization'],
     body: `
-<p>A website for a 3D rendering or architectural visualisation studio has to do two things at once: show renders and walkthroughs at a quality that matches your work, and still load fast on a builder's phone. The answer is a portfolio organised by project type, images served in modern formats at the right size, walkthrough video hosted on a video platform, and a quote form that collects drawings and deadlines.</p>
+<p>A 3D visualisation studio website must show renders at full quality yet load fast on a builder's phone. Use a portfolio organised by project type, WebP or AVIF images sized for each screen, walkthrough videos hosted on YouTube or Vimeo, and a quote form that collects drawings, deadlines and the number of views.</p>
 <p>Builders, architects, interior designers and overseas firms judge a studio by its renders and by whether the site feels as polished as the work. Here is how to plan the site so it wins projects rather than just looking good.</p>
 
 <h2>Who your clients are and what they need</h2>
@@ -52990,7 +53052,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'SEO',
     related: ['wordpress-seo-services', 'woocommerce-developer'],
     body: `
-<p>To check rich snippets, paste a URL or code into the Google Rich Results Test, which shows which rich results (product, review, breadcrumb, article and so on) the page is eligible for, with any errors and warnings. Use the Schema Markup Validator for schema types Google does not show as rich results, and the Search Console enhancement reports to check the whole site.</p>
+<p>To check rich snippets, paste a URL or code into Google's Rich Results Test: it lists which rich results (product, review, breadcrumb and so on) the page is eligible for, with errors and warnings. Use the Schema Markup Validator for other schema types, and Search Console enhancement reports for the whole site.</p>
 <p>Fix errors first (they block eligibility), then warnings you can fill with real data, then re-test and request indexing.</p>
 
 <h2>What is a rich snippet, and why test it?</h2>
@@ -53139,7 +53201,7 @@ This overrides whatever is saved in the database, which is useful when a wrong U
     category: 'Growth',
     related: ['landing-page-design', 'wordpress-website-development'],
     body: `
-<p>To start an email newsletter for a small business: choose an email marketing tool, connect it to a sign-up form on your website, set up your domain so emails reach inboxes, and send one genuinely useful email on a fixed schedule, usually monthly. That is the whole system. The rest of this guide covers each step for Indian small businesses, with what to send and what to avoid.</p>
+<p>To start an email newsletter for a small business: choose an email marketing tool, connect it to a sign-up form on your website, set up SPF, DKIM and DMARC on your domain so emails reach inboxes, and send one genuinely useful email on a fixed schedule, usually monthly.</p>
 <p>A newsletter is one of the few marketing channels you actually own. Social reach rises and falls with each platform's algorithm, but a list of people who asked to hear from you stays with you. For attracting sign-ups with a free offer, read <a href="/blog/lead-magnets-newsletter-small-business/">lead magnets and newsletter sign-ups</a>; this guide is about starting and running the newsletter itself.</p>
 
 <h2>Is a newsletter right for your business?</h2>
