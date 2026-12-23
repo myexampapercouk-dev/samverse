@@ -8777,7 +8777,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
 <h3>Can I show before-and-after photos on my dental website?</h3>
 <p>Only with the patient's written consent, using your own cases, and after checking current professional guidance. Crop for anonymity and say that results vary.</p>
 <h3>Should the dentist's registration number be on the website?</h3>
-<p>I recommend it, with degrees, university and year, so patients can check who they are booking with. Follow current council guidance on how it is shown.</p>
+<p>Yes, with degrees, university and year, so patients can check who they are booking with. Follow current council guidance on how it is shown.</p>
 <h3>Can patients book appointments online?</h3>
 <p>Yes. An appointment request form confirmed by reception suits most clinics, or your practice software's widget can be embedded if you use one.</p>
 <h3>Should we publish treatment prices?</h3>
@@ -8795,7 +8795,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
     related: ['wordpress-website-development', 'figma-to-wordpress', 'wordpress-speed-optimization'],
     body: `
 <p>A good portfolio website shows a small selection of your best work, explains how you approached it, says clearly who you work with and what you offer, and makes it easy to get in touch. For freelancers, photographers, designers and other creatives, it's the one place online you control completely, and usually where a serious client goes after seeing your work on Instagram, Behance or LinkedIn.</p>
-<p>Below is what to include, how to curate and present your work, the extra needs of different creative fields, and how to get found. I build portfolio and personal brand sites on WordPress; see <a href="/wordpress-website-development/">WordPress website development</a>, or bring your own design with <a href="/figma-to-wordpress/">Figma to WordPress</a>.</p>
+<p>Below is what to include, how to curate and present your work, the extra needs of different creative fields, and how to get found. Samverse builds portfolio and personal brand sites on WordPress; see <a href="/wordpress-website-development/">WordPress website development</a>, or bring your own design with <a href="/figma-to-wordpress/">Figma to WordPress</a>.</p>
 
 <h2>Do you need a portfolio website if you're on Behance or Instagram?</h2>
 <p>Platforms are good for being discovered. A website is better for being hired:</p>
@@ -8910,7 +8910,7 @@ Sitemap: https://example.com/sitemap.xml</code></pre>
 </ul>
 
 <h2>Which platform to build it on</h2>
-<p>WordPress suits most freelancers who want to grow the site over time: portfolio themes and Elementor give you full control of the layout, you can add a blog, client galleries or a shop later, and you own everything. Hosted builders such as Squarespace or Wix are quicker to start with, but give you less control and are harder to move away from. My own site is a static, custom-coded build because I'm a developer and publish a lot of pages; for most creatives, that's more work than it's worth, because every update needs code.</p>
+<p>WordPress suits most freelancers who want to grow the site over time: portfolio themes and Elementor give you full control of the layout, you can add a blog, client galleries or a shop later, and you own everything. Hosted builders such as Squarespace or Wix are quicker to start with, but give you less control and are harder to move away from. A static, custom-coded site suits developers who publish a lot of pages; for most creatives, that's more work than it's worth, because every update needs code.</p>
 
 <h2>How to structure a portfolio project page, step by step</h2>
 <p>Most portfolio sites show pretty thumbnails and then a page of images with no words. Clients hiring a freelancer want to know whether you can solve a problem like theirs, so give every featured project the same simple structure:</p>
@@ -9431,7 +9431,7 @@ ls -lh backup-test.sql</code></pre>
     related: ['woocommerce-developer', 'wordpress-seo-services', 'wordpress-speed-optimization'],
     body: `
 <p>WooCommerce SEO comes down to five things: a store structure that matches how people search, category pages with useful content, unique product pages with working product schema, control over the duplicate URLs that filters and variations create, and a fast store. WooCommerce gives you a solid base and an SEO plugin such as Rank Math or Yoast fills most of the gaps, but the settings and content decisions are still yours to make.</p>
-<p>It's the checklist I work through when I build or review a store as a <a href="/woocommerce-developer/">WooCommerce developer</a>.</p>
+<p>It's the checklist Samverse works through when building or reviewing a store as a <a href="/woocommerce-developer/">WooCommerce developer</a>.</p>
 
 <h2>What WooCommerce does and doesn't do for SEO</h2>
 <p>WooCommerce runs on WordPress, so you control titles, URLs, content, redirects and structured data, and it outputs basic Product schema without any extra plugin. The weak spots are the defaults: category pages are a bare grid, product tags create thin archives, filters multiply URLs, and stores slow down as plugins and images pile up. None of this is hard to fix, but none of it fixes itself.</p>
@@ -9570,7 +9570,7 @@ ls -lh backup-test.sql</code></pre>
 <h3>How do I add product schema in WooCommerce?</h3>
 <p>WooCommerce already adds basic Product schema to product pages, and Rank Math or Yoast's WooCommerce add-on extends it with brand, identifiers and better review data. Test a few products in the Rich Results Test to confirm there is exactly one Product block with the right price and stock status.</p>
 <h3>Should I remove /product/ and /product-category/ from my URLs?</h3>
-<p>On a new store it's a reasonable choice. On an established store I usually leave them, because every URL would need a 301 redirect and the SEO benefit of a shorter URL is small compared with the risk.</p>
+<p>On a new store it's a reasonable choice. On an established store it is usually better to leave them, because every URL would need a 301 redirect and the SEO benefit of a shorter URL is small compared with the risk.</p>
 <h3>Should I noindex out-of-stock products?</h3>
 <p>Not if they're coming back. Keep them indexed with a clear out-of-stock message and alternatives. Redirect discontinued products to their replacement or closest match, and only let pages 404 when there is nothing relevant to send people to.</p>
 <h3>How long does WooCommerce SEO take to work?</h3>
@@ -9588,7 +9588,7 @@ ls -lh backup-test.sql</code></pre>
     related: ['wordpress-seo-services', 'wordpress-website-for-doctors', 'website-for-restaurants'],
     body: `
 <p>The way to get more Google reviews is to ask every customer, personally, right after a good experience, with a direct link that opens the review box in one tap. Make it a routine for whoever serves the customer, send the link on WhatsApp or show a QR code at the counter, and reply to every review you receive. Don't offer anything in return, don't ask only the customers you think are happy and never write reviews yourself: those break Google's policies and can cost you the reviews you have.</p>
-<p>Business Profile setup and improvement is part of my <a href="/wordpress-seo-services/">WordPress SEO services</a>, and the rule I follow there is simple: reviews come from real customers you ask, never bought or written for you. This guide covers the practical side of asking well, with templates you can adapt.</p>
+<p>Business Profile setup and improvement is part of the Samverse <a href="/wordpress-seo-services/">WordPress SEO services</a>, and the rule there is simple: reviews come from real customers you ask, never bought or written for you. This guide covers the practical side of asking well, with templates you can adapt.</p>
 <p>Two related guides cover what happens next: <a href="/blog/handle-negative-reviews/">how to handle negative reviews</a> and <a href="/blog/google-reviews-on-website/">how to show Google reviews on your website</a>.</p>
 
 <h2>Why reviews matter</h2>
@@ -9839,11 +9839,9 @@ site:example.com/blog/ "net metering"</code></pre>
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-speed-optimization', 'wordpress-migration'],
     body: `
-<p>Samverse runs technical SEO audits for WordPress sites, checking crawling, indexing, speed, structure and internal links before any content work.</p>
-
 <p>A WordPress SEO audit checks whether Google can crawl, index and understand your site, and whether your pages are fast, well targeted and well linked. Start with Search Console's Pages report and a full site crawl, then work through settings, speed, on-page SEO and structured data.</p>
 
-<blockquote><strong>Short answer:</strong> A WordPress SEO audit is a step-by-step check of indexing, crawlability, speed, on-page SEO and structured data. Use Search Console for indexing, a crawler such as Screaming Frog for broken links and redirects, PageSpeed Insights for Core Web Vitals, the Rich Results Test for schema, and your SEO plugin for titles, sitemaps and noindex settings.</blockquote>
+<p>Tools: Search Console for indexing, a crawler such as Screaming Frog for broken links and redirects, PageSpeed Insights for Core Web Vitals, the Rich Results Test for schema, and your SEO plugin for titles, sitemaps and noindex settings.</p>
 
 <p>Fix blockers first, such as a site-wide noindex, broken redirects or important pages left out of the index; title tweaks come last.</p>
 
@@ -10330,7 +10328,7 @@ site:example.com/blog/ "net metering"</code></pre>
     related: ['elementor-developer', 'wordpress-speed-optimization', 'website-redesign'],
     body: `
 <p>Elementor is usually slow because of how a site was built with it, not because of Elementor itself. The common causes are deeply nested sections and containers, several add-on packs loading scripts on every page, full-size images, animations everywhere, too many fonts and icon libraries, a heavy theme underneath and weak hosting. Most of these can be fixed without rebuilding the site or switching builders.</p>
-<p>All the client sites in my case studies are built with Elementor, on themes from Hello Elementor to Astra and OceanWP, so this is the toolset I spend my time building with and fixing. If you want it done for you, see <a href="/elementor-developer/">Elementor development</a> for builds and repairs, or <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> when hosting, caching and the database need work too.</p>
+<p>The client sites in the Samverse case studies are built with Elementor, on themes from Hello Elementor to Astra and OceanWP. If you want it done for you, see <a href="/elementor-developer/">Elementor development</a> for builds and repairs, or <a href="/wordpress-speed-optimization/">WordPress speed optimization</a> when hosting, caching and the database need work too.</p>
 <p>If the whole site is slow and you're not sure Elementor is to blame, start with the main guide, <a href="/blog/why-is-my-wordpress-site-slow/">why is my WordPress site slow?</a>, which covers hosting, plugins and every other cause.</p>
 
 <h2>Is Elementor slow, or is it your site?</h2>
@@ -10366,7 +10364,7 @@ site:example.com/blog/ "net metering"</code></pre>
 <p>Older Elementor sites were built with sections, columns and inner sections, and every level adds wrapper elements. A page built as sections inside columns inside sections can end up with thousands of elements, which phones take longer to lay out. Flexbox containers do the same job with far fewer wrappers. Recent versions include a Convert option that turns an old section into a container, but check the result closely, because spacing and widths often need tidying afterwards.</p>
 
 <h3>Add-on packs</h3>
-<p>Two or three add-on plugins installed "just in case" is one of the most common things I find on slow Elementor sites. Many load their CSS and scripts on every page whether their widgets are used or not. Keep one well-coded pack at most, and use its widget manager to switch off everything you don't use. Elementor has its own Element Manager in the dashboard menu, where you can disable unused core and Pro widgets too.</p>
+<p>Two or three add-on plugins installed "just in case" is one of the most common problems on slow Elementor sites. Many load their CSS and scripts on every page whether their widgets are used or not. Keep one well-coded pack at most, and use its widget manager to switch off everything you don't use. Elementor has its own Element Manager in the dashboard menu, where you can disable unused core and Pro widgets too.</p>
 
 <h3>Images and backgrounds</h3>
 <p>Background images on sections and containers are easy to upload at full camera size and forget. Resize each image to the largest size it's shown at, compress it and serve WebP. Don't lazy-load the main hero image, because that delays LCP; lazy-load what sits further down the page. See <a href="/blog/image-optimization-wordpress/">image optimization for WordPress</a>.</p>
