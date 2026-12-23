@@ -36,6 +36,9 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; letter-spacing: -
 h1 { font-size: clamp(2.2rem, 5.2vw, 3.9rem); }
 h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); }
 h3 { font-size: 1.15rem; }
+.h3 { display: block; font-family: var(--font-head); line-height: 1.15; letter-spacing: -.02em; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.service-cta .h3 { color: inherit; }
+strong.footer-h { display: block; }
 .container { width: min(1180px, 100% - 32px); margin-inline: auto; }
 .grad { color: var(--violet); }
 .muted { color: var(--muted); }
@@ -162,7 +165,7 @@ h3 { font-size: 1.15rem; }
   background: var(--violet-soft);
 }
 .service .icon svg { width: 24px; height: 24px; fill: var(--cyan); }
-.service h3 { margin-bottom: 10px; }
+.service h3, .service .h3 { margin-bottom: 10px; }
 .service p { color: var(--muted); font-size: .94rem; }
 .service-cta { background: var(--violet); color: #fff; border: 0; display: flex; flex-direction: column; justify-content: center; }
 .service-cta:hover { background: var(--violet-dark); }
@@ -194,7 +197,7 @@ h3 { font-size: 1.15rem; }
 .browser-bar i:nth-child(3) { background: #28C840; }
 .work-body { padding: 20px 22px 24px; }
 .work-tag { font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--cyan); }
-.work-body h3 { margin: 6px 0 4px; font-size: 1.2rem; }
+.work-body h3, .work-body .h3 { margin: 6px 0 4px; font-size: 1.2rem; }
 .work-url { color: var(--muted); font-size: .88rem; display: flex; justify-content: space-between; align-items: center; }
 .work-url .arrow { transition: transform .3s; color: var(--text); }
 .work-card:hover .arrow { transform: translate(3px, -3px); }
@@ -203,7 +206,7 @@ h3 { font-size: 1.15rem; }
 .process { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: s; }
 .process li { position: relative; padding: 30px 24px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); }
 .step { font: 700 2.6rem var(--font-head); color: var(--violet); opacity: .9; }
-.process h3 { margin: 10px 0 8px; }
+.process h3, .process .h3 { margin: 10px 0 8px; }
 .process p { color: var(--muted); font-size: .94rem; }
 
 /* Contact */
@@ -363,7 +366,7 @@ h3 { font-size: 1.15rem; }
 .industry:hover { transform: translateY(-6px); border-color: var(--violet); }
 .ind-icon { width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; background: var(--violet); margin-bottom: 18px; }
 .ind-icon svg { width: 24px; height: 24px; fill: #fff; }
-.industry h3 { margin-bottom: 8px; }
+.industry h3, .industry .h3 { margin-bottom: 8px; }
 .industry p { color: var(--muted); font-size: .94rem; }
 .ind-arrow { position: absolute; left: 24px; bottom: 20px; color: var(--violet); font-weight: 700; transition: transform .25s; }
 .industry:hover .ind-arrow { transform: translateX(6px); }
@@ -417,7 +420,7 @@ h3 { font-size: 1.15rem; }
 .reviews-note { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 24px; }
 .reviews-note a { color: var(--violet); text-decoration: underline; text-underline-offset: 2px; }
 .home-guides { max-width: 960px; margin: 36px auto 0; }
-.home-guides h3 { text-align: center; font-size: 1.1rem; margin-bottom: 14px; }
+.home-guides h3, .home-guides .h3 { text-align: center; font-size: 1.1rem; margin-bottom: 14px; }
 .home-guides ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 28px; }
 .home-guides a { color: var(--violet); font-weight: 500; }
 .home-guides a:hover { text-decoration: underline; }
@@ -865,8 +868,8 @@ html.lenis, html.lenis body { height: auto; }
 .service:hover::before { clip-path: inset(0 0 0 0); }
 .service .icon { transition: transform .6s cubic-bezier(.16,1,.3,1), background .3s; }
 .service:hover .icon { transform: rotateY(180deg) scale(1.08); }
-.service h3 { transition: transform .4s cubic-bezier(.16,1,.3,1), color .3s; }
-.service:hover h3 { transform: translateX(6px); color: var(--violet); }
+.service h3, .service .h3 { transition: transform .4s cubic-bezier(.16,1,.3,1), color .3s; }
+.service:hover h3, .service:hover .h3 { transform: translateX(6px); color: var(--violet); }
 .industry { transition: transform .4s cubic-bezier(.16,1,.3,1), background .3s, color .3s; }
 .wordmark { position: relative; font: 700 clamp(4rem, 19vw, 17rem)/.85 var(--font-head); letter-spacing: -.05em; text-align: center; overflow: hidden; padding: 30px 0 10px; user-select: none; pointer-events: none; }
 .wordmark span { display: block; }
