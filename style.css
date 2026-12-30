@@ -887,3 +887,19 @@ html.lenis, html.lenis body { height: auto; }
 
 /* a11y: AA contrast for links on violet-soft panels */
 .post-cta a:not(.btn), .inline-cta a:not(.btn), .fix-cta a:not(.btn), .tool-callout a:not(.btn), .calc-options label:has(input:checked) { color: var(--violet-dark); }
+
+/* Portfolio thumbnail colours (were inline styles) */
+.work-thumb.bg-0891b2 { background: #0891b2; }
+.work-thumb.bg-0ea5e9 { background: #0ea5e9; }
+.work-thumb.bg-14b8a6 { background: #14b8a6; }
+.work-thumb.bg-1a1a1a { background: #1a1a1a; }
+.work-thumb.bg-1d4ed8 { background: #1d4ed8; }
+.work-thumb.bg-22c55e { background: #22c55e; }
+.work-thumb.bg-2563eb { background: #2563eb; }
+.work-thumb.bg-6d4aff { background: #6d4aff; }
+.work-thumb.bg-a16207 { background: #a16207; }
+.work-thumb.bg-b08d57 { background: #b08d57; }
+.work-thumb.bg-b45309 { background: #b45309; }
+.work-thumb.bg-dc2626 { background: #dc2626; }
+.work-thumb.bg-e8254b { background: #e8254b; }
+.work-thumb.bg-f97316 { background: #f97316; }

@@ -91,7 +91,7 @@ const projectCards = (names = [], tag = "h3") => PROJECTS.filter(p => !names.len
   const ext = p.study ? '' : ' target="_blank" rel="noopener"';
   return `          <a class="work-card reveal" href="${p.study || p.url}"${ext}>
             <div class="browser-bar"><i></i><i></i><i></i></div>
-            <div class="work-thumb" style="background:${p.color}">
+            <div class="work-thumb bg-${p.color.slice(1).toLowerCase()}">
               <div class="fallback">${esc(p.name)}</div>
               <img src="${p.thumb || localShot(p.url, true) || shot}" data-shot="${shot}" alt="Screenshot of the ${esc(p.name)} website" width="800" height="500" loading="lazy">
             </div>
