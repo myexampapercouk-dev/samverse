@@ -2238,7 +2238,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
     title: 'How to Redesign Your Website Without Losing Google Rankings: The SEO Migration Checklist',
     description: 'Redesign your website and keep your rankings: benchmark, crawl, map every URL, set up 301s, keep content parity, block staging and monitor after launch.',
     date: '2026-09-27',
-    updated: '2026-11-07',
+    updated: '2027-01-02',
     category: 'SEO',
     related: ['website-redesign', 'wordpress-migration', 'wordpress-seo-services'],
     body: `
@@ -2294,7 +2294,7 @@ wp user list --role=administrator --fields=user_login,user_email</code></pre>
 </table>
 <ul>
   <li><strong>Redirect to the closest equivalent,</strong> page by page. Sending everything to the homepage loses relevance, and Google tends to treat it as a soft 404.</li>
-  <li><strong>Avoid chains.</strong> If an old redirect points to a URL that is now changing, update it to point straight at the final URL.</li>
+  <li><strong>Avoid chains.</strong> If an old redirect points to a URL that is now changing, update it to point straight at the final URL. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener">site move guide</a> says the same, and advises keeping redirects for at least a year. It also says to expect rankings to move around for a few weeks.</li>
   <li><strong>Use 301s for permanent moves,</strong> not 302s; see <a href="/blog/301-vs-302-redirects/">301 vs 302 redirects</a>.</li>
   <li><strong>Keep your existing HTTPS and www rules</strong> working alongside the new redirects.</li>
 </ul>
@@ -5643,7 +5643,7 @@ example.com.        TXT    "v=spf1 include:spf.mail-provider.example ~all"</code
     title: 'How to Get Your Website Indexed by Google Faster: What Actually Works',
     description: 'How to get your website indexed by Google faster: internal links, honest sitemaps, URL Inspection, page quality, crawl budget and IndexNow.',
     date: '2026-09-27',
-    updated: "2026-11-10",
+    updated: "2027-01-02",
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-redesign', 'wordpress-migration'],
     body: `
@@ -5710,7 +5710,7 @@ example.com.        TXT    "v=spf1 include:spf.mail-provider.example ~all"</code
 <p>A single wrong line can stop Google crawling whole sections. Check your settings for <a href="/blog/robots-txt-explained/">robots.txt in WordPress</a> before requesting indexing.</p>
 
 <h2>How long does indexing take?</h2>
-<p>Google's own answer is anywhere from a few days to a few weeks, and new domains sit at the slower end. Track progress with URL Inspection for your key pages and the Pages report over several weeks; a site: search on Google gives only a rough picture. If important pages are still not indexed after several weeks despite good internal links and a clean sitemap, look again for a technical block, then at whether the pages are distinct and substantial enough.</p>
+<p><a href="https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl" target="_blank" rel="noopener">Google's own answer</a> is anywhere from a few days to a few weeks, and asking again for the same URL doesn't speed it up, and new domains sit at the slower end. Track progress with URL Inspection for your key pages and the Pages report over several weeks; a site: search on Google gives only a rough picture. If important pages are still not indexed after several weeks despite good internal links and a clean sitemap, look again for a technical block, then at whether the pages are distinct and substantial enough.</p>
 
 <p>For a full health check, work through the <a href="/blog/technical-seo-audit-wordpress/">technical SEO audit checklist</a>.</p>
 
@@ -11369,7 +11369,7 @@ site:example.com/blog/ "net metering"</code></pre>
     title: 'How to Update WordPress Safely: Core, Plugins and Themes Without Breaking Your Site',
     description: 'How to update WordPress safely: backups, staging, the right update order, testing, rolling back a bad update, and best practices for plugins and themes.',
     date: '2026-09-27',
-    updated: '2026-11-07',
+    updated: '2027-01-02',
     category: 'Maintenance',
     related: ['wordpress-maintenance', 'wordpress-malware-removal', 'wordpress-speed-optimization'],
     body: `
@@ -11406,7 +11406,7 @@ site:example.com/blog/ "net metering"</code></pre>
 <h2>Step 2: Check what's being updated</h2>
 <p>Go to Dashboard &gt; Updates and look at what's waiting. The version number tells you how careful to be:</p>
 <ul>
-  <li><strong>Minor updates</strong> change the last number (6.8.1 to 6.8.2, or a plugin's 3.2.4 to 3.2.5). They're mostly fixes and low risk.</li>
+  <li><strong>Minor updates</strong> change the last number (6.8.1 to 6.8.2, or a plugin's 3.2.4 to 3.2.5). They're mostly fixes and low risk. Most sites can install minor WordPress core updates automatically, but major releases usually need a click, as the <a href="https://wordpress.org/documentation/article/updating-wordpress/" target="_blank" rel="noopener">official WordPress update guide</a> explains.</li>
   <li><strong>Major updates</strong> change the first numbers (WordPress 6.8 to 6.9, or a plugin's 3.x to 4.0). Read the changelog through the plugin's "View version details" link for breaking changes and new requirements.</li>
   <li><strong>PHP requirements:</strong> a new version may need a newer PHP version than your host runs; see <a href="/blog/update-php-version-wordpress/">updating PHP safely</a>.</li>
   <li><strong>Premium plugins and themes</strong> often need an active licence before they'll update. An expired licence quietly leaves you on an old version.</li>
@@ -21339,7 +21339,7 @@ Disallow: /</code></pre>
     title: "301 vs 302 Redirect: Difference and SEO Impact (With WordPress Setup)",
     description: '301 vs 302: a 301 is a permanent redirect, a 302 is temporary. Which to use, the SEO impact, how to check a redirect with curl and set it up in WordPress.',
     date: '2026-09-27',
-    updated: "2026-11-18",
+    updated: "2027-01-02",
     category: 'SEO',
     related: ['wordpress-migration', 'website-redesign', 'wordpress-seo-services'],
     body: `
@@ -21376,7 +21376,7 @@ Disallow: /</code></pre>
 <p>Google has said that all redirect types pass ranking signals, and that a 302 left in place long enough may eventually be treated like a 301. So a wrong redirect is rarely a disaster. But it still matters, for three reasons:</p>
 <ul>
 <li><strong>Which URL gets indexed:</strong> with a 302, Google tends to keep showing the old URL, because you told it the move is temporary. That can leave outdated URLs in search results for months.</li>
-<li><strong>Speed of consolidation:</strong> a 301 is a clear signal, so Google updates its index faster. A 302 makes Google wait and guess.</li>
+<li><strong>Which URL Google treats as the main one:</strong> <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" target="_blank" rel="noopener">Google's redirect documentation</a> says a permanent redirect is used as a signal that the new URL should be the main one, while a temporary redirect is not.</li>
 <li><strong>Clarity for other tools:</strong> other search engines, SEO tools and AI crawlers may not be as forgiving, and a clear 301 removes doubt.</li>
 </ul>
 <p>The redirect is one signal among several. Google also looks at your <a href="/blog/canonical-tags-explained/">canonical tags</a>, internal links and sitemap. When all of these point to the same new URL, the move is clean.</p>
@@ -50046,7 +50046,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
     title: 'WordPress vs Squarespace: Which Is Better for Your Business Website?',
     description: 'WordPress vs Squarespace in India: ownership, flexibility, cost over time, Indian payments, SEO, moving later, and when Shopify suits a store better.',
     date: '2026-09-28',
-    updated: '2026-11-09',
+    updated: '2027-01-02',
     category: 'Guides',
     related: ['wordpress-website-development', 'wordpress-migration'],
     body: `
@@ -50085,7 +50085,7 @@ cd /home/USER/public_html &amp;&amp; wp cron event run --due-now &gt;/dev/null 2
 <p>The trade-off is responsibility. Every plugin adds updates to manage, and poorly chosen plugins can slow the site or create security risks. A well-built WordPress site uses only what it needs.</p>
 
 <h2>Cost over time</h2>
-<p>Squarespace charges a recurring subscription, with hosting included, and the price depends on the plan and features you need. WordPress itself is free, but you pay for hosting, a domain, any premium theme or plugins, and usually a developer to build and maintain it.</p>
+<p>Squarespace charges a recurring subscription, with hosting included, and the price depends on the plan and features you need. On 2 January 2027, <a href="https://www.squarespace.com/pricing" target="_blank" rel="noopener">Squarespace's pricing page</a> showed plans for India from ₹630 a month billed yearly, or ₹810 month to month, with a 2% fee on online store sales on the Basic plan. WordPress itself is free, but you pay for hosting, a domain, any premium theme or plugins, and usually a developer to build and maintain it.</p>
 <p>Neither is always cheaper. A simple site may cost less on Squarespace if you build it yourself. A site that needs custom features, Indian integrations or ongoing marketing work often costs less in the long run on WordPress, because you are not paying for a higher plan just to unlock one feature. Compare your own needs over three to five years, not just the first year.</p>
 
 <h2>Indian payments and selling online</h2>
