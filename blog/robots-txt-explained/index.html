@@ -43,7 +43,7 @@
       "headline": "Robots.txt for WordPress: Default File, How to Edit It, Best Example",
       "description": "Copy a safe WordPress robots.txt, edit it in Yoast or Rank Math, add your sitemap line and avoid the blocking mistakes that drop pages from Google.",
       "datePublished": "2026-09-27",
-      "dateModified": "2026-11-18",
+      "dateModified": "2027-01-02",
       "mainEntityOfPage": "https://samverse.space/blog/robots-txt-explained/",
       "image": "https://samverse.space/assets/og/blog-robots-txt-explained.png",
       "articleSection": "SEO",
@@ -184,7 +184,7 @@
           <div class="post-byline">
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
-              <span>By <a href="/about/">Samverse</a> · Updated <time datetime="2026-11-18">18 November 2026</time></span>
+              <span>By <a href="/about/">Samverse</a> · Updated <time datetime="2027-01-02">2 January 2027</time></span>
               <span>Published <time datetime="2026-09-27">27 September 2026</time> · 11 min read</span>
             </div>
             <div class="share share-top">
@@ -241,7 +241,8 @@ Sitemap: https://yourdomain.com/wp-sitemap.xml</code></pre>
 <ul>
   <li><strong>It lives at one address:</strong> https://example.com/robots.txt. Each host has its own, so a subdomain such as shop.example.com needs its own file, and http and https versions are treated separately (another reason to redirect everything to one version).</li>
   <li><strong>Crawlers read it before crawling.</strong> Google generally caches it for up to a day, so changes aren't picked up instantly.</li>
-  <li><strong>It is a request, not a lock.</strong> Googlebot, Bingbot and other reputable crawlers follow it. Scrapers and malicious bots ignore it.</li>
+  <li><strong>It doesn't keep a page out of Google.</strong> Google's <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener">robots.txt guide</a> says a blocked page can still be indexed if other sites link to it, so use noindex or a password for that.</li>
+<li><strong>It is a request, not a lock.</strong> Googlebot, Bingbot and other reputable crawlers follow it. Scrapers and malicious bots ignore it.</li>
   <li><strong>It is public.</strong> Anyone can read it, so listing a "secret" folder in it advertises that folder.</li>
   <li><strong>No file is fine.</strong> If robots.txt returns a 404, crawlers assume they may crawl everything. A server error is worse: Google may pause crawling until the file loads properly again.</li>
 </ul>

@@ -9583,7 +9583,7 @@ ls -lh backup-test.sql</code></pre>
     title: 'How to Get More Google Reviews for Your Business, the Ethical Way: Review Links, QR Codes, WhatsApp Templates and Staff Routines',
     description: 'How to get more Google reviews ethically: your review link and QR code, when to ask, WhatsApp and SMS templates, staff routines and what Google forbids.',
     date: '2026-09-27',
-    updated: '2026-11-07',
+    updated: '2027-01-02',
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-website-for-doctors', 'website-for-restaurants'],
     body: `
@@ -9659,7 +9659,7 @@ ls -lh backup-test.sql</code></pre>
     <tr><td>Asking customers to remove or change a review in return for a refund</td><td>Treated the same as paying for a review</td></tr>
   </tbody>
 </table>
-<p>Google removes reviews it detects as fake and can restrict profiles or show warnings to customers, and consumer protection rules in India and elsewhere increasingly treat fake reviews as misleading. Be wary of anyone selling review packages or "guaranteed" ratings.</p>
+<p>Google removes reviews it detects as fake and can restrict profiles or show warnings to customers, and consumer protection rules in India and elsewhere increasingly treat fake reviews as misleading. Google's <a href="https://support.google.com/business/answer/3474122" target="_blank" rel="noopener">review tips</a> also say that offering free or discounted goods or services in exchange for reviews is strictly prohibited. Be wary of anyone selling review packages or "guaranteed" ratings.</p>
 
 <h2>Reply to every review</h2>
 <p>Replies show future customers how you treat people. Thank positive reviewers by name and mention something specific, such as "Glad the AC is cooling properly again before the summer, Rahul", so the reply doesn't look automated. For negative reviews, reply calmly, apologise where it is fair and move the conversation to a call; <a href="/blog/handle-negative-reviews/">how to handle negative reviews</a> has templates for common situations. Never reveal personal details, and for clinics and law firms never confirm someone was a patient or client.</p>
@@ -20702,7 +20702,7 @@ curl -sI https://yourstore.in/collections/old-collection | grep -iE "^(HTTP|loca
     title: 'XML Sitemaps Explained: WordPress Sitemap XML Setup, What to Include and How to Submit It',
     description: 'XML sitemaps explained: what a sitemap does, what to include or leave out, how WordPress, Yoast and Rank Math build one, and how to submit it to Google.',
     date: '2026-09-27',
-    updated: '2026-11-10',
+    updated: '2027-01-02',
     category: 'SEO',
     related: ['wordpress-seo-services', 'wordpress-migration', 'website-redesign'],
     body: `
@@ -20731,7 +20731,7 @@ curl -sI https://yourstore.in/collections/old-collection | grep -iE "^(HTTP|loca
   <li><strong>changefreq and priority</strong> still appear in many sitemaps, but Google has said it ignores both, so don't spend time tuning them.</li>
 </ul>
 <p>Larger sites split their URLs into several sitemaps, such as one for posts, one for pages and one for products, and list those in a <strong>sitemap index</strong>. Each sitemap file can hold up to 50,000 URLs or 50 MB uncompressed, so the split is normally about organisation rather than size.</p>
-<p>What a sitemap doesn't do: it doesn't override a noindex tag or a robots.txt block, it doesn't replace internal links, and it doesn't tell Google a page is good enough to index. It is a discovery aid, nothing more.</p>
+<p>What a sitemap doesn't do: it doesn't override a noindex tag or a robots.txt block, it doesn't replace internal links, and it doesn't tell Google a page is good enough to index. It is a discovery aid, nothing more. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview" target="_blank" rel="noopener">sitemap overview</a> adds that a well-linked site of about 500 pages or fewer might not need one at all, though most sites still benefit.</p>
 
 <h2>What to include and what to leave out</h2>
 <p>The rule is simple: list only pages you want to appear in Google, at the exact URL you want indexed, that load normally. Pages also need internal links; see <a href="/blog/orphan-pages-fix/">fixing orphan pages</a>.</p>
@@ -20853,7 +20853,7 @@ curl -sI https://yourstore.in/collections/old-collection | grep -iE "^(HTTP|loca
     title: "Robots.txt for WordPress: Default File, How to Edit It, Best Example",
     description: 'Copy a safe WordPress robots.txt, edit it in Yoast or Rank Math, add your sitemap line and avoid the blocking mistakes that drop pages from Google.',
     date: '2026-09-27',
-    updated: "2026-11-18",
+    updated: "2027-01-02",
     category: 'SEO',
     related: ['wordpress-seo-services', 'website-redesign', 'wordpress-migration'],
     body: `
@@ -20872,7 +20872,8 @@ Sitemap: https://yourdomain.com/wp-sitemap.xml</code></pre>
 <ul>
   <li><strong>It lives at one address:</strong> https://example.com/robots.txt. Each host has its own, so a subdomain such as shop.example.com needs its own file, and http and https versions are treated separately (another reason to redirect everything to one version).</li>
   <li><strong>Crawlers read it before crawling.</strong> Google generally caches it for up to a day, so changes aren't picked up instantly.</li>
-  <li><strong>It is a request, not a lock.</strong> Googlebot, Bingbot and other reputable crawlers follow it. Scrapers and malicious bots ignore it.</li>
+  <li><strong>It doesn't keep a page out of Google.</strong> Google's <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener">robots.txt guide</a> says a blocked page can still be indexed if other sites link to it, so use noindex or a password for that.</li>
+<li><strong>It is a request, not a lock.</strong> Googlebot, Bingbot and other reputable crawlers follow it. Scrapers and malicious bots ignore it.</li>
   <li><strong>It is public.</strong> Anyone can read it, so listing a "secret" folder in it advertises that folder.</li>
   <li><strong>No file is fine.</strong> If robots.txt returns a 404, crawlers assume they may crawl everything. A server error is worse: Google may pause crawling until the file loads properly again.</li>
 </ul>
@@ -74148,7 +74149,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <p>The plan, apps and payment charges recur for as long as the store is open. The theme, setup and first round of content are paid once. The last row is not a Shopify cost at all, but for a store sending out many parcels it can outweigh the platform bill, so it belongs in the same budget.</p>
 
 <h2>Shopify store cost in India: one-time vs monthly</h2>
-<p>The easiest way to budget is to split the costs into what you pay once, before launch, and what keeps coming every month or on every order. Prices are left out on purpose: Shopify, app makers and gateways change them, so fill in the current figures from each provider's pricing page.</p>
+<p>The easiest way to budget is to split the costs into what you pay once, before launch, and what keeps coming every month or on every order. Prices are left out on purpose: Shopify, app makers and gateways change them, so fill in the current figures from each provider's pricing page. For the plan itself, <a href="/blog/shopify-plans-india-compared/">which Shopify plan is cheapest in India</a> works through current prices and fees.</p>
 <table>
 <thead><tr><th>One-time costs</th><th>Monthly or per-order costs</th></tr></thead>
 <tbody>
@@ -74742,7 +74743,7 @@ curl -sI https://yourstore.in/product-category/old-category/ | grep -iE "^(HTTP|
 <li>Provider account opened in your business name, KYC complete, settlement bank account confirmed.</li>
 <li>Policy pages, contact details and a working checkout live before the provider's review.</li>
 <li>Provider connected in Shopify's payments settings, with the methods you want enabled.</li>
-<li>Shopify's current transaction fee for outside providers on your plan noted in your budget.</li>
+<li>Shopify's current transaction fee for outside providers on your plan noted in your budget; <a href="/blog/shopify-plans-india-compared/">Shopify plans in India compared</a> lists the rates.</li>
 <li>Test orders placed: a card, UPI on Android and iPhone, net banking and a deliberately failed payment.</li>
 <li>One real low-value order placed and refunded, with the refund confirmed in the provider's dashboard.</li>
 <li>Abandoned checkout emails switched on and the wording checked.</li>
@@ -78787,6 +78788,84 @@ Some hosts need <code>SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1</code>
 <p>Yes, through a form service or a small serverless function that emails the submission. Payments, logins and carts are where a dynamic site becomes the easier option.</p>
 <h3>Can I convert a static site to WordPress later?</h3>
 <p>Yes. The pages are rebuilt in WordPress with the same URLs, or with redirects where URLs change, so existing rankings are kept.</p>
+`,
+  },
+  {
+    slug: 'shopify-plans-india-compared',
+    seoTitle: 'Shopify Plans India: Which Is Cheapest for You?',
+    title: 'Shopify Plans in India: Which One Is Cheapest at Your Sales Level?',
+    description: 'Shopify plan prices and transaction fees in India, with a table showing whether Basic, Grow or Advanced costs least at your monthly sales.',
+    date: '2027-01-02',
+    category: 'E-commerce',
+    related: ['shopify-developer', 'woocommerce-developer'],
+    body: `
+<p>The cheapest Shopify plan in India depends on how much you sell through your payment gateway. At the prices listed on 2 January 2027, Basic is cheapest up to about ₹5.45 lakh of gateway sales a month, Grow is cheapest from there to about ₹56.8 lakh, and Advanced is cheapest above that. If you pay yearly, you reach those points a little sooner: about ₹4.9 lakh and ₹51 lakh.</p>
+<p>The reason is the fee Shopify adds to orders paid through an outside gateway such as Razorpay, PayU or Cashfree. Shopify Payments isn't offered in India at the time of writing, so most Indian stores pay this fee, and it gets smaller on the bigger plans.</p>
+
+<h2>Shopify plan prices and transaction fees in India</h2>
+<p>These figures come from <a href="https://www.shopify.com/in/pricing" target="_blank" rel="noopener">Shopify's India pricing page</a>, checked on 2 January 2027. Prices change, so look at that page again before you choose.</p>
+<table>
+<thead><tr><th>Plan</th><th>Paid monthly</th><th>Paid yearly (per month)</th><th>Fee on outside gateways</th></tr></thead>
+<tbody>
+<tr><td>Basic</td><td>₹1,994</td><td>₹1,800</td><td>2%</td></tr>
+<tr><td>Grow</td><td>₹7,447</td><td>₹6,700</td><td>1%</td></tr>
+<tr><td>Advanced</td><td>₹30,164</td><td>₹27,100</td><td>0.6%</td></tr>
+</tbody>
+</table>
+<p>Shopify Plus starts at ₹1,75,000 a month with a 0.2% fee. It is meant for large businesses, so it is left out of the comparison below.</p>
+
+<h2>Which Shopify plan is cheapest at your sales level?</h2>
+<p>This table adds the monthly plan price to Shopify's fee. It assumes you pay month by month and that all the sales shown go through an outside gateway.</p>
+<table>
+<thead><tr><th>Gateway sales a month</th><th>Basic</th><th>Grow</th><th>Advanced</th><th>Cheapest</th></tr></thead>
+<tbody>
+<tr><td>₹1 lakh</td><td>₹3,994</td><td>₹8,447</td><td>₹30,764</td><td>Basic</td></tr>
+<tr><td>₹3 lakh</td><td>₹7,994</td><td>₹10,447</td><td>₹31,964</td><td>Basic</td></tr>
+<tr><td>₹5 lakh</td><td>₹11,994</td><td>₹12,447</td><td>₹33,164</td><td>Basic</td></tr>
+<tr><td>₹6 lakh</td><td>₹13,994</td><td>₹13,447</td><td>₹33,764</td><td>Grow</td></tr>
+<tr><td>₹10 lakh</td><td>₹21,994</td><td>₹17,447</td><td>₹36,164</td><td>Grow</td></tr>
+<tr><td>₹25 lakh</td><td>₹51,994</td><td>₹32,447</td><td>₹45,164</td><td>Grow</td></tr>
+<tr><td>₹60 lakh</td><td>₹1,21,994</td><td>₹67,447</td><td>₹66,164</td><td>Advanced</td></tr>
+</tbody>
+</table>
+<p>At ₹1 lakh a month, Basic costs less than half as much as Grow. At ₹10 lakh a month, staying on Basic costs ₹4,547 more every month than moving to Grow.</p>
+
+<h2>How to work out your own number</h2>
+<ol>
+<li>Open your payment gateway's dashboard and note the total sales it processed last month, before its own charges.</li>
+<li>Multiply that by 2% and add ₹1,994. That is your monthly cost on Basic.</li>
+<li>Multiply the same total by 1% and add ₹7,447. That is your monthly cost on Grow.</li>
+<li>Pick the lower figure, then repeat with your slowest and busiest months, because festival sales can push one month well above the rest.</li>
+</ol>
+<p>A short rule: if you pay monthly, move from Basic to Grow when your gateway sales stay above ₹5.45 lakh for several months, not after one good week.</p>
+
+<h2>What these figures leave out</h2>
+<ul>
+<li><strong>Your gateway's own charges.</strong> Razorpay, PayU and others take their fee on every plan, so it doesn't change which plan is cheapest. See <a href="/blog/shopify-payment-gateways-india/">Shopify payment gateways in India</a>.</li>
+<li><strong>GST on Shopify's bill.</strong> Check your invoice for the tax added, and ask your CA whether you can claim it back.</li>
+<li><strong>Cash on delivery.</strong> Shopify's help pages don't clearly say how its fee applies to COD orders, so check your own bill or ask Shopify support. If COD orders turn out to be free of the fee, count only your prepaid sales in the sums above.</li>
+<li><strong>Apps, theme and setup.</strong> These cost the same on any plan. <a href="/blog/shopify-store-cost-india/">Shopify store cost in India</a> lists them all.</li>
+</ul>
+
+<h2>When to pick a bigger plan anyway</h2>
+<p>Cost isn't the only reason to move up. Shopify lists up to 5 staff accounts on Grow and up to 15 on Advanced, along with live shipping rates from outside couriers on Advanced. If your team or your shipping setup needs one of those, the plan may be worth it before the fee alone pays for it.</p>
+<p>The opposite also holds: a new store rarely needs more than Basic. Start there, and put the difference into photos, product pages and ads.</p>
+
+<h2>Is it cheaper to leave Shopify instead?</h2>
+<p>WooCommerce charges no platform fee and takes no share of sales, but you pay for hosting, updates and a developer when something breaks. For a store on Basic selling ₹2 lakh a month, Shopify's plan and fee come to ₹5,994 a month, which is not far from the cost of good hosting plus maintenance. Moving only to save the fee seldom makes sense at that size. <a href="/blog/woocommerce-vs-shopify-india/">WooCommerce vs Shopify in India</a> compares the two in full.</p>
+<p>If you'd like a second opinion on your plan, or help setting the store up, see the <a href="/shopify-developer/">Shopify developer service</a>. The first review is free.</p>
+
+<h2>FAQs</h2>
+<h3>Which Shopify plan is best for a small business in India?</h3>
+<p>Basic suits most small stores. It is the cheapest plan until your sales through an outside gateway pass about ₹5.45 lakh a month on monthly billing, or about ₹4.9 lakh on yearly billing.</p>
+<h3>What is the Shopify transaction fee in India?</h3>
+<p>On orders paid through an outside gateway, Shopify charges 2% on Basic, 1% on Grow and 0.6% on Advanced, as listed on 2 January 2027. Your gateway's own charge is separate.</p>
+<h3>Can I avoid Shopify's transaction fee in India?</h3>
+<p>Not fully at the time of writing. The fee is avoided by using Shopify Payments, which isn't offered in India. A bigger plan lowers the rate.</p>
+<h3>Is it cheaper to pay Shopify yearly?</h3>
+<p>Yes, per month. Basic drops from ₹1,994 to ₹1,800 a month when paid yearly, which saves ₹2,328 over the year, but you pay the whole year at once. Pay monthly until you're sure the store will continue.</p>
+<h3>Can I change my Shopify plan later?</h3>
+<p>Yes, you can switch plans from your Shopify admin. Check the billing terms first if you have already paid for a year.</p>
 `,
   },
 ];

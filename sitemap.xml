@@ -416,7 +416,7 @@
   </url>
   <url>
     <loc>https://samverse.space/blog/topic/industries/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -698,7 +698,7 @@
   </url>
   <url>
     <loc>https://samverse.space/blog/get-more-google-reviews/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -872,7 +872,7 @@
   </url>
   <url>
     <loc>https://samverse.space/blog/xml-sitemaps-explained/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samverse.space/assets/blog/xml-sitemaps-explained-step-1.svg</image:loc></image:image>
@@ -880,7 +880,7 @@
   </url>
   <url>
     <loc>https://samverse.space/blog/robots-txt-explained/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2441,6 +2441,12 @@
   <url>
     <loc>https://samverse.space/blog/dynamic-vs-static-website/</loc>
     <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://samverse.space/blog/shopify-plans-india-compared/</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

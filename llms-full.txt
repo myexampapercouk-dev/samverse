@@ -516,6 +516,7 @@ A: Yes. The domain, hosting and website are in your business name, and you get t
 - [Industry guides](https://samverse.space/blog/topic/industries/): What a website needs to do for clinics, manufacturers, real estate, hotels, schools, salons, retailers and dozens of other Indian businesses.
 
 ## Blog
+- [Shopify Plans in India: Which One Is Cheapest at Your Sales Level?](https://samverse.space/blog/shopify-plans-india-compared/): Shopify plan prices and transaction fees in India, with a table showing whether Basic, Grow or Advanced costs least at your monthly sales.
 - [Dynamic vs Static Website: The Difference and Which One Your Business Needs](https://samverse.space/blog/dynamic-vs-static-website/): The difference between a dynamic and static website: how each works, speed, cost, editing and security, with examples and when to choose each in India.
 - [Shopify vs WordPress: Which Platform Should You Choose for Your Website in India?](https://samverse.space/blog/shopify-vs-wordpress/): Shopify vs WordPress compared for Indian businesses: stores vs content sites, blogging, SEO control, ownership, maintenance, payments, GST and migration.
 - [What Is WooCommerce? How It Works, What You Need and Who It Suits](https://samverse.space/blog/what-is-woocommerce/): WooCommerce is a free plugin that turns a WordPress site into an online store. How it works, what you need, costs, pros, cons and how to start.
