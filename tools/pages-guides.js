@@ -141,7 +141,7 @@ module.exports = {
 </ul>
 <p>Store packages add test orders through the payment flow and order email checks. Larger packages mainly differ in backup frequency, the amount of content work and how many sites are covered.</p>
 <h2>What website maintenance costs in India, and what drives the price</h2>
-<p>I do not publish one price, because two sites that look similar can need very different amounts of care. You get a fixed monthly quote after a free review of your site. What decides it:</p>
+<p>WordPress maintenance in India usually costs ₹1,500 to ₹2,500 a month for a basic brochure site, ₹2,500 to ₹4,000 for a standard business site and ₹4,000 to ₹6,000 or more for a WooCommerce store. You get a fixed monthly quote after a free review of your site. What decides it:</p>
 <ul>
 <li><strong>Brochure site or online store.</strong> Stores need test orders after updates and usually run more plugins.</li>
 <li><strong>Plugin count,</strong> and how many are premium or custom-built.</li>

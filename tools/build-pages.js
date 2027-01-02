@@ -1521,6 +1521,8 @@ fs.copyFileSync(path.join(ROOT, 'assets/hero-3d.js'), path.join(VDIR, `hero-3d.$
     if (t && !/<meta name="robots" content="noindex/.test(out)) { if (seoTitles.has(t)) seoWarn.push(`duplicate title "${t}": ${seoTitles.get(t)} and ${rel}`); else seoTitles.set(t, rel); }
     // Indexed pages never link to noindexed posts: unwrap those anchors to plain text (no 301s for pruned posts)
     if (!/<meta name="robots" content="noindex/.test(out)) out = out.replace(/<a\b[^>]*?href="(?:https:\/\/samverse\.space)?\/blog\/([a-z0-9-]+)\/"[^>]*>([\s\S]*?)<\/a>/g, (m, slug, inner) => NOINDEX_SLUGS.has(slug) && !/<a\b/.test(inner) ? inner : m);
+    // List pages open with a card image near the top: load that first one right away, keep the rest lazy
+    if (/^\/(?:blog|work|tutorials)\/$|^\/blog\/topic\//.test(rel)) out = out.replace(/(<main[\s\S]*?<img\b[^>]*?) loading="lazy"/, '$1 loading="eager"');
     if (out !== s) { fs.writeFileSync(f, out); cssPages++; }
   }
 })(ROOT);
