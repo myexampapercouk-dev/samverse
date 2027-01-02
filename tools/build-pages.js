@@ -361,7 +361,7 @@ ${p.pains.map(([t, d]) => `          <article class="service reveal"><div class=
         <div>
           <span class="eyebrow">What you get</span>
           <h2>${esc(p.getsTitle)}</h2>
-          <p class="muted">${p.type === 'location' ? 'Every project is built on WordPress or Shopify, set up in your name, so you own' : 'Every project is built on WordPress, so you own'} your website and can update it yourself. Need something that isn't listed? Just ask.</p>
+          <p class="muted">${p.slug === 'shopify-developer' ? 'Every store is set up in your own Shopify account, so you own' : p.type === 'location' ? 'Every project is built on WordPress or Shopify, set up in your name, so you own' : 'Every project is built on WordPress, so you own'} your website and can update it yourself. Need something that isn't listed? Just ask.</p>
           <a href="#contact" class="btn" style="margin-top:22px">Discuss Your Project</a>
         </div>
         <ul class="checklist">

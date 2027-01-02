@@ -113,14 +113,6 @@ module.exports = {
       ['Flexible engagement', 'Hire me for a one-off project, a monthly maintenance plan, ongoing support hours, or white-label delivery for your agency. You can switch as your needs change.'],
     ],
   },
-  'wordpress-developer-pune': {
-    title: 'How we would work together',
-    items: [
-      ['Start with a conversation', 'Tell me about your business, your customers and what the website needs to do. I suggest a page structure, then send a fixed quote and timeline, usually within 24 hours.'],
-      ['Built for local customers', 'Each main service gets its own page, with your address, area, phone and WhatsApp easy to find, fast loading on mobile data, and structured data that helps Google understand where you work.'],
-      ['Launch, then keep improving', 'After launch I set up Search Console, check your Business Profile links to the site, and offer maintenance so updates, backups and security are handled every month.'],
-    ],
-  },
   'website-redesign': {
     title: 'Redesigning without losing what works',
     items: [
@@ -194,14 +186,6 @@ module.exports = {
       ['Copy and test first', 'The site is copied to the new host and fully tested, including forms, emails, payments and links, while the old site keeps running.'],
       ['Switch carefully', 'DNS is switched only when everything checks out, SSL is set up, and email DNS records are preserved so email keeps working.'],
       ['Protect rankings', 'If URLs or the domain change, every old URL is 301-redirected to its new equivalent, and Search Console is monitored after the move.'],
-    ],
-  },
-  'shopify-developer': {
-    title: 'How I work on a Shopify store',
-    items: [
-      ['The live store stays untouched', 'Changes are made on an unpublished duplicate of your theme and shared through a preview link. You check it on your own phone, and only then is it published. The previous version stays in the theme library, so going back takes a few clicks if something needs another look.'],
-      ['Every app has to earn its place', 'Before anything new is installed, each existing app is listed with what it does, what it costs each month and which pages it loads on. Apps that repeat a theme feature or that nobody uses are removed, along with any code they left behind in the theme files.'],
-      ['Checkout tested before customers see it', 'Prepaid, failed and cash on delivery orders are placed on a phone using the test gateway or the provider test mode, then one real low-value order is placed and refunded. Order emails, invoice numbering, stock changes and shipping rates are checked against what you expect.'],
     ],
   },
 };

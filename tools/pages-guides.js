@@ -55,17 +55,6 @@ module.exports = {
 <li>Ask how they keep sites fast on mobile and which SEO basics are included at launch.</li>
 <li>Ask what support looks like after launch.</li>
 </ul>
-<h2>Freelancer, agency or marketplace?</h2>
-<table>
-<thead><tr><th></th><th>Freelancer (like me)</th><th>Pune agency</th><th>Marketplace freelancer</th></tr></thead>
-<tbody>
-<tr><td>Who you talk to</td><td>The developer, directly</td><td>An account manager, with a team behind them</td><td>Whoever wins the bid, often in another time zone</td></tr>
-<tr><td>Best for</td><td>Business sites, stores and redesigns with one clear decision-maker</td><td>Large projects needing designers, writers and photographers under one roof</td><td>Small, tightly defined tasks</td></tr>
-<tr><td>Overheads in the price</td><td>Low</td><td>Office, sales and management costs</td><td>Platform fees</td></tr>
-<tr><td>Main risk</td><td>One person's capacity, so ask about availability</td><td>Work passed to junior staff or subcontractors</td><td>Little aftercare once the job closes</td></tr>
-</tbody>
-</table>
-<p>If you need in-house copywriting and photography from one team, an agency may genuinely suit you better.</p>
 <h2>Local SEO basics every Pune site should launch with</h2>
 <ul>
 <li><strong>The same details everywhere.</strong> One name, address and phone number on your website, Business Profile, Justdial, Sulekha and industry listings.</li>
@@ -694,7 +683,7 @@ module.exports = {
 </ul>
 <p><a href="/blog/how-long-to-build-wordpress-website/">How long a WordPress website takes</a> gives typical ranges by type of site.</p>
 <h2>What it costs</h2>
-<p>I do not publish one price, because a five-page site on an adapted theme and a custom-designed catalogue are very different jobs. You get a fixed quote after a free review. The price moves with the number of unique templates, whether the design is custom, the features and integrations, extra languages, how much content help you need, and whether an old site has to be migrated. <a href="/blog/wordpress-website-cost-india/">What a WordPress website costs in India</a> breaks these down and <a href="/blog/compare-website-quotes/">how to compare website quotes</a> helps if you are weighing several.</p>
+<p>A small business website typically costs ₹15,000 to ₹40,000 in India, and a larger business or B2B site ₹35,000 to ₹80,000. A five-page site on an adapted theme and a custom-designed catalogue are very different jobs, so you get a fixed quote after a free review. The price moves with the number of unique templates, whether the design is custom, the features and integrations, extra languages, how much content help you need, and whether an old site has to be migrated. <a href="/blog/wordpress-website-cost-india/">What a WordPress website costs in India</a> breaks these down and <a href="/blog/compare-website-quotes/">how to compare website quotes</a> helps if you are weighing several.</p>
 <h2>Who it is for</h2>
 <ul>
 <li>Businesses getting their first proper website, or replacing a DIY site that no longer represents them.</li>
@@ -1992,7 +1981,7 @@ module.exports = {
 <h2>Shopify developer in Pune, working with stores across India</h2>
 <p>Samverse is based in Pune and works remotely with Shopify stores across India, over WhatsApp, calls and screen sharing, so the city you sell from makes no difference to how the project runs. If you are in Pune and prefer to meet in person, that can be arranged. For other cities, see Shopify store development in <a href="/wordpress-shopify-developer-mumbai/">Mumbai</a>, <a href="/wordpress-shopify-developer-bangalore/">Bangalore</a>, <a href="/wordpress-shopify-developer-delhi/">Delhi</a> and <a href="/wordpress-shopify-developer-hyderabad/">Hyderabad</a>, or the <a href="/wordpress-shopify-developer-india/">India-wide page</a>.</p>
 <h2>Shopify store setup service</h2>
-<p>The Shopify store setup service is for brands that want a working store launched on a ready theme, without custom development. It includes:</p>
+<p>The Shopify store setup service is for brands that want a working store launched on a ready theme, without custom development. The steps are in <a href="/blog/shopify-store-setup-india/">Shopify store setup in India</a>. It includes:</p>
 <ul>
 <li><strong>Store and theme setup:</strong> a suitable theme chosen and configured with your logo, colours, homepage sections and menus.</li>
 <li><strong>Products and collections:</strong> your products imported from a spreadsheet, with variants, photos and collections.</li>
@@ -2063,7 +2052,7 @@ module.exports = {
 <li><strong>Structured data.</strong> Most themes output product data for search engines. I check it with the Google testing tools and fill gaps such as a missing price, availability or brand.</li>
 </ul>
 <h2>Moving to or from Shopify</h2>
-<p>Migrations run in both directions. From WooCommerce, WordPress or Wix to Shopify, products, collections and customers are imported first, then historical orders where the old platform can export them, through CSV files or a migration app. From Shopify to WooCommerce, the same data moves the other way and the store is rebuilt on WordPress; see <a href="/blog/migrate-shopify-to-woocommerce/">moving from Shopify to WooCommerce</a>, and <a href="/woocommerce-developer/">WooCommerce development</a> for the build itself.</p>
+<p>Migrations run in both directions. From WooCommerce, <a href="/wordpress-to-shopify-migration/">WordPress</a> or Wix to Shopify, products, collections and customers are imported first, then historical orders where the old platform can export them, through CSV files or a migration app. From Shopify to WooCommerce, the same data moves the other way and the store is rebuilt on WordPress; see <a href="/blog/migrate-shopify-to-woocommerce/">moving from Shopify to WooCommerce</a>, and <a href="/woocommerce-developer/">WooCommerce development</a> for the build itself.</p>
 <p>Either way, three things need the most care:</p>
 <ul>
 <li><strong>URLs.</strong> Shopify uses fixed paths: /products/, /collections/, /pages/ and /blogs/. Every old address that changes gets a 301 redirect to its closest new page, never a blanket redirect to the home page. <a href="/blog/301-vs-302-redirects/">301 vs 302 redirects</a> explains why.</li>

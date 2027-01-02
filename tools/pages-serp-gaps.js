@@ -16,8 +16,7 @@ module.exports = function (PAGES) {
           ['Quote', 'Written scope, fixed quote', 'Proposal, often with retainers', 'Hourly or fixed offer'],
           ['Ownership', 'Domain, hosting and admin in your name', 'Ask before you sign', 'Ask before you sign'],
           ['Best for', '5 to 15 page sites and small stores', 'Large teams and round-the-clock cover', 'Quick one-off tasks']] },
-      after: ['Work is done remotely from Pune over calls, WhatsApp and email. ' + cta] },
-    { h: 'How a Pune website project runs', p: ['<strong>1. Brief:</strong> you share what the site must do and sites you like. <strong>2. Scope and quote:</strong> a written scope and fixed quote, usually within 24 hours. <strong>3. Design and build:</strong> on a private staging site you can review. <strong>4. Test and launch:</strong> mobile, forms, speed and SEO basics checked, then it goes live in your name. <strong>5. Support:</strong> changes after launch or a <a href="/wordpress-maintenance/">maintenance plan</a>. For cost factors see <a href="/blog/wordpress-website-cost-india/">WordPress website cost in India</a>.'] }
+      after: ['Work is done remotely from Pune over calls, WhatsApp and email. ' + cta] }
   ], []);
 
   add('hire-wordpress-developer', [
@@ -39,8 +38,7 @@ module.exports = function (PAGES) {
           ['Platform cost', 'Monthly Shopify plan, plus paid apps', 'No platform fee; hosting and extensions paid separately'],
           ['Control', 'Within Shopify rules and apps', 'Full control of code and data'],
           ['Best for', 'Brands that want a managed, quick launch', 'Stores that need custom logic or want no monthly platform fee']] },
-      after: ['Details on <a href="/woocommerce-developer/">WooCommerce development</a>. ' + cta] },
-    { h: 'How a Shopify project runs', p: ['<strong>1. Brief:</strong> products, payments, shipping and brand. <strong>2. Scope and quote:</strong> written and fixed before work starts. <strong>3. Build:</strong> theme, products, collections, payments, shipping and apps in your own Shopify account. <strong>4. Test order and launch:</strong> a checklist with a test order. <strong>5. Handover and support:</strong> a walkthrough so you can manage the store. Work is done remotely from Pune.'] }
+      after: ['Details on <a href="/woocommerce-developer/">WooCommerce development</a>. ' + cta] }
   ], []);
 
   add('woocommerce-developer', [
