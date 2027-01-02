@@ -88,7 +88,7 @@ const PAGES = [
     description: 'WordPress websites for manufacturers and B2B suppliers: product catalogues, RFQ forms and SEO that bring bulk and export enquiries. Shopify for D2C sales.',
     eyebrow: 'For manufacturers, industrial & B2B',
     h1: 'Website design for manufacturers that <span class="grad">brings in B2B enquiries</span>',
-    lead: 'Buyers and procurement teams check your website before they call. I build clear, professional websites for manufacturers and industrial suppliers that show your products and capability, and turn visits into RFQs. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Buyers and procurement teams check your website before they call. I build clear, professional websites for manufacturers and industrial suppliers that show your products and capability, and turn visits into RFQs. For Vansh Group, an electronics OEM, that meant five service areas, a downloadable company profile and a form that asks which service the buyer needs.',
     wa: 'Hi, I need a website for my manufacturing / B2B company.',
     painTitle: 'What your B2B website should do',
     pains: [
@@ -246,7 +246,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'WordPress websites for real estate builders, developers and property agents, with project pages, property listings, floor plans and lead capture forms.',
     eyebrow: 'For builders, developers & property agents',
     h1: "Real estate website development that <span class=\"grad\">generates site visits</span>",
-    lead: 'Property buyers research online long before they call. I build professional real estate websites that showcase your projects, build credibility and capture enquiries from serious buyers. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Property buyers research online long before they call. I build professional real estate websites that showcase your projects, build credibility and capture enquiries from serious buyers. You start with one page per project, holding its floor plans, location and RERA number, and I can add more as you launch.',
     wa: 'Hi, I need a real estate website.',
     painTitle: 'What a real estate website needs to do',
     pains: [
@@ -281,7 +281,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'School website design for schools, colleges, coaching centres and tutors, with admissions enquiries, courses, results, galleries and notice boards.',
     eyebrow: 'For schools, colleges & coaching institutes',
     h1: "School website design that <span class=\"grad\">boosts admissions</span>",
-    lead: 'Parents and students compare institutes online before they enquire. I build clear, trustworthy education websites that highlight your results, faculty and courses, and make admission enquiries easy. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Parents and students compare institutes online before they enquire. I build clear, trustworthy education websites that highlight your results, faculty and courses, and make admission enquiries easy. Your office staff can update notices, results and admission dates themselves, without calling a developer.',
     wa: 'Hi, I need a website for my school / coaching institute.',
     painTitle: 'What your institute website should do',
     pains: [
@@ -318,7 +318,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'WordPress websites for temples, religious trusts and NGOs, with online donations, event calendars, galleries and information for devotees and supporters.',
     eyebrow: 'For temples, trusts & NGOs',
     h1: "NGO website design for temples, trusts &amp; NGOs that <span class=\"grad\">connects your community</span>",
-    lead: 'Devotees, volunteers and donors look for you online. I build respectful, easy-to-use websites for temples, trusts and NGOs that share your story, events and causes, and make donating simple. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Devotees, volunteers and donors look for you online. I build respectful, easy-to-use websites for temples, trusts and NGOs that share your story, events and causes, and make donating simple. I also built Our Temples, a directory that lets pilgrims browse hundreds of temples by state and by more than 25 deity categories.',
     wa: 'Hi, I need a website for our temple / trust / NGO.',
     painTitle: 'What your website can do for you',
     pains: [
@@ -388,7 +388,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'Professional WordPress websites for lawyers, law firms, chartered accountants and consultants that build credibility and bring in client consultations.',
     eyebrow: 'For lawyers, CAs & consultants',
     h1: "Lawyer website design for law firms, CAs &amp; consultants that <span class=\"grad\">earn client trust</span>",
-    lead: 'Clients choose professionals they trust. I build clean, credible websites for lawyers, chartered accountants and consultants that present your expertise clearly and turn visitors into consultation requests. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Clients choose professionals they trust. I build clean, credible websites for lawyers, chartered accountants and consultants that present your expertise clearly and turn visitors into consultation requests. Advocates get factual, informative pages written with the Bar Council of India limits on advertising in mind.',
     wa: 'Hi, I need a website for my practice / firm.',
     painTitle: 'What your professional website should do',
     pains: [
@@ -452,7 +452,7 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
     description: 'WordPress websites for solar installers, power solution providers and electrical companies: product and service pages, project galleries and quote forms.',
     eyebrow: 'For solar, power & electrical businesses',
     h1: 'Website design for solar &amp; power companies that <span class="grad">brings enquiries</span>',
-    lead: 'Homeowners and businesses compare solar and power companies online before asking for a quote. I build professional websites that explain your solutions, show completed projects and turn visitors into quote requests. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Homeowners and businesses compare solar and power companies online before asking for a quote. I build professional websites that explain your solutions, show completed projects and turn visitors into quote requests. For Sahni Power Solutions, a generator rental company, I grouped the fleet into seven capacity bands so a buyer can find the right machine and ask for a call back.',
     wa: 'Hi, I need a website for my solar / power company.',
     painTitle: 'What your website should do',
     pains: [
@@ -727,8 +727,8 @@ h1: 'WooCommerce development services: <span class="grad">hire a WooCommerce dev
       ['How do I choose a top web development company in Pune?', 'Look at live sites they have built, ask who will actually do the work, check that the domain and hosting stay in your name, and compare fixed written quotes rather than hourly estimates. Samverse is a Pune-based freelance studio, so you deal directly with the developer who builds your site.'],
       ['How do I get a quote for my website?', 'Send the quote form on this page or a WhatsApp message with your business, the pages you need and any sites you like. You get a plan and a fixed quote, usually within 24 hours, and nothing is charged before the scope is agreed.'],
       ['Are you based in Pune?', 'Yes. I\'m a freelance WordPress developer based in Pune, working with businesses in Pune, Pimpri-Chinchwad and Mumbai, and with clients across India and abroad online.'],
-      ['How much does a website cost?', 'It depends on the number of pages, the features and whether you need an online store. Send a short note through the contact page or WhatsApp for a fixed quote, usually within 24 hours.'],
-      ['How long does a website take?', 'Most business websites take a few weeks, depending on the number of pages and how quickly content is ready. You get a clear timeline with the quote.'],
+      ['How much does a website cost?', 'As a guide to typical prices in India, a landing page costs ₹5,000 to ₹15,000, a small business website of 5 to 8 pages ₹15,000 to ₹40,000, a larger business site ₹35,000 to ₹80,000 and a WooCommerce store ₹30,000 to ₹90,000 or more. Domain and hosting are separate. Your own price is fixed in a written quote before work starts, usually within 24 hours.'],
+      ['How long does a website take?', 'A landing page usually takes 3 to 5 working days, a small business website 1 to 2 weeks, a larger business site 2 to 4 weeks and a WooCommerce store 2 to 4 weeks, counted from when the content and logins are ready. The timeline is written in your quote.'],
       ['Can you help my business show up on Google in Pune?', 'Yes. I build websites with local SEO foundations, service pages and structured data, and can help your Google Business Profile and website work together. Nobody can honestly guarantee rankings, but these foundations give you the best chance.'],
       ['Do you work with businesses outside Pune?', 'Yes. Most of my work happens over WhatsApp, calls and video, so I work with clients across India and abroad, including a restaurant in the UK.'],
       ['Can you build my website in Marathi or Hindi as well as English?', 'Yes. WordPress handles multilingual sites well, with each language on its own pages so Google can show the right version. Translations should be written or checked by a fluent speaker, and it usually makes sense to start with the home page, main services and contact page rather than translating everything.'],
@@ -979,7 +979,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     description: 'Hire an Elementor developer in India for Elementor Pro pages, Theme Builder templates, WooCommerce layouts, slow or broken site fixes and white-label work.',
     eyebrow: 'Elementor development',
     h1: 'Hire an <span class="grad">Elementor developer</span>',
-    lead: 'Need an Elementor developer? I build and fix Elementor and Elementor Pro sites: pages matched to your design, Theme Builder templates and WooCommerce layouts that stay fast and easy for you to edit. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Need an Elementor developer? I build and fix Elementor and Elementor Pro sites: pages matched to your design, Theme Builder templates and WooCommerce layouts that stay fast and easy for you to edit. Send a Figma file or a link to the page that is breaking, and you get a fixed quote before any work starts.',
     wa: 'Hi, I need help with an Elementor website.',
     glance: { get: 'Elementor pages and Theme Builder templates built from your design, or an existing Elementor site fixed and sped up, with global styles so you can edit it safely.', who: 'businesses with an Elementor site to build, fix or speed up, and agencies that need Elementor builds under their own brand.' },
     stepsTitle: 'How an Elementor project works',
@@ -1079,7 +1079,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     description: 'Technical and on-page WordPress SEO: site structure, meta tags, schema, sitemaps, speed and Search Console setup so Google can find and rank your pages.',
     eyebrow: 'WordPress SEO',
     h1: 'WordPress SEO services to get your site <span class="grad">ready to rank</span>',
-    lead: 'Great content won\'t rank if Google can\'t understand your site. I fix the technical and on-page SEO of WordPress websites, from structure and meta tags to schema, speed and Search Console. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Great content won\'t rank if Google can\'t understand your site. I fix the technical and on-page SEO of WordPress websites, from structure and meta tags to schema, speed and Search Console. You get a list of what was wrong and what I changed. I do not promise a ranking position, because nobody can.',
     wa: 'Hi, I need SEO help for my WordPress site.',
     painTitle: 'What WordPress SEO fixes',
     pains: [
@@ -1220,7 +1220,7 @@ h1: 'Website maintenance services: WordPress maintenance <span class="grad">pack
     description: 'Move your WordPress site to new hosting or a new domain with zero downtime and no lost SEO. Also Wix, HTML and other platforms migrated to WordPress.',
     eyebrow: 'Website migration & hosting',
     h1: 'WordPress migration &amp; hosting setup <span class="grad">without the headache</span>',
-    lead: 'Changing hosts, domains or platforms can break websites and lose rankings. I migrate WordPress sites safely, and move sites from Wix, HTML and other platforms onto WordPress, with zero downtime and SEO preserved. Samverse works remotely from Pune, with a fixed quote before work starts and the domain and hosting in your name.',
+    lead: 'Changing hosts, domains or platforms can break websites and lose rankings. I migrate WordPress sites safely, and move sites from Wix, HTML and other platforms onto WordPress, with zero downtime and SEO preserved. The old site stays live until the copy has been tested, and the domain and hosting stay in your name.',
     wa: 'Hi, I need to migrate my website.',
     painTitle: 'Migrations I handle',
     pains: [

@@ -336,10 +336,10 @@ Q: Are you based in Pune?
 A: Yes. I'm a freelance WordPress developer based in Pune, working with businesses in Pune, Pimpri-Chinchwad and Mumbai, and with clients across India and abroad online.
 
 Q: How much does a website cost?
-A: It depends on the number of pages, the features and whether you need an online store. Send a short note through the contact page or WhatsApp for a fixed quote, usually within 24 hours.
+A: As a guide to typical prices in India, a landing page costs ₹5,000 to ₹15,000, a small business website of 5 to 8 pages ₹15,000 to ₹40,000, a larger business site ₹35,000 to ₹80,000 and a WooCommerce store ₹30,000 to ₹90,000 or more. Domain and hosting are separate. Your own price is fixed in a written quote before work starts, usually within 24 hours.
 
 Q: How long does a website take?
-A: Most business websites take a few weeks, depending on the number of pages and how quickly content is ready. You get a clear timeline with the quote.
+A: A landing page usually takes 3 to 5 working days, a small business website 1 to 2 weeks, a larger business site 2 to 4 weeks and a WooCommerce store 2 to 4 weeks, counted from when the content and logins are ready. The timeline is written in your quote.
 
 Q: Can you help my business show up on Google in Pune?
 A: Yes. I build websites with local SEO foundations, service pages and structured data, and can help your Google Business Profile and website work together. Nobody can honestly guarantee rankings, but these foundations give you the best chance.

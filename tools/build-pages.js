@@ -9,6 +9,7 @@ const SITE = 'https://samverse.space';
 // Answer-first summaries (40-60 words) shown under the lead on core service pages, for answer engines and skimmers
 // Compact, citable facts shown in the "At a glance" list (only facts published elsewhere on the site)
 const GLANCE_FACTS = {
+  'wordpress-developer-pune': ['Typical cost in India: landing page ₹5,000 to ₹15,000, small business website ₹15,000 to ₹40,000, WooCommerce store ₹30,000 to ₹90,000 or more; your price is fixed in a written quote', 'Usual timeline: landing page 3 to 5 working days, small business website 1 to 2 weeks, WooCommerce store 2 to 4 weeks, once content is ready', 'Based in: Pune, working since 2020, with calls and WhatsApp in your working hours'],
   'wordpress-developer-for-agencies': ['Pricing: a fixed quote per project, based on the pages and features in your brief', 'White-label: under NDA, no Samverse credit, no contact with your clients, all logins and files handed over', 'Tools: Figma, XD or PDF designs built in WordPress and Elementor; updates in your Slack, project board, email or WhatsApp', 'Working hours: India Standard Time (UTC+5:30), with agreed overlap hours and a written update and staging link after each working session', 'Based in: Pune, India, working remotely since 2020; a small test project is welcome'],
   'shopify-developer': ['Pricing: a fixed quote after a free review, with the written scope listing every app and extra', 'Covers: store setup, Liquid theme customisation, Razorpay, UPI and COD, shipping and tax, speed, SEO and migrations', 'Safe edits: theme work on a duplicate theme, published only after you check it', 'Ownership: the store, domain and payment accounts stay in your name; access is via staff or collaborator account', 'Based in: Pune, India, working remotely with stores across India and abroad']
 };
@@ -82,6 +83,8 @@ const LIVE_POSTS = POSTS.filter(p => !p.noindex); // posts Google should see and
 const SUMMARIES = require('./blog-summaries');
 const H1 = require("./h1-overrides"); // keyword-led H1s for posts and case studies
 
+// Main service pages that show the Google rating in the hero; keep the count in step with #reviews on the homepage
+const RATED_PAGES = new Set(['hire-wordpress-developer', 'shopify-developer', 'wordpress-developer-pune', 'wordpress-website-development', 'woocommerce-developer']);
 // Self-hosted WebP screenshots in assets/work/<host>.webp (1200x750) and -800.webp; mShots only as a fallback
 const localShot = (url, w800) => { const f = `/assets/work/${new URL(url).hostname.replace(/^www\./, '').replace(/\./g, '-')}${w800 ? '-800' : ''}.webp`; return fs.existsSync(path.join(ROOT, f)) ? f : null; };
 // Static portfolio cards (crawlable links); script.js only manages the screenshots
@@ -308,7 +311,7 @@ ${(GLANCE_FACTS[p.slug] || []).map(t => { const i = t.indexOf(': '); return `   
           </div>
           <ul class="lp-trust">
             <li>${tick} ${p.slug === 'shopify-developer' ? 'WordPress and Shopify, one developer' : 'Building WordPress sites since 2020'}</li>
-            <li>${tick} Fixed quote, usually in 24 hours</li>
+${RATED_PAGES.has(p.slug) ? `            <li>${tick} <a href="/#reviews" class="link-inline">Rated 5.0 on Google from 6 reviews</a></li>\n` : ''}            <li>${tick} Fixed quote, usually in 24 hours</li>
             <li>${tick} Support after launch</li>
           </ul>
         </div>
@@ -1320,7 +1323,7 @@ require('./lp-pages')({ ROOT, SITE, WA, esc, headCommon, contact, projectCards }
     .sort((a, b) => b.date.localeCompare(a.date) || order.get(b.slug) - order.get(a.slug))
     .slice(0, 3);
   const picks = [...PINNED.map(s => LIVE_POSTS.find(p => p.slug === s)).filter(Boolean), ...newest];
-  const cards = picks.map(p => `          <a class="post-card reveal" href="/blog/${p.slug}/">${cardImg(p)}<span class="work-tag">${esc(p.category)}</span><strong class="h3">${esc(p.title)}</strong><p>${esc(p.description)}</p><span class="post-card-meta">Read article →</span></a>`).join('\n');
+  const cards = picks.map(p => `          <article class="post-card reveal">${cardImg(p)}<span class="work-tag">${esc(p.category)}</span><a class="h3 card-link" href="/blog/${p.slug}/">${esc(p.title)}</a><p>${esc(p.description)}</p><span class="post-card-meta" aria-hidden="true">Read article →</span></article>`).join('\n');
   const indexPath = path.join(ROOT, 'index.html');
   let home = fs.readFileSync(indexPath, 'utf8');
   const re = /(<!-- home-posts:start -->)[\s\S]*?(<!-- home-posts:end -->)/;

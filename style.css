@@ -903,3 +903,9 @@ html.lenis, html.lenis body { height: auto; }
 .work-thumb.bg-dc2626 { background: #dc2626; }
 .work-thumb.bg-e8254b { background: #e8254b; }
 .work-thumb.bg-f97316 { background: #f97316; }
+
+/* Cards where only the title is the link text, but the whole card is clickable */
+.post-card, .industry { position: relative; }
+.card-link { color: inherit; text-decoration: none; }
+.card-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.post-card:focus-within, .industry:focus-within { outline: 2px solid var(--violet); outline-offset: 2px; }

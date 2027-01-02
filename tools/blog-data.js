@@ -74,10 +74,10 @@ module.exports = [
 <table>
 <thead><tr><th>Type of WordPress website</th><th>Typical development cost in India</th><th>Usual timeline</th></tr></thead>
 <tbody>
-<tr><td>Landing page (1 page)</td><td>₹5,000 to ₹15,000</td><td>3 to 7 days</td></tr>
-<tr><td>Small business website (5 to 8 pages)</td><td>₹15,000 to ₹40,000</td><td>1 to 3 weeks</td></tr>
-<tr><td>Larger business or B2B website</td><td>₹35,000 to ₹80,000</td><td>3 to 6 weeks</td></tr>
-<tr><td>WooCommerce online store</td><td>₹30,000 to ₹90,000+</td><td>3 to 8 weeks</td></tr>
+<tr><td>Landing page (1 page)</td><td>₹5,000 to ₹15,000</td><td>3 to 5 working days</td></tr>
+<tr><td>Small business website (5 to 8 pages)</td><td>₹15,000 to ₹40,000</td><td>1 to 2 weeks</td></tr>
+<tr><td>Larger business or B2B website</td><td>₹35,000 to ₹80,000</td><td>2 to 4 weeks</td></tr>
+<tr><td>WooCommerce online store</td><td>₹30,000 to ₹90,000+</td><td>2 to 4 weeks</td></tr>
 <tr><td>Custom features (bookings, memberships, multilingual)</td><td>Quoted on scope</td><td>Depends on scope</td></tr>
 </tbody>
 </table>
