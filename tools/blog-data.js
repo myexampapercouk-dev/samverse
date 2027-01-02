@@ -205,7 +205,7 @@ module.exports = [
     title: 'WordPress vs Wix vs Shopify: Which Is Best for Your Business in India? Cost, UPI Payments, GST and Ownership Compared',
     description: 'WordPress vs Wix vs Shopify for Indian businesses: running costs, UPI and Indian payment gateways, GST invoices, SEO, ownership and finding developers.',
     date: '2026-09-27',
-    updated: '2026-11-11',
+    updated: '2027-01-02',
     category: 'Guides',
     related: ['website-redesign', 'woocommerce-developer', 'wordpress-migration'],
     body: `
@@ -238,13 +238,13 @@ module.exports = [
   <li><strong>Wix:</strong> a free plan exists, but it shows Wix branding and uses a Wix address. Connecting your own domain and removing ads needs a premium plan, and accepting payments needs a higher business plan. The subscription continues for as long as the site exists.</li>
   <li><strong>Shopify:</strong> a monthly plan for the store, plus paid apps for features such as reviews, filters, WhatsApp or GST invoices, which can add a noticeable amount each month. Premium themes are a one-off cost.</li>
 </ul>
-<p>Wix and Shopify prices, plans and currency billing change, so check their pricing pages for current figures in rupees. For a simple brochure site the totals can be close; with a store, a lot of content or several years, WordPress usually costs less to run.</p>
+<p>On 2 January 2027, <a href="https://www.shopify.com/in/pricing" target="_blank" rel="noopener">Shopify's India pricing page</a> listed Basic at ₹1,994 a month, or ₹1,800 a month when paid yearly. Plans and prices change, so check that page and <a href="https://www.wix.com/plans" target="_blank" rel="noopener">Wix's plans page</a> before you decide. For a simple brochure site the totals can be close; with a store, a lot of content or several years, WordPress usually costs less to run.</p>
 
 <h2>Payments: UPI, Indian gateways and cash on delivery</h2>
 <p>This is often the deciding factor for Indian businesses.</p>
 <ul>
   <li><strong>WordPress with WooCommerce</strong> works with Razorpay, PayU, Cashfree, PhonePe and other gateways that accept UPI, cards, net banking and wallets, plus cash on delivery with rules by order value or pin code. You pay only the gateway's fee. See <a href="/blog/payment-gateways-india-compared/">Indian payment gateways compared</a>.</li>
-  <li><strong>Shopify</strong> supports Indian gateways such as Razorpay, PayU and Cashfree, and cash on delivery. Shopify's own payment service isn't offered in India at the time of writing, and Shopify has charged an extra transaction fee on orders paid through third-party gateways, varying by plan. Check its current pricing for India.</li>
+  <li><strong>Shopify</strong> supports Indian gateways such as Razorpay, PayU and Cashfree, and cash on delivery. Shopify's own payment service isn't offered in India at the time of writing, and Shopify charges an extra fee on orders paid through third-party gateways: 2% on Basic, 1% on Grow and 0.6% on Advanced as of 2 January 2027.</li>
   <li><strong>Wix</strong> connects to a limited set of payment providers, and the list depends on your country. Check exactly which providers your Wix account can use in India, and whether they support UPI, before you build a store on it.</li>
 </ul>
 
@@ -516,7 +516,7 @@ module.exports = [
     title: 'How to Tell if Your WordPress Site Is Hacked: Warning Signs, Quick Checks and What to Do First',
     description: 'How to tell if your WordPress site is hacked: redirects, spam pages in Google, unknown admins and warnings, a quick checklist and the first steps to take.',
     date: '2026-09-27',
-    updated: '2026-11-24',
+    updated: '2027-01-02',
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-migration'],
     body: `
@@ -529,7 +529,7 @@ module.exports = [
 <li>Check Security Issues and Manual Actions in Search Console.</li>
 <li>Review Users and remove administrator accounts you did not add.</li>
 <li>Look for plugins, themes or files you did not install, and run a malware scan.</li>
-<li>If any check fails, change every password, take a backup and start the clean-up steps below.</li>
+<li>If any check fails, change every password, take a backup and start the clean-up steps below. WordPress.org has its own <a href="https://wordpress.org/documentation/article/faq-my-site-was-hacked/" target="_blank" rel="noopener">hacked site guide</a> too.</li>
 </ol>
 <p>If you would rather not do this yourself, <a href="/wordpress-maintenance/">WordPress maintenance and security support</a> covers clean-ups and hardening.</p>
 
@@ -977,7 +977,7 @@ module.exports = [
     title: 'WooCommerce vs Shopify in India: Costs, Payment Gateways, GST, COD and Shipping Compared for Online Stores',
     description: 'WooCommerce vs Shopify for Indian stores: running costs, transaction fees, Razorpay and UPI, GST invoices, COD, Shiprocket, apps vs plugins and ownership.',
     date: '2026-09-27',
-    updated: '2026-11-07',
+    updated: '2027-01-02',
     category: 'E-commerce',
     related: ['woocommerce-developer', 'shopify-developer', 'wordpress-speed-optimization'],
     body: `
@@ -1041,7 +1041,7 @@ module.exports = [
 <p>Both platforms can take UPI, cards, net banking and wallets through Indian gateways. The difference is in the fees and the setup:</p>
 <ul>
   <li><strong>WooCommerce:</strong> install the gateway's official plugin, such as Razorpay, Cashfree, PayU or PhonePe, add your API keys and set up webhooks so paid orders are marked paid even if the shopper closes the browser. WooCommerce adds no fee of its own.</li>
-  <li><strong>Shopify:</strong> Indian gateways connect as third-party payment providers. At the time of writing, Shopify's own payment service isn't offered in India, and Shopify has charged its own transaction fee on orders paid through third-party providers, varying by plan. Check Shopify's current pricing page for India before you compare totals.</li>
+  <li><strong>Shopify:</strong> Indian gateways connect as third-party payment providers. At the time of writing, Shopify's own payment service isn't offered in India, and Shopify charges its own fee on orders paid through third-party providers: 2% on Basic, 1% on Grow and 0.6% on Advanced, according to <a href="https://www.shopify.com/in/pricing" target="_blank" rel="noopener">Shopify's India pricing page</a> (checked 2 January 2027). Look at that page again before you compare totals, as plans change.</li>
 </ul>
 <p>Gateway fees, settlement times and KYC requirements are separate from the platform; <a href="/blog/payment-gateways-india-compared/">how to choose a payment gateway in India</a> lists what to compare.</p>
 
@@ -1114,7 +1114,7 @@ module.exports = [
 
 <h2>FAQs</h2>
 <h3>Is WooCommerce cheaper than Shopify in India?</h3>
-<p>Usually, over time. WooCommerce has no platform fee or transaction fee, so you pay for hosting, a domain, any premium plugins and optional maintenance. Shopify has a monthly plan, monthly apps and possibly its own transaction fee. Shopify can be cheaper if you'd otherwise pay a developer for every small change.</p>
+<p>Usually, over time. WooCommerce has no platform fee or transaction fee (see <a href="https://woocommerce.com/pricing/" target="_blank" rel="noopener">WooCommerce pricing</a>), so you pay for hosting, a domain, any premium plugins and optional maintenance. Shopify has a monthly plan, monthly apps and possibly its own transaction fee. Shopify can be cheaper if you'd otherwise pay a developer for every small change.</p>
 <h3>Does Shopify charge transaction fees in India?</h3>
 <p>Shopify has charged its own transaction fee on orders paid through third-party gateways, at a rate that depends on the plan, and its own payment service isn't offered in India at the time of writing. Check Shopify's current India pricing page, as this changes.</p>
 <h3>Can I use Razorpay with both WooCommerce and Shopify?</h3>
@@ -2661,7 +2661,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
     title: 'WordPress Security Checklist: 25 Steps to Harden a Business Website',
     description: 'A practical WordPress security checklist: 2FA, updates, DISALLOW_FILE_EDIT, XML-RPC, file permissions, Wordfence or Solid Security, backups and hosting.',
     date: '2026-09-27',
-    updated: '2026-11-07',
+    updated: '2027-01-02',
     category: 'Security',
     related: ['wordpress-malware-removal', 'wordpress-maintenance', 'wordpress-migration'],
     body: `
@@ -2696,7 +2696,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
 
 <h2>Updates and software</h2>
 <ul>
-  <li><strong>7. Keep WordPress core, plugins and themes updated,</strong> with a backup first. Outdated plugins are one of the most common ways into WordPress sites; follow <a href="/blog/update-wordpress-safely/">this safe update process</a> if you're worried about breaking things.</li>
+  <li><strong>7. Keep WordPress core, plugins and themes updated,</strong> with a backup first. Outdated plugins are one of the most common ways into WordPress sites: 91% of the new WordPress vulnerabilities found in 2025 were in plugins, according to <a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/" target="_blank" rel="noopener">Patchstack</a>; follow <a href="/blog/update-wordpress-safely/">this safe update process</a> if you're worried about breaking things.</li>
   <li><strong>8. Delete plugins and themes you don't use.</strong> Deactivated code can still be exploited. Keep one default theme as a fallback.</li>
   <li><strong>9. Avoid abandoned and nulled software.</strong> Replace plugins that haven't been updated in a long time, and never install pirated premium themes or plugins, which often carry hidden malware.</li>
   <li><strong>10. Run a supported PHP version</strong> that your plugins are tested with. Old PHP versions stop getting security fixes.</li>
@@ -2704,7 +2704,7 @@ Redirect 301 /products/inverter-batteries/ https://www.example.com/batteries/</c
 
 <h2>wp-config.php and files</h2>
 <ul>
-  <li><strong>11. Turn off the dashboard file editor.</strong> If someone gets into an admin account, the theme and plugin editors let them add malicious code in seconds.</li>
+  <li><strong>11. Turn off the dashboard file editor.</strong> If someone gets into an admin account, the theme and plugin editors let them add malicious code in seconds. WordPress covers this in its own <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" target="_blank" rel="noopener">hardening guide</a>.</li>
   <li><strong>12. Set sensible file permissions:</strong> usually 644 for files and 755 for folders, with wp-config.php tighter where your host allows it. Never use 777.</li>
   <li><strong>13. Block PHP from running in the uploads folder,</strong> where only images and documents should live.</li>
   <li><strong>14. Never show PHP errors to visitors</strong> on a live site, because error messages reveal file paths.</li>
@@ -13118,7 +13118,7 @@ wp option update blog_public 0</code></pre>
     title: 'WordPress vs Webflow: Which Is Better for Your Business Website? Cost, CMS Limits, Editing and Developers Compared',
     description: 'WordPress vs Webflow for a business website in India: cost, CMS limits, editing, plugins, Indian payment gateways, SEO and developer availability compared.',
     date: '2026-09-27',
-    updated: '2026-11-07',
+    updated: '2027-01-02',
     category: 'Guides',
     related: ['wordpress-website-development', 'figma-to-wordpress', 'wordpress-migration'],
     body: `
@@ -13145,7 +13145,7 @@ wp option update blog_public 0</code></pre>
 <p>The cost models are different, so compare the total over three to five years rather than the first month.</p>
 <ul>
   <li><strong>WordPress:</strong> the software is free. You pay for hosting, roughly ₹2,500 to ₹15,000 a year depending on the plan, a domain at about ₹500 to ₹1,200 a year, and any premium theme or plugin licences. Add maintenance if someone else keeps it updated. <a href="/blog/choose-wordpress-hosting-india/">WordPress hosting price in India</a> explains what the hosting money buys.</li>
-  <li><strong>Webflow:</strong> you pay Webflow a site plan for each published website, with higher tiers for more CMS items, traffic and e-commerce, and workspace plans if several people design and build. Features such as translated versions of the site are paid add-ons at the time of writing. Webflow's plans and prices change, so check its pricing page for the current figures in your currency.</li>
+  <li><strong>Webflow:</strong> you pay Webflow a site plan for each published website, with higher tiers for more CMS items, traffic and e-commerce, and workspace plans if several people design and build. Features such as translated versions of the site are paid add-ons at the time of writing. On 2 January 2027, <a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow's pricing page</a> listed site plans from $15 a month for Basic and from $25 a month for Premium, which adds the CMS, both billed yearly. Plans change, so check the page for current figures.</li>
 </ul>
 <p>For a small brochure site the two can come out similar. The gap usually widens with more content, more languages, a store, or several sites. Build costs are separate in both cases; see <a href="/blog/wordpress-website-cost-india/">WordPress website cost in India</a>.</p>
 

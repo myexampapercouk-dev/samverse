@@ -43,7 +43,7 @@
       "headline": "WordPress Security Checklist: 25 Steps to Harden a Business Website",
       "description": "A practical WordPress security checklist: 2FA, updates, DISALLOW_FILE_EDIT, XML-RPC, file permissions, Wordfence or Solid Security, backups and hosting.",
       "datePublished": "2026-09-27",
-      "dateModified": "2026-11-07",
+      "dateModified": "2027-01-02",
       "mainEntityOfPage": "https://samverse.space/blog/wordpress-security-checklist/",
       "image": "https://samverse.space/assets/og/blog-wordpress-security-checklist.png",
       "articleSection": "Security",
@@ -192,7 +192,7 @@
           <div class="post-byline">
             <img src="/assets/logo-mark.svg" alt="" width="44" height="44">
             <div class="post-byline-text">
-              <span>By <a href="/about/">Samverse</a> · Updated <time datetime="2026-11-07">7 November 2026</time></span>
+              <span>By <a href="/about/">Samverse</a> · Updated <time datetime="2027-01-02">2 January 2027</time></span>
               <span>Published <time datetime="2026-09-27">27 September 2026</time> · 9 min read</span>
             </div>
             <div class="share share-top">
@@ -271,7 +271,7 @@
 
 <h2 id="updates-and-software">Updates and software</h2>
 <ul>
-  <li><strong>7. Keep WordPress core, plugins and themes updated,</strong> with a backup first. Outdated plugins are one of the most common ways into WordPress sites; follow <a href="/blog/update-wordpress-safely/">this safe update process</a> if you're worried about breaking things.</li>
+  <li><strong>7. Keep WordPress core, plugins and themes updated,</strong> with a backup first. Outdated plugins are one of the most common ways into WordPress sites: 91% of the new WordPress vulnerabilities found in 2025 were in plugins, according to <a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/" target="_blank" rel="noopener">Patchstack</a>; follow <a href="/blog/update-wordpress-safely/">this safe update process</a> if you're worried about breaking things.</li>
   <li><strong>8. Delete plugins and themes you don't use.</strong> Deactivated code can still be exploited. Keep one default theme as a fallback.</li>
   <li><strong>9. Avoid abandoned and nulled software.</strong> Replace plugins that haven't been updated in a long time, and never install pirated premium themes or plugins, which often carry hidden malware.</li>
   <li><strong>10. Run a supported PHP version</strong> that your plugins are tested with. Old PHP versions stop getting security fixes.</li>
@@ -279,7 +279,7 @@
 
 <h2 id="wp-config-php-and-files">wp-config.php and files</h2>
 <ul>
-  <li><strong>11. Turn off the dashboard file editor.</strong> If someone gets into an admin account, the theme and plugin editors let them add malicious code in seconds.</li>
+  <li><strong>11. Turn off the dashboard file editor.</strong> If someone gets into an admin account, the theme and plugin editors let them add malicious code in seconds. WordPress covers this in its own <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" target="_blank" rel="noopener">hardening guide</a>.</li>
   <li><strong>12. Set sensible file permissions:</strong> usually 644 for files and 755 for folders, with wp-config.php tighter where your host allows it. Never use 777.</li>
   <li><strong>13. Block PHP from running in the uploads folder,</strong> where only images and documents should live.</li>
   <li><strong>14. Never show PHP errors to visitors</strong> on a live site, because error messages reveal file paths.</li>
