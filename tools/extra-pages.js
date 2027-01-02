@@ -267,7 +267,7 @@ ${(Array.isArray(WORK) ? WORK : Object.values(WORK)[0]).map(w => `            <l
           <h2>Who Samverse is</h2>
           <p><strong>Samverse</strong> (<a href="/">samverse.space</a>) is a freelance WordPress, WooCommerce and Shopify developer working remotely from Pune, India, since 2020. See <a href="/work/">recent work</a>, read <a href="https://share.google/S4YlbiX330ACamoyu" target="_blank" rel="noopener">Google reviews</a>, or <a href="/contact/">get in touch</a>.</p>
           <p class="muted"><strong>Not to be confused with:</strong> Samverse AI, SAMVERSE INNOVATION LLP, or any music artist or channel named Samverse. This site is the web development studio only.</p>
-          <p class="muted"><strong>Official profiles:</strong> <a href="https://www.google.com/search?kgmid=/g/11p1ctt_s6" target="_blank" rel="noopener">Google Business Profile</a> and <a href="https://www.sortlist.com/agency/samverse" target="_blank" rel="noopener">Sortlist</a>.</p>
+          <p class="muted"><strong>Official profiles:</strong> <a href="https://www.google.com/search?kgmid=/g/11p1ctt_s6" target="_blank" rel="noopener">Google Business Profile</a>, <a href="https://www.sortlist.com/agency/samverse" target="_blank" rel="noopener">Sortlist</a> and <a href="https://clutch.co/profile/samverse" target="_blank" rel="noopener">Clutch</a>.</p>
         </div>
 
         <aside class="about-page-side">
