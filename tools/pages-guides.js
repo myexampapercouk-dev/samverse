@@ -361,6 +361,14 @@ module.exports = {
 <li><strong>Licensed software.</strong> Premium themes and plugins should be genuine licences, never "nulled" copies.</li>
 <li><strong>How they communicate before you pay.</strong> Sensible questions about your brief are a good sign. A quote sent within minutes, with no questions at all, is not.</li>
 </ul>
+<h2>Taking over a site from another developer</h2>
+<p>A site that has changed hands usually has the same few gaps: missing logins, unreliable backups, old plugins and changes nobody wrote down. This is what gets checked first:</p>
+<ul>
+<li><strong>Accounts.</strong> Who holds the domain, hosting, WordPress admin and premium licences, and whether the admin email still points to the last developer.</li>
+<li><strong>Backups.</strong> A fresh full backup is taken before anything is touched, because old ones may be missing or broken.</li>
+<li><strong>Plugins and themes.</strong> Unused ones are removed and the rest updated on a staging copy. Patchstack found that 91% of the new WordPress vulnerabilities reported in 2025 were in plugins (<a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/" target="_blank" rel="noopener">State of WordPress Security in 2026</a>).</li>
+<li><strong>Custom code.</strong> Snippets, child theme edits and text written straight into template files are noted, so an update does not wipe them out.</li>
+</ul>
 <h2>Hiring a WordPress developer in India from abroad</h2>
 <p>I work with clients and agencies outside India over WhatsApp, email and video calls. <a href="/work/southern-flavours/">Southern Flavours</a>, a restaurant in Solihull, UK, is one example: table reservations, a WooCommerce shop for online ordering, and the legal pages a UK business needs.</p>
 <p>India Standard Time is UTC+5:30 and does not change for daylight saving, so the gap with your office moves by an hour when your clocks change. UK mornings overlap the Indian working day, and for US clients, feedback sent in your afternoon can be worked on while you sleep. <a href="/blog/outsource-wordpress-development-india/">Outsourcing WordPress development to India</a> covers time zones, contracts and pricing models in more detail.</p>
@@ -1982,6 +1990,7 @@ module.exports = {
 </ul>
 <p>The store stays in your Shopify account. For a step-by-step view, read <a href="/blog/shopify-store-setup-india/">Shopify store setup in India</a>.</p>
 <h2>What a Shopify project costs</h2>
+<p>A basic Shopify store built by a freelancer in India typically costs about ₹20,000 to ₹60,000, according to price guides published in 2026, and usually takes 2 to 4 weeks. That covers a ready theme set up for your brand, products, payments and shipping. These are market figures, not a Samverse rate card: see the guides from <a href="https://aetherank.in/blog/shopify-store-development-cost-india-guide" target="_blank" rel="noopener">Aetherank</a> and <a href="https://gaa-tha.com/blog/shopify-website-cost-in-india" target="_blank" rel="noopener">Gaa-tha</a>.</p>
 <p>Every project gets a fixed quote after a free review, so you know the full price before work starts. The total is made of these parts:</p>
 <ul>
 <li><strong>Your Shopify plan</strong>, billed by Shopify, plus GST on Shopify's charges.</li>

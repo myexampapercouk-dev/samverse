@@ -1127,6 +1127,13 @@ module.exports = [
         ]
       },
       {
+        "h": "Measured result: mobile speed",
+        "p": [
+          "At the first live test on 28 September 2026, the pages tested scored 78 to 86 out of 100 for mobile performance in Lighthouse. On 2 January 2027 the homepage scored 98 in Google PageSpeed Insights, with 100 for accessibility, best practices and SEO. These are lab tests, so a score can move by a few points between runs.",
+          "The main changes were serving project screenshots from the site itself instead of an outside service, smaller WebP images, and loading the animation script only after the page is ready."
+        ]
+      },
+      {
         "h": "Enquiries without spam or lost leads",
         "p": [
           "Many business owners would rather talk on WhatsApp than wait for an email reply, so the contact form is built around it. It asks for a name, a phone or WhatsApp number, an optional email, a project type and a message. When it is sent, a small PHP script on the server emails the enquiry to me, and the browser then opens WhatsApp with the same details already typed in. If the email step fails, WhatsApp still opens, so a mail error never costs an enquiry.",

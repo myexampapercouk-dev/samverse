@@ -96,7 +96,7 @@ Q: Who owns the store?
 A: You do. The Shopify account, domain and payment provider accounts are in your name, and you pay Shopify and app subscriptions directly. I work through staff or collaborator access, which you can remove at any time.
 
 Q: How much does a Shopify store cost?
-A: It depends on the Shopify plan, any paid theme or apps, and the amount of setup and customisation. Share your requirements and you will get a free review and a fixed quote.
+A: Price guides published in 2026 put a basic Shopify store from a freelancer in India at about ₹20,000 to ₹60,000, plus the Shopify plan, gateway fees and any paid theme or apps. That is a market range; your own price is a fixed quote after a free review.
 
 Q: Do you work with Shopify Plus?
 A: Yes, for theme work, sections, apps, speed and SEO, which work the same way on Plus as on other plans. Plus-only features such as checkout extensibility and Shopify Functions are scoped case by case after a free review, and you will be told plainly if a job needs a specialist Plus agency instead.
@@ -120,7 +120,7 @@ Q: How do I choose a good Shopify developer?
 A: Ask for live stores they have worked on, a written scope and a fixed quote, and how they test changes (a duplicate theme, not the live one). Give them staff or collaborator access rather than your owner login, and make sure the store, domain, apps and payment accounts stay in your name.
 
 Q: How long does a Shopify store take to build?
-A: It depends on the number of products, how much the theme is customised and which apps or integrations are needed. You get a timeline in writing with the fixed quote, before any work starts.
+A: A basic store on a ready theme usually takes 2 to 4 weeks. More products, custom sections, apps or integrations add time. You get a timeline in writing with the fixed quote, before any work starts.
 
 Q: Can I hire a Shopify developer in India for a one-off job?
 A: Yes. You can hire a Shopify developer for a single task such as a theme fix, a new section or a migration, or for a full store build. Share the store link and what you need, and you get a written scope and a fixed quote before any work starts.
