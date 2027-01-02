@@ -341,15 +341,6 @@ module.exports = {
 <li><strong>Testing and launch.</strong> Pages are checked on real phones and desktops, forms are tested to make sure the emails arrive, stores get test orders, and speed and SEO basics are in place before anything goes live.</li>
 <li><strong>Handover and support.</strong> A walkthrough on a video call, your logins confirmed and a backup taken, and I stay available for changes and fixes.</li>
 </ol>
-<h2>Which kind of engagement fits</h2>
-<ul>
-<li><strong>A fixed-price project</strong> suits anything with a clear end point: a new website, a redesign, a WooCommerce store or a migration.</li>
-<li><strong>A batch of fixes</strong> suits a list of smaller jobs, such as a broken layout, a slow page and a form that stopped sending, quoted together as one fixed price.</li>
-<li><strong>A monthly maintenance plan</strong> suits a site that already works and needs updates, backups, monitoring and small content changes. See <a href="/wordpress-maintenance/">WordPress maintenance</a>.</li>
-<li><strong>Ongoing support hours</strong> suit businesses that change their site often and want someone who already knows it.</li>
-<li><strong>White-label delivery</strong> suits agencies that sell websites under their own brand. See <a href="/wordpress-developer-for-agencies/">WordPress developer for agencies</a>.</li>
-</ul>
-<p>You can switch between them as your needs change.</p>
 <h2>Freelancer, marketplace, agency or full-time hire?</h2>
 <table>
 <thead><tr><th></th><th>Freelancer hired directly (like me)</th><th>Marketplace freelancer</th><th>Agency</th><th>Full-time employee</th></tr></thead>
@@ -384,7 +375,7 @@ module.exports = {
 <p>You get a timeline with every quote. As a rough guide, from the point content and access are ready:</p>
 <ul>
 <li>A landing page: 3–5 working days.</li>
-<li>A business website: a few weeks, depending on the number of pages.</li>
+<li>A business website: 1–2 weeks for five to eight pages, 2–4 weeks for a larger or B2B site.</li>
 <li>A WooCommerce store: usually 2–4 weeks.</li>
 <li>Speed optimization: usually 2–4 working days.</li>
 <li>A hacked site: most cleanups within 24–48 hours of getting access.</li>
@@ -456,8 +447,6 @@ module.exports = {
 <p>Tax is calculated on the customer's shipping state, with CGST and SGST for orders within your state and IGST for the rest. Each GST rate gets its own tax class, and an invoice plugin adds your GSTIN, HSN codes and consecutive invoice numbers. Business buyers can enter their GSTIN at checkout. Your CA should confirm the rates and invoice format; <a href="/blog/woocommerce-gst-invoices-india/">WooCommerce GST setup</a> shows each step.</p>
 <h3>Shipping across India</h3>
 <p>Shipping zones usually run from your city to your state to the rest of India, with flat, weight-based or free-above-a-threshold rates. Accurate product weights matter, and a courier or shipping aggregator can be connected for labels and tracking emails. A pin code checker on product pages shows delivery dates and COD availability before checkout. See <a href="/blog/woocommerce-shipping-setup-india/">WooCommerce shipping setup for India</a>.</p>
-<h2>Ecommerce website development company in India, or a freelancer?</h2>
-<p>If you are looking for an ecommerce website development company in India, a freelancer is a real alternative for most small and mid-sized stores. Samverse is one developer, not an agency: you deal directly with the person building your store, there is no account manager in between, and the fixed quote carries no agency overheads. A larger company makes sense if you need design, photography, catalogue entry and marketing handled by one team at once. For what a store costs either way, see <a href="/blog/ecommerce-website-cost-india/">ecommerce website cost in India</a>.</p>
 <h2>WooCommerce, Shopify or a marketplace?</h2>
 <table>
 <thead><tr><th></th><th>WooCommerce store</th><th>Shopify</th><th>Amazon or Flipkart</th></tr></thead>
@@ -603,7 +592,7 @@ module.exports = {
 `,
   'wordpress-website-development': `
 <h2>WordPress website development, step by step</h2>
-<p>The three stages are summarised above. This is the detail: what happens at each step of a WordPress website project with me, the choices that decide cost and timeline, and what you own at the end.</p>
+<p>This is what happens at each step of a WordPress website project with me, the choices that decide cost and timeline, and what you own at the end.</p>
 <ol>
 <li><strong>Free review and a fixed quote.</strong> We talk through your goals, the pages you need, the features and two or three sites you like. You get a written scope, a fixed price and a timeline, usually within 24 hours.</li>
 <li><strong>A page plan.</strong> Before any design, I map out the pages and what each one has to answer. Every main service gets its own page, because each one is a separate search; <a href="/blog/write-service-pages-that-convert/">how to write service pages that rank and convert</a> explains why.</li>
@@ -639,7 +628,7 @@ module.exports = {
 <li><strong>WooCommerce online stores</strong> with Indian payments, COD and GST invoices; see <a href="/woocommerce-developer/">WooCommerce development</a>.</li>
 <li><strong>Catalogue and B2B websites</strong> with product specifications and enquiry forms.</li>
 <li><strong>Website redesigns and migrations</strong> with 301 redirects; see <a href="/website-redesign/">website redesign</a>.</li>
-<li><strong>Figma or design to WordPress</strong> builds in Elementor or the block editor.</li>
+<li><strong>Figma or design to WordPress</strong> builds in Elementor or the block editor; see <a href="/figma-to-wordpress/">Figma to WordPress</a>.</li>
 <li><strong>Speed optimization</strong>; see <a href="/wordpress-speed-optimization/">WordPress speed optimization</a>.</li>
 <li><strong>SEO foundations</strong>: titles, schema, sitemap and Search Console.</li>
 <li><strong>Maintenance and support</strong>; see <a href="/wordpress-maintenance/">WordPress maintenance</a>.</li>
@@ -674,7 +663,7 @@ module.exports = {
 <li><strong>Ongoing SEO.</strong> Every site launches with SEO foundations; work after that is covered by <a href="/wordpress-seo-services/">WordPress SEO services</a>.</li>
 </ul>
 <h2>How long it takes</h2>
-<p>Most business websites take a few weeks once content is ready. A small site of five to eight pages sits at the shorter end; a B2B site with a catalogue, or a directory, at the longer end. What decides it:</p>
+<p>A small site of five to eight pages takes 1 to 2 weeks once content is ready; a larger or B2B site with a catalogue takes 2 to 4 weeks. What decides it:</p>
 <ul>
 <li>How ready your content and photos are, the most common cause of delay.</li>
 <li>The number of unique page templates, more than the total number of pages.</li>
@@ -682,8 +671,8 @@ module.exports = {
 <li>How quickly feedback comes back, and whether one person signs it off.</li>
 </ul>
 <p><a href="/blog/how-long-to-build-wordpress-website/">How long a WordPress website takes</a> gives typical ranges by type of site.</p>
-<h2>What it costs</h2>
-<p>A small business website typically costs ₹15,000 to ₹40,000 in India, and a larger business or B2B site ₹35,000 to ₹80,000. A five-page site on an adapted theme and a custom-designed catalogue are very different jobs, so you get a fixed quote after a free review. The price moves with the number of unique templates, whether the design is custom, the features and integrations, extra languages, how much content help you need, and whether an old site has to be migrated. <a href="/blog/wordpress-website-cost-india/">What a WordPress website costs in India</a> breaks these down and <a href="/blog/compare-website-quotes/">how to compare website quotes</a> helps if you are weighing several.</p>
+<h2>What changes the price</h2>
+<p>A five-page site on an adapted theme and a custom-designed catalogue are very different jobs, so you get a fixed quote after a free review. The price moves with the number of unique templates, whether the design is custom, the features and integrations, extra languages, how much content help you need, and whether an old site has to be migrated. <a href="/blog/wordpress-website-cost-india/">What a WordPress website costs in India</a> breaks these down and <a href="/blog/compare-website-quotes/">how to compare website quotes</a> helps if you are weighing several.</p>
 <h2>Who it is for</h2>
 <ul>
 <li>Businesses getting their first proper website, or replacing a DIY site that no longer represents them.</li>

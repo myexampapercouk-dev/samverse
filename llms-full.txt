@@ -8,7 +8,7 @@ URL: https://samverse.space/woocommerce-developer/
 Own your online store instead of paying marketplace commissions. I build fast, mobile-friendly WooCommerce stores with payments, shipping and everything set up so you can start taking orders.
 
 Q: How much does a WooCommerce store cost?
-A: It depends on the scope: the number of pages, the features and how much content or setup is involved. After a free review of your needs you get a fixed quote, so the price is agreed before any work starts.
+A: A WooCommerce store in India typically costs ₹30,000 to ₹90,000 or more to build, depending on products, design and features. Domain and hosting add about ₹3,000 to ₹16,000 a year, and the payment gateway charges its own fee per order. You get a fixed quote before work starts.
 
 Q: Are you an ecommerce website development company in India?
 A: No. Samverse is a freelance developer based in Pune, not a company, which is an alternative to hiring an ecommerce agency in India. You deal directly with the person building your WooCommerce or Shopify store, and you get a fixed quote after a free review.
@@ -136,7 +136,7 @@ URL: https://samverse.space/wordpress-website-development/
 Samverse is a freelance WordPress website developer based in Pune, building business websites for clients across India: a freelance alternative to a WordPress website design company. Your website should look professional, load fast, show up on Google and make it easy for customers to contact you. I build WordPress websites that do all four, and that you can update yourself after launch.
 
 Q: How much does a WordPress website cost?
-A: It depends on the scope: the number of pages, the features and how much content or setup is involved. After a free review of your needs you get a fixed quote, so the price is agreed before any work starts.
+A: A small business website of 5 to 8 pages typically costs ₹15,000 to ₹40,000 in India, a larger business or B2B website ₹35,000 to ₹80,000, and a landing page ₹5,000 to ₹15,000. Domain and hosting are separate. You get a fixed quote before work starts.
 
 Q: What kinds of WordPress websites do you build?
 A: Business and corporate websites, personal brand sites, B2B catalogues, directories and portals, blogs and magazines, and WooCommerce online stores.
@@ -266,7 +266,7 @@ URL: https://samverse.space/hire-wordpress-developer/
 To hire a WordPress developer, send a short brief, check live examples of similar work, and agree a written scope, fixed price and timeline before work starts. Need a new site, a fix, or an extra pair of hands for your agency? Work directly with me, an experienced freelance WordPress developer, with clear quotes, quick communication and work delivered on time.
 
 Q: How much does it cost to hire a WordPress developer?
-A: It depends on the scope: the number of pages, the features and how much content or setup is involved. After a free review of your needs you get a fixed quote, so the price is agreed before any work starts.
+A: In India, a landing page typically costs ₹5,000 to ₹15,000, a small business website ₹15,000 to ₹40,000, a larger business site ₹35,000 to ₹80,000 and monthly maintenance ₹1,500 to ₹6,000. Small fixes are quoted as one fixed price for the batch. Your own price is agreed in writing before work starts.
 
 Q: Can I hire a dedicated WordPress developer in India for ongoing work?
 A: Yes. Samverse takes ongoing WordPress work such as updates, fixes, new pages and agency overflow, quoted per task or as a monthly arrangement after a free review.
@@ -312,9 +312,6 @@ A: Yes. Changes are made in a child theme or through the theme's own settings, s
 
 Q: Will I own the website?
 A: Yes. The domain and hosting are registered in your name, you get your own administrator login, and any temporary access used for the work can be removed.
-
-Q: What is the difference between hiring a freelance WordPress developer and an agency?
-A: A freelancer is one person you talk to directly, with lower overheads and a consistent point of contact. An agency gives you a team, a project manager and wider cover, which suits large projects. For most business sites and stores a freelancer is enough; the comparison table above shows the differences.
 
 Q: How do I hire a WordPress developer in India?
 A: Write a short brief, ask for live examples and a written fixed quote, confirm you will own the domain, hosting and admin, and start with a small paid task. Message on WhatsApp or the contact page to begin.

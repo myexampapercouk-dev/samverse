@@ -35,6 +35,12 @@ const UP = {
   'wordpress-migration': { glance: { get: 'a move to new hosting, a new domain or to WordPress from Wix or Blogger, tested first, with redirects and no downtime.', who: 'site owners changing host, domain or platform who cannot afford to lose rankings or email.' }, stepsTitle: 'How a WordPress migration works', steps: [['Share your current setup', 'Send your current host, domain registrar and where you want to move.'], plan, ['Copy and test', 'The site is copied to the new host and tested before any DNS change.'], ['Switch and check', 'DNS is switched, redirects and email are checked, and the old host is kept as a fallback.']], reading: ['migrate-wix-to-wordpress', '301-vs-302-redirects'], cost: 'How much does a WordPress migration cost?' },
 };
 const OWN = ['Will I own the website?', 'Yes. The domain and hosting are registered in your name, you get your own administrator login, and any temporary access used for the work can be removed.'];
+// Published ranges from /blog/wordpress-website-cost-india/ and /wordpress-maintenance/
+const COSTS = {
+  'hire-wordpress-developer': 'In India, a landing page typically costs ₹5,000 to ₹15,000, a small business website ₹15,000 to ₹40,000, a larger business site ₹35,000 to ₹80,000 and monthly maintenance ₹1,500 to ₹6,000. Small fixes are quoted as one fixed price for the batch. Your own price is agreed in writing before work starts.',
+  'woocommerce-developer': 'A WooCommerce store in India typically costs ₹30,000 to ₹90,000 or more to build, depending on products, design and features. Domain and hosting add about ₹3,000 to ₹16,000 a year, and the payment gateway charges its own fee per order. You get a fixed quote before work starts.',
+  'wordpress-website-development': 'A small business website of 5 to 8 pages typically costs ₹15,000 to ₹40,000 in India, a larger business or B2B website ₹35,000 to ₹80,000, and a landing page ₹5,000 to ₹15,000. Domain and hosting are separate. You get a fixed quote before work starts.',
+};
 const COST = 'It depends on the scope: the number of pages, the features and how much content or setup is involved. After a free review of your needs you get a fixed quote, so the price is agreed before any work starts.';
 // "Why choose Samverse": verifiable facts only (site copy and tools/work-data.js case studies), plus links between the money pages
 const W_SINCE = 'Building WordPress websites since 2020, with <a href="/work/" class="link-inline">10 published case studies</a> of live client sites.';
@@ -54,6 +60,6 @@ module.exports = pages => pages.forEach(p => {
   const { cost, dropQ, ...rest } = u;
   Object.assign(p, rest);
   p.faqs = p.faqs.filter(f => !(dropQ || []).includes(f[0]) && !/^(How much|Do you offer special pricing)/i.test(f[0]));
-  p.faqs.unshift([cost, COST]);
+  p.faqs.unshift([cost, COSTS[p.slug] || COST]);
   if (!p.faqs.some(f => /\bown\b/i.test(f[0]))) p.faqs.push(OWN);
 });

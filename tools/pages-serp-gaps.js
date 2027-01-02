@@ -20,16 +20,7 @@ module.exports = function (PAGES) {
   ], []);
 
   add('hire-wordpress-developer', [
-    { h: 'Freelancer, agency or marketplace: which to hire', p: ['Most searches to hire a WordPress developer in India lead to marketplaces, agency pages and hiring guides. Here is how the options differ.'],
-      table: { head: ['', 'Dedicated freelancer (Samverse)', 'Agency', 'Marketplace'],
-        rows: [['Contact', 'Direct with the developer', 'Via manager or sales', 'Via platform chat'],
-          ['Pricing', 'Fixed quote per job, or monthly retainer', 'Proposal or monthly retainer', 'Hourly or fixed, varies per profile'],
-          ['Continuity', 'Same person on every task', 'Team may change', 'Depends on availability'],
-          ['Good fit', 'Business sites, stores, fixes, ongoing work', 'Large multi-person projects', 'Small isolated tasks']] },
-      after: ['More on this in <a href="/blog/freelancer-vs-agency-web-developer/">freelancer vs agency</a>.'] },
-    { h: 'Checklist: what to verify before you hire', list: ['Live sites you can open on your phone, similar to your project', 'A written scope, timeline and fixed quote', 'Domain, hosting and admin login in your name', 'Work done on a staging site before launch', 'A clear answer on who handles fixes after launch', 'A short paid first task to test the fit'], p: ['Ask every developer the same questions and compare the answers side by side.'], after: [cta] }
-  ], [['What is the difference between hiring a freelance WordPress developer and an agency?', 'A freelancer is one person you talk to directly, with lower overheads and a consistent point of contact. An agency gives you a team, a project manager and wider cover, which suits large projects. For most business sites and stores a freelancer is enough; the comparison table above shows the differences.'],
-    ['How do I hire a WordPress developer in India?', 'Write a short brief, ask for live examples and a written fixed quote, confirm you will own the domain, hosting and admin, and start with a small paid task. Message on WhatsApp or the contact page to begin.']]);
+  ], [['How do I hire a WordPress developer in India?', 'Write a short brief, ask for live examples and a written fixed quote, confirm you will own the domain, hosting and admin, and start with a small paid task. Message on WhatsApp or the contact page to begin.']]);
 
   add('shopify-developer', [
     { h: 'Shopify or WooCommerce: a quick comparison', p: ['Many searches for a Shopify developer are really platform decisions. This is the short version; the right choice depends on your catalogue, budget and how much control you need.'],
@@ -39,17 +30,6 @@ module.exports = function (PAGES) {
           ['Control', 'Within Shopify rules and apps', 'Full control of code and data'],
           ['Best for', 'Brands that want a managed, quick launch', 'Stores that need custom logic or want no monthly platform fee']] },
       after: ['Details on <a href="/woocommerce-developer/">WooCommerce development</a>. ' + cta] }
-  ], []);
-
-  add('woocommerce-developer', [
-    { h: 'WooCommerce developer: agency, freelancer or marketplace', p: ['Results for WooCommerce developers in India mix agencies, marketplace profiles and job listings. A quick comparison for store owners:'],
-      table: { head: ['', 'Freelance WooCommerce developer (Samverse)', 'WooCommerce agency', 'Marketplace'],
-        rows: [['Contact', 'Direct with the developer', 'Via manager or sales', 'Via platform'],
-          ['Quote', 'Written scope, fixed quote', 'Proposal or retainer', 'Hourly or fixed'],
-          ['Store ownership', 'Store, domain and gateway accounts in your name', 'Confirm in writing', 'Confirm in writing'],
-          ['Good fit', 'Small and mid-sized stores, fixes, ongoing support', 'Large catalogues and teams', 'Small isolated tasks']] },
-      after: ['See also <a href="/blog/ecommerce-website-cost-india/">ecommerce website cost in India</a>. ' + cta] },
-    { h: 'How a WooCommerce build runs', p: ['<strong>1. Brief:</strong> catalogue, payments, shipping and GST needs. <strong>2. Scope and quote:</strong> fixed before work starts. <strong>3. Build on staging:</strong> products, gateways such as Razorpay, shipping rules, GST invoices and COD settings. <strong>4. Test orders and launch:</strong> real test orders before going live. <strong>5. Handover and support:</strong> you can manage orders yourself, with <a href="/wordpress-maintenance/">maintenance</a> available.'] }
   ], []);
 
   add('wordpress-outsourcing-services', [

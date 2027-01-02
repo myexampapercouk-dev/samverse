@@ -79,22 +79,22 @@ Yes. Samverse is based in Pune and sets up Shopify stores for Pune and PCMC bran
 A store in your own Shopify account with a completed launch checklist, a walkthrough of adding products and processing orders, and a note of every app installed and why. My staff or collaborator access can then be removed whenever you choose.
 
 ### How much does a WordPress website cost?
-It depends on the scope: the number of pages, the features and how much content or setup is involved. After a free review of your needs you get a fixed quote, so the price is agreed before any work starts.
+A small business website of 5 to 8 pages typically costs ₹15,000 to ₹40,000 in India, a larger business or B2B website ₹35,000 to ₹80,000, and a landing page ₹5,000 to ₹15,000. Domain and hosting are separate. You get a fixed quote before work starts.
 
 ### What kinds of WordPress websites do you build?
 Business and corporate websites, personal brand sites, B2B catalogues, directories and portals, blogs and magazines, and WooCommerce online stores.
 
+### How much does it cost to hire a WordPress developer?
+In India, a landing page typically costs ₹5,000 to ₹15,000, a small business website ₹15,000 to ₹40,000, a larger business site ₹35,000 to ₹80,000 and monthly maintenance ₹1,500 to ₹6,000. Small fixes are quoted as one fixed price for the batch. Your own price is agreed in writing before work starts.
+
 ### Can I hire a dedicated WordPress developer in India for ongoing work?
 Yes. Samverse takes ongoing WordPress work such as updates, fixes, new pages and agency overflow, quoted per task or as a monthly arrangement after a free review.
 
+### How much does a WooCommerce store cost?
+A WooCommerce store in India typically costs ₹30,000 to ₹90,000 or more to build, depending on products, design and features. Domain and hosting add about ₹3,000 to ₹16,000 a year, and the payment gateway charges its own fee per order. You get a fixed quote before work starts.
+
 ### Are you an ecommerce website development company in India?
 No. Samverse is a freelance developer based in Pune, not a company, which is an alternative to hiring an ecommerce agency in India. You deal directly with the person building your WooCommerce or Shopify store, and you get a fixed quote after a free review.
-
-### How do I choose a top web development company in Pune?
-Look at live sites they have built, ask who will actually do the work, check that the domain and hosting stay in your name, and compare fixed written quotes rather than hourly estimates. Samverse is a Pune-based freelance studio, so you deal directly with the developer who builds your site.
-
-### How do I get a quote for my website?
-Send the quote form on this page or a WhatsApp message with your business, the pages you need and any sites you like. You get a plan and a fixed quote, usually within 24 hours, and nothing is charged before the scope is agreed.
 
 ## Cost and comparison guides
 - [WordPress Website Development Cost in India](https://samverse.space/blog/wordpress-website-cost-india/): What a WordPress website costs in India: free WordPress.org vs WordPress.com plans, build cost, yearly domain and hosting, and how to get a fixed quote.

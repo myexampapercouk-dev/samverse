@@ -25,14 +25,6 @@ module.exports = {
       ['Enquiries routed properly', 'Quote forms capture product, quantity, location and company details, and can accept drawings. Enquiries reach the right person immediately, because B2B leads go cold fast when replies are slow.'],
     ],
   },
-  'woocommerce-developer': {
-    title: 'Setting up a store that sells',
-    items: [
-      ['Payments tested end to end', 'The gateway is set up in test mode first, with successful, failed and cancelled payments tested along with order emails and webhooks, before switching to live. Cash on Delivery, shipping zones and tax settings are configured to match how you actually operate.'],
-      ['Product data done right', 'Categories, attributes and variations are planned before products are added, so filters and navigation stay clean as the catalogue grows. Existing product lists can be imported from a spreadsheet.'],
-      ['Fast checkout on mobile', 'Most orders come from phones, so product pages, cart and checkout are kept light and simple. Unnecessary fields are removed, and the store is optimized for speed on good hosting.'],
-    ],
-  },
   'website-for-restaurants': {
     title: 'What hungry visitors need',
     items: [
@@ -95,22 +87,6 @@ module.exports = {
       ['Answer the buyer\'s questions', 'Savings, system sizing, subsidies, installation time, maintenance and warranties are explained in plain language, because solar buyers research heavily before asking for a quote.'],
       ['Quote forms that qualify leads', 'Forms collect location, property type, roof type and monthly electricity bill, so your team can prepare a meaningful proposal and follow up fast.'],
       ['Proof of experience', 'A gallery of completed installations, certifications and the brands you work with builds the confidence buyers need before inviting you for a site survey.'],
-    ],
-  },
-  'wordpress-website-development': {
-    title: 'How a project runs',
-    items: [
-      ['Plan', 'We agree on goals, pages, features and reference sites, and I send a fixed quote and timeline. If content isn\'t ready, I suggest a page structure and what to write for each page.'],
-      ['Design and build', 'Key page designs are shared for feedback before the full build. The site is then built in WordPress with a lightweight setup, forms, WhatsApp, and any integrations you need, and made fully responsive.'],
-      ['Launch and after', 'Before launch, every page is tested on real devices, speed-optimized and given SEO basics. After launch you get a short walkthrough on editing the site, plus support and optional maintenance.'],
-    ],
-  },
-  'hire-wordpress-developer': {
-    title: 'What working together looks like',
-    items: [
-      ['Clear scope, fixed price', 'Every piece of work starts with an agreed scope and price, whether it\'s a full website, a redesign or a batch of fixes, so you always know what you\'re paying for.'],
-      ['Fast, direct communication', 'You message me directly on WhatsApp or email and get replies from the person doing the work. Progress is shared on a staging site so you can see it before anything goes live.'],
-      ['Flexible engagement', 'Hire me for a one-off project, a monthly maintenance plan, ongoing support hours, or white-label delivery for your agency. You can switch as your needs change.'],
     ],
   },
   'website-redesign': {
